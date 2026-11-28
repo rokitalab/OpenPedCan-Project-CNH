@@ -277,7 +277,8 @@ add_check("reviews", "every manual subtype is a label used by the module",
 # stale: the automated subtype now equals the manual one (the row can be retired),
 # or the methylation call a mix-up row was made on has changed
 if (!is.null(manual) && "automated_subtype" %in% names(m)) {
-  redundant <- m %>% filter(!is.na(manual_source), manual_conflict %in% FALSE) %>%
+  redundant <- m %>% filter(!is.na(manual_source), !is.na(automated_subtype),
+                            manual_conflict %in% FALSE) %>%
     distinct(sample_id)
   add_check("reviews", "manual reviews that the automated subtype now agrees with (can be retired)",
             nrow(redundant) > 0, nrow(redundant), examples_of(redundant$sample_id))

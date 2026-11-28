@@ -29,6 +29,6 @@ integrate	all biospecimens of a tumor share the integrated diagnosis	pass	0	NA
 reviews	every reviewed sample_id exists in the histologies	pass	0	NA
 reviews	every review has a source and a note that says what was found	pass	0	NA
 reviews	every manual subtype is a label used by the module	pass	0	NA
-reviews	manual reviews that the automated subtype now agrees with (can be retired)	FLAG	21	7316-272; 7316-3220; A09410; 7316-70; 7316-4463; 7316-8972; ...
+reviews	manual reviews that the automated subtype now agrees with (can be retired)	FLAG	18	7316-272; 7316-3220; A09410; 7316-4463; 7316-8972; 7316-1748; ...
 reviews	mix-up rows whose methylation class differs from the current call	pass	0	NA
 reviews	the input files are those of the committed results (results/run_provenance.tsv)	pass	0	NA
