@@ -34,6 +34,8 @@ PBTA	Central neurocytoma	Central neurocytoma	No	No
 TCGA	Cervical Squamous Cell Carcinoma and Endocervical Adenocarcinoma	Cervical Squamous Cell Carcinoma and Endocervical Adenocarcinoma	No	No
 DGD	Cholangiocarcinoma	Cholangiocarcinoma	No	No
 TCGA	Cholangiocarcinoma	Cholangiocarcinoma	No	No
+PBTA	Chondrosarcoma, mesenchymal	Chondrosarcoma	Yes	No
+PBTA	Chondrosarcoma, IDH-mutant	Chondrosarcoma	Yes	No
 PBTA	Chordoma, To be classified	Chordoma	Yes	No
 PBTA	Chordoma, poorly differentiated	Chordoma	Yes	No
 PBTA	Chordoma	Chordoma	No	No
@@ -136,14 +138,14 @@ PBTA	Glial-neuronal tumor, FGFR	Glial-neuronal tumor NOS	Yes	Yes
 PBTA	Glial-neuronal tumor, wildtype	Glial-neuronal tumor NOS	Yes	Yes
 PBTA	Glial-neuronal tumor, BRAF V600E	Glial-neuronal tumor NOS	Yes	Yes
 PBTA	Glial-neuronal tumor, PA ST, other MAPK	Glial-neuronal tumor NOS	Yes	Yes
-PBTA	Glial-neuronal tumor, MAPK	Glial-neuronal tumor NOS	Yes	Yes
 PBTA	Glial-neuronal tumor, To be classified	Glial-neuronal tumor NOS	Yes	Yes
 PBTA	Glial-neuronal tumor, PA ST	Glial-neuronal tumor NOS	Yes	Yes
 PBTA	Glial-neuronal tumor, NOS	Glial-neuronal tumor NOS	Yes	Yes
-PBTA	Glial-neuronal tumor, KIAA1549-BRAF	Glial-neuronal tumor NOS	Yes	Yes
 PBTA	Glial-neuronal tumor, RTK	Glial-neuronal tumor NOS	Yes	Yes
 PBTA	Glial-neuronal tumor, other MAPK	Glial-neuronal tumor NOS	Yes	Yes
 PBTA	Glial-neuronal tumor, NF1-somatic	Glial-neuronal tumor NOS	Yes	Yes
+PBTA	Glial-neuronal tumor, KIAA1549-BRAF	Glial-neuronal tumor NOS	Yes	Yes
+PBTA	Glial-neuronal tumor, MAPK	Glial-neuronal tumor NOS	Yes	Yes
 DGD	Glial-neuronal tumor, wildtype	Glial-neuronal tumor NOS	Yes	Yes
 PBTA	Glial-neuronal tumor, PA ST, FGFR	Glial-neuronal tumor NOS	Yes	Yes
 PBTA	Glial-neuronal tumor, NF1-somatic, FGFR	Glial-neuronal tumor NOS	Yes	Yes
@@ -432,9 +434,9 @@ DGD	Atypical Lymph Node	NA	No	Yes
 PBTA	Myofibroma	NA	No	Yes
 PBTA	Cranial fasciitis	NA	No	Yes
 PBTA	Pituitary neuroendocrine tumor, STH densely granulated A	NA	Yes	Yes
-PBTA	Arteriovenous malformation	NA	No	Yes
 PBTA	Hamartoma	NA	No	Yes
 PBTA	Dermoid cyst	NA	No	Yes
+PBTA	Arteriovenous malformation	NA	No	Yes
 DGD	Post-Transplant Lymphoproliferative Disorder	NA	No	Yes
 PBTA	Giant cell tumor of bone	NA	No	Yes
 DGD	Aplastic anemia	NA	No	Yes

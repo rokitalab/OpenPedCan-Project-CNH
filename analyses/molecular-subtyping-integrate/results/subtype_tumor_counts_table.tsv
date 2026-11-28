@@ -1,18 +1,20 @@
 cancer_group	molecular_subtype	n
 Adamantinomatous Craniopharyngioma	CRANIO, ADAM	275
-Atypical Teratoid Rhabdoid Tumor	ATRT, MYC	95
+Atypical Teratoid Rhabdoid Tumor	ATRT, MYC	93
 Atypical Teratoid Rhabdoid Tumor	ATRT, SHH	101
 Atypical Teratoid Rhabdoid Tumor	ATRT, TYR	55
-Atypical Teratoid Rhabdoid Tumor	ATRT, To be classified	94
+Atypical Teratoid Rhabdoid Tumor	ATRT, To be classified	96
 CNS Embryonal tumor	CNS Embryonal, NOS	30
 CNS lymphoma	CNS lymphoma, DLBCL	3
 CNS neuroblastoma	CNS NBL, NOS	3
 Central neurocytoma	CNC	10
+Chondrosarcoma	CSA, IDH-mutant	3
+Chondrosarcoma	CSA, mesenchymal	3
 Chordoma	CHDM	6
 Chordoma	CHDM, To be classified	139
 Chordoma	CHDM, conventional	6
 Chordoma	CHDM, poorly differentiated	28
-Choroid plexus tumor	CPC, pediatric	61
+Choroid plexus tumor	CPC, pediatric	60
 Choroid plexus tumor	CPP, adult	23
 Choroid plexus tumor	CPP, pediatric	47
 Craniopharyngioma	CRANIO, To be classified	66
@@ -75,8 +77,8 @@ Germinoma	GCT, Germinoma KIT mutant	12
 Germinoma	GCT, Germinoma KIT wildtype	3
 Glial-neuronal tumor NOS	GNT, BRAF V600E	15
 Glial-neuronal tumor NOS	GNT, FGFR	44
-Glial-neuronal tumor NOS	GNT, KIAA1549-BRAF	6
-Glial-neuronal tumor NOS	GNT, MAPK	16
+Glial-neuronal tumor NOS	GNT, KIAA1549-BRAF	3
+Glial-neuronal tumor NOS	GNT, MAPK	3
 Glial-neuronal tumor NOS	GNT, NF1-somatic	2
 Glial-neuronal tumor NOS	GNT, NF1-somatic, FGFR	1
 Glial-neuronal tumor NOS	GNT, NOS	3
@@ -89,9 +91,9 @@ Glial-neuronal tumor NOS	GNT, other MAPK	2
 Glial-neuronal tumor NOS	GNT, wildtype	13
 Hemangioblastoma	HMB	5
 High-grade astrocytoma with piloid features	HGG, HGAP	21
-High-grade glioma	HGG, H3 wildtype	375
+High-grade glioma	HGG, H3 wildtype	379
 High-grade glioma	HGG, HGNET	19
-High-grade glioma	HGG, IDH	59
+High-grade glioma	HGG, IDH	55
 High-grade glioma	HGG, MES	28
 High-grade glioma	HGG, MYCN	41
 High-grade glioma	HGG, RTK	120
@@ -108,13 +110,13 @@ Langerhans cell histiocytosis	LCH	3
 Low-grade glioma	LGG, BRAF V600E	110
 Low-grade glioma	LGG, BRAF V600E, CDKN2A/B	3
 Low-grade glioma	LGG, BRAF V600E, other MAPK	7
-Low-grade glioma	LGG, BRAF/MAPK	22
+Low-grade glioma	LGG, BRAF/MAPK	31
 Low-grade glioma	LGG, CDKN2A/B	4
-Low-grade glioma	LGG, FGFR	51
+Low-grade glioma	LGG, FGFR	64
 Low-grade glioma	LGG, FGFR, NF1-germline	6
 Low-grade glioma	LGG, FGFR, NF1-somatic	4
 Low-grade glioma	LGG, IDH	62
-Low-grade glioma	LGG, KIAA1549-BRAF	845
+Low-grade glioma	LGG, KIAA1549-BRAF	848
 Low-grade glioma	LGG, KIAA1549-BRAF, BRAF V600E	5
 Low-grade glioma	LGG, KIAA1549-BRAF, CDKN2A/B	2
 Low-grade glioma	LGG, KIAA1549-BRAF, FGFR	6
@@ -150,7 +152,7 @@ Low-grade glioma	LGG, To be classified	147
 Low-grade glioma	LGG, other MAPK	80
 Low-grade glioma	LGG, other MAPK, CDKN2A/B	3
 Low-grade glioma	LGG, other MAPK, FGFR	3
-Low-grade glioma	LGG, wildtype	133
+Low-grade glioma	LGG, wildtype	127
 Malignant peripheral nerve sheath tumor	NST, MPNST spinal/atypical	9
 Malignant peripheral nerve sheath tumor	NST, MPNST typical	2
 Medulloblastoma	MB, Group3	239

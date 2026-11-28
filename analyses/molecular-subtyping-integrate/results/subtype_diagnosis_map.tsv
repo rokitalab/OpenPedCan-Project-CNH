@@ -1,8 +1,8 @@
 molecular_subtype	tumors	rule	integrated_diagnosis	broad_histology	short_histology
-ATRT, MYC	27	family	Atypical Teratoid Rhabdoid Tumor, MYC	Embryonal tumor	ATRT
+ATRT, MYC	26	family	Atypical Teratoid Rhabdoid Tumor, MYC	Embryonal tumor	ATRT
 ATRT, SHH	32	family	Atypical Teratoid Rhabdoid Tumor, SHH	Embryonal tumor	ATRT
 ATRT, TYR	21	family	Atypical Teratoid Rhabdoid Tumor, TYR	Embryonal tumor	ATRT
-ATRT, To be classified	47	family	Atypical Teratoid Rhabdoid Tumor, To be classified	Embryonal tumor	ATRT
+ATRT, To be classified	48	family	Atypical Teratoid Rhabdoid Tumor, To be classified	Embryonal tumor	ATRT
 CHDM	1	override	Chordoma	Chordoma	Chordoma
 CHDM, To be classified	44	family	Chordoma, To be classified	Chordoma	Chordoma
 CHDM, conventional	2	override	Chordoma, conventional	Chordoma	Chordoma
@@ -11,11 +11,13 @@ CNC	4	override	Central neurocytoma	Glioneuronal and neuronal tumor	Neurocytoma
 CNS Embryonal, NOS	17	override	CNS Embryonal tumor, NEC/NOS	Embryonal tumor	Embryonal tumor
 CNS NBL, NOS	1	override	CNS neuroblastoma, NOS	Embryonal tumor	Embryonal tumor
 CNS lymphoma, DLBCL	1	override	CNS lymphoma, diffuse large B-cell	Lymphoma	CNS lymphoma
-CPC, pediatric	24	override	Choroid plexus carcinoma, pediatric	Choroid plexus tumor	CPT
+CPC, pediatric	23	override	Choroid plexus carcinoma, pediatric	Choroid plexus tumor	CPT
 CPP, adult	8	override	Choroid plexus papilloma, adult	Choroid plexus tumor	CPT
 CPP, pediatric	17	override	Choroid plexus papilloma, pediatric	Choroid plexus tumor	CPT
 CRANIO, ADAM	86	override	Adamantinomatous craniopharyngioma	Sellar region tumor	Craniopharyngioma
 CRANIO, To be classified	19	family	Craniopharyngioma, To be classified	Sellar region tumor	Craniopharyngioma
+CSA, IDH-mutant	1	family	Chondrosarcoma, IDH-mutant	Mesenchymal non-meningothelial tumor	SARC
+CSA, mesenchymal	1	family	Chondrosarcoma, mesenchymal	Mesenchymal non-meningothelial tumor	SARC
 DHG, H3 G35	9	override	Diffuse hemispheric glioma, H3 G35-mutant	Diffuse astrocytic and oligodendroglial tumor	HGG
 DHG, H3 G35-mutant	31	override	Diffuse hemispheric glioma, H3 G35-mutant	Diffuse astrocytic and oligodendroglial tumor	HGG
 DMG, H3 K28	74	override	Diffuse midline glioma, H3 K28-altered	Diffuse astrocytic and oligodendroglial tumor	HGG
@@ -70,8 +72,8 @@ GNT, DGONC	2	override	Diffuse glioneuronal tumor with oligodendroglioma-like fea
 GNT, DIG/DIA	1	override	Desmoplastic infantile ganglioglioma/astrocytoma	Glioneuronal and neuronal tumor	GNT
 GNT, DNET	30	override	Dysembryoplastic neuroepithelial tumor	Glioneuronal and neuronal tumor	GNT
 GNT, FGFR	14	family	Glial-neuronal tumor, FGFR	Glioneuronal and neuronal tumor	GNT
-GNT, KIAA1549-BRAF	5	family	Glial-neuronal tumor, KIAA1549-BRAF	Glioneuronal and neuronal tumor	GNT
-GNT, MAPK	4	family	Glial-neuronal tumor, MAPK	Glioneuronal and neuronal tumor	GNT
+GNT, KIAA1549-BRAF	4	family	Glial-neuronal tumor, KIAA1549-BRAF	Glioneuronal and neuronal tumor	GNT
+GNT, MAPK	3	family	Glial-neuronal tumor, MAPK	Glioneuronal and neuronal tumor	GNT
 GNT, Myxoid	1	override	Myxoid glioneuronal tumor	Glioneuronal and neuronal tumor	GNT
 GNT, NF1-somatic	1	family	Glial-neuronal tumor, NF1-somatic	Glioneuronal and neuronal tumor	GNT
 GNT, NF1-somatic, FGFR	1	family	Glial-neuronal tumor, NF1-somatic, FGFR	Glioneuronal and neuronal tumor	GNT
@@ -84,10 +86,10 @@ GNT, RTK	2	family	Glial-neuronal tumor, RTK	Glioneuronal and neuronal tumor	GNT
 GNT, To be classified	5	family	Glial-neuronal tumor, To be classified	Glioneuronal and neuronal tumor	GNT
 GNT, other MAPK	1	family	Glial-neuronal tumor, other MAPK	Glioneuronal and neuronal tumor	GNT
 GNT, wildtype	6	family	Glial-neuronal tumor, wildtype	Glioneuronal and neuronal tumor	GNT
-HGG, H3 wildtype	137	override	High-grade glioma, IDH-wildtype and H3-wildtype	Diffuse astrocytic and oligodendroglial tumor	HGG
+HGG, H3 wildtype	139	override	High-grade glioma, IDH-wildtype and H3-wildtype	Diffuse astrocytic and oligodendroglial tumor	HGG
 HGG, HGAP	4	override	High-grade astrocytoma with piloid features	Diffuse astrocytic and oligodendroglial tumor	HGG
 HGG, HGNET	7	override	High-grade glioma, HGNET	Diffuse astrocytic and oligodendroglial tumor	HGG
-HGG, IDH	19	override	High-grade glioma, IDH-mutant	Diffuse astrocytic and oligodendroglial tumor	HGG
+HGG, IDH	17	override	High-grade glioma, IDH-mutant	Diffuse astrocytic and oligodendroglial tumor	HGG
 HGG, IHG	4	override	Infant-type hemispheric glioma	Diffuse astrocytic and oligodendroglial tumor	HGG
 HGG, IHG, ALK-altered	2	override	Infant-type hemispheric glioma, ALK-altered	Diffuse astrocytic and oligodendroglial tumor	HGG
 HGG, IHG, MET-altered	2	override	Infant-type hemispheric glioma, MET-altered	Diffuse astrocytic and oligodendroglial tumor	HGG
@@ -106,13 +108,13 @@ LCH	1	family	Langerhans cell histiocytosis	Histiocytic tumor	Langerhans cell his
 LGG, BRAF V600E	42	family	Low-grade glioma, BRAF V600E	Low-grade astrocytic tumor	LGG
 LGG, BRAF V600E, CDKN2A/B	3	family	Low-grade glioma, BRAF V600E, CDKN2A/B	Low-grade astrocytic tumor	LGG
 LGG, BRAF V600E, other MAPK	2	family	Low-grade glioma, BRAF V600E, other MAPK	Low-grade astrocytic tumor	LGG
-LGG, BRAF/MAPK	9	family	Low-grade glioma, BRAF/MAPK	Low-grade astrocytic tumor	LGG
+LGG, BRAF/MAPK	11	family	Low-grade glioma, BRAF/MAPK	Low-grade astrocytic tumor	LGG
 LGG, CDKN2A/B	2	family	Low-grade glioma, CDKN2A/B	Low-grade astrocytic tumor	LGG
-LGG, FGFR	19	family	Low-grade glioma, FGFR	Low-grade astrocytic tumor	LGG
+LGG, FGFR	20	family	Low-grade glioma, FGFR	Low-grade astrocytic tumor	LGG
 LGG, FGFR, NF1-germline	1	family	Low-grade glioma, FGFR, NF1-germline	Low-grade astrocytic tumor	LGG
 LGG, FGFR, NF1-somatic	1	family	Low-grade glioma, FGFR, NF1-somatic	Low-grade astrocytic tumor	LGG
 LGG, IDH	24	family	Low-grade glioma, IDH	Low-grade astrocytic tumor	LGG
-LGG, KIAA1549-BRAF	255	family	Low-grade glioma, KIAA1549-BRAF	Low-grade astrocytic tumor	LGG
+LGG, KIAA1549-BRAF	256	family	Low-grade glioma, KIAA1549-BRAF	Low-grade astrocytic tumor	LGG
 LGG, KIAA1549-BRAF, BRAF V600E	2	family	Low-grade glioma, KIAA1549-BRAF, BRAF V600E	Low-grade astrocytic tumor	LGG
 LGG, KIAA1549-BRAF, CDKN2A/B	1	family	Low-grade glioma, KIAA1549-BRAF, CDKN2A/B	Low-grade astrocytic tumor	LGG
 LGG, KIAA1549-BRAF, FGFR	2	family	Low-grade glioma, KIAA1549-BRAF, FGFR	Low-grade astrocytic tumor	LGG
@@ -152,7 +154,7 @@ LGG, To be classified	145	family	Low-grade glioma, To be classified	Low-grade as
 LGG, other MAPK	32	family	Low-grade glioma, other MAPK	Low-grade astrocytic tumor	LGG
 LGG, other MAPK, CDKN2A/B	1	family	Low-grade glioma, other MAPK, CDKN2A/B	Low-grade astrocytic tumor	LGG
 LGG, other MAPK, FGFR	1	family	Low-grade glioma, other MAPK, FGFR	Low-grade astrocytic tumor	LGG
-LGG, wildtype	52	family	Low-grade glioma, wildtype	Low-grade astrocytic tumor	LGG
+LGG, wildtype	51	family	Low-grade glioma, wildtype	Low-grade astrocytic tumor	LGG
 MB, Group3	76	override	Medulloblastoma, group 3	Embryonal tumor	Medulloblastoma
 MB, Group4	125	override	Medulloblastoma, group 4	Embryonal tumor	Medulloblastoma
 MB, Medullomyoblastoma	1	override	Medulloblastoma with myogenic differentiation	Embryonal tumor	Medulloblastoma

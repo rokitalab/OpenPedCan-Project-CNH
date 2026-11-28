@@ -18,3 +18,7 @@ PB GROUP 1A	PB_GRP1A	6	6
 PB GROUP 2	PB_GRP2	3	3	
 PB MYC/FOXR2	PB_FOXR2	4	4	
 ETMR non-C19MC	ETMR_Atyp	6	6	
+PA PF VAR	PA_INF	7	9	posterior fossa pilocytic astrocytoma (variant); DKFZ gives CTRL_CBM (cerebellum) on 15 of the 29 high confidence arrays, PA_INF on 7 and 2 more at low confidence
+PB GROUP 1B	PB_GRP1B	1	1	
+PITAD STH DENSE A	PITNET_STH_DENSE1	1	1	
+SE EPN PF	EPN_PF_SE	1	1	

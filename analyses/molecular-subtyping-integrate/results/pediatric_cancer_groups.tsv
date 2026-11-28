@@ -45,6 +45,7 @@ CNS neuroblastoma	Initial CNS Tumor	3
 Central neurocytoma	Initial CNS Tumor	4
 Central neurocytoma	Progressive	6
 Cholangiocarcinoma	Primary Tumor	1
+Chondrosarcoma	Initial CNS Tumor	6
 Chordoma	Deceased	15
 Chordoma	Initial CNS Tumor	22
 Chordoma	Metastatic	46
@@ -124,8 +125,8 @@ Germinoma	Initial CNS Tumor	22
 Germinoma	Primary Tumor	1
 Germinoma	Progressive	7
 Germinoma	Recurrence	2
-Glial-neuronal tumor NOS	Deceased	19
-Glial-neuronal tumor NOS	Initial CNS Tumor	81
+Glial-neuronal tumor NOS	Deceased	6
+Glial-neuronal tumor NOS	Initial CNS Tumor	78
 Glial-neuronal tumor NOS	Primary Tumor	4
 Glial-neuronal tumor NOS	Progressive	17
 Glial-neuronal tumor NOS	Recurrence	11
@@ -169,11 +170,11 @@ Langerhans Cell histiocytosis	Primary Tumor	4
 Langerhans Cell histiocytosis	Recurrence	2
 Langerhans Cell histiocytosis	Unknown	1
 Langerhans cell histiocytosis	Initial CNS Tumor	3
-Low-grade glioma	Deceased	27
-Low-grade glioma	Initial CNS Tumor	1373
+Low-grade glioma	Deceased	40
+Low-grade glioma	Initial CNS Tumor	1376
 Low-grade glioma	Primary Tumor	25
 Low-grade glioma	Progressive	289
-Low-grade glioma	Recurrence	115
+Low-grade glioma	Recurrence	118
 Low-grade glioma	Second Malignancy	10
 Low-grade glioma	Unknown	3
 Malignant peripheral nerve sheath tumor	Deceased	7
@@ -277,7 +278,7 @@ Rhabdomyosarcoma	Recurrence	6
 Rhabdomyosarcoma	Relapse	5
 Rhabdomyosarcoma	Unknown	1
 Rosai-Dorfman disease	Initial CNS Tumor	3
-Sarcoma	Initial CNS Tumor	30
+Sarcoma	Initial CNS Tumor	24
 Sarcoma	Primary Tumor	12
 Sarcoma	Progressive	13
 Sarcoma	Recurrence	18

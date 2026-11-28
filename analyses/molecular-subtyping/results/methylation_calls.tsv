@@ -169,7 +169,7 @@ BS_A6WE8FQS	high	nih_v3.1	PA PF TYP	0.979	LGG, BRAF/MAPK	FALSE	FALSE	FALSE	Low-g
 BS_2DDJY2QQ	high	dkfz_v12.8	CPT_AD_A	0.999656315	CPP, adult	FALSE	FALSE	FALSE	choroid plexus tumours	choroid plexus tumours	FALSE	NA	FALSE
 BS_0AWZ1ZTB	high	dkfz_v12.8	PA_INF	0.999930753	LGG, BRAF/MAPK	FALSE	FALSE	FALSE	Low-grade glial/glioneuronal/neuroepithelial tumours	pilocytic astrocytoma	FALSE	NA	FALSE
 BS_PDY3P2BG	high	dkfz_v12.8	CPH_PAP	0.939351913	CRANIO, PAP	FALSE	FALSE	FALSE	tumours of the sellar region	craniopharyngioma	FALSE	NA	FALSE
-BS_T079QAZ5	low_or_none	NA	NA	NA	NA	FALSE	FALSE	NA	NA	NA	FALSE	NA	FALSE
+BS_T079QAZ5	high	nih_v3.1	PA PF VAR	0.987	LGG, BRAF/MAPK	FALSE	FALSE	FALSE	Low-grade glial/glioneuronal/neuroepithelial tumours	pilocytic astrocytoma	FALSE	NA	FALSE
 BS_S84AAK3V	high	dkfz_v12.8	DMG_K27	0.999866413	DMG, H3 K28	FALSE	FALSE	FALSE	Paediatric-type diffuse high-grade gliomas	diffuse midline glioma, H3K27-altered	FALSE	NA	FALSE
 BS_H9PAZ2GF	high	dkfz_v12.8	PA_INF	0.999921502	LGG, BRAF/MAPK	FALSE	FALSE	FALSE	Low-grade glial/glioneuronal/neuroepithelial tumours	pilocytic astrocytoma	FALSE	NA	FALSE
 BS_ED2G8Z6B	high	nih_v3.1	MB G4 VII	0.983	MB, Group4	FALSE	FALSE	FALSE	Medulloblastoma	medulloblastoma non-WNT/non-SHH activated	FALSE	NA	FALSE
@@ -210,13 +210,13 @@ BS_9QS5KCPD	high	dkfz_v12.8	IHG	0.999999558	HGG, IHG	FALSE	FALSE	FALSE	Paediatri
 BS_VXQV7GX2	high	dkfz_v12.8	SCHW	0.999161177	NST, Schwannoma	FALSE	FALSE	FALSE	Cranial and paraspinal nerve tumours	schwann-cell tumours	FALSE	NA	FALSE
 BS_TSMY09VT	high	dkfz_v12.8	DHG_G34	0.978567124	DHG, H3 G35	FALSE	FALSE	FALSE	Paediatric-type diffuse high-grade gliomas	Diffuse pediatric-type high-grade glioma, H3-wildtype and IDH-wildtype	FALSE	NA	FALSE
 BS_K1JR4YRA	high	dkfz_v12.8	HGG_E	0.999829185	HGG, HGNET	FALSE	FALSE	FALSE	Adult-type diffuse gliomas	diffuse high-grade neuroepithelial tumour [adult-type]	FALSE	NA	FALSE
-BS_B1EB1F4K	low_or_none	NA	NA	NA	NA	FALSE	FALSE	NA	NA	NA	FALSE	NA	FALSE
+BS_B1EB1F4K	high	nih_v3.1	PA PF VAR	0.984	LGG, BRAF/MAPK	FALSE	FALSE	FALSE	Low-grade glial/glioneuronal/neuroepithelial tumours	pilocytic astrocytoma	FALSE	NA	FALSE
 BS_CQMW2QGX	high	nih_v3.1	EPN PFA 1C	0.981	EPN, PF A	FALSE	FALSE	FALSE	Ependymal tumours	posterior fossa ependymoma group A	FALSE	NA	FALSE
 BS_S4489PHK	low_or_none	NA	NA	NA	NA	FALSE	FALSE	NA	NA	NA	FALSE	NA	FALSE
 BS_R6ES0HY1	high	dkfz_v12.8	PA_MID	0.999556006	LGG, MAPK	FALSE	FALSE	FALSE	Low-grade glial/glioneuronal/neuroepithelial tumours	pilocytic astrocytoma	FALSE	NA	FALSE
 BS_CT2WHMPY	high	dkfz_v12.8	CPH_ADM	0.83502296	CRANIO, ADAM	FALSE	FALSE	FALSE	tumours of the sellar region	craniopharyngioma	FALSE	NA	FALSE
 BS_H213BADH	high	dkfz_v12.8	EPN_PFA_1C	0.999627116	EPN, PF A	FALSE	FALSE	FALSE	Ependymal tumours	posterior fossa ependymoma group A	FALSE	NA	FALSE
-BS_M1KRD32T	low_or_none	NA	NA	NA	NA	FALSE	FALSE	NA	NA	NA	FALSE	NA	FALSE
+BS_M1KRD32T	high	nih_v3.1	PA PF VAR	0.984	LGG, BRAF/MAPK	FALSE	FALSE	FALSE	Low-grade glial/glioneuronal/neuroepithelial tumours	pilocytic astrocytoma	FALSE	NA	FALSE
 BS_TH4E3NA8	high	dkfz_v12.8	PA_INF	0.991281318	LGG, BRAF/MAPK	FALSE	FALSE	FALSE	Low-grade glial/glioneuronal/neuroepithelial tumours	pilocytic astrocytoma	FALSE	NA	FALSE
 BS_6J8S9QXJ	high	dkfz_v12.8	EPN_PFA_1E	0.999958901	EPN, PF A	FALSE	FALSE	FALSE	Ependymal tumours	posterior fossa ependymoma group A	FALSE	NA	FALSE
 BS_SZGPXK0G	high	dkfz_v12.8	MB_WNT	0.999993871	MB, WNT	FALSE	FALSE	FALSE	Medulloblastoma	medulloblastoma, WNT activated	FALSE	NA	FALSE
@@ -235,7 +235,7 @@ BS_X6FKGF4B	high	dkfz_v12.8	MB_WNT	0.999996801	MB, WNT	FALSE	FALSE	FALSE	Medullo
 BS_EY14FYAA	high	dkfz_v12.8	CPT_PED_B	0.90417632	CPC, pediatric	FALSE	FALSE	FALSE	choroid plexus tumours	choroid plexus tumours	FALSE	NA	FALSE
 BS_1Y8941MS	low_or_none	NA	NA	NA	NA	FALSE	FALSE	NA	NA	NA	FALSE	NA	FALSE
 BS_R4BCJEBB	high	dkfz_v12.8	PA_INF	0.999629074	LGG, BRAF/MAPK	FALSE	FALSE	FALSE	Low-grade glial/glioneuronal/neuroepithelial tumours	pilocytic astrocytoma	FALSE	NA	FALSE
-BS_0TJDWPJT	low_or_none	NA	NA	NA	NA	FALSE	FALSE	NA	NA	NA	FALSE	NA	FALSE
+BS_0TJDWPJT	high	nih_v3.1	PA PF VAR	0.988	LGG, BRAF/MAPK	FALSE	FALSE	FALSE	Low-grade glial/glioneuronal/neuroepithelial tumours	pilocytic astrocytoma	FALSE	NA	FALSE
 BS_8P1KGX5M	high	dkfz_v12.8	CPT_PED_B	0.97249558	CPC, pediatric	FALSE	FALSE	FALSE	choroid plexus tumours	choroid plexus tumours	FALSE	NA	FALSE
 BS_M92PB4AV	high	dkfz_v12.8	CTRL_CBM	0.999886399	NA	TRUE	FALSE	FALSE	Control tissues	control brain tissues	FALSE	NA	FALSE
 BS_F90NS0V0	high	dkfz_v12.8	MB_WNT	0.999997477	MB, WNT	FALSE	FALSE	FALSE	Medulloblastoma	medulloblastoma, WNT activated	FALSE	NA	FALSE
@@ -379,7 +379,7 @@ BS_DKJFS4BM	high	dkfz_v12.8	DMG_K27	0.999984898	DMG, H3 K28	FALSE	FALSE	FALSE	Pa
 BS_V8M4STE2	high	dkfz_v12.8	MB_SHH_2	0.999598262	MB, SHH	FALSE	FALSE	FALSE	Medulloblastoma	medulloblastoma, SHH-activated	FALSE	NA	FALSE
 BS_ZEQ0EQ3B	high	nih_v3.1	NFIB PLEX	0.96	NST, Plexiform neurofibroma	FALSE	FALSE	FALSE	Cranial and paraspinal nerve tumours	Cranial and paraspinal nerve tumours	FALSE	NA	FALSE
 BS_D7B6YD1T	high	dkfz_v12.8	CTRL_HEMI	0.965480428	NA	TRUE	FALSE	FALSE	Control tissues	control brain tissues	FALSE	NA	FALSE
-BS_C1JWJ626	low_or_none	NA	NA	NA	NA	FALSE	FALSE	NA	NA	NA	FALSE	NA	FALSE
+BS_C1JWJ626	high	nih_v3.1	PA PF VAR	0.989	LGG, BRAF/MAPK	FALSE	FALSE	FALSE	Low-grade glial/glioneuronal/neuroepithelial tumours	pilocytic astrocytoma	FALSE	NA	FALSE
 BS_3F33N9RR	high	dkfz_v12.8	MNG_INT_A	0.997682672	MNG, Intermediate	FALSE	FALSE	FALSE	meningioma	meningioma	FALSE	NA	FALSE
 BS_05EMADFS	high	nih_v3.1	pedHGG RTK1A	0.984	HGG, RTK	FALSE	FALSE	FALSE	Paediatric-type diffuse high-grade gliomas	Diffuse pediatric-type high-grade glioma, H3-wildtype and IDH-wildtype	FALSE	NA	FALSE
 BS_GF7FB4B8	high	dkfz_v12.8	EPN_PFB_1	0.986108759	EPN, PF B	FALSE	FALSE	FALSE	Ependymal tumours	posterior fossa ependymoma group B & posterior fossa subependymoma	FALSE	NA	FALSE
@@ -444,16 +444,16 @@ BS_STP5K7T2	high	dkfz_v12.8	CTRL_CORPCAL	0.842850968	NA	TRUE	FALSE	FALSE	Control
 BS_HG8GSFR0	high	dkfz_v12.8	PA_MID	0.999999973	LGG, MAPK	FALSE	FALSE	FALSE	Low-grade glial/glioneuronal/neuroepithelial tumours	pilocytic astrocytoma	FALSE	NA	FALSE
 BS_WHKQBZG4	high	dkfz_v12.8	PA_INF	0.995163818	LGG, BRAF/MAPK	FALSE	FALSE	FALSE	Low-grade glial/glioneuronal/neuroepithelial tumours	pilocytic astrocytoma	FALSE	NA	FALSE
 BS_Z8QS0EQ6	low_or_none	NA	NA	NA	NA	FALSE	FALSE	NA	NA	NA	FALSE	NA	FALSE
-BS_FMYA3W47	high	dkfz_v12.8	CTRL_CBM	0.970582176	NA	TRUE	FALSE	FALSE	Control tissues	control brain tissues	FALSE	NA	FALSE
+BS_FMYA3W47	high	dkfz_v12.8	CTRL_CBM	0.970582176	NA	TRUE	FALSE	FALSE	Control tissues	control brain tissues	TRUE	nih_v3.1	FALSE
 BS_FJEQ3VXY	high	dkfz_v12.8	CNS_NB_FOXR2	0.99932884	Rare CNS, FOXR2 NBL	FALSE	FALSE	TRUE	Other CNS embryonal tumours	CNS neuroblastoma, FOXR2-altered	FALSE	NA	FALSE
 BS_V839GTGE	high	dkfz_v12.8	DNET	0.948235073	GNT, DNET	FALSE	FALSE	FALSE	Low-grade glial/glioneuronal/neuroepithelial tumours	low-grade glioneuronal tumour	FALSE	NA	FALSE
 BS_69KSKWE4	low_or_none	NA	NA	NA	NA	FALSE	FALSE	NA	NA	NA	FALSE	NA	FALSE
 BS_19M1VYF8	high	dkfz_v12.8	PA_INF	0.999796916	LGG, BRAF/MAPK	FALSE	FALSE	FALSE	Low-grade glial/glioneuronal/neuroepithelial tumours	pilocytic astrocytoma	FALSE	NA	FALSE
 BS_A83P2345	high	dkfz_v12.8	MB_SHH_4	0.993836299	MB, SHH	FALSE	FALSE	FALSE	Medulloblastoma	medulloblastoma, SHH-activated	FALSE	NA	FALSE
-BS_XWNMBG3K	high	dkfz_v12.8	CTRL_CBM	0.983690559	NA	TRUE	FALSE	FALSE	Control tissues	control brain tissues	FALSE	NA	FALSE
+BS_XWNMBG3K	high	dkfz_v12.8	CTRL_CBM	0.983690559	NA	TRUE	FALSE	FALSE	Control tissues	control brain tissues	TRUE	nih_v3.1	FALSE
 BS_6ZSPAKYX	low_or_none	NA	NA	NA	NA	FALSE	FALSE	NA	NA	NA	FALSE	NA	FALSE
 BS_9NAHFT6J	low_or_none	NA	NA	NA	NA	FALSE	FALSE	NA	NA	NA	FALSE	NA	FALSE
-BS_XWG2E2Z3	high	dkfz_v12.8	CTRL_CBM	0.996307556	NA	TRUE	FALSE	FALSE	Control tissues	control brain tissues	FALSE	NA	FALSE
+BS_XWG2E2Z3	high	dkfz_v12.8	CTRL_CBM	0.996307556	NA	TRUE	FALSE	FALSE	Control tissues	control brain tissues	TRUE	nih_v3.1	FALSE
 BS_FS3DD2PH	high	dkfz_v12.8	CN	0.999168932	CNC	FALSE	FALSE	FALSE	central neurocytoma	central neurocytoma	FALSE	NA	FALSE
 BS_42406NQ0	high	dkfz_v12.8	DMG_K27	0.95831877	DMG, H3 K28	FALSE	FALSE	FALSE	Paediatric-type diffuse high-grade gliomas	diffuse midline glioma, H3K27-altered	FALSE	NA	FALSE
 BS_Z7EPXNKY	high	dkfz_v12.8	EPN_PFA_1C	0.914140851	EPN, PF A	FALSE	FALSE	FALSE	Ependymal tumours	posterior fossa ependymoma group A	FALSE	NA	FALSE
@@ -597,7 +597,7 @@ BS_R6XQH8FQ	high	dkfz_v12.8	EPN_PFA_2A	0.989629557	EPN, PF A	FALSE	FALSE	FALSE	E
 BS_K5K1DB3Y	low_or_none	NA	NA	NA	NA	FALSE	FALSE	NA	NA	NA	FALSE	NA	FALSE
 BS_1Z4VR6FD	high	dkfz_v12.8	CTRL_HEMI	0.852432746	NA	TRUE	FALSE	FALSE	Control tissues	control brain tissues	TRUE	nih_v3.1	FALSE
 BS_RN4CW4TW	high	dkfz_v12.8	PA_INF	0.951107588	LGG, BRAF/MAPK	FALSE	FALSE	FALSE	Low-grade glial/glioneuronal/neuroepithelial tumours	pilocytic astrocytoma	FALSE	NA	FALSE
-BS_4ZQMPNP5	low_or_none	NA	NA	NA	NA	FALSE	FALSE	NA	NA	NA	FALSE	NA	FALSE
+BS_4ZQMPNP5	high	nih_v3.1	PA PF VAR	0.988	LGG, BRAF/MAPK	FALSE	FALSE	FALSE	Low-grade glial/glioneuronal/neuroepithelial tumours	pilocytic astrocytoma	FALSE	NA	FALSE
 BS_V1PQAKJT	high	dkfz_v12.8	PA_MID	0.983971138	LGG, MAPK	FALSE	FALSE	FALSE	Low-grade glial/glioneuronal/neuroepithelial tumours	pilocytic astrocytoma	FALSE	NA	FALSE
 BS_KGT59ZDT	high	dkfz_v12.8	PA_MID	0.999826555	LGG, MAPK	FALSE	FALSE	FALSE	Low-grade glial/glioneuronal/neuroepithelial tumours	pilocytic astrocytoma	FALSE	NA	FALSE
 BS_H1YVXKC0	high	dkfz_v12.8	CTRL_CBM	0.99977291	NA	TRUE	FALSE	FALSE	Control tissues	control brain tissues	FALSE	NA	FALSE
@@ -780,7 +780,7 @@ BS_KBGFKE34	low_or_none	NA	NA	NA	NA	FALSE	FALSE	NA	NA	NA	FALSE	NA	FALSE
 BS_G9HG8G81	high	dkfz_v12.8	EPN_PFA_1E	0.997443278	EPN, PF A	FALSE	FALSE	FALSE	Ependymal tumours	posterior fossa ependymoma group A	FALSE	NA	FALSE
 BS_25EN3VC0	high	dkfz_v12.8	CNS_BCOR_ITD	0.999992939	Rare CNS, BCOR ITD	FALSE	FALSE	TRUE	Other CNS embryonal tumours	CNS BCOR-altered tumours	FALSE	NA	FALSE
 BS_Q4M92BQ1	high	dkfz_v12.8	DMG_K27	0.999995255	DMG, H3 K28	FALSE	FALSE	FALSE	Paediatric-type diffuse high-grade gliomas	diffuse midline glioma, H3K27-altered	FALSE	NA	FALSE
-BS_B8KDVBBS	high	dkfz_v12.8	CTRL_CBM	0.94899113	NA	TRUE	FALSE	FALSE	Control tissues	control brain tissues	FALSE	NA	FALSE
+BS_B8KDVBBS	high	dkfz_v12.8	CTRL_CBM	0.94899113	NA	TRUE	FALSE	FALSE	Control tissues	control brain tissues	TRUE	nih_v3.1	FALSE
 BS_M5AC601F	high	dkfz_v12.8	SEGA	0.999840854	LGG, SEGA	FALSE	FALSE	FALSE	Circumscribed astrocytic tumours	subependymal giant cell astrocytoma	FALSE	NA	FALSE
 BS_ZD6KG0VE	low_or_none	NA	NA	NA	NA	FALSE	FALSE	NA	NA	NA	FALSE	NA	FALSE
 BS_J6X7W25J	high	dkfz_v12.8	DMG_K27	0.999486322	DMG, H3 K28	FALSE	FALSE	FALSE	Paediatric-type diffuse high-grade gliomas	diffuse midline glioma, H3K27-altered	FALSE	NA	FALSE
@@ -813,7 +813,7 @@ BS_RF93Q7R6	high	dkfz_v12.8	NB_TMM_POS	0.98839222	Rare CNS, TMM POS NBL	FALSE	FA
 BS_RRA4GWN4	low_or_none	NA	NA	NA	NA	FALSE	FALSE	NA	NA	NA	FALSE	NA	FALSE
 BS_AHQVJ09B	low_or_none	NA	NA	NA	NA	FALSE	FALSE	NA	NA	NA	FALSE	NA	FALSE
 BS_BE0VFZQ6	high	dkfz_v12.8	CTRL_HEMI	0.96316447	NA	TRUE	FALSE	FALSE	Control tissues	control brain tissues	FALSE	NA	FALSE
-BS_N4WM1WYP	low_or_none	NA	NA	NA	NA	FALSE	FALSE	NA	NA	NA	FALSE	NA	FALSE
+BS_N4WM1WYP	high	nih_v3.1	PA PF VAR	0.986	LGG, BRAF/MAPK	FALSE	FALSE	FALSE	Low-grade glial/glioneuronal/neuroepithelial tumours	pilocytic astrocytoma	FALSE	NA	FALSE
 BS_4MNBDGES	low_or_none	NA	NA	NA	NA	FALSE	FALSE	NA	NA	NA	FALSE	NA	FALSE
 BS_PNRVT0G5	low_or_none	NA	NA	NA	NA	FALSE	FALSE	NA	NA	NA	FALSE	NA	FALSE
 BS_15Y9RNQM	high	dkfz_v12.8	MB_G34_VIII	0.999874366	MB, Group4	FALSE	FALSE	FALSE	Medulloblastoma	medulloblastoma non-WNT/non-SHH activated	FALSE	NA	FALSE
@@ -1071,7 +1071,7 @@ BS_TDFCRS7E	high	dkfz_v12.8	MNG_BEN_1	0.999226519	MNG, Benign	FALSE	FALSE	FALSE	
 BS_JD5VKMAH	high	dkfz_v12.8	MNG_INT_A	0.857025714	MNG, Intermediate	FALSE	FALSE	FALSE	meningioma	meningioma	FALSE	NA	FALSE
 BS_ECBAMM9X	high	dkfz_v12.8	DMG_K27	0.999311993	DMG, H3 K28	FALSE	FALSE	FALSE	Paediatric-type diffuse high-grade gliomas	diffuse midline glioma, H3K27-altered	FALSE	NA	FALSE
 BS_ZAQW3KMC	high	dkfz_v12.8	ATRT_SHH	0.999974269	ATRT, SHH	FALSE	FALSE	FALSE	Other CNS embryonal tumours	Atypical teratoid rhabdoid tumour	FALSE	NA	FALSE
-BS_W9Q586RP	low_or_none	NA	NA	NA	NA	FALSE	FALSE	NA	NA	NA	FALSE	NA	FALSE
+BS_W9Q586RP	high	nih_v3.1	PA PF VAR	0.989	LGG, BRAF/MAPK	FALSE	FALSE	FALSE	Low-grade glial/glioneuronal/neuroepithelial tumours	pilocytic astrocytoma	FALSE	NA	FALSE
 BS_DNM02Z8R	high	dkfz_v12.8	MB_G34_VI	0.997977324	MB, Group4	FALSE	FALSE	FALSE	Medulloblastoma	medulloblastoma non-WNT/non-SHH activated	FALSE	NA	FALSE
 BS_122BPTBJ	high	dkfz_v12.8	EPN_PFA_1C	0.93359631	EPN, PF A	FALSE	FALSE	FALSE	Ependymal tumours	posterior fossa ependymoma group A	FALSE	NA	FALSE
 BS_E9GAYC6R	high	dkfz_v12.8	GG	0.999961404	GNG, MAPK	FALSE	FALSE	FALSE	Low-grade glial/glioneuronal/neuroepithelial tumours	low-grade ganglioglial/neuroepithelial tumour	FALSE	NA	FALSE
@@ -1344,7 +1344,7 @@ BS_TPWNZVQ1	high	dkfz_v12.8	MB_G34_III	0.994186401	MB, Group3	FALSE	FALSE	FALSE	
 BS_EKJTEJAR	high	dkfz_v12.8	MB_G34_VII	0.993767507	MB, Group4	FALSE	FALSE	FALSE	Medulloblastoma	medulloblastoma non-WNT/non-SHH activated	FALSE	NA	FALSE
 BS_S26W7E5B	high	nih_v3.1	MB SHH 1	0.987	MB, SHH	FALSE	FALSE	FALSE	Medulloblastoma	medulloblastoma, SHH-activated	FALSE	NA	FALSE
 BS_4944BW5Y	high	dkfz_v12.8	DHG_G34	0.998899614	DHG, H3 G35	FALSE	FALSE	FALSE	Paediatric-type diffuse high-grade gliomas	Diffuse pediatric-type high-grade glioma, H3-wildtype and IDH-wildtype	FALSE	NA	FALSE
-BS_ZSKZPBHN	high	dkfz_v12.8	CTRL_CBM	0.99417983	NA	TRUE	FALSE	FALSE	Control tissues	control brain tissues	FALSE	NA	FALSE
+BS_ZSKZPBHN	high	dkfz_v12.8	CTRL_CBM	0.99417983	NA	TRUE	FALSE	FALSE	Control tissues	control brain tissues	TRUE	nih_v3.1	FALSE
 BS_0E539XNH	high	dkfz_v12.8	MPNST_ATYP	0.958690783	NST, MPNST spinal/atypical	FALSE	FALSE	FALSE	Cranial and paraspinal nerve tumours	malignant peripheral nerve-sheath tumour	FALSE	NA	FALSE
 BS_MWTH7NNH	high	dkfz_v12.8	EPN_PFA_1B	0.957212057	EPN, PF A	FALSE	FALSE	FALSE	Ependymal tumours	posterior fossa ependymoma group A	FALSE	NA	FALSE
 BS_NHHQWHER	low_or_none	NA	NA	NA	NA	FALSE	FALSE	NA	NA	NA	FALSE	NA	FALSE
@@ -1356,7 +1356,7 @@ BS_2ZBTJ8FB	high	nih_v3.1	CPC PED	0.986	CPC, pediatric	FALSE	FALSE	FALSE	choroid
 BS_WNGTPP3E	high	dkfz_v12.8	CPT_PED_A	0.999363279	CPP, pediatric	FALSE	FALSE	FALSE	choroid plexus tumours	choroid plexus tumours	FALSE	NA	FALSE
 BS_48VF55QR	high	dkfz_v12.8	PA_MID	0.99996969	LGG, MAPK	FALSE	FALSE	FALSE	Low-grade glial/glioneuronal/neuroepithelial tumours	pilocytic astrocytoma	FALSE	NA	FALSE
 BS_BZHNA3TX	high	dkfz_v12.8	EPN_ST_ZFTA_FUS_E	0.999736169	EPN, ST ZFTA	FALSE	FALSE	FALSE	Ependymal tumours	supratentorial ependymoma, ZFTA fusion-positive	FALSE	NA	FALSE
-BS_VHP15D6R	low_or_none	NA	NA	NA	NA	FALSE	FALSE	NA	NA	NA	FALSE	NA	FALSE
+BS_VHP15D6R	high	nih_v3.1	PA PF VAR	0.988	LGG, BRAF/MAPK	FALSE	FALSE	FALSE	Low-grade glial/glioneuronal/neuroepithelial tumours	pilocytic astrocytoma	FALSE	NA	FALSE
 BS_3YAHMPSG	low_or_none	NA	NA	NA	NA	FALSE	FALSE	NA	NA	NA	FALSE	NA	FALSE
 BS_QJP4CS1Z	high	dkfz_v12.8	CTRL_HEMI	0.984673957	NA	TRUE	FALSE	FALSE	Control tissues	control brain tissues	FALSE	NA	FALSE
 BS_YEJ0SYES	high	dkfz_v12.8	CTRL_HEMI	0.981660808	NA	TRUE	FALSE	FALSE	Control tissues	control brain tissues	FALSE	NA	FALSE
@@ -1385,7 +1385,7 @@ BS_ZD6HHEB7	high	dkfz_v12.8	MB_G34_VIII	0.99992811	MB, Group4	FALSE	FALSE	FALSE	
 BS_3HHCHAMR	high	nih_v3.1	GG	0.985	GNG, MAPK	FALSE	FALSE	FALSE	Low-grade glial/glioneuronal/neuroepithelial tumours	low-grade ganglioglial/neuroepithelial tumour	FALSE	NA	FALSE
 BS_YKWSNZ5A	high	nih_v3.1	EPN PFA 2A	0.966	EPN, PF A	FALSE	FALSE	FALSE	Ependymal tumours	posterior fossa ependymoma group A	FALSE	NA	FALSE
 BS_DCWYQZP6	high	dkfz_v12.8	PXA	0.924475183	PXA	FALSE	FALSE	FALSE	diffuse glioma, MAPK altered, cell-cycle activated	pleomorphic xanthoastrocytoma(-like)	FALSE	NA	FALSE
-BS_8F7WDEQT	low_or_none	NA	NA	NA	NA	FALSE	FALSE	NA	NA	NA	FALSE	NA	FALSE
+BS_8F7WDEQT	high	nih_v3.1	PA PF VAR	0.914	LGG, BRAF/MAPK	FALSE	FALSE	FALSE	Low-grade glial/glioneuronal/neuroepithelial tumours	pilocytic astrocytoma	FALSE	NA	FALSE
 BS_FT0Z4CC0	low_or_none	NA	NA	NA	NA	FALSE	FALSE	NA	NA	NA	FALSE	NA	FALSE
 BS_4EVPB21G	high	dkfz_v12.8	GCT_GERM_KIT	0.911491867	GCT, Germinoma KIT mutant	FALSE	FALSE	FALSE	Germ cell tumours	Germ cell tumours of the CNS	FALSE	NA	FALSE
 BS_RCZ5BEXW	high	dkfz_v12.8	GCT_GERM_KIT	0.997901971	GCT, Germinoma KIT mutant	FALSE	FALSE	FALSE	Germ cell tumours	Germ cell tumours of the CNS	TRUE	nih_v3.1	FALSE
@@ -1422,7 +1422,7 @@ BS_W6T4RR41	low_or_none	NA	NA	NA	NA	FALSE	FALSE	NA	NA	NA	FALSE	NA	FALSE
 BS_DDYSX4FD	high	dkfz_v12.8	MB_G34_III	0.890504103	MB, Group3	FALSE	FALSE	FALSE	Medulloblastoma	medulloblastoma non-WNT/non-SHH activated	FALSE	NA	FALSE
 BS_YRQG3GVC	low_or_none	NA	NA	NA	NA	FALSE	FALSE	NA	NA	NA	FALSE	NA	FALSE
 BS_FCZFRA6G	high	dkfz_v12.8	CNS_NB_FOXR2	0.999879571	Rare CNS, FOXR2 NBL	FALSE	FALSE	TRUE	Other CNS embryonal tumours	CNS neuroblastoma, FOXR2-altered	FALSE	NA	FALSE
-BS_FKX650EV	low_or_none	NA	NA	NA	NA	FALSE	FALSE	NA	NA	NA	FALSE	NA	FALSE
+BS_FKX650EV	high	nih_v3.1	PA PF VAR	0.988	LGG, BRAF/MAPK	FALSE	FALSE	FALSE	Low-grade glial/glioneuronal/neuroepithelial tumours	pilocytic astrocytoma	FALSE	NA	FALSE
 BS_Z0KPQPN2	low_or_none	NA	NA	NA	NA	FALSE	FALSE	NA	NA	NA	FALSE	NA	FALSE
 BS_KK4AMP03	high	dkfz_v12.8	RGNT	0.999995247	GNT, FGFR	FALSE	FALSE	FALSE	Low-grade glial/glioneuronal/neuroepithelial tumours	low-grade glioneuronal tumour	FALSE	NA	FALSE
 BS_VQGR0D61	high	dkfz_v12.8	ATRT_MYC	0.989112912	ATRT, MYC	FALSE	FALSE	FALSE	Other CNS embryonal tumours	Atypical teratoid rhabdoid tumour	FALSE	NA	FALSE
@@ -1493,7 +1493,7 @@ BS_A3AHDTEP	low_or_none	NA	NA	NA	NA	FALSE	FALSE	NA	NA	NA	FALSE	NA	FALSE
 BS_JB9TKWYN	high	dkfz_v12.8	GCT_YOLKSAC	0.998713947	GCT, Yolk sac tumor	FALSE	FALSE	FALSE	Germ cell tumours	Germ cell tumours of the CNS	FALSE	NA	FALSE
 BS_1Q2TAKTX	high	dkfz_v12.8	PA_INF	0.876947925	LGG, BRAF/MAPK	FALSE	FALSE	FALSE	Low-grade glial/glioneuronal/neuroepithelial tumours	pilocytic astrocytoma	FALSE	NA	FALSE
 BS_JHWQ09XW	low_or_none	NA	NA	NA	NA	FALSE	FALSE	NA	NA	NA	FALSE	NA	FALSE
-BS_GJ4GG1Q9	low_or_none	NA	NA	NA	NA	FALSE	FALSE	NA	NA	NA	FALSE	NA	FALSE
+BS_GJ4GG1Q9	high	nih_v3.1	CSA MES	0.984	CSA, mesenchymal	FALSE	FALSE	FALSE	NA	NA	FALSE	NA	FALSE
 BS_5T8CJB36	high	dkfz_v12.8	GG	0.938379623	GNG, MAPK	FALSE	FALSE	FALSE	Low-grade glial/glioneuronal/neuroepithelial tumours	low-grade ganglioglial/neuroepithelial tumour	FALSE	NA	FALSE
 BS_J39Y0TCB	high	dkfz_v12.8	CPH_ADM	0.999856248	CRANIO, ADAM	FALSE	FALSE	FALSE	tumours of the sellar region	craniopharyngioma	FALSE	NA	FALSE
 BS_3NJKMKGA	high	dkfz_v12.8	CNS_SARC_CIC	0.999999083	Rare CNS, CIC SARC	FALSE	FALSE	TRUE	Mesenchymal, non-meningothelial tumours involving the CNS	Tumours of uncertain differentiation	FALSE	NA	FALSE
@@ -1595,7 +1595,7 @@ BS_XA6NWYGK	high	dkfz_v12.8	EPN_PFA_1C	0.998624381	EPN, PF A	FALSE	FALSE	FALSE	E
 BS_VG51Q0NH	high	dkfz_v12.8	CPT_AD_A	0.999952209	CPP, adult	FALSE	FALSE	FALSE	choroid plexus tumours	choroid plexus tumours	FALSE	NA	FALSE
 BS_MT8TPB0G	high	dkfz_v12.8	SCHW	0.999977514	NST, Schwannoma	FALSE	FALSE	FALSE	Cranial and paraspinal nerve tumours	schwann-cell tumours	FALSE	NA	FALSE
 BS_9XNVJKVG	high	dkfz_v12.8	CPT_AD_A	0.999009672	CPP, adult	FALSE	FALSE	FALSE	choroid plexus tumours	choroid plexus tumours	FALSE	NA	FALSE
-BS_B5V1MQ2M	high	dkfz_v12.8	CTRL_CBM	0.987940824	NA	TRUE	FALSE	FALSE	Control tissues	control brain tissues	FALSE	NA	FALSE
+BS_B5V1MQ2M	high	dkfz_v12.8	CTRL_CBM	0.987940824	NA	TRUE	FALSE	FALSE	Control tissues	control brain tissues	TRUE	nih_v3.1	FALSE
 BS_S7BCFSJS	high	dkfz_v12.8	MB_G34_III	0.91231179	MB, Group3	FALSE	FALSE	FALSE	Medulloblastoma	medulloblastoma non-WNT/non-SHH activated	FALSE	NA	FALSE
 BS_X11BE7CV	low_or_none	NA	NA	NA	NA	FALSE	FALSE	NA	NA	NA	FALSE	NA	FALSE
 BS_JE09WG8W	high	dkfz_v12.8	IHG	0.999997301	HGG, IHG	FALSE	FALSE	FALSE	Paediatric-type diffuse high-grade gliomas	Infant-type hemispheric glioma	FALSE	NA	FALSE
@@ -1680,7 +1680,7 @@ BS_Z7RSRCX9	high	dkfz_v12.8	EPN_ST_ZFTA_RELA_A	0.995227783	EPN, ST ZFTA	FALSE	FA
 BS_SBG1T91R	high	dkfz_v12.8	EWS	0.999995386	Rare CNS, EWS	FALSE	FALSE	TRUE	Mesenchymal, non-meningothelial tumours involving the CNS	Tumours of uncertain differentiation	FALSE	NA	FALSE
 BS_0TD5GMZ8	low_or_none	NA	NA	NA	NA	FALSE	FALSE	NA	NA	NA	FALSE	NA	FALSE
 BS_T89RQNXB	high	dkfz_v12.8	INFLAM_ENV	0.962885662	NA	TRUE	FALSE	FALSE	Inflammatory microenvironment	Inflammatory microenvironment	FALSE	NA	FALSE
-BS_PW5VPQKX	low_or_none	NA	NA	NA	NA	FALSE	FALSE	NA	NA	NA	FALSE	NA	FALSE
+BS_PW5VPQKX	high	nih_v3.1	PA PF VAR	0.934	LGG, BRAF/MAPK	FALSE	FALSE	FALSE	Low-grade glial/glioneuronal/neuroepithelial tumours	pilocytic astrocytoma	FALSE	NA	FALSE
 BS_AN87J6X2	high	dkfz_v12.8	MNG_BEN_1	0.988812325	MNG, Benign	FALSE	FALSE	FALSE	meningioma	meningioma	FALSE	NA	FALSE
 BS_NZH84ANE	high	dkfz_v12.8	PA_INF	0.998797968	LGG, BRAF/MAPK	FALSE	FALSE	FALSE	Low-grade glial/glioneuronal/neuroepithelial tumours	pilocytic astrocytoma	FALSE	NA	FALSE
 BS_RBPSDM98	high	nih_v3.1	PA PF TYP	0.961	LGG, BRAF/MAPK	FALSE	FALSE	FALSE	Low-grade glial/glioneuronal/neuroepithelial tumours	pilocytic astrocytoma	FALSE	NA	FALSE
@@ -1806,7 +1806,7 @@ BS_78RQ01QQ	low_or_none	NA	NA	NA	NA	FALSE	FALSE	NA	NA	NA	FALSE	NA	FALSE
 BS_4CTSVRTB	high	dkfz_v12.8	CPT_PED_A	0.996355087	CPP, pediatric	FALSE	FALSE	FALSE	choroid plexus tumours	choroid plexus tumours	FALSE	NA	FALSE
 BS_W0VT0DC9	high	dkfz_v12.8	MPNST_TYP	0.872750366	NST, MPNST typical	FALSE	FALSE	FALSE	Cranial and paraspinal nerve tumours	malignant peripheral nerve-sheath tumour	FALSE	NA	FALSE
 BS_9ZTH8XZA	high	nih_v3.1	MB SHH 1	0.981	MB, SHH	FALSE	FALSE	FALSE	Medulloblastoma	medulloblastoma, SHH-activated	FALSE	NA	FALSE
-BS_7Y1A2J3B	high	dkfz_v12.8	CTRL_CBM	0.995911838	NA	TRUE	FALSE	FALSE	Control tissues	control brain tissues	FALSE	NA	FALSE
+BS_7Y1A2J3B	high	dkfz_v12.8	CTRL_CBM	0.995911838	NA	TRUE	FALSE	FALSE	Control tissues	control brain tissues	TRUE	nih_v3.1	FALSE
 BS_FVQKDYJP	high	dkfz_v12.8	DMG_K27	0.967090745	DMG, H3 K28	FALSE	FALSE	FALSE	Paediatric-type diffuse high-grade gliomas	diffuse midline glioma, H3K27-altered	FALSE	NA	FALSE
 BS_45T9TX1J	high	dkfz_v12.8	CPH_ADM	0.999747714	CRANIO, ADAM	FALSE	FALSE	FALSE	tumours of the sellar region	craniopharyngioma	FALSE	NA	FALSE
 BS_FNQVK8W6	high	dkfz_v12.8	PA_INF	0.997768291	LGG, BRAF/MAPK	FALSE	FALSE	FALSE	Low-grade glial/glioneuronal/neuroepithelial tumours	pilocytic astrocytoma	FALSE	NA	FALSE
@@ -1834,7 +1834,7 @@ BS_B7Y5KSZF	low_or_none	NA	NA	NA	NA	FALSE	FALSE	NA	NA	NA	FALSE	NA	FALSE
 BS_SA7WDK5W	low_or_none	NA	NA	NA	NA	FALSE	FALSE	NA	NA	NA	FALSE	NA	FALSE
 BS_VTHR1XMM	high	dkfz_v12.8	MNG_INT_A	0.973546989	MNG, Intermediate	FALSE	FALSE	FALSE	meningioma	meningioma	FALSE	NA	FALSE
 BS_HY5J31DZ	low_or_none	NA	NA	NA	NA	FALSE	FALSE	NA	NA	NA	FALSE	NA	FALSE
-BS_9AHABF0Q	low_or_none	NA	NA	NA	NA	FALSE	FALSE	NA	NA	NA	FALSE	NA	FALSE
+BS_9AHABF0Q	high	nih_v3.1	PA PF VAR	0.988	LGG, BRAF/MAPK	FALSE	FALSE	FALSE	Low-grade glial/glioneuronal/neuroepithelial tumours	pilocytic astrocytoma	FALSE	NA	FALSE
 BS_8T5T4MTS	high	dkfz_v12.8	MNG_BEN_1	0.975581353	MNG, Benign	FALSE	FALSE	FALSE	meningioma	meningioma	TRUE	nih_v3.1	FALSE
 BS_TH0N2J4P	high	dkfz_v12.8	DHG_G34	0.999399413	DHG, H3 G35	FALSE	FALSE	FALSE	Paediatric-type diffuse high-grade gliomas	Diffuse pediatric-type high-grade glioma, H3-wildtype and IDH-wildtype	FALSE	NA	FALSE
 BS_93W1TAZP	high	dkfz_v12.8	DMG_K27	0.999979512	DMG, H3 K28	FALSE	FALSE	FALSE	Paediatric-type diffuse high-grade gliomas	diffuse midline glioma, H3K27-altered	FALSE	NA	FALSE
@@ -1877,7 +1877,7 @@ BS_GTF0J2P7	high	dkfz_v12.8	pedHGG_A	0.974241468	HGG, chr6 CTX	FALSE	FALSE	FALSE
 BS_B5AQJ9XV	low_or_none	NA	NA	NA	NA	FALSE	FALSE	NA	NA	NA	FALSE	NA	FALSE
 BS_YTJBZSP8	high	dkfz_v12.8	PXA	0.999998886	PXA	FALSE	FALSE	FALSE	diffuse glioma, MAPK altered, cell-cycle activated	pleomorphic xanthoastrocytoma(-like)	FALSE	NA	FALSE
 BS_M6YZNRVZ	high	dkfz_v12.8	MB_G34_II	0.999989202	MB, Group3	FALSE	FALSE	FALSE	Medulloblastoma	medulloblastoma non-WNT/non-SHH activated	FALSE	NA	FALSE
-BS_JA5SMT0Q	low_or_none	NA	NA	NA	NA	FALSE	FALSE	NA	NA	NA	FALSE	NA	FALSE
+BS_JA5SMT0Q	high	nih_v3.1	CSA IDH GROUP A	0.986	CSA, IDH-mutant	FALSE	FALSE	FALSE	NA	NA	FALSE	NA	FALSE
 BS_PSMS1RNK	high	dkfz_v12.8	CTRL_CBM	0.951511541	NA	TRUE	FALSE	FALSE	Control tissues	control brain tissues	FALSE	NA	FALSE
 BS_BP45YHME	high	dkfz_v12.8	CTRL_CORPCAL	0.878231463	NA	TRUE	FALSE	FALSE	Control tissues	control brain tissues	FALSE	NA	FALSE
 BS_J6NGG30Q	high	dkfz_v12.8	SEGA	0.952941442	LGG, SEGA	FALSE	FALSE	FALSE	Circumscribed astrocytic tumours	subependymal giant cell astrocytoma	FALSE	NA	FALSE
@@ -1951,7 +1951,7 @@ BS_0YB6N1PA	high	dkfz_v12.8	PA_MID	0.999537555	LGG, MAPK	FALSE	FALSE	FALSE	Low-g
 BS_2NZKGP9F	high	dkfz_v12.8	HGAP	0.892996346	HGG, HGAP	FALSE	FALSE	FALSE	diffuse glioma, MAPK altered, cell-cycle activated	high-grade astrocytoma with piloid features	FALSE	NA	FALSE
 BS_4TB5ER2V	high	dkfz_v12.8	PA_INF	0.998001747	LGG, BRAF/MAPK	FALSE	FALSE	FALSE	Low-grade glial/glioneuronal/neuroepithelial tumours	pilocytic astrocytoma	FALSE	NA	FALSE
 BS_2GAJWRRT	high	dkfz_v12.8	DNET	0.992204561	GNT, DNET	FALSE	FALSE	FALSE	Low-grade glial/glioneuronal/neuroepithelial tumours	low-grade glioneuronal tumour	FALSE	NA	FALSE
-BS_WQ90DGQT	high	dkfz_v12.8	CTRL_CBM	0.9974307	NA	TRUE	FALSE	FALSE	Control tissues	control brain tissues	FALSE	NA	FALSE
+BS_WQ90DGQT	high	dkfz_v12.8	CTRL_CBM	0.9974307	NA	TRUE	FALSE	FALSE	Control tissues	control brain tissues	TRUE	nih_v3.1	FALSE
 BS_P8BTR3QS	high	dkfz_v12.8	CNS_BCOR_FUS	0.998059252	Rare CNS, BCOR-fused	FALSE	FALSE	TRUE	Other CNS embryonal tumours	CNS BCOR-altered tumours	FALSE	NA	FALSE
 BS_0X8FZCSW	low_or_none	NA	NA	NA	NA	FALSE	FALSE	NA	NA	NA	FALSE	NA	FALSE
 BS_BEQYY2S5	high	dkfz_v12.8	EPN_ST_ZFTA_RELA_A	0.999999816	EPN, ST ZFTA	FALSE	FALSE	FALSE	Ependymal tumours	supratentorial ependymoma, ZFTA fusion-positive	FALSE	NA	FALSE
@@ -1991,7 +1991,7 @@ BS_VNHBE5ZV	high	dkfz_v12.8	DMG_K27	0.993894605	DMG, H3 K28	FALSE	FALSE	FALSE	Pa
 BS_5VRG5FS1	high	dkfz_v12.8	EPN_ST_ZFTA_RELA_A	0.993973089	EPN, ST ZFTA	FALSE	FALSE	FALSE	Ependymal tumours	supratentorial ependymoma, ZFTA fusion-positive	FALSE	NA	FALSE
 BS_MWV91M7D	high	dkfz_v12.8	MB_G34_II	0.956390663	MB, Group3	FALSE	FALSE	FALSE	Medulloblastoma	medulloblastoma non-WNT/non-SHH activated	FALSE	NA	FALSE
 BS_P6BMPCE3	high	dkfz_v12.8	PA_MID	0.999970735	LGG, MAPK	FALSE	FALSE	FALSE	Low-grade glial/glioneuronal/neuroepithelial tumours	pilocytic astrocytoma	FALSE	NA	FALSE
-BS_TY5BXJN9	low_or_none	NA	NA	NA	NA	FALSE	FALSE	NA	NA	NA	FALSE	NA	FALSE
+BS_TY5BXJN9	high	nih_v3.1	PA PF VAR	0.986	LGG, BRAF/MAPK	FALSE	FALSE	FALSE	Low-grade glial/glioneuronal/neuroepithelial tumours	pilocytic astrocytoma	FALSE	NA	FALSE
 BS_WCCX199N	high	dkfz_v12.8	DMG_K27	0.99977944	DMG, H3 K28	FALSE	FALSE	FALSE	Paediatric-type diffuse high-grade gliomas	diffuse midline glioma, H3K27-altered	FALSE	NA	FALSE
 BS_N2V9HNXV	low_or_none	NA	NA	NA	NA	FALSE	FALSE	NA	NA	NA	FALSE	NA	FALSE
 BS_ERZJP66A	high	dkfz_v12.8	SEGA	0.989911925	LGG, SEGA	FALSE	FALSE	FALSE	Circumscribed astrocytic tumours	subependymal giant cell astrocytoma	FALSE	NA	FALSE
@@ -2817,23 +2817,3 @@ TARGET-51-PALFEF-01A-01D.M	low_or_none	NA	NA	NA	NA	FALSE	FALSE	NA	NA	NA	FALSE	NA
 TARGET-51-PALFYG-01A-01D.M	low_or_none	NA	NA	NA	NA	FALSE	FALSE	NA	NA	NA	FALSE	NA	FALSE
 TARGET-51-PALKEI-01A-01D.M	low_or_none	NA	NA	NA	NA	FALSE	FALSE	NA	NA	NA	FALSE	NA	FALSE
 TARGET-51-PALLXV-01A-01D.M	low_or_none	NA	NA	NA	NA	FALSE	FALSE	NA	NA	NA	FALSE	NA	FALSE
-BS_Q9MAXZF6	high	chop_dgd	ATRT_MYC	0.999	ATRT, MYC	FALSE	FALSE	FALSE	Other CNS embryonal tumours	Atypical teratoid rhabdoid tumour	FALSE	NA	FALSE
-BS_HM5GFJN8	high	chop_dgd	DMG_K27	1	DMG, H3 K28	FALSE	FALSE	FALSE	Paediatric-type diffuse high-grade gliomas	diffuse midline glioma, H3K27-altered	FALSE	NA	FALSE
-BS_8Q7NWJ22	high	chop_dgd	DMG_K27	1	DMG, H3 K28	FALSE	FALSE	FALSE	Paediatric-type diffuse high-grade gliomas	diffuse midline glioma, H3K27-altered	FALSE	NA	FALSE
-BS_B5S27A0B	high	chop_dgd	A_IDH_HG	0.997	HGG, IDH	FALSE	FALSE	FALSE	Adult-type diffuse gliomas	diffuse glioma, IDH mutant	FALSE	NA	FALSE
-BS_JGKRN7NA	high	chop_dgd	A_IDH_HG	0.997	HGG, IDH	FALSE	FALSE	FALSE	Adult-type diffuse gliomas	diffuse glioma, IDH mutant	FALSE	NA	FALSE
-BS_AZD61W93	low_or_none	NA	NA	NA	NA	FALSE	FALSE	NA	NA	NA	FALSE	NA	FALSE
-BS_A3S28ANC	low_or_none	NA	NA	NA	NA	FALSE	FALSE	NA	NA	NA	FALSE	NA	FALSE
-BS_S4P7XKFK	high	chop_dgd	A_IDH_HG	0.972	HGG, IDH	FALSE	FALSE	FALSE	Adult-type diffuse gliomas	diffuse glioma, IDH mutant	FALSE	NA	FALSE
-BS_FJEZ3ASV	high	chop_dgd	A_IDH_HG	0.972	HGG, IDH	FALSE	FALSE	FALSE	Adult-type diffuse gliomas	diffuse glioma, IDH mutant	FALSE	NA	FALSE
-BS_YTTPJ4RX	high	chop_dgd	CPC_PED	0.999	CPC, pediatric	FALSE	FALSE	FALSE	choroid plexus tumours	choroid plexus tumours	FALSE	NA	FALSE
-BS_9VJ3VV46	high	chop_dgd	ATRT_SHH	0.999	ATRT, SHH	FALSE	FALSE	FALSE	Other CNS embryonal tumours	Atypical teratoid rhabdoid tumour	FALSE	NA	FALSE
-BS_AFBPM6CN	low_or_none	NA	NA	NA	NA	FALSE	FALSE	NA	NA	NA	FALSE	NA	FALSE
-BS_V27ABVGT	low_or_none	NA	NA	NA	NA	FALSE	FALSE	NA	NA	NA	FALSE	NA	FALSE
-BS_GW7MKKP9	high	chop_dgd	DMG_K27	0.999	DMG, H3 K28	FALSE	FALSE	FALSE	Paediatric-type diffuse high-grade gliomas	diffuse midline glioma, H3K27-altered	FALSE	NA	FALSE
-BS_TF5TTEXH	high	chop_dgd	DMG_K27	0.999	DMG, H3 K28	FALSE	FALSE	FALSE	Paediatric-type diffuse high-grade gliomas	diffuse midline glioma, H3K27-altered	FALSE	NA	FALSE
-BS_RXP2ZRQT	high	chop_dgd	DMG_K27	0.986	DMG, H3 K28	FALSE	FALSE	FALSE	Paediatric-type diffuse high-grade gliomas	diffuse midline glioma, H3K27-altered	FALSE	NA	FALSE
-BS_ERAWW3H7	high	chop_dgd	PXA	0.992	PXA	FALSE	FALSE	FALSE	diffuse glioma, MAPK altered, cell-cycle activated	pleomorphic xanthoastrocytoma(-like)	FALSE	NA	FALSE
-BS_AHW1VXPG	high	chop_dgd	PXA	0.992	PXA	FALSE	FALSE	FALSE	diffuse glioma, MAPK altered, cell-cycle activated	pleomorphic xanthoastrocytoma(-like)	FALSE	NA	FALSE
-BS_E3N4JN0X	low_or_none	NA	NA	NA	NA	FALSE	FALSE	NA	NA	NA	FALSE	NA	FALSE
-BS_ANZMQ09Q	low_or_none	NA	NA	NA	NA	FALSE	FALSE	NA	NA	NA	FALSE	NA	FALSE

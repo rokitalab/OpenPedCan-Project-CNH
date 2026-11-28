@@ -58,6 +58,7 @@ PBTA	Melanocytic tumor	CNS Melanoma	Other tumor	Other tumor	#B5B5B5	CNS Melanoma
 PBTA	Melanocytic tumor	Melanocytic tumor	Other tumor	Other tumor	#B5B5B5	Other	#B5B5B5	
 PBTA	Meningioma	Meningioma	Meningioma	Meningioma	#2DB398	Meningioma	#2DB398	
 PBTA	Meningioma	NA	Meningioma	Schwannoma/MPNST	#2DB398	Schwannoma/MPNST	#AB7200	meningioma;schwannoma (no cancer group; the only tumors with a blank group under this broad histology) plotted with Schwannoma/MPNST
+PBTA	Mesenchymal non-meningothelial tumor	Chondrosarcoma	Other tumor	Other tumor	#B5B5B5	Chondrosarcoma	#B5B5B5	added, review: small group (< 5 tumors in PBTA): Other tumor; abbreviation generated
 PBTA	Mesenchymal non-meningothelial tumor	Fibromyxoid lesion	Mesenchymal tumor	Mesenchymal tumor	#7FBF00	Other MNMT	#7FBF00	
 PBTA	Mesenchymal non-meningothelial tumor	Hemangioblastoma	Mesenchymal tumor	Mesenchymal tumor	#7FBF00	Hemangioblastoma	#7FBF00	
 PBTA	Mesenchymal non-meningothelial tumor	Inflammatory Myofibroblastic Tumor	Mesenchymal tumor	Mesenchymal tumor	#7FBF00	Other MNMT	#7FBF00	

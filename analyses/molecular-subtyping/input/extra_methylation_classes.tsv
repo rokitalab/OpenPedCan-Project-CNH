@@ -1,2 +1,4 @@
 class_key	OPC_molecular_subtype	note
 CHORDM PD	CHDM, poorly differentiated	NIH v3.1 class missing from the crosswalk; poorly differentiated chordoma (SMARCB1 loss)
+CSA MES	CSA, mesenchymal	NIH v3.1 class missing from the crosswalk; mesenchymal chondrosarcoma (HEY1::NCOA2); the DKFZ classifier has no chondrosarcoma class
+CSA IDH GROUP A	CSA, IDH-mutant	NIH v3.1 class missing from the crosswalk; IDH-mutant chondrosarcoma; the DKFZ classifier has no chondrosarcoma class
