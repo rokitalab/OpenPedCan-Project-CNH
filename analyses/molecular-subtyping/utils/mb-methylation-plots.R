@@ -35,6 +35,7 @@ run_mb_embedding_plots <- function(embed_fn, prefix, axes) {
   plots_dir <- file.path(module_dir, "plots")
   dir.create(plots_dir, showWarnings = FALSE)
   source(file.path(module_dir, "utils", "duckdb-connect.R"))
+  source(file.path(module_dir, "utils", "methylation-beta.R"))
 
   # the repo plot theme (white background)
   source(file.path(root_dir, "figures", "scripts", "figure_theme.R"))
@@ -120,11 +121,15 @@ run_mb_embedding_plots <- function(embed_fn, prefix, axes) {
     message("Reading the arrays from parquet")
     con <- connect_duckdb()
     src <- sprintf("read_parquet('%s')", normalizePath(methyl_parquet))
-    available <- dbGetQuery(con, sprintf("DESCRIBE SELECT * FROM %s", src))$column_name
-    ids <- intersect(mb_arrays$Kids_First_Biospecimen_ID, available)
+    # the arrays under their biospecimen IDs (some are named by Sentrix ID in the matrix)
+    beta_arrays <- beta_array_columns(con, src, file.path(input_dir,
+                                                          "bti_methylation_classifications.tsv"))
+    # in the order of mb_arrays (the order of the arrays is part of the UMAP layout)
+    beta_arrays <- beta_arrays[match(intersect(mb_arrays$Kids_First_Biospecimen_ID,
+                                               beta_arrays$array_id),
+                                     beta_arrays$array_id), ]
     methyl <- dbGetQuery(con, sprintf(
-      "SELECT %s FROM %s",
-      paste(sprintf('"%s"', c("Probe_ID", ids)), collapse = ", "), src))
+      "SELECT Probe_ID, %s FROM %s", beta_select_columns(beta_arrays), src))
     dbDisconnect(con, shutdown = TRUE)
   } else {
     message("Reading ", methyl_file, " (no parquet copy)")

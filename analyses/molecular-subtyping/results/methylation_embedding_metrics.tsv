@@ -1,0 +1,28 @@
+dkfz_v12.8_superfamily	arrays	median_knn_same_label	mean_silhouette
+Low-Grade Glial/Glioneuronal/Neuroepithelial Tumours	284	1	0.217
+Paediatric-Type Diffuse High-Grade Gliomas	266	1	0.177
+Medulloblastoma	261	1	0.091
+Ependymal Tumours	252	1	0.029
+Other CNS Embryonal Tumours	112	1	0.125
+Control Tissues	85	1	-0.098
+Meningioma	58	1	0.45
+Cranial And Paraspinal Nerve Tumours	52	0.967	0.268
+Choroid Plexus Tumours	48	1	0.356
+Tumours Of The Sellar Region	45	1	0.385
+Adult-Type Diffuse Gliomas	40	0.697	-0.099
+Diffuse Glioma, Mapk Altered, Cell-Cycle Activated	25	0.8	0.197
+Mesenchymal, Non-Meningothelial Tumours Involving The CNS	24	0.714	0.029
+Inflammatory Microenvironment	21	0.9	0.446
+Pineal Parenchymal And Retinal Tumours	15	0.786	0.387
+Germ Cell Tumours	12	0.174	-0.273
+Circumscribed Astrocytic Tumours	9	1	0.509
+Neuroblastoma	6	0.371	0.549
+Diffuse Glioneuronal Tumours	5	0	-0.048
+Neuroepithelial Tumour, PLAGl1-Fused	5	0.231	0.254
+High-Grade Neuroepithelial Tumour With MN1:BEND2 Fusion	3	0	-0.05
+Neuroepithelial Tumour With PATZ1 Fusion	3	0.083	-0.198
+Rhabdomyosarcoma	3	0.2	0.471
+Central Neurocytoma	2	0.077	0.851
+High-Grade Neuroepithelial Tumour With MN1:CXXC5 Fusion	1	0	NA
+Intraocular Medulloepithelioma	1	0	NA
+Melanocytic Tumours	1	0	NA

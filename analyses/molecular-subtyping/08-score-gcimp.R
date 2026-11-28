@@ -34,6 +34,7 @@ suppressPackageStartupMessages({
 root_dir <- rprojroot::find_root(rprojroot::has_dir(".git"))
 module_dir <- file.path(root_dir, "analyses", "molecular-subtyping")
 source(file.path(module_dir, "utils", "duckdb-connect.R"))
+source(file.path(module_dir, "utils", "methylation-beta.R"))
 
 mut_classes <- c("A_IDH_LG", "A_IDH_HG")
 nonidh_classes <- c("DMG_K27", "DMG_EGFR", "PA_INF", "PA_MID", "PA_CORT", "PXA",
@@ -57,12 +58,14 @@ calls <- all_calls %>% filter(methyl_source == "dkfz_v12.8")
 con <- connect_duckdb()
 beta_file <- file.path(root_dir, "data", "parquet", "methyl-beta-values.parquet")
 stopifnot(file.exists(beta_file))
-arrays <- dbGetQuery(con, sprintf(
-  "SELECT column_name FROM (DESCRIBE SELECT * FROM read_parquet('%s'))",
-  beta_file))$column_name[-1]
+# the arrays under their biospecimen IDs (some are named by Sentrix ID in the matrix)
+beta_arrays <- beta_array_columns(
+  con, sprintf("read_parquet('%s')", beta_file),
+  file.path(module_dir, "input", "bti_methylation_classifications.tsv"))
+arrays <- beta_arrays$array_id
 beta <- dbGetQuery(con, sprintf(
   "SELECT Probe_ID, %s FROM read_parquet('%s') WHERE Probe_ID IN (%s)",
-  paste(sprintf('"%s"', arrays), collapse = ", "), beta_file,
+  beta_select_columns(beta_arrays), beta_file,
   paste(sprintf("'%s'", probes), collapse = ", ")))
 dbDisconnect(con, shutdown = TRUE)
 

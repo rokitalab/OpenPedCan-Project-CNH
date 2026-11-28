@@ -252,9 +252,20 @@ Decisions, their evidence, and open questions are logged in [DECISIONS.md](DECIS
 
 The large release tables are read from their parquet copies in `data/parquet/` when they exist (`bash scripts/download-parquet.sh`, from `v15/parquet/`): the consensus MAF, the consensus gene-level copy number, `consensus_seg_with_status`, `fusion-annoFuse`, `fusion-dgd`, `sv-manta` and the collapsed TPM matrix. Without them the scripts fall back to the release TSV / RDS files (`utils/release-tables.R`) and give the same results, only slower: with the parquet copies scripts 02 to 07 run in about 20 seconds in total. `data/histologies-base.tsv` and the smaller files are read as before.
 
+### Methylation space (steps 00 and 12)
+
+`00-methylation-embedding.R` makes a PCA and a UMAP of all PBTA methylation arrays and the metrics of the space; `12-plot-methylation-embedding.R` plots them and adds the call and subtype the module used. Neither is in `run-molecular-subtyping.sh` (they read every array; the CI jobs have only the testing copy of the beta values), so run them by hand (`Rscript --vanilla 00-methylation-embedding.R`, then `12-plot-methylation-embedding.R` after the module).
+
+- Probes: the 20,000 most variable (variance) among the probes with a value in every PBTA array, without the probes on chromosomes X and Y (chromosome from the EPIC v2 annotation; probes with no annotation are kept). The DKFZ v12.8 paper (Sill et al., Cancer Cell 2026) uses the 10,000 probes with the highest standard deviation and does not leave out the sex chromosomes.
+- UMAP: `uwot::umap` (15 neighbors, minimum distance 0.01, one thread, seed 2024). PCA: `prcomp` of the same probes.
+- `results/methylation_embedding_coordinates.tsv`: one row per array with the UMAP and PC1-PC5 coordinates, the DKFZ v12.8 and NIH v3.1 calls, `knn_same_label` (the fraction of the 15 nearest arrays in the first 20 PCs with the same DKFZ superfamily, for arrays with a superfamily score of 0.8 or more), `nearest_label` (the most common label of those arrays) and `silhouette`. `methylation_pca_variance.tsv` has the variance explained by each PC, `methylation_embedding_metrics.tsv` the median neighbor agreement and mean silhouette per superfamily, `methylation_embedding_probes.tsv` the probes, and `methylation_embedding_annotated.tsv` the coordinates with the call, subtype and source of the module. Plots: `plots/umap_all_dkfz_superfamily.pdf`, `plots/pca_all_dkfz_superfamily.pdf`.
+- The metrics are evidence only: an array whose call is a tumor class and whose nearest arrays are control tissue is probably low in tumor content (7316-8065, a DMG by pathology with an NIH `PA PF VAR` call, has 12 of 15 control neighbors).
+- The beta value matrix (`data/parquet/methyl-beta-values.parquet`) stacks two array types (each probe has two rows, each NA for the arrays of the other type) and named 126 PBTA arrays by their Sentrix ID in the v15 release. `utils/methylation-beta.R` reads the arrays under their biospecimen ID (`Bioassay_ID` of `input/bti_methylation_classifications.tsv` for a Sentrix ID, `sentrix_id`); steps 00, 08, 10 and 11 use it. With the corrected parquet the lookup does nothing.
+
 ### Usage
 
 ```
+Rscript --vanilla 00-methylation-embedding.R   # optional, see above
 Rscript --vanilla 01-build-methylation-calls.R
 Rscript --vanilla 02-prepare-lesion-tables.R
 Rscript --vanilla 03-validate-subtypes.R
@@ -266,6 +277,7 @@ Rscript --vanilla 08-score-gcimp.R
 Rscript --vanilla 09-compare-to-legacy.R
 Rscript --vanilla 10-plot-mb-methylation.R
 Rscript --vanilla 11-plot-mb-highlight.R [sample_id ...]
+Rscript --vanilla 12-plot-methylation-embedding.R   # optional, after 00
 ```
 
 ## Review tools
