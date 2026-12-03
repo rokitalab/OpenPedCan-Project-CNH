@@ -14,8 +14,8 @@ CNS lymphoma, DLBCL	1	override	CNS lymphoma, diffuse large B-cell	Lymphoma	CNS l
 CPC, pediatric	23	override	Choroid plexus carcinoma, pediatric	Choroid plexus tumor	CPT
 CPP, adult	8	override	Choroid plexus papilloma, adult	Choroid plexus tumor	CPT
 CPP, pediatric	17	override	Choroid plexus papilloma, pediatric	Choroid plexus tumor	CPT
-CRANIO, ADAM	86	override	Adamantinomatous craniopharyngioma	Sellar region tumor	Craniopharyngioma
-CRANIO, To be classified	19	family	Craniopharyngioma, To be classified	Sellar region tumor	Craniopharyngioma
+CRANIO, ADAM	87	override	Adamantinomatous craniopharyngioma	Sellar region tumor	Craniopharyngioma
+CRANIO, To be classified	18	family	Craniopharyngioma, To be classified	Sellar region tumor	Craniopharyngioma
 CSA, IDH-mutant	1	family	Chondrosarcoma, IDH-mutant	Mesenchymal non-meningothelial tumor	SARC
 CSA, mesenchymal	1	family	Chondrosarcoma, mesenchymal	Mesenchymal non-meningothelial tumor	SARC
 DHG, H3 G35	9	override	Diffuse hemispheric glioma, H3 G35-mutant	Diffuse astrocytic and oligodendroglial tumor	HGG

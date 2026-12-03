@@ -651,7 +651,8 @@ validated %>%
 
 ### Lesion-only fallback -------------------------------------------------------
 # PBTA only (IDH1 R132 in TARGET leukemia is not an HGG), and not when the
-# methylation call is a control / low-purity tissue, whose lesions are unreliable
+# methylation call is a control / low-purity tissue, whose lesions are unreliable (except
+# the H3 K27/K28 M or I variant and the craniopharyngioma CTNNB1 exon 3 hotspot, below)
 
 control_match_ids <- calls %>%
   filter(methyl_confidence == "high", methyl_control) %>%
@@ -687,7 +688,10 @@ fallback <- lesion_hits %>%
   filter(rule_id %in% rules$rule_id[rules$use_as_fallback],
          match_id %in% pbta_match_ids,
          !match_id %in% validated$match_id,
-         !match_id %in% control_match_ids) %>%
+         # a control array only says low tumor purity: the specific lesions still count,
+         # the CTNNB1 exon 3 hotspot of the adamantinomatous craniopharyngioma (the rule
+         # needs a concordant diagnosis) as the H3 K27/K28 M or I variant above
+         !match_id %in% control_match_ids | rule_id == "CRANIO_ADAM_CTNNB1") %>%
   left_join(select(rules, rule_id, rule_order, fallback_requires_dx),
             by = "rule_id") %>%
   group_by(match_id) %>%

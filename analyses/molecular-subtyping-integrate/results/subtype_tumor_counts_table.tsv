@@ -1,5 +1,5 @@
 cancer_group	molecular_subtype	n
-Adamantinomatous Craniopharyngioma	CRANIO, ADAM	275
+Adamantinomatous Craniopharyngioma	CRANIO, ADAM	281
 Atypical Teratoid Rhabdoid Tumor	ATRT, MYC	93
 Atypical Teratoid Rhabdoid Tumor	ATRT, SHH	101
 Atypical Teratoid Rhabdoid Tumor	ATRT, TYR	55
@@ -17,7 +17,7 @@ Chordoma	CHDM, poorly differentiated	28
 Choroid plexus tumor	CPC, pediatric	60
 Choroid plexus tumor	CPP, adult	23
 Choroid plexus tumor	CPP, pediatric	47
-Craniopharyngioma	CRANIO, To be classified	66
+Craniopharyngioma	CRANIO, To be classified	60
 Desmoplastic infantile ganglioglioma/astrocytoma	GNT, DIG/DIA	5
 Diffuse glioneuronal tumor with oligodendroglioma-like features and nuclear clusters	GNT, DGONC	6
 Diffuse hemispheric glioma	DHG, H3 G35	19
