@@ -14,6 +14,7 @@ from anywhere: the shell scripts change to their own directory, and
 | [`run-for-subtyping.sh`](run-for-subtyping.sh) | Runs the molecular subtyping modules, then `molecular-subtyping-pathology` and `molecular-subtyping-integrate`, and the independent sample list | Step 4 of the data release process. Still runs the legacy per-tumor-type modules |
 | [`make-parquet.R`](make-parquet.R) | Writes parquet copies of the large release tables to `data/<release>/parquet/` | See below |
 | [`download-parquet.sh`](download-parquet.sh) | Downloads the parquet copies (all, or the tables named as arguments), checks the md5s of the files it downloaded against `md5sum-parquet.txt` and links them in `data/parquet/`. Existing files are only re-downloaded when their size differs from the bucket (no re-hashing; resumes partial downloads) | `OPENPEDCAN_RELEASE` (default `v15`), `OPENPEDCAN_URL` and `VERIFY_ALL=1` (check the md5 of every requested file). The files are not in `md5sum.txt`, so `download-data.sh` does not fetch them |
+| [`reference-files.sh`](reference-files.sh) | Sourced by the download scripts (`download-data.sh`, `download-general-testing-files.sh`, `download-methyl.sh`, `download-methyl-testing.sh`): the GENCODE v27, v38 and v39 annotations, the GRCh38 reference genome and the hg19 to hg38 liftover chain come from the data bucket (`reference/`), and from EBI / UCSC only when the bucket does not have the file; files already in `data/` are not downloaded again; every download is checked against [`reference-md5sum.txt`](../reference-md5sum.txt) | `OPENPEDCAN_REFERENCE_URL` (default `<bucket>/reference`) |
 | [`run_in_ci.sh`](run_in_ci.sh) | Builds the Docker image and runs a command inside it, as CI does | Passes the `OPENPBTA_*` environment variables |
 | [`check-python.sh`](check-python.sh) | Checks that the Python packages in the image match `requirements.txt` | Run from CI |
 
@@ -56,3 +57,7 @@ To run only some tables, set `PARQUET_TABLES` to a comma-separated list of table
 The parquet files are not listed in a release `md5sum.txt`, so `download-data.sh` does not download them; upload the folder to `<release>/parquet/` next to the release files, then users fetch them with `bash scripts/download-parquet.sh` (md5 check, links in `data/parquet/`). The TSV / RDS files stay the source of truth.
 
 Not converted: histologies, methylation beta values, TCGA and GTEx expression, rMATS splice events and isoform expression (to add for v16).
+
+## Reference files in the bucket
+
+`reference/` of the data bucket holds the files that are the same for every release: `gencode.v27.primary_assembly.annotation.gtf.gz`, `gencode.v38.primary_assembly.annotation.gtf.gz`, `gencode.v39.primary_assembly.annotation.gtf.gz`, `GRCh38.primary_assembly.genome.fa.gz` and `hg19ToHg38.over.chain.gz`, with `md5sum.txt` (a copy of `reference-md5sum.txt` of the repository, which is the one the scripts check). To add a file: upload it to `reference/`, add its line to `reference-md5sum.txt` and to the bucket `md5sum.txt`, and fetch it with `fetch_reference <directory> <file> <fallback url>` from `reference-files.sh`.
