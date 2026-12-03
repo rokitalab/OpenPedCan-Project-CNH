@@ -7,6 +7,7 @@
 # Usage: bash scripts/download-parquet.sh [table ...]
 #   With no arguments every file in md5sum-parquet.txt is downloaded; otherwise
 #   only the named tables (e.g. snv-consensus-plus-hotspots fusion-annoFuse).
+#   Existing files are not re-hashed (see below); VERIFY_ALL=1 checks every md5.
 #   Set OPENPEDCAN_RELEASE (default v15) and OPENPEDCAN_URL as for the other
 #   download scripts.
 
@@ -49,31 +50,50 @@ else
   FILES=("${ALL_FILES[@]}")
 fi
 
+# As in download-data.sh, download what is missing and check the md5s once at the end.
+# To keep reruns fast, md5s are only computed for files downloaded in this run (hashing
+# 15-20 GB files takes minutes); an existing file is only re-downloaded when its size
+# differs from the one in the bucket (a stale or partial file). Set VERIFY_ALL=1 to
+# check the md5 of every requested file, as download-data.sh does.
+CHECK=()
 for file in "${FILES[@]}"
 do
-  # download missing files, and replace files that do not match their md5 (for
-  # example an interrupted download)
-  if [ -e "$PARQUET_DIR/$file" ] && ! (cd "$PARQUET_DIR" && \
-       grep -E "[[:space:]]${file}\$" md5sum-parquet.txt | md5sum -c --status -)
+  remote_size=$(curl -fsSI --retry 3 "$URL/$RELEASE/parquet/$file" | tr -d '\r' \
+                | awk 'tolower($1)=="content-length:" {print $2}')
+  if [ -e "$PARQUET_DIR/$file" ] && [ -n "$remote_size" ] && \
+     [ "$(wc -c < "$PARQUET_DIR/$file" | tr -d ' ')" != "$remote_size" ]
   then
-    echo "Replacing $file (md5 mismatch)"
+    echo "Replacing $file (size differs from the bucket)"
     rm -f "$PARQUET_DIR/$file"
   fi
   if [ ! -e "$PARQUET_DIR/$file" ]
   then
     echo "Downloading $file"
-    curl -fsS --retry 3 "$URL/$RELEASE/parquet/$file" -o "$PARQUET_DIR/$file"
+    # a partial file is kept and resumed (-C -) if the download is interrupted
+    curl -fS --retry 3 -C - "$URL/$RELEASE/parquet/$file" -o "$PARQUET_DIR/$file.part" \
+      && mv "$PARQUET_DIR/$file.part" "$PARQUET_DIR/$file"
+    CHECK+=("$file")
+  elif [ -n "$VERIFY_ALL" ]
+  then
+    CHECK+=("$file")
   fi
 done
 
-# Check the md5s of the files that were requested
-echo "Checking MD5 hashes..."
-cd "$PARQUET_DIR"
-for file in "${FILES[@]}"
-do
-  grep -E "[[:space:]]${file}\$" md5sum-parquet.txt | md5sum -c -
-done
-cd "$BASEDIR"
+if [ "${#CHECK[@]}" -gt 0 ]
+then
+  echo "Checking MD5 hashes..."
+  cd "$PARQUET_DIR"
+  for file in "${CHECK[@]}"
+  do
+    if ! grep -E "[[:space:]]${file}\$" md5sum-parquet.txt | md5sum -c -
+    then
+      echo "MD5 mismatch for $file; deleting it, rerun to download it again" >&2
+      rm -f "$file"
+      exit 1
+    fi
+  done
+  cd "$BASEDIR"
+fi
 
 # Make symlinks in data/parquet/ to the files in the just downloaded release
 # folder, as download-data.sh does for the other release files.
