@@ -154,16 +154,13 @@ expr_genes <- read_tsv(file.path(module_dir, "input", "expression_annotations.ts
 # genes of the annotations and of the expression (expr) lesion rules
 expr_gene_names <- unique(c(expr_genes$gene, unlist(str_split(
   rules$gene[rules$lesion_type == "expr"], "\\|"))))
-# genes are rows of the collapsed matrix, so the parquet copy answers this with
-# a row filter; without it the RDS is read
-tpm_parquet <- file.path(root_dir, "data", "parquet",
-                         "gene-expression-rsem-tpm-collapsed.parquet")
-if (file.exists(tpm_parquet)) {
-  message("Reading gene-expression-rsem-tpm-collapsed from parquet")
+# genes are rows of the collapsed matrix, so the parquet copy (local, or in the release
+# bucket) answers this with a row filter; without it the RDS is read
+tpm_src <- release_parquet("gene-expression-rsem-tpm-collapsed", root_dir)
+if (!is.null(tpm_src)) {
   con_tpm <- connect_duckdb()
   tpm <- dbGetQuery(con_tpm, sprintf(
-    "SELECT * FROM read_parquet('%s') WHERE gene_symbol IN (%s)",
-    normalizePath(tpm_parquet),
+    "SELECT * FROM %s WHERE gene_symbol IN (%s)", tpm_src,
     paste0("'", expr_gene_names, "'", collapse = ", "))) %>%
     tibble::column_to_rownames("gene_symbol")
   dbDisconnect(con_tpm, shutdown = TRUE)

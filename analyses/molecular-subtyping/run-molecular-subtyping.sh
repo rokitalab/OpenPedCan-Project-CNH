@@ -8,8 +8,11 @@
 # (data/parquet/methyl-beta-values.parquet: bash scripts/download-parquet.sh
 # methyl-beta-values).
 #
-# The large release tables are read from data/parquet/ when it exists
-# (scripts/download-parquet.sh) and from the release TSV / RDS files otherwise.
+# The large release tables are read from data/parquet/ when a copy was downloaded
+# (scripts/download-parquet.sh), else straight from the release bucket over HTTPS (duckdb
+# httpfs, nothing is downloaded; OPENPEDCAN_REMOTE=false turns this off), else from the release
+# TSV / RDS files (utils/release-tables.R). The beta values are the exception: they are read
+# from data/parquet/ only.
 
 set -e
 set -o pipefail
