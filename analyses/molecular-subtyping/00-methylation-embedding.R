@@ -1,7 +1,8 @@
 ################################################################################
 # 00-methylation-embedding.R
 #
-# The methylation space of the PBTA arrays: a PCA and a UMAP of all PBTA arrays, and
+# The methylation space of the PBTA arrays: a PCA and a UMAP of one array per PBTA patient
+# (data/independent-specimens.methyl.primary-plus.tsv), and
 # the metrics of the space, to look up where an array sits next to the others and to
 # the classifier calls. The other steps and 12-plot-methylation-embedding.R read
 # the results; this step reads only the beta values, the histologies and the
@@ -66,6 +67,15 @@ hist <- read_tsv(file.path(root_dir, "data", "histologies-base.tsv"),
   filter(experimental_strategy == "Methylation", cohort == "PBTA") %>%
   distinct(Kids_First_Biospecimen_ID, match_id, sample_id, sample_type, composition,
            broad_histology)
+# one array per patient: the release list of independent methylation samples (primary
+# tumor, or the other timepoint for the patients with no primary array). Replicate arrays
+# and later timepoints of a patient sit on top of each other in the space and inflate the
+# neighbor agreement.
+independent <- read_tsv(file.path(root_dir, "data", "independent-specimens.methyl.primary-plus.tsv"),
+                        show_col_types = FALSE)
+n_all <- nrow(hist)
+hist <- hist %>% filter(Kids_First_Biospecimen_ID %in% independent$Kids_First_Biospecimen_ID)
+message(nrow(hist), " of the ", n_all, " PBTA arrays are independent samples (one per patient)")
 # the arrays of the matrix under their biospecimen IDs (some are named by Sentrix ID)
 beta_arrays <- beta_array_columns(con, src,
                                   file.path(input_dir, "bti_methylation_classifications.tsv"))
