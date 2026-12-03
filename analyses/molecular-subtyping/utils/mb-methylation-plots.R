@@ -63,7 +63,7 @@ run_mb_embedding_plots <- function(embed_fn, prefix, axes) {
   mb_arrays <- hist %>%
     filter(experimental_strategy == "Methylation",
            match_id %in% mb_tumors) %>%
-    distinct(Kids_First_Biospecimen_ID, match_id, sample_id)
+    distinct(Kids_First_Biospecimen_ID, Kids_First_Participant_ID, match_id, sample_id)
 
   # DKFZ v12.8 subclass and score of each array
   dkfz <- read_tsv(
@@ -72,6 +72,26 @@ run_mb_embedding_plots <- function(embed_fn, prefix, axes) {
                    dkfz_subclass = `dkfz_v12.8_subclass`,
                    dkfz_score = `dkfz_v12.8_subclass_maxscore`),
     show_col_types = FALSE)
+
+  # one array per patient: replicate arrays and later timepoints of a patient sit on top
+  # of each other in the plots. The array of the release list of independent methylation
+  # samples when the patient has one among these arrays, otherwise the array with the
+  # highest DKFZ score. Only the plots use this choice; the subtypes are not changed.
+  independent_file <- file.path(root_dir, "data", "independent-specimens.methyl.primary-plus.tsv")
+  independent <- if (file.exists(independent_file)) {
+    read_tsv(independent_file, show_col_types = FALSE)$Kids_First_Biospecimen_ID
+  } else character(0)
+  n_before <- nrow(mb_arrays)
+  mb_arrays <- mb_arrays %>%
+    left_join(dkfz %>% select(Kids_First_Biospecimen_ID, dkfz_score),
+              by = "Kids_First_Biospecimen_ID") %>%
+    arrange(Kids_First_Participant_ID,
+            !Kids_First_Biospecimen_ID %in% independent,
+            desc(replace_na(dkfz_score, 0)), Kids_First_Biospecimen_ID) %>%
+    distinct(Kids_First_Participant_ID, .keep_all = TRUE) %>%
+    select(-dkfz_score) %>%
+    arrange(match(Kids_First_Biospecimen_ID, unique(hist$Kids_First_Biospecimen_ID)))
+  message(nrow(mb_arrays), " of the ", n_before, " medulloblastoma arrays (one per patient)")
 
   # the module group (MB, SHH, MB, Group3, ...)
   subtype <- read_tsv(file.path(results_dir, "molecular_subtype.tsv"),
