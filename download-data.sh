@@ -34,12 +34,12 @@ done
 
 # Reference files (GENCODE annotations and the reference genome), the same for every release.
 # They are kept in data/ and are not downloaded again when they are there. Otherwise they come
-# from the data bucket (gencode/ next to the releases: no dependence on an outside server,
+# from the data bucket (reference/ next to the releases: no dependence on an outside server,
 # which refuses connections now and then and failed whole CI jobs), and from the EBI ftp
 # server when the bucket does not have them. Every downloaded file is checked against
 # reference-md5sum.txt of the repository.
 REPO_DIR=$(pwd)
-REFERENCE_URL=${OPENPEDCAN_REFERENCE_URL:-$URL/gencode}
+REFERENCE_URL=${OPENPEDCAN_REFERENCE_URL:-$URL/reference}
 
 fetch_reference() {
   local file=$1 ebi_url=$2
