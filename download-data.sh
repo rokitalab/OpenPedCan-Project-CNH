@@ -8,11 +8,16 @@ URL=${OPENPEDCAN_URL:-https://s3.amazonaws.com/bti-openaccess-us-east-1-prd-opc}
 RELEASE=${OPENPEDCAN_RELEASE:-v15}
 PREVIOUS=${OPENPEDCAN_RELEASE:-v14}
 
+# Retry the downloads: one refused connection (the EBI ftp server refuses some) or a 5xx
+# from the bucket should not fail a whole CI job. -f makes HTTP errors fail instead of
+# writing the error page into the file.
+CURL_OPTS="--retry 5 --retry-delay 5 --retry-connrefused --retry-all-errors -fS"
+
 # Remove old symlinks in data
 find data -type l -delete
 
 # The md5sum file provides our single point of truth for which files are in a release.
-curl --create-dirs $URL/$RELEASE/md5sum.txt -o data/$RELEASE/md5sum.txt -z data/$RELEASE/md5sum.txt
+curl $CURL_OPTS --create-dirs $URL/$RELEASE/md5sum.txt -o data/$RELEASE/md5sum.txt -z data/$RELEASE/md5sum.txt
 
 # Consider the filenames in the md5sum file and the release notes
 FILES=(`tr -s ' ' < data/$RELEASE/md5sum.txt | cut -d ' ' -f 2` release-notes.md)
@@ -23,7 +28,7 @@ do
   if [ ! -e "data/$RELEASE/$file" ]
   then
     echo "Downloading $file"
-    curl $URL/$RELEASE/$file -o data/$RELEASE/$file
+    curl $CURL_OPTS $URL/$RELEASE/$file -o data/$RELEASE/$file
   fi
 done
 
@@ -33,14 +38,14 @@ cd data
 if [ ! -e ${GENCODE27##*/} ]
 then
   echo "Downloading ${GENCODE27##*/}"
-  curl -O $GENCODE27
+  curl $CURL_OPTS -O $GENCODE27
 fi
 
 GENCODE38="https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_human/release_38/gencode.v38.primary_assembly.annotation.gtf.gz"
 if [ ! -e ${GENCODE38##*/} ]
 then
   echo "Downloading ${GENCODE38##*/}"
-  curl -O $GENCODE38
+  curl $CURL_OPTS -O $GENCODE38
 fi
 
 
@@ -48,7 +53,7 @@ GENCODE39="https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_human/release_39/
 if [ ! -e ${GENCODE39##*/} ]
 then
   echo "Downloading ${GENCODE39##*/}"
-  curl -O $GENCODE39
+  curl $CURL_OPTS -O $GENCODE39
 fi
 
 
@@ -62,7 +67,7 @@ else
   if [ ! -e ${REFERENCE##*/} ]
   then
     echo "Downloading ${REFERENCE##*/}"
-    curl -O $REFERENCE
+    curl $CURL_OPTS -O $REFERENCE
   fi
 fi
 cd -
