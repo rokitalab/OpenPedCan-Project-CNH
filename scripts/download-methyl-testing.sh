@@ -8,6 +8,9 @@ set -o pipefail
 URL=${OPENPEDCAN_URL:-https://s3.amazonaws.com/bti-openaccess-us-east-1-prd-opc}
 TESTING_DIR=${TESTING_DIR:-methyl_testing}
 
+# the reference files (liftover chain): bucket first, public server as fallback
+source "$(dirname "${BASH_SOURCE[0]}")/reference-files.sh"
+
 # Set the working directory to the base directory of the project
 cd "$(dirname "${BASH_SOURCE[0]}")/.."
 
@@ -31,11 +34,6 @@ done
 echo "Checking MD5 hashes..."
 md5sum -c md5sum.txt
 
-# Download the hg19 -> hg38 liftover chain file from UCSC if it was not in the
-# md5sum list. It is used to lift EPIC/450k segments to hg38.
-CHAIN="https://hgdownload.soe.ucsc.edu/goldenPath/hg19/liftOver/hg19ToHg38.over.chain.gz"
-if [ ! -e "${CHAIN##*/}" ]
-then
-  echo "Downloading ${CHAIN##*/}"
-  curl -fsS --retry 3 "$CHAIN" -o "${CHAIN##*/}"
-fi
+# The hg19 -> hg38 liftover chain file (used to lift EPIC/450k segments to hg38) is not in
+# the md5sum list: from the data bucket (reference/), else from UCSC
+fetch_liftover_chain "."

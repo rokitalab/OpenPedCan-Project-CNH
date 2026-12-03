@@ -9,6 +9,9 @@ set -o pipefail
 URL=${OPENPEDCAN_URL:-https://s3.amazonaws.com/bti-openaccess-us-east-1-prd-opc}
 RELEASE=${OPENPEDCAN_RELEASE:-v15}
 
+# the reference files (liftover chain): bucket first, public server as fallback
+source "$(dirname "${BASH_SOURCE[0]}")/reference-files.sh"
+
 # Set the working directory to the directory of this file
 cd "$(dirname "${BASH_SOURCE[0]}")"
 
@@ -39,14 +42,9 @@ do
   fi
 done
 
-# Download the hg19 -> hg38 liftover chain file from UCSC if it was not in the
-# release md5sum list. It is used to lift EPIC/450k segments to hg38.
-CHAIN="https://hgdownload.soe.ucsc.edu/goldenPath/hg19/liftOver/hg19ToHg38.over.chain.gz"
-if [ ! -e "$BASEDIR/data/$RELEASE/${CHAIN##*/}" ]
-then
-  echo "Downloading ${CHAIN##*/}"
-  curl -fsS --retry 3 --create-dirs $CHAIN -o $BASEDIR/data/$RELEASE/${CHAIN##*/}
-fi
+# The hg19 -> hg38 liftover chain file (used to lift EPIC/450k segments to hg38) is not in
+# the release md5sum list: from the data bucket (reference/), else from UCSC
+fetch_liftover_chain "$BASEDIR/data/$RELEASE"
 
 #check md5sum
 cd $BASEDIR/data/$RELEASE

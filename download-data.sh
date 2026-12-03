@@ -32,47 +32,19 @@ do
   fi
 done
 
-# Reference files (GENCODE annotations and the reference genome), the same for every release.
-# They are kept in data/ and are not downloaded again when they are there. Otherwise they come
-# from the data bucket (reference/ next to the releases: no dependence on an outside server,
-# which refuses connections now and then and failed whole CI jobs), and from the EBI ftp
-# server when the bucket does not have them. Every downloaded file is checked against
-# reference-md5sum.txt of the repository.
-REPO_DIR=$(pwd)
-REFERENCE_URL=${OPENPEDCAN_REFERENCE_URL:-$URL/reference}
-
-fetch_reference() {
-  local file=$1 ebi_url=$2
-  [ -e "data/$file" ] && return 0
-  echo "Downloading $file"
-  # a missing file in the bucket (404) is not retried; refused connections and 5xx are
-  if ! curl --retry 3 --retry-delay 5 --retry-connrefused -fS "$REFERENCE_URL/$file" -o "data/$file.part"
-  then
-    echo "$file is not in $REFERENCE_URL, downloading it from EBI"
-    rm -f "data/$file.part"
-    curl $CURL_OPTS "$ebi_url" -o "data/$file.part"
-  fi
-  mv "data/$file.part" "data/$file"
-  if ! (cd data && grep -E "[[:space:]]${file}\$" "$REPO_DIR/reference-md5sum.txt" | md5sum -c -)
-  then
-    echo "MD5 mismatch for $file; deleting it" >&2
-    rm -f "data/$file"
-    exit 1
-  fi
-}
-
-EBI=https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_human
-fetch_reference gencode.v27.primary_assembly.annotation.gtf.gz $EBI/release_27/gencode.v27.primary_assembly.annotation.gtf.gz
-fetch_reference gencode.v38.primary_assembly.annotation.gtf.gz $EBI/release_38/gencode.v38.primary_assembly.annotation.gtf.gz
-fetch_reference gencode.v39.primary_assembly.annotation.gtf.gz $EBI/release_39/gencode.v39.primary_assembly.annotation.gtf.gz
+# Reference files (GENCODE annotations and the reference genome), the same for every release:
+# from the data bucket (reference/), else from EBI, not downloaded again when in data/
+# (see scripts/reference-files.sh)
+source "$(dirname "${BASH_SOURCE[0]}")/scripts/reference-files.sh"
+fetch_gencode_files data
 
 # if in CI, then we want to generate the reference FASTA from the BSgenome.Hsapiens.UCSC.hg38 R package
 # because it is considerably faster to do so
-
 if [ "$RELEASE" == "testing" ]; then
   (cd data && Rscript -e "Biostrings::writeXStringSet(Biostrings::getSeq(BSgenome.Hsapiens.UCSC.hg38::BSgenome.Hsapiens.UCSC.hg38, c('chr21', 'chr22', 'chrX', 'chrY')), 'GRCh38.primary_assembly.genome.fa.gz', format = 'fasta', compress = 'gzip')")
 else
-  fetch_reference GRCh38.primary_assembly.genome.fa.gz $EBI/release_27/GRCh38.primary_assembly.genome.fa.gz
+  fetch_reference data GRCh38.primary_assembly.genome.fa.gz \
+    "$EBI_GENCODE/release_27/GRCh38.primary_assembly.genome.fa.gz"
 fi
 
 # Check the md5s for everything we downloaded except CHANGELOG.md
