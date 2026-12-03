@@ -26,11 +26,11 @@ Diffuse leptomeningeal glioneuronal tumor	GNT, KIAA1549-BRAF	4
 Diffuse leptomeningeal glioneuronal tumor	GNT, MAPK	5
 Diffuse leptomeningeal glioneuronal tumor	GNT, To be classified	1
 Diffuse leptomeningeal glioneuronal tumor	GNT, wildtype	2
-Diffuse midline glioma	DMG, H3 K28	136
+Diffuse midline glioma	DMG, H3 K28	111
 Diffuse midline glioma	DMG, H3 K28-altered, EGFR	9
 Diffuse midline glioma	DMG, H3 K28-altered, EGFR, EZHIP	9
 Diffuse midline glioma	DMG, H3 K28-altered, EZHIP	2
-Diffuse midline glioma	DMG, H3 K28-mutant	735
+Diffuse midline glioma	DMG, H3 K28-mutant	765
 Diffuse midline glioma	DMG, H3 K28-mutant, EGFR	42
 Diffuse midline glioma	DMG, H3 K28-mutant, EZHIP	9
 Diffuse midline glioma	DMG, H3 wildtype	11
@@ -91,7 +91,7 @@ Glial-neuronal tumor NOS	GNT, other MAPK	2
 Glial-neuronal tumor NOS	GNT, wildtype	13
 Hemangioblastoma	HMB	5
 High-grade astrocytoma with piloid features	HGG, HGAP	21
-High-grade glioma	HGG, H3 wildtype	379
+High-grade glioma	HGG, H3 wildtype	374
 High-grade glioma	HGG, HGNET	19
 High-grade glioma	HGG, IDH	55
 High-grade glioma	HGG, MES	28
@@ -179,8 +179,7 @@ Pineoblastoma	PB, RB1	2
 Pineoblastoma	PB, To be classified	19
 Pituicytoma	PITUI, Pituicytoma/GCTS/SCO	4
 Pleomorphic xanthoastrocytoma	HGG, PXA	13
-Pleomorphic xanthoastrocytoma	HGG, PXA BRAF V600E	53
-Pleomorphic xanthoastrocytoma	HGG, PXA BRAF V600E negative	6
+Pleomorphic xanthoastrocytoma	HGG, PXA BRAF V600E	59
 Pleomorphic xanthoastrocytoma	LGG, PXA BRAF V600E	56
 Pleomorphic xanthoastrocytoma	LGG, PXA BRAF V600E negative	14
 Rare CNS tumor	Rare CNS, ANTCON	8

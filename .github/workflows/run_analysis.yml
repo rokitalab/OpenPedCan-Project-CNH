@@ -314,7 +314,8 @@ jobs:
             scripts/download-parquet.sh
             consensus_wgs_plus_cnvkit_wxs_plus_freec_tumor_only
             consensus_seg_with_status cnvkit_with_status
-            fusion-annoFuse fusion-dgd snv-consensus-plus-hotspots sv-manta
+            fusion-annoFuse fusion-dgd snv-consensus-plus-hotspots
+            snv-mutect2-tumor-only-plus-hotspots sv-manta
             gene-expression-rsem-tpm-collapsed
         env:
           OPENPEDCAN_URL: https://s3.amazonaws.com/bti-openaccess-us-east-1-prd-opc

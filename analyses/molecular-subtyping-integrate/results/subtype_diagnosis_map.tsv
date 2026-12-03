@@ -20,11 +20,11 @@ CSA, IDH-mutant	1	family	Chondrosarcoma, IDH-mutant	Mesenchymal non-meningotheli
 CSA, mesenchymal	1	family	Chondrosarcoma, mesenchymal	Mesenchymal non-meningothelial tumor	SARC
 DHG, H3 G35	9	override	Diffuse hemispheric glioma, H3 G35-mutant	Diffuse astrocytic and oligodendroglial tumor	HGG
 DHG, H3 G35-mutant	31	override	Diffuse hemispheric glioma, H3 G35-mutant	Diffuse astrocytic and oligodendroglial tumor	HGG
-DMG, H3 K28	74	override	Diffuse midline glioma, H3 K28-altered	Diffuse astrocytic and oligodendroglial tumor	HGG
+DMG, H3 K28	69	override	Diffuse midline glioma, H3 K28-altered	Diffuse astrocytic and oligodendroglial tumor	HGG
 DMG, H3 K28-altered, EGFR	5	override	Diffuse midline glioma, H3 K28-altered, EGFR-mutant	Diffuse astrocytic and oligodendroglial tumor	HGG
 DMG, H3 K28-altered, EGFR, EZHIP	3	override	Diffuse midline glioma, H3 K28-altered, EGFR-mutant, EZHIP-overexpressing	Diffuse astrocytic and oligodendroglial tumor	HGG
 DMG, H3 K28-altered, EZHIP	1	override	Diffuse midline glioma, H3 K28-altered, EZHIP-overexpressing	Diffuse astrocytic and oligodendroglial tumor	HGG
-DMG, H3 K28-mutant	262	override	Diffuse midline glioma, H3 K28-mutant	Diffuse astrocytic and oligodendroglial tumor	HGG
+DMG, H3 K28-mutant	268	override	Diffuse midline glioma, H3 K28-mutant	Diffuse astrocytic and oligodendroglial tumor	HGG
 DMG, H3 K28-mutant, EGFR	14	override	Diffuse midline glioma, H3 K28-mutant, EGFR-mutant	Diffuse astrocytic and oligodendroglial tumor	HGG
 DMG, H3 K28-mutant, EZHIP	2	override	Diffuse midline glioma, H3 K28-mutant, EZHIP-overexpressing	Diffuse astrocytic and oligodendroglial tumor	HGG
 DMG, H3 wildtype	8	family	Diffuse midline glioma, H3 wildtype	Diffuse astrocytic and oligodendroglial tumor	HGG
@@ -86,7 +86,7 @@ GNT, RTK	2	family	Glial-neuronal tumor, RTK	Glioneuronal and neuronal tumor	GNT
 GNT, To be classified	5	family	Glial-neuronal tumor, To be classified	Glioneuronal and neuronal tumor	GNT
 GNT, other MAPK	1	family	Glial-neuronal tumor, other MAPK	Glioneuronal and neuronal tumor	GNT
 GNT, wildtype	6	family	Glial-neuronal tumor, wildtype	Glioneuronal and neuronal tumor	GNT
-HGG, H3 wildtype	139	override	High-grade glioma, IDH-wildtype and H3-wildtype	Diffuse astrocytic and oligodendroglial tumor	HGG
+HGG, H3 wildtype	138	override	High-grade glioma, IDH-wildtype and H3-wildtype	Diffuse astrocytic and oligodendroglial tumor	HGG
 HGG, HGAP	4	override	High-grade astrocytoma with piloid features	Diffuse astrocytic and oligodendroglial tumor	HGG
 HGG, HGNET	7	override	High-grade glioma, HGNET	Diffuse astrocytic and oligodendroglial tumor	HGG
 HGG, IDH	17	override	High-grade glioma, IDH-mutant	Diffuse astrocytic and oligodendroglial tumor	HGG
@@ -98,8 +98,7 @@ HGG, IHG, ROS1-altered	7	override	Infant-type hemispheric glioma, ROS1-altered	D
 HGG, MES	6	family	High-grade glioma, MES	Diffuse astrocytic and oligodendroglial tumor	HGG
 HGG, MYCN	13	family	High-grade glioma, MYCN	Diffuse astrocytic and oligodendroglial tumor	HGG
 HGG, PXA	7	override	Pleomorphic xanthoastrocytoma	Diffuse astrocytic and oligodendroglial tumor	HGG
-HGG, PXA BRAF V600E	15	override	Pleomorphic xanthoastrocytoma, BRAF V600E	Diffuse astrocytic and oligodendroglial tumor	HGG
-HGG, PXA BRAF V600E negative	1	override	Pleomorphic xanthoastrocytoma, BRAF V600E negative	Diffuse astrocytic and oligodendroglial tumor	HGG
+HGG, PXA BRAF V600E	16	override	Pleomorphic xanthoastrocytoma, BRAF V600E	Diffuse astrocytic and oligodendroglial tumor	HGG
 HGG, RTK	36	family	High-grade glioma, RTK	Diffuse astrocytic and oligodendroglial tumor	HGG
 HGG, To be classified	84	family	High-grade glioma, To be classified	Diffuse astrocytic and oligodendroglial tumor	HGG
 HGG, chr6 CTX	4	family	High-grade glioma, chr6 CTX	Diffuse astrocytic and oligodendroglial tumor	HGG

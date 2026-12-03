@@ -1357,7 +1357,7 @@ PAUEXM_01_Solid Tissue_Primary Tumor	NBL, MYCN non-amplified	NBL	01	NBL, MYCN no
 PT_8SDJXNFR_7316-3755_Solid Tissue_Recurrence	EPN, ST ZFTA	EPN	7316-3755	EPN, ST ZFTA	methylation	NA	TRUE	same	NA	NA
 PT_Z4GS3ZQQ_7316-740_Solid Tissue_Initial CNS Tumor	EPN, To be classified	EPN	7316-740	Rare CNS, BCOR ITD	methylation	NA	FALSE	newly assigned	NA	NA
 PT_0J07HTRF_7316-6475_Derived Cell Line_Deceased_Serum-free_5	DMG, H3 K28	DMG	7316-6475	DMG, H3 K28	lesion fallback	NA	TRUE	same	NA	NA
-PT_X7HC5YCY_7316-255_Solid Tissue_Initial CNS Tumor	HGG, H3 wildtype	HGG	7316-255	HGG, PXA BRAF V600E negative	methylation	NA	FALSE	newly assigned	NA	NA
+PT_X7HC5YCY_7316-255_Solid Tissue_Initial CNS Tumor	HGG, H3 wildtype	HGG	7316-255	HGG, PXA BRAF V600E	methylation	NA	FALSE	newly assigned	NA	NA
 PT_GH6HM5QF_7316-3202_Solid Tissue_Initial CNS Tumor	MB, SHH	MB	7316-3202	Rare CNS, ARMS	methylation	NA	TRUE	Rare CNS (added after the release)	JLR	Rare CNS subtype added after the release, subtyped and reviewed by the reviewer
 PT_0JEBFP0E_UM-Chor1-CL_Derived Cell Line_Primary Tumor	CHDM, To be classified	CHDM	UM-Chor1-CL	CHDM, To be classified	incomplete evidence	NA	FALSE	same	NA	NA
 PAVJEG_01_Solid Tissue_Primary Tumor	NBL, MYCN amplified	NBL	01	NBL, MYCN non-amplified	clinical MYCN status	NA	TRUE	different	JLR	MYCN subtype from the clinical report
@@ -1456,7 +1456,7 @@ PT_DNB6V0TP_7316-8776_Solid Tissue_Recurrence	HGG, H3 wildtype	HGG	7316-8776	HGG
 PT_3SSDXJFC_ET_0JCGCXG3_Solid Tissue_Primary Tumor	MB, To be classified	MB	ET_0JCGCXG3	MB, To be classified	incomplete evidence	NA	FALSE	same	NA	NA
 PATJGB_01_Solid Tissue_Primary Tumor	NBL, MYCN non-amplified	NBL	01	NBL, MYCN non-amplified	MYCN copy number	NA	TRUE	same	NA	NA
 PT_5CYJ3NZ9_7316-3397_Solid Tissue_Initial CNS Tumor	CNS Embryonal, NOS	CNS Embryonal	7316-3397	Rare CNS, PLAG AMP	methylation	NA	FALSE	newly assigned	NA	NA
-PT_KBDP8ZCR_7316-1889_Solid Tissue_Deceased	DMG, H3 K28	DMG	7316-1889	HGG, H3 wildtype	no lesion (DNA and RNA)	NA	TRUE	different	NA	NA
+PT_KBDP8ZCR_7316-1889_Solid Tissue_Deceased	DMG, H3 K28	DMG	7316-1889	DMG, H3 K28	lesion fallback	NA	TRUE	same	NA	NA
 PT_K63972GG_7316-666_Solid Tissue_Initial CNS Tumor	LGG, KIAA1549-BRAF	LGG	7316-666	LGG, PA ST, KIAA1549-BRAF	methylation	LGG, KIAA1549-BRAF	TRUE	same (lesion refinement)	NA	NA
 PT_TVJ5EGMR_7316-8033_Solid Tissue_Initial CNS Tumor	HGG, H3 wildtype	HGG	7316-8033	HGG, H3 wildtype	lesion negative	NA	FALSE	same	NA	NA
 PT_T95TBJEW_C4111767-Tumor_Solid Tissue_Initial CNS Tumor	PB, To be classified	PB	C4111767-Tumor	PB, To be classified	incomplete evidence	NA	FALSE	same	NA	NA

@@ -51,25 +51,35 @@ con <- connect_duckdb()
 on.exit(dbDisconnect(con, shutdown = TRUE), add = TRUE)
 
 # the parquet copy of the MAF is sorted by gene, so only the matching row
-# groups are read; the TSV fallback is read as text to avoid type sniffing
+# groups are read; the TSV fallback is read as text to avoid type sniffing.
+# The tumor-only Mutect2 calls (snv-mutect2-tumor-only-plus-hotspots) are added for the
+# biospecimens that have no row in the consensus table (tumors sequenced without a matched
+# normal): where both exist the consensus call is the one used, as the tumor-only calls
+# are less specific (germline variants are not filtered out).
+snv_select <- function(src) sprintf(
+  "SELECT Hugo_Symbol,
+          -- TERT promoter hotspots have no protein change: named by the
+          -- classic cDNA labels (chr5:1295113 G>A is C228T, 1295135 G>A C250T)
+          CASE WHEN Hugo_Symbol = 'TERT' AND Chromosome = 'chr5' AND Tumor_Seq_Allele2 = 'A'
+                    AND Start_Position = 1295113 THEN 'promoter C228T'
+               WHEN Hugo_Symbol = 'TERT' AND Chromosome = 'chr5' AND Tumor_Seq_Allele2 = 'A'
+                    AND Start_Position = 1295135 THEN 'promoter C250T'
+               ELSE HGVSp_Short END AS HGVSp_Short,
+          Variant_Classification, DOMAINS,
+          Tumor_Sample_Barcode AS Kids_First_Biospecimen_ID
+   FROM %s
+   WHERE Hugo_Symbol IN (%s)", src, gene_sql)
+snv_consensus <- release_source("snv-consensus-plus-hotspots",
+                                "snv-consensus-plus-hotspots.maf.tsv.gz", root_dir)
+snv_tumor_only <- release_source("snv-mutect2-tumor-only-plus-hotspots",
+                                 "snv-mutect2-tumor-only-plus-hotspots.maf.tsv.gz", root_dir)
 query <- sprintf(
   "COPY (
-     SELECT Hugo_Symbol,
-            -- TERT promoter hotspots have no protein change: named by the
-            -- classic cDNA labels (chr5:1295113 G>A is C228T, 1295135 G>A C250T)
-            CASE WHEN Hugo_Symbol = 'TERT' AND Chromosome = 'chr5' AND Tumor_Seq_Allele2 = 'A'
-                      AND Start_Position = 1295113 THEN 'promoter C228T'
-                 WHEN Hugo_Symbol = 'TERT' AND Chromosome = 'chr5' AND Tumor_Seq_Allele2 = 'A'
-                      AND Start_Position = 1295135 THEN 'promoter C250T'
-                 ELSE HGVSp_Short END AS HGVSp_Short,
-            Variant_Classification, DOMAINS,
-            Tumor_Sample_Barcode AS Kids_First_Biospecimen_ID
-     FROM %s
-     WHERE Hugo_Symbol IN (%s)
+     %s
+     UNION ALL
+     %s AND Tumor_Sample_Barcode NOT IN (SELECT DISTINCT Tumor_Sample_Barcode FROM %s)
    ) TO '%s' (FORMAT PARQUET)",
-  release_source("snv-consensus-plus-hotspots",
-                 "snv-consensus-plus-hotspots.maf.tsv.gz", root_dir),
-  gene_sql, out_file
+  snv_select(snv_consensus), snv_select(snv_tumor_only), snv_consensus, out_file
 )
 
 start <- Sys.time()
