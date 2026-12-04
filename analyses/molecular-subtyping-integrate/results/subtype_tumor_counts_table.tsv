@@ -25,7 +25,7 @@ Diffuse hemispheric glioma	DHG, H3 G35-mutant	94
 Diffuse leptomeningeal glioneuronal tumor	GNT, KIAA1549-BRAF	4
 Diffuse leptomeningeal glioneuronal tumor	GNT, MAPK	5
 Diffuse leptomeningeal glioneuronal tumor	GNT, To be classified	1
-Diffuse leptomeningeal glioneuronal tumor	GNT, wildtype	2
+Diffuse leptomeningeal glioneuronal tumor	GNT, other MAPK	2
 Diffuse midline glioma	DMG, H3 K28	111
 Diffuse midline glioma	DMG, H3 K28-altered, EGFR	9
 Diffuse midline glioma	DMG, H3 K28-altered, EGFR, EZHIP	9
@@ -81,6 +81,7 @@ Glial-neuronal tumor NOS	GNT, KIAA1549-BRAF	3
 Glial-neuronal tumor NOS	GNT, MAPK	3
 Glial-neuronal tumor NOS	GNT, NF1-somatic	2
 Glial-neuronal tumor NOS	GNT, NF1-somatic, FGFR	1
+Glial-neuronal tumor NOS	GNT, NF1-somatic, NF1-germline	2
 Glial-neuronal tumor NOS	GNT, NOS	3
 Glial-neuronal tumor NOS	GNT, PA ST	5
 Glial-neuronal tumor NOS	GNT, PA ST, FGFR	7
@@ -88,7 +89,7 @@ Glial-neuronal tumor NOS	GNT, PA ST, other MAPK	11
 Glial-neuronal tumor NOS	GNT, RTK	4
 Glial-neuronal tumor NOS	GNT, To be classified	5
 Glial-neuronal tumor NOS	GNT, other MAPK	2
-Glial-neuronal tumor NOS	GNT, wildtype	13
+Glial-neuronal tumor NOS	GNT, wildtype	11
 Hemangioblastoma	HMB	5
 High-grade astrocytoma with piloid features	HGG, HGAP	21
 High-grade glioma	HGG, H3 wildtype	374

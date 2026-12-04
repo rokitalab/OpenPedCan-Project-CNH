@@ -32,14 +32,21 @@ if [ ! -e ../../data/parquet/methyl-beta-values.parquet ]; then
     bash ../../scripts/download-parquet.sh methyl-beta-values
 fi
 
-Rscript --vanilla 01-build-methylation-calls.R
-Rscript --vanilla 02-prepare-lesion-tables.R
-Rscript --vanilla 03-validate-subtypes.R
-Rscript --vanilla 04-lgg-lesions.R
-Rscript --vanilla 05-validate-mb.R
-Rscript --vanilla 06-subtype-solid-tumors.R
-Rscript --vanilla 07-compile-subtypes.R
-Rscript --vanilla 08-score-gcimp.R
-Rscript --vanilla 09-compare-to-legacy.R
-Rscript --vanilla 10-plot-mb-methylation.R
-Rscript --vanilla 11-plot-mb-highlight.R
+# each step with its run time (seconds), to see where the time goes
+run_step() {
+  local start=$SECONDS
+  Rscript --vanilla "$1"
+  echo "[time] $1: $((SECONDS - start)) s"
+}
+
+run_step 01-build-methylation-calls.R
+run_step 02-prepare-lesion-tables.R
+run_step 03-validate-subtypes.R
+run_step 04-lgg-lesions.R
+run_step 05-validate-mb.R
+run_step 06-subtype-solid-tumors.R
+run_step 07-compile-subtypes.R
+run_step 08-score-gcimp.R
+run_step 09-compare-to-legacy.R
+run_step 10-plot-mb-methylation.R
+run_step 11-plot-mb-highlight.R

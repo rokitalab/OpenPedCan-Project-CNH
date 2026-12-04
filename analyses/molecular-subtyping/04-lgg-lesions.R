@@ -17,7 +17,8 @@
 # Components are joined in the LGAT order into one label ("LGG, KIAA1549-BRAF,
 # NF1-germline"), prefixed LGG / GNT / GNG / SEGA by the pathology diagnosis.
 # `lgg_cohort` marks the tumors the LGAT module subtyped (its diagnosis strings);
-# the lesions are computed for every PBTA tumor.
+# the lesions are computed for every PBTA tumor and for the DGD tumors with one of these
+# diagnoses.
 #
 # Usage: Rscript --vanilla 04-lgg-lesions.R
 ################################################################################
@@ -41,8 +42,8 @@ components <- read_tsv(file.path(input_dir, "lgg_component_rules.tsv"),
 
 hist <- read_tsv(file.path(root_dir, "data", "histologies-base.tsv"),
                  guess_max = 100000, show_col_types = FALSE) %>%
-  filter(cohort == "PBTA", sample_type == "Tumor", !is.na(match_id)) %>%
-  select(Kids_First_Biospecimen_ID, Kids_First_Participant_ID, sample_id,
+  filter(cohort %in% c("PBTA", "DGD"), sample_type == "Tumor", !is.na(match_id)) %>%
+  select(cohort, Kids_First_Biospecimen_ID, Kids_First_Participant_ID, sample_id,
          match_id, experimental_strategy, RNA_library, cancer_predispositions,
          pathology_diagnosis, pathology_free_text_diagnosis)
 
@@ -61,6 +62,7 @@ tumors <- hist %>%
   summarise(
     Kids_First_Participant_ID = first(Kids_First_Participant_ID),
     sample_id = first(sample_id),
+    cohort = first(cohort),
     pathology_diagnosis = paste(sort(unique(na.omit(pathology_diagnosis))), collapse = ";"),
     pathology_free_text_diagnosis = paste(sort(unique(na.omit(pathology_free_text_diagnosis))),
                                           collapse = " | "),
@@ -203,6 +205,8 @@ labels <- hits %>%
   )
 
 out <- tumors %>%
+  # DGD tumors (targeted sequencing panel) only when the diagnosis is an LGG-family one
+  filter(cohort == "PBTA" | in_cohort(pathology_diagnosis)) %>%
   left_join(labels, by = "match_id") %>%
   mutate(
     lgg_lesion_status = case_when(
@@ -211,7 +215,7 @@ out <- tumors %>%
       TRUE ~ "incomplete"
     ),
     prefix = case_when(
-      pathology_diagnosis == "Glial-neuronal tumor NOS" ~ "GNT",
+      str_detect(pathology_diagnosis, "^Glial-neuronal tumor NOS") ~ "GNT",
       str_detect(str_to_lower(replace_na(pathology_free_text_diagnosis, "")),
                  "desmoplastic infantile|glioneuronal") &
         pathology_diagnosis == "Low-grade glioma/astrocytoma (WHO grade I/II)" ~ "GNT",

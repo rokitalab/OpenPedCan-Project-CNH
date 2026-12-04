@@ -1719,7 +1719,7 @@ PT_4EDBZRM2_7316-1952_Solid Tissue_Initial CNS Tumor	GNG, KIAA1549-BRAF	GNG	7316
 PT_6DZB4WYH_7316-7083_Solid Tissue_Initial CNS Tumor	LGG, BRAF V600E	LGG	7316-7083	LGG, BRAF V600E	LGG lesion	LGG, BRAF V600E	TRUE	same	NA	NA
 PT_VKR1MT9D_C4119639-Tumor_Solid Tissue_Initial CNS Tumor	HGG, H3 wildtype	HGG	C4119639-Tumor	DMG, H3 K28	pathology free text	NA	FALSE	newly assigned	NA	NA
 PT_VTG1S395_7316-5268_Solid Tissue_Initial CNS Tumor	ATRT, MYC	ATRT	7316-5268	ATRT, MYC	methylation	NA	TRUE	same	NA	NA
-PT_C7SX8FRX_ET_6R1D00B5_Not Available_NA	GNT, To be classified	GNT	ET_6R1D00B5	GNT, wildtype	no lesion (DNA and RNA)	NA	FALSE	newly assigned	NA	NA
+PT_C7SX8FRX_ET_6R1D00B5_Not Available_NA	GNT, To be classified	GNT	ET_6R1D00B5	GNT, other MAPK	LGG lesion	GNT, other MAPK	FALSE	newly assigned	NA	NA
 PT_B4NYKS5V_7316-8720_Solid Tissue_Initial CNS Tumor	PB, Group 1	PB	7316-8720	PB, Group 1	methylation	NA	TRUE	same	NA	NA
 PT_78NQ0QQS_7316-1651_Solid Tissue_Initial CNS Tumor	MB, WNT	MB	7316-1651	MB, WNT	methylation	NA	TRUE	same	NA	NA
 PT_MTVXXQTG_7316-8017_Solid Tissue_Deceased	DMG, H3 K28	DMG	7316-8017	DMG, H3 K28	methylation	NA	TRUE	same	NA	NA
@@ -2121,7 +2121,7 @@ PT_4NPRED6Y_7316-3090_Solid Tissue_Initial CNS Tumor	LGG, To be classified	LGG	7
 PT_3AQ1YJTE_7316-3402_Solid Tissue_Initial CNS Tumor	CRANIO, ADAM	CRANIO	7316-3402	CRANIO, ADAM	lesion fallback	NA	TRUE	same	NA	NA
 PATCFL_01_Solid Tissue_Primary Tumor	NBL, MYCN non-amplified	NBL	01	NBL, MYCN non-amplified	MYCN copy number	NA	TRUE	same	NA	NA
 PT_8AABSF6T_7316-800_Solid Tissue_Initial CNS Tumor	ATRT, TYR	ATRT	7316-800	ATRT, TYR	methylation	NA	TRUE	same	NA	NA
-PT_PW40917E_ET_8WTTB3CN_Not Available_NA	GNT, NF1-somatic, NF1-germline	GNT	ET_8WTTB3CN	GNT, wildtype	no lesion (DNA and RNA)	NA	TRUE	different	NA	NA
+PT_PW40917E_ET_8WTTB3CN_Not Available_NA	GNT, NF1-somatic, NF1-germline	GNT	ET_8WTTB3CN	GNT, NF1-somatic, NF1-germline	LGG lesion	GNT, NF1-somatic, NF1-germline	TRUE	same	NA	NA
 PT_NPPBNRVV_7316-1943_Solid Tissue_Initial CNS Tumor	LGG, RTK	LGG	7316-1943	LGG, RTK	methylation	LGG, RTK	TRUE	same	NA	NA
 PT_7WYPEC3Q_7316-4529_Solid Tissue_Initial CNS Tumor	MB, SHH	MB	7316-4529	MB, SHH	methylation	NA	TRUE	same	NA	NA
 PT_5V6PRZX4_7316-8979_Solid Tissue_Initial CNS Tumor	MB, Group4	MB	7316-8979	MB, Group4	expression classifier	NA	TRUE	same	NA	NA

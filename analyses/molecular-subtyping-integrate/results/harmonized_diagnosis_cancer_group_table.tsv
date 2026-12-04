@@ -62,7 +62,7 @@ PBTA	Diffuse hemispheric glioma, H3 G35-mutant	Diffuse hemispheric glioma	Yes	No
 PBTA	Diffuse leptomeningeal glioneuronal tumor, MAPK	Diffuse leptomeningeal glioneuronal tumor	Yes	No
 PBTA	Diffuse leptomeningeal glioneuronal tumor, To be classified	Diffuse leptomeningeal glioneuronal tumor	Yes	No
 PBTA	Diffuse leptomeningeal glioneuronal tumor, KIAA1549-BRAF	Diffuse leptomeningeal glioneuronal tumor	Yes	No
-DGD	Diffuse leptomeningeal glioneuronal tumor, wildtype	Diffuse leptomeningeal glioneuronal tumor	Yes	No
+DGD	Diffuse leptomeningeal glioneuronal tumor, other MAPK	Diffuse leptomeningeal glioneuronal tumor	Yes	No
 PBTA	Diffuse midline glioma, H3 K28-mutant	Diffuse midline glioma	Yes	No
 PBTA	Diffuse midline glioma, H3 K28-altered	Diffuse midline glioma	Yes	No
 PBTA	Diffuse midline glioma, H3 wildtype	Diffuse midline glioma	Yes	No
@@ -146,7 +146,7 @@ PBTA	Glial-neuronal tumor, other MAPK	Glial-neuronal tumor NOS	Yes	Yes
 PBTA	Glial-neuronal tumor, NF1-somatic	Glial-neuronal tumor NOS	Yes	Yes
 PBTA	Glial-neuronal tumor, KIAA1549-BRAF	Glial-neuronal tumor NOS	Yes	Yes
 PBTA	Glial-neuronal tumor, MAPK	Glial-neuronal tumor NOS	Yes	Yes
-DGD	Glial-neuronal tumor, wildtype	Glial-neuronal tumor NOS	Yes	Yes
+DGD	Glial-neuronal tumor, NF1-somatic, NF1-germline	Glial-neuronal tumor NOS	Yes	Yes
 PBTA	Glial-neuronal tumor, PA ST, FGFR	Glial-neuronal tumor NOS	Yes	Yes
 PBTA	Glial-neuronal tumor, NF1-somatic, FGFR	Glial-neuronal tumor NOS	Yes	Yes
 CPTAC	Glioblastoma	Glioblastoma	No	No

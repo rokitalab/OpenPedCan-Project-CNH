@@ -77,6 +77,7 @@ GNT, MAPK	3	family	Glial-neuronal tumor, MAPK	Glioneuronal and neuronal tumor	GN
 GNT, Myxoid	1	override	Myxoid glioneuronal tumor	Glioneuronal and neuronal tumor	GNT
 GNT, NF1-somatic	1	family	Glial-neuronal tumor, NF1-somatic	Glioneuronal and neuronal tumor	GNT
 GNT, NF1-somatic, FGFR	1	family	Glial-neuronal tumor, NF1-somatic, FGFR	Glioneuronal and neuronal tumor	GNT
+GNT, NF1-somatic, NF1-germline	1	family	Glial-neuronal tumor, NF1-somatic, NF1-germline	Glioneuronal and neuronal tumor	GNT
 GNT, NOS	1	override	Glial-neuronal tumor, NOS	Glioneuronal and neuronal tumor	GNT
 GNT, PA ST	2	family	Glial-neuronal tumor, PA ST	Glioneuronal and neuronal tumor	GNT
 GNT, PA ST, FGFR	2	family	Glial-neuronal tumor, PA ST, FGFR	Glioneuronal and neuronal tumor	GNT
@@ -84,8 +85,8 @@ GNT, PA ST, other MAPK	3	family	Glial-neuronal tumor, PA ST, other MAPK	Glioneur
 GNT, Papillary	2	override	Papillary glioneuronal tumor	Glioneuronal and neuronal tumor	GNT
 GNT, RTK	2	family	Glial-neuronal tumor, RTK	Glioneuronal and neuronal tumor	GNT
 GNT, To be classified	5	family	Glial-neuronal tumor, To be classified	Glioneuronal and neuronal tumor	GNT
-GNT, other MAPK	1	family	Glial-neuronal tumor, other MAPK	Glioneuronal and neuronal tumor	GNT
-GNT, wildtype	6	family	Glial-neuronal tumor, wildtype	Glioneuronal and neuronal tumor	GNT
+GNT, other MAPK	2	family	Glial-neuronal tumor, other MAPK	Glioneuronal and neuronal tumor	GNT
+GNT, wildtype	4	family	Glial-neuronal tumor, wildtype	Glioneuronal and neuronal tumor	GNT
 HGG, H3 wildtype	138	override	High-grade glioma, IDH-wildtype and H3-wildtype	Diffuse astrocytic and oligodendroglial tumor	HGG
 HGG, HGAP	4	override	High-grade astrocytoma with piloid features	Diffuse astrocytic and oligodendroglial tumor	HGG
 HGG, HGNET	7	override	High-grade glioma, HGNET	Diffuse astrocytic and oligodendroglial tumor	HGG
