@@ -11,16 +11,17 @@
 #
 # OPENPEDCAN_REFERENCE_URL overrides the location in the bucket.
 
+REF_REPO_DIR=$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)
 REFERENCE_URL=${OPENPEDCAN_REFERENCE_URL:-${OPENPEDCAN_URL:-https://s3.amazonaws.com/bti-openaccess-us-east-1-prd-opc}/reference}
 EBI_GENCODE=https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_human
 UCSC_CHAIN=https://hgdownload.soe.ucsc.edu/goldenPath/hg19/liftOver/hg19ToHg38.over.chain.gz
 
 # check_reference_md5 <directory> <file name>: the md5 of a reference file against the
-# md5sum.txt of the bucket reference/ folder, which goes to a scratch directory
-# (OPENPEDCAN_SCRATCH, else TMPDIR, else /tmp) and is deleted again
+# md5sum.txt of the bucket reference/ folder, which goes to a directory in the repository
+# scratch/ folder (git-ignored; OPENPEDCAN_SCRATCH overrides it) and is deleted again
 check_reference_md5() {
-  local scratch ok=1
-  scratch=$(mktemp -d "${OPENPEDCAN_SCRATCH:-${TMPDIR:-/tmp}}/reference-md5.XXXXXX") || return 1
+  local base=${OPENPEDCAN_SCRATCH:-$REF_REPO_DIR/scratch} scratch ok=1
+  mkdir -p "$base" && scratch=$(mktemp -d "$base/reference-md5.XXXXXX") || return 1
   if curl --retry 3 --retry-delay 5 --retry-connrefused -fsS "$REFERENCE_URL/md5sum.txt" -o "$scratch/md5sum.txt"
   then
     (cd "$1" && grep -E "[[:space:]]${2}\$" "$scratch/md5sum.txt" | md5sum -c -) && ok=0
