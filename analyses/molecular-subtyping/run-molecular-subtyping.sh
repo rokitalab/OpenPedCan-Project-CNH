@@ -2,7 +2,8 @@
 # Run the molecular-subtyping module: methylation calls, lesion tables,
 # validation and lesion fallback, LGG lesions, medulloblastoma, the solid
 # tumors, the final table, the G-CIMP scores, the comparison with the legacy
-# modules and the medulloblastoma methylation plots (UMAP and PCA).
+# modules, the medulloblastoma methylation plots (UMAP and PCA) and the embedding of all
+# arrays (00; its pass over the beta values is cached in scratch/).
 #
 # The G-CIMP scores and the plots need the beta values
 # (data/parquet/methyl-beta-values.parquet: bash scripts/download-parquet.sh
@@ -50,3 +51,4 @@ run_step 08-score-gcimp.R
 run_step 09-compare-to-legacy.R
 run_step 10-plot-mb-methylation.R
 run_step 11-plot-mb-highlight.R
+run_step 00-methylation-embedding.R

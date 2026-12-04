@@ -71,11 +71,16 @@ hist <- read_tsv(file.path(root_dir, "data", "histologies-base.tsv"),
 # tumor, or the other timepoint for the patients with no primary array). Replicate arrays
 # and later timepoints of a patient sit on top of each other in the space and inflate the
 # neighbor agreement.
-independent <- read_tsv(file.path(root_dir, "data", "independent-specimens.methyl.primary-plus.tsv"),
-                        show_col_types = FALSE)
+independent_file <- file.path(root_dir, "data", "independent-specimens.methyl.primary-plus.tsv")
 n_all <- nrow(hist)
-hist <- hist %>% filter(Kids_First_Biospecimen_ID %in% independent$Kids_First_Biospecimen_ID)
-message(nrow(hist), " of the ", n_all, " PBTA arrays are independent samples (one per patient)")
+if (file.exists(independent_file)) {
+  independent <- read_tsv(independent_file, show_col_types = FALSE)
+  hist <- hist %>% filter(Kids_First_Biospecimen_ID %in% independent$Kids_First_Biospecimen_ID)
+  message(nrow(hist), " of the ", n_all, " PBTA arrays are independent samples (one per patient)")
+} else {
+  # the small testing release has no list of independent methylation samples
+  message(independent_file, " not found: all ", n_all, " PBTA arrays are used")
+}
 # the arrays of the matrix under their biospecimen IDs (some are named by Sentrix ID)
 beta_arrays <- beta_array_columns(con, src,
                                   file.path(input_dir, "bti_methylation_classifications.tsv"))
@@ -92,10 +97,16 @@ message(length(probe_id), " rows, ", length(unique(probe_id)), " probes")
 # the beta value matrix can have a second row for a probe (NA for most arrays): count
 # the values, their sum and the sum of squares of every row, a batch of arrays at a
 # time (the row order is the same in every query)
-cache_file <- Sys.getenv("EMBED_CACHE", "")
-if (nzchar(cache_file) && file.exists(cache_file)) {
-  cached <- readRDS(cache_file)
-  stopifnot(identical(cached$probe_id, probe_id), identical(cached$array_ids, array_ids))
+# The pass over the arrays is cached (scratch/, git-ignored; EMBED_CACHE sets another file, ""
+# turns the cache off). The cache is used only when the beta value file (size and
+# modification time), the probes and the arrays are the same as when it was written.
+cache_file <- Sys.getenv("EMBED_CACHE", file.path(root_dir, "scratch", "methylation-embedding-variance.rds"))
+parquet_signature <- paste(file.size(normalizePath(methyl_parquet)),
+                           as.numeric(file.mtime(normalizePath(methyl_parquet))))
+cached <- if (nzchar(cache_file) && file.exists(cache_file)) readRDS(cache_file) else NULL
+if (!is.null(cached) && identical(cached$signature, parquet_signature) &&
+    identical(cached$probe_id, probe_id) && identical(cached$array_ids, array_ids)) {
+  message("variance pass read from the cache ", cache_file)
   n_values <- cached$n_values; value_sum <- cached$value_sum; value_sumsq <- cached$value_sumsq
 } else {
   n_values <- integer(length(probe_id))
@@ -113,7 +124,8 @@ if (nzchar(cache_file) && file.exists(cache_file)) {
   }
   rm(m, x, present)
   if (nzchar(cache_file)) {
-    saveRDS(list(probe_id = probe_id, array_ids = array_ids, n_values = n_values,
+    dir.create(dirname(cache_file), showWarnings = FALSE, recursive = TRUE)
+    saveRDS(list(signature = parquet_signature, probe_id = probe_id, array_ids = array_ids, n_values = n_values,
                  value_sum = value_sum, value_sumsq = value_sumsq), cache_file)
   }
 }

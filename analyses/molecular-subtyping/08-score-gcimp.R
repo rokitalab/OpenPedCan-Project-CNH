@@ -70,9 +70,12 @@ beta <- dbGetQuery(con, sprintf(
 dbDisconnect(con, shutdown = TRUE)
 
 # some probes are listed more than once: their rows are averaged
-mat <- do.call(rbind, lapply(split(seq_len(nrow(beta)), beta$Probe_ID), function(i) {
-  colMeans(as.matrix(beta[i, -1, drop = FALSE]), na.rm = TRUE)
-}))
+# (the mean of the values of a probe: sum and count of its rows, one pass over the matrix)
+values <- as.matrix(beta[, -1, drop = FALSE])
+present <- !is.na(values)
+values[!present] <- 0
+mat <- rowsum(values, beta$Probe_ID) / rowsum(present * 1, beta$Probe_ID)
+rm(values, present)
 message("G-CIMP probes on the array: ", nrow(mat), " of ", length(probes))
 
 ### Probes hypermethylated in IDH-mutant astrocytoma ---------------------------

@@ -1670,7 +1670,7 @@ PT_XXGDDTZ4_C4118163-Tumor_Solid Tissue_Initial CNS Tumor	DMG, H3 K28	DMG	C41181
 PT_287JKJ5R_7316-7138_Solid Tissue_Deceased	ETMR, NOS	ETMR	7316-7138	ETMR, NOS	embryonal rules	NA	TRUE	same	NA	NA
 PT_ZT8CPFGE_ET_0V671C70_Solid Tissue_Primary Tumor	EPN, To be classified	EPN	ET_0V671C70	EPN, To be classified	incomplete evidence	NA	FALSE	same	NA	NA
 PT_6ZENTV3N_CF539-PDX_Patient Derived Xenograft_Metastatic	CHDM, To be classified	CHDM	CF539-PDX	CHDM, To be classified	incomplete evidence	NA	FALSE	same	NA	NA
-PT_DTQE1NRN_7316-4865_Solid Tissue_Initial CNS Tumor	MB, SHH	MB	7316-4865	MB, To be classified	incomplete evidence	NA	TRUE	different	NA	NA
+PT_DTQE1NRN_7316-4865_Solid Tissue_Initial CNS Tumor	MB, SHH	MB	7316-4865	MB, To be classified	incomplete evidence	NA	TRUE	different	JLR	methylation array only, no DNA or RNA; DKFZ v12.8 MB_SHH_2 0.74 and NIH v3.1 MB SHH 2 0.58 are both below the high-confidence cutoffs; kept as to be classified
 PT_PQNX91R7_C4116072-Tumor_Solid Tissue_Recurrence	DMG, H3 K28	DMG	C4116072-Tumor	DMG, H3 K28	lesion fallback	NA	TRUE	same	NA	NA
 PT_VZEREHVW_7316-6047_Solid Tissue_Initial CNS Tumor	HGG, To be classified	HGG	7316-6047	Rare CNS, MN1::BEND2	methylation	NA	FALSE	newly assigned	NA	NA
 PT_45E5JA1P_7316-4463_Solid Tissue_Initial CNS Tumor	GNT, H3	GNT	7316-4463	DMG, H3 K28	manual review	NA	TRUE	different	JLR	posterior fossa, H3-3A K28M with ACVR1, PPM1D and PIK3CA: DMG; the anaplastic pilocytic astrocytoma differential is not supported by the genomics
