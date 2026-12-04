@@ -59,4 +59,4 @@ do
 done
 
 # Same for the chain file, which is not always listed in methyl-md5sum.txt.
-ln -sfn $RELEASE/${CHAIN##*/} data/${CHAIN##*/}
+ln -sfn $RELEASE/${UCSC_CHAIN##*/} data/${UCSC_CHAIN##*/}

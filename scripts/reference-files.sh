@@ -70,5 +70,5 @@ fetch_gencode_files() {
 
 # fetch_liftover_chain <directory>: the hg19 to hg38 liftover chain (EPIC / 450k segments)
 fetch_liftover_chain() {
-  fetch_reference "$1" hg19ToHg38.over.chain.gz "$UCSC_CHAIN"
+  fetch_reference "$1" "${UCSC_CHAIN##*/}" "$UCSC_CHAIN"
 }
