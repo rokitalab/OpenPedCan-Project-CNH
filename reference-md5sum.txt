@@ -1,5 +1,0 @@
-94646e1feb0e0e6b3d62750dcb765957  gencode.v27.primary_assembly.annotation.gtf.gz
-76fb1950fa6101e646addcbca8087ae3  gencode.v38.primary_assembly.annotation.gtf.gz
-35607b24b85b16b75ad9fab0a44a01a6  gencode.v39.primary_assembly.annotation.gtf.gz
-2ce01f7304b69d61c8eb3cae86272434  GRCh38.primary_assembly.genome.fa.gz
-35887f73fe5e2231656504d1f6430900  hg19ToHg38.over.chain.gz
