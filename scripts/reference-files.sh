@@ -1,0 +1,74 @@
+#!/bin/bash
+# Shared by the download scripts (source it, do not run it).
+#
+# Reference files that are the same for every release: the GENCODE annotations, the
+# reference genome and the hg19 to hg38 liftover chain. They come from the data bucket
+# (reference/ next to the releases), so that the jobs do not depend on an outside server
+# (the EBI ftp server refuses connections now and then and failed whole CI jobs), and from
+# the public server (EBI, UCSC) only when the bucket does not have the file. A file that is
+# already in the target directory is not downloaded again. Every downloaded file is checked
+# against md5sum.txt of the bucket reference/ folder (md5 and file name).
+#
+# OPENPEDCAN_REFERENCE_URL overrides the location in the bucket.
+
+REF_REPO_DIR=$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)
+REFERENCE_URL=${OPENPEDCAN_REFERENCE_URL:-${OPENPEDCAN_URL:-https://s3.amazonaws.com/bti-openaccess-us-east-1-prd-opc}/reference}
+EBI_GENCODE=https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_human
+UCSC_CHAIN=https://hgdownload.soe.ucsc.edu/goldenPath/hg19/liftOver/hg19ToHg38.over.chain.gz
+
+# check_reference_md5 <directory> <file name>: the md5 of a reference file against the
+# md5sum.txt of the bucket reference/ folder, which goes to a directory in the repository
+# scratch/ folder (git-ignored; OPENPEDCAN_SCRATCH overrides it) and is deleted again
+check_reference_md5() {
+  local base=${OPENPEDCAN_SCRATCH:-$REF_REPO_DIR/scratch} scratch ok=1
+  mkdir -p "$base" && scratch=$(mktemp -d "$base/reference-md5.XXXXXX") || return 1
+  if curl --retry 3 --retry-delay 5 --retry-connrefused -fsS "$REFERENCE_URL/md5sum.txt" -o "$scratch/md5sum.txt"
+  then
+    (cd "$1" && grep -E "[[:space:]]${2}\$" "$scratch/md5sum.txt" | md5sum -c -) && ok=0
+  fi
+  rm -rf "$scratch"
+  return $ok
+}
+
+# fetch_reference <directory> <file name> <fallback url>
+fetch_reference() {
+  local dir=$1 file=$2 fallback=$3
+  mkdir -p "$dir"
+  if [ -e "$dir/$file" ]; then return 0; fi
+  echo "Downloading $file"
+  # a missing file in the bucket (404) is not retried; refused connections and 5xx are
+  if ! curl --retry 3 --retry-delay 5 --retry-connrefused -fS "$REFERENCE_URL/$file" -o "$dir/$file.part"
+  then
+    echo "$file is not in $REFERENCE_URL, downloading it from $fallback"
+    rm -f "$dir/$file.part"
+    curl --retry 5 --retry-delay 5 --retry-connrefused --retry-all-errors -fS "$fallback" -o "$dir/$file.part"
+  fi
+  mv "$dir/$file.part" "$dir/$file"
+  if ! check_reference_md5 "$dir" "$file"
+  then
+    echo "MD5 mismatch for $file; deleting it" >&2
+    rm -f "$dir/$file"
+    return 1
+  fi
+}
+
+# fetch_gencode_files <directory> [genome]: the GENCODE v27, v38 and v39 annotations, and
+# the GRCh38 reference genome when the second argument is "genome"
+fetch_gencode_files() {
+  local dir=$1
+  fetch_reference "$dir" gencode.v27.primary_assembly.annotation.gtf.gz \
+    "$EBI_GENCODE/release_27/gencode.v27.primary_assembly.annotation.gtf.gz"
+  fetch_reference "$dir" gencode.v38.primary_assembly.annotation.gtf.gz \
+    "$EBI_GENCODE/release_38/gencode.v38.primary_assembly.annotation.gtf.gz"
+  fetch_reference "$dir" gencode.v39.primary_assembly.annotation.gtf.gz \
+    "$EBI_GENCODE/release_39/gencode.v39.primary_assembly.annotation.gtf.gz"
+  if [ "$2" == "genome" ]; then
+    fetch_reference "$dir" GRCh38.primary_assembly.genome.fa.gz \
+      "$EBI_GENCODE/release_27/GRCh38.primary_assembly.genome.fa.gz"
+  fi
+}
+
+# fetch_liftover_chain <directory>: the hg19 to hg38 liftover chain (EPIC / 450k segments)
+fetch_liftover_chain() {
+  fetch_reference "$1" "${UCSC_CHAIN##*/}" "$UCSC_CHAIN"
+}

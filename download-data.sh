@@ -8,11 +8,16 @@ URL=${OPENPEDCAN_URL:-https://s3.amazonaws.com/bti-openaccess-us-east-1-prd-opc}
 RELEASE=${OPENPEDCAN_RELEASE:-v15}
 PREVIOUS=${OPENPEDCAN_RELEASE:-v14}
 
+# Retry the downloads: one refused connection (the EBI ftp server refuses some) or a 5xx
+# from the bucket should not fail a whole CI job. -f makes HTTP errors fail instead of
+# writing the error page into the file.
+CURL_OPTS="--retry 5 --retry-delay 5 --retry-connrefused --retry-all-errors -fS"
+
 # Remove old symlinks in data
 find data -type l -delete
 
 # The md5sum file provides our single point of truth for which files are in a release.
-curl --create-dirs $URL/$RELEASE/md5sum.txt -o data/$RELEASE/md5sum.txt -z data/$RELEASE/md5sum.txt
+curl $CURL_OPTS --create-dirs $URL/$RELEASE/md5sum.txt -o data/$RELEASE/md5sum.txt -z data/$RELEASE/md5sum.txt
 
 # Consider the filenames in the md5sum file and the release notes
 FILES=(`tr -s ' ' < data/$RELEASE/md5sum.txt | cut -d ' ' -f 2` release-notes.md)
@@ -23,49 +28,24 @@ do
   if [ ! -e "data/$RELEASE/$file" ]
   then
     echo "Downloading $file"
-    curl $URL/$RELEASE/$file -o data/$RELEASE/$file
+    curl $CURL_OPTS $URL/$RELEASE/$file -o data/$RELEASE/$file
   fi
 done
 
-# Download reference and gencode files from public ftp if do not already exist
-GENCODE27="https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_human/release_27/gencode.v27.primary_assembly.annotation.gtf.gz"
-cd data
-if [ ! -e ${GENCODE27##*/} ]
-then
-  echo "Downloading ${GENCODE27##*/}"
-  curl -O $GENCODE27
-fi
-
-GENCODE38="https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_human/release_38/gencode.v38.primary_assembly.annotation.gtf.gz"
-if [ ! -e ${GENCODE38##*/} ]
-then
-  echo "Downloading ${GENCODE38##*/}"
-  curl -O $GENCODE38
-fi
-
-
-GENCODE39="https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_human/release_39/gencode.v39.primary_assembly.annotation.gtf.gz"
-if [ ! -e ${GENCODE39##*/} ]
-then
-  echo "Downloading ${GENCODE39##*/}"
-  curl -O $GENCODE39
-fi
-
+# Reference files (GENCODE annotations and the reference genome), the same for every release:
+# from the data bucket (reference/), else from EBI, not downloaded again when in data/
+# (see scripts/reference-files.sh)
+source "$(dirname "${BASH_SOURCE[0]}")/scripts/reference-files.sh"
+fetch_gencode_files data
 
 # if in CI, then we want to generate the reference FASTA from the BSgenome.Hsapiens.UCSC.hg38 R package
 # because it is considerably faster to do so
-
 if [ "$RELEASE" == "testing" ]; then
-  Rscript -e "Biostrings::writeXStringSet(Biostrings::getSeq(BSgenome.Hsapiens.UCSC.hg38::BSgenome.Hsapiens.UCSC.hg38, c('chr21', 'chr22', 'chrX', 'chrY')), 'GRCh38.primary_assembly.genome.fa.gz', format = 'fasta', compress = 'gzip')"
+  (cd data && Rscript -e "Biostrings::writeXStringSet(Biostrings::getSeq(BSgenome.Hsapiens.UCSC.hg38::BSgenome.Hsapiens.UCSC.hg38, c('chr21', 'chr22', 'chrX', 'chrY')), 'GRCh38.primary_assembly.genome.fa.gz', format = 'fasta', compress = 'gzip')")
 else
-  REFERENCE="https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_human/release_27/GRCh38.primary_assembly.genome.fa.gz"
-  if [ ! -e ${REFERENCE##*/} ]
-  then
-    echo "Downloading ${REFERENCE##*/}"
-    curl -O $REFERENCE
-  fi
+  fetch_reference data GRCh38.primary_assembly.genome.fa.gz \
+    "$EBI_GENCODE/release_27/GRCh38.primary_assembly.genome.fa.gz"
 fi
-cd -
 
 # Check the md5s for everything we downloaded except CHANGELOG.md
 cd data/$RELEASE
