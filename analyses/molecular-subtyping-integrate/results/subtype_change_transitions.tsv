@@ -1,9 +1,9 @@
 change_type	old_subtype	new_subtype	supported, diagnosis uninformative	supported	review	no change in meaning	tumors
 newly subtyped	NBL, To be classified	NBL, MYCN non-amplified	0	422	0	0	422
-vocabulary	DMG, H3 K28, TP53	DMG, H3 K28-mutant	0	0	0	158	158
+vocabulary	DMG, H3 K28, TP53	DMG, H3 K28-mutant	0	0	0	161	161
 newly subtyped	NBL, To be classified	NBL, MYCN amplified	0	133	0	0	133
 refined	NBL, MYCN amplified	NBL, MYCN non-amplified	10	116	1	0	127
-vocabulary	DMG, H3 K28	DMG, H3 K28-mutant	0	0	0	102	102
+vocabulary	DMG, H3 K28	DMG, H3 K28-mutant	0	0	0	105	105
 vocabulary	HGG, H3 wildtype, TP53	HGG, H3 wildtype	0	0	0	54	54
 newly subtyped	NA	Oligo, IDH	46	0	0	0	46
 newly subtyped	NA	MNG, Benign	0	36	2	0	38
@@ -12,7 +12,7 @@ newly subtyped	NA	GNT, DNET	0	27	0	0	27
 vocabulary	DHG, H3 G35, TP53	DHG, H3 G35-mutant	0	0	0	27	27
 newly subtyped	NA	NST, Schwannoma	1	23	2	0	26
 newly subtyped	HGG, To be classified	DMG, H3 K28	20	4	0	0	24
-newly subtyped	NA	CPC, pediatric	0	24	0	0	24
+newly subtyped	NA	CPC, pediatric	0	23	0	0	23
 refined	HGG, H3 wildtype	HGG, RTK	0	23	0	0	23
 newly subtyped	EPN, To be classified	EPN, PF A	0	16	2	0	18
 newly subtyped	NA	CPP, pediatric	1	16	0	0	17
@@ -36,9 +36,9 @@ refined	HGG, H3 wildtype	HGG, MES	0	5	0	0	5
 refined	HGG, H3 wildtype	HGG, MYCN	0	4	1	0	5
 refined	HGG, H3 wildtype, TP53	HGG, MYCN	0	5	0	0	5
 refined	HGG, To be classified	NA	5	0	0	0	5
-vocabulary	DMG, H3 K28, TP53	DMG, H3 K28	0	0	0	5	5
 newly subtyped	CRANIO, To be classified	LGG, MAPK	0	0	4	0	4
 newly subtyped	NA	GCT, Germinoma KIT mutant	0	0	4	0	4
+reclassified	HGG, H3 wildtype	HGG, PXA BRAF V600E	3	1	0	0	4
 refined	ETMR, NOS	ETMR, C19MC-altered	4	0	0	0	4
 refined	LGG, BRAF V600E	LGG, PA ST, BRAF V600E	0	4	0	0	4
 refined	MB, Group3	MB, Group4	0	3	1	0	4
@@ -55,7 +55,6 @@ reclassified	EWS	Rare CNS, BCOR ITD	0	3	0	0	3
 reclassified	GNT, RTK	HGG, IHG, ROS1-altered	0	3	0	0	3
 reclassified	HGG, H3 wildtype	DMG, H3 K28	3	0	0	0	3
 reclassified	HGG, H3 wildtype	DMG, H3 wildtype	0	3	0	0	3
-reclassified	HGG, H3 wildtype	HGG, PXA BRAF V600E	2	1	0	0	3
 reclassified	HGG, H3 wildtype, TP53	Rare CNS, DICER1 SARC	2	1	0	0	3
 reclassified	HGG, IDH, TP53	LGG, IDH	0	3	0	0	3
 reclassified	LGG, BRAF V600E	GNG, BRAF V600E	0	3	0	0	3
@@ -67,7 +66,7 @@ refined	HGG, H3 wildtype	HGG, HGNET	0	3	0	0	3
 refined	HGG, H3 wildtype, TP53	HGG, HGNET	0	3	0	0	3
 vocabulary	IHG, ROS1-altered	HGG, IHG, ROS1-altered	0	0	0	3	3
 lost	HGG, H3 wildtype	NA	2	0	0	0	2
-newly subtyped	ATRT, To be classified	ATRT, SHH	0	2	0	0	2
+newly subtyped	ATRT, To be classified	ATRT, SHH	1	1	0	0	2
 newly subtyped	ATRT, To be classified	ATRT, TYR	0	2	0	0	2
 newly subtyped	CNS Embryonal, NOS	EPN, ST ZFTA	1	1	0	0	2
 newly subtyped	CNS Embryonal, NOS	Rare CNS, PLAG AMP	0	2	0	0	2
@@ -75,6 +74,7 @@ newly subtyped	HGG, To be classified	HGG, MYCN	0	2	0	0	2
 newly subtyped	HGG, To be classified	LGG, BRAF/MAPK	0	2	0	0	2
 newly subtyped	HGG, To be classified	Rare CNS, CIC SARC	0	2	0	0	2
 newly subtyped	LGG, To be classified	GNG, MAPK	0	2	0	0	2
+newly subtyped	LGG, wildtype	LGG, BRAF/MAPK	0	2	0	0	2
 newly subtyped	MB, To be classified	MB, SHH	0	2	0	0	2
 newly subtyped	NBL, To be classified	NST, Schwannoma	0	0	2	0	2
 newly subtyped	NBL, To be classified	Rare CNS, TMM POS NBL	0	2	0	0	2
@@ -95,20 +95,19 @@ reclassified	HGG, H3 wildtype	HGG, IHG, MET-altered	1	1	0	0	2
 reclassified	HGG, H3 wildtype, TP53	DMG, H3 K28-altered, EGFR	2	0	0	0	2
 reclassified	HGG, H3 wildtype, TP53	DMG, H3 K28-altered, EGFR, EZHIP	1	1	0	0	2
 reclassified	HGG, H3 wildtype, TP53	HGG, HGAP	0	2	0	0	2
-reclassified	HGG, H3 wildtype, TP53	HGG, PXA BRAF V600E	0	2	0	0	2
+reclassified	HGG, H3 wildtype, TP53	HGG, PXA BRAF V600E	1	1	0	0	2
 reclassified	LGG, NF1-germline, FGFR	GNT, FGFR	0	2	0	0	2
 reclassified	MB, SHH	ETMR, NOS	0	2	0	0	2
 refined	DMG, H3 K28, TP53	DMG, H3 K28-mutant, EZHIP	0	2	0	0	2
 refined	GNG, KIAA1549-BRAF	GNG, PA ST, KIAA1549-BRAF	0	2	0	0	2
 refined	GNT, other MAPK	GNT, PA ST, other MAPK	0	2	0	0	2
-refined	HGG, H3 wildtype	HGG, IDH	0	0	2	0	2
 refined	HGG, H3 wildtype	HGG, chr6 CTX	0	2	0	0	2
 refined	HGG, H3 wildtype, TP53	HGG, chr6 CTX	0	2	0	0	2
 refined	HGG, PXA, TP53	HGG, PXA BRAF V600E	2	0	0	0	2
 refined	LGG, other MAPK	LGG, PA ST, other MAPK	0	2	0	0	2
 refined	MB, SHH	MB, Group3	0	2	0	0	2
+vocabulary	DMG, H3 K28, TP53	DMG, H3 K28	0	0	0	2	2
 vocabulary	IHG, ALK-altered	HGG, IHG, ALK-altered	0	0	0	2	2
-lost	CRANIO, ADAM	CRANIO, To be classified	1	0	0	0	1
 lost	CRANIO, ADAM	NA	1	0	0	0	1
 lost	DMG, H3 K28	DMG, To be classified	0	1	0	0	1
 lost	EPN, PF A	EPN, To be classified	1	0	0	0	1
@@ -117,7 +116,6 @@ lost	HGG, H3 wildtype	HGG, To be classified	1	0	0	0	1
 lost	HGG, H3 wildtype, TP53	HGG, To be classified	1	0	0	0	1
 lost	LGG, FGFR	LGG, To be classified	1	0	0	0	1
 lost	MB, SHH	MB, To be classified	1	0	0	0	1
-newly subtyped	ATRT, To be classified	ATRT, MYC	0	1	0	0	1
 newly subtyped	ATRT, To be classified	CHDM	0	0	1	0	1
 newly subtyped	ATRT, To be classified	Rare CNS, CIC SARC	0	1	0	0	1
 newly subtyped	ATRT, To be classified	Rare CNS, CRINET	0	1	0	0	1
@@ -160,7 +158,6 @@ newly subtyped	LGG, To be classified	DMG, H3 K28	0	1	0	0	1
 newly subtyped	LGG, To be classified	HGG, IHG	0	1	0	0	1
 newly subtyped	LGG, To be classified	Oligo, IDH	1	0	0	0	1
 newly subtyped	LGG, wildtype	EPN, ST YAP1	1	0	0	0	1
-newly subtyped	LGG, wildtype	LGG, BRAF/MAPK	0	1	0	0	1
 newly subtyped	LGG, wildtype	LGG, MAPK	0	1	0	0	1
 newly subtyped	LGG, wildtype	Rare CNS, PATZ1-fused	0	1	0	0	1
 newly subtyped	MB, To be classified	MB, Group3	0	1	0	0	1
@@ -168,6 +165,8 @@ newly subtyped	MB, To be classified	Rare CNS, EWS	0	0	1	0	1
 newly subtyped	NBL, To be classified	NST, Plexiform neurofibroma	0	0	1	0	1
 newly subtyped	PB, To be classified	MB, WNT	0	1	0	0	1
 newly subtyped	NA	CNS lymphoma, DLBCL	0	1	0	0	1
+newly subtyped	NA	CSA, IDH-mutant	0	1	0	0	1
+newly subtyped	NA	CSA, mesenchymal	0	1	0	0	1
 newly subtyped	NA	EPN, PF B	0	0	1	0	1
 newly subtyped	NA	EPN, ST YAP1	1	0	0	0	1
 newly subtyped	NA	ETMR, C19MC-altered	0	0	1	0	1
@@ -177,6 +176,7 @@ newly subtyped	NA	GNT, PA ST	0	1	0	0	1
 newly subtyped	NA	GNT, PA ST, other MAPK	0	1	0	0	1
 newly subtyped	NA	HGG, IDH	1	0	0	0	1
 newly subtyped	NA	LCH	0	1	0	0	1
+newly subtyped	NA	LGG, BRAF/MAPK	1	0	0	0	1
 newly subtyped	NA	LGG, FGFR	1	0	0	0	1
 newly subtyped	NA	MEL, Melanocytoma	1	0	0	0	1
 newly subtyped	NA	NST, MPNST typical	0	1	0	0	1
@@ -190,7 +190,6 @@ reclassified	CNS HGNET-MN1	Rare CNS, MN1::BEND2	1	0	0	0	1
 reclassified	CNS HGNET-MN1	Rare CNS, MN1::CXXC5	0	1	0	0	1
 reclassified	CRANIO, ADAM	LGG, MAPK	0	0	1	0	1
 reclassified	CRANIO, ADAM	PITUI, Pituicytoma/GCTS/SCO	0	0	1	0	1
-reclassified	DMG, H3 K28	HGG, H3 wildtype	1	0	0	0	1
 reclassified	ETMR, NOS	MEPL, Intraocular medulloepithelioma	0	1	0	0	1
 reclassified	GNG, BRAF V600E, CDKN2A/B	LGG, PXA BRAF V600E	0	1	0	0	1
 reclassified	GNG, FGFR	GNT, DNET	0	1	0	0	1
@@ -198,7 +197,9 @@ reclassified	GNG, MYB/MYBL1	LGG, MYB/MYBL1	0	1	0	0	1
 reclassified	GNG, RTK	LGG, PXA BRAF V600E negative	0	1	0	0	1
 reclassified	GNT, BRAF V600E	GNG, BRAF V600E	0	1	0	0	1
 reclassified	GNT, FGFR	GNG, FGFR	0	1	0	0	1
+reclassified	GNT, FGFR	LGG, FGFR	0	1	0	0	1
 reclassified	GNT, H3	DMG, H3 K28-mutant	0	1	0	0	1
+reclassified	GNT, KIAA1549-BRAF	LGG, KIAA1549-BRAF	0	1	0	0	1
 reclassified	GNT, RTK, CDKN2A/B	Rare CNS, ANTCON	0	1	0	0	1
 reclassified	GNT, To be classified	GNT, wildtype	1	0	0	0	1
 reclassified	GNT, To be classified	LGG, To be classified	1	0	0	0	1
@@ -211,7 +212,6 @@ reclassified	HGG, H3 wildtype	GNT, DGONC	0	1	0	0	1
 reclassified	HGG, H3 wildtype	GNT, DIG/DIA	0	1	0	0	1
 reclassified	HGG, H3 wildtype	GNT, FGFR	0	1	0	0	1
 reclassified	HGG, H3 wildtype	HGG, IHG	0	1	0	0	1
-reclassified	HGG, H3 wildtype	HGG, PXA BRAF V600E negative	0	1	0	0	1
 reclassified	HGG, H3 wildtype	LGG, FGFR	0	1	0	0	1
 reclassified	HGG, H3 wildtype	LGG, KIAA1549-BRAF	0	1	0	0	1
 reclassified	HGG, H3 wildtype	LGG, PA ST	0	1	0	0	1
@@ -253,7 +253,6 @@ refined	EPN, ST ZFTA	EPN, MPE	0	1	0	0	1
 refined	GNG, NF1-germline	GNG, PA ST, NF1-germline	0	1	0	0	1
 refined	GNG, other MAPK, BRAF V600E	GNG, PA ST, other MAPK, BRAF V600E	0	1	0	0	1
 refined	GNG, other MAPK, IDH	GNG, PA ST, other MAPK, IDH	0	1	0	0	1
-refined	GNT, FGFR	GNT, MAPK	0	1	0	0	1
 refined	GNT, To be classified	GNT, NOS	0	1	0	0	1
 refined	HGG, H3 wildtype	LGG, NF1-somatic, NF1-germline, CDKN2A/B	0	1	0	0	1
 refined	HGG, H3 wildtype, TP53	HGG, MES	0	1	0	0	1
