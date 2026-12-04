@@ -7,14 +7,21 @@
 # (the EBI ftp server refuses connections now and then and failed whole CI jobs), and from
 # the public server (EBI, UCSC) only when the bucket does not have the file. A file that is
 # already in the target directory is not downloaded again. Every downloaded file is checked
-# against reference-md5sum.txt of the repository (md5 and file name, as in md5sum.txt).
+# against md5sum.txt of the bucket reference/ folder (md5 and file name).
 #
 # OPENPEDCAN_REFERENCE_URL overrides the location in the bucket.
 
-REF_REPO_DIR=$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)
 REFERENCE_URL=${OPENPEDCAN_REFERENCE_URL:-${OPENPEDCAN_URL:-https://s3.amazonaws.com/bti-openaccess-us-east-1-prd-opc}/reference}
 EBI_GENCODE=https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_human
 UCSC_CHAIN=https://hgdownload.soe.ucsc.edu/goldenPath/hg19/liftOver/hg19ToHg38.over.chain.gz
+
+# the md5 of the reference files, from the bucket (fetched once per run)
+reference_md5() {
+  if [ -z "$REFERENCE_MD5_FILE" ] || [ ! -s "$REFERENCE_MD5_FILE" ]; then
+    REFERENCE_MD5_FILE=$(mktemp)
+    curl --retry 3 --retry-delay 5 --retry-connrefused -fsS "$REFERENCE_URL/md5sum.txt" -o "$REFERENCE_MD5_FILE" || return 1
+  fi
+}
 
 # fetch_reference <directory> <file name> <fallback url>
 fetch_reference() {
@@ -30,7 +37,7 @@ fetch_reference() {
     curl --retry 5 --retry-delay 5 --retry-connrefused --retry-all-errors -fS "$fallback" -o "$dir/$file.part"
   fi
   mv "$dir/$file.part" "$dir/$file"
-  if ! (cd "$dir" && grep -E "[[:space:]]${file}\$" "$REF_REPO_DIR/reference-md5sum.txt" | md5sum -c -)
+  if ! reference_md5 || ! (cd "$dir" && grep -E "[[:space:]]${file}\$" "$REFERENCE_MD5_FILE" | md5sum -c -)
   then
     echo "MD5 mismatch for $file; deleting it" >&2
     rm -f "$dir/$file"
