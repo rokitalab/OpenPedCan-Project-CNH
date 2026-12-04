@@ -15,12 +15,18 @@ REFERENCE_URL=${OPENPEDCAN_REFERENCE_URL:-${OPENPEDCAN_URL:-https://s3.amazonaws
 EBI_GENCODE=https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_human
 UCSC_CHAIN=https://hgdownload.soe.ucsc.edu/goldenPath/hg19/liftOver/hg19ToHg38.over.chain.gz
 
-# the md5 of the reference files, from the bucket (fetched once per run)
-reference_md5() {
-  if [ -z "$REFERENCE_MD5_FILE" ] || [ ! -s "$REFERENCE_MD5_FILE" ]; then
-    REFERENCE_MD5_FILE=$(mktemp)
-    curl --retry 3 --retry-delay 5 --retry-connrefused -fsS "$REFERENCE_URL/md5sum.txt" -o "$REFERENCE_MD5_FILE" || return 1
+# check_reference_md5 <directory> <file name>: the md5 of a reference file against the
+# md5sum.txt of the bucket reference/ folder, which goes to a scratch directory
+# (OPENPEDCAN_SCRATCH, else TMPDIR, else /tmp) and is deleted again
+check_reference_md5() {
+  local scratch ok=1
+  scratch=$(mktemp -d "${OPENPEDCAN_SCRATCH:-${TMPDIR:-/tmp}}/reference-md5.XXXXXX") || return 1
+  if curl --retry 3 --retry-delay 5 --retry-connrefused -fsS "$REFERENCE_URL/md5sum.txt" -o "$scratch/md5sum.txt"
+  then
+    (cd "$1" && grep -E "[[:space:]]${2}\$" "$scratch/md5sum.txt" | md5sum -c -) && ok=0
   fi
+  rm -rf "$scratch"
+  return $ok
 }
 
 # fetch_reference <directory> <file name> <fallback url>
@@ -37,7 +43,7 @@ fetch_reference() {
     curl --retry 5 --retry-delay 5 --retry-connrefused --retry-all-errors -fS "$fallback" -o "$dir/$file.part"
   fi
   mv "$dir/$file.part" "$dir/$file"
-  if ! reference_md5 || ! (cd "$dir" && grep -E "[[:space:]]${file}\$" "$REFERENCE_MD5_FILE" | md5sum -c -)
+  if ! check_reference_md5 "$dir" "$file"
   then
     echo "MD5 mismatch for $file; deleting it" >&2
     rm -f "$dir/$file"
