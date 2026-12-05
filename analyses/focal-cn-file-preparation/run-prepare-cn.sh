@@ -38,12 +38,11 @@ echo "add ploidy to consensus"
 # Prep the consensus SEG file data
 Rscript --vanilla -e "rmarkdown::render('02-add-ploidy-consensus.Rmd', clean = TRUE)"
 
-echo "running bedtools coverage for each sample bed"
-# Run snakemake script implementing `bedtools coverage` for each sample bed file in
+echo "Coverage of the cytobands by the segments of each sample"
+# Coverage of the UCSC cytobands by each sample bed file in
 # `scratch/cytoband_status` -- these files are generated in
 # `02-add-ploidy-consensus.Rmd`
-# currently runs 10 jobs in parallel, which should be fine for most implementations
-snakemake -j 10 --snakefile run-bedtools.snakemake
+Rscript --vanilla util/cytoband-coverage.R ../../scratch
 
 echo "Determine the dominant status for each chromosome arm and compare with GISTIC's arm status calls"
 Rscript --vanilla -e "rmarkdown::render('03-add-cytoband-status-consensus.Rmd', clean = TRUE)"

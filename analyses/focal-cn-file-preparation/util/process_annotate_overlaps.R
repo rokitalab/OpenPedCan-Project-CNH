@@ -34,9 +34,13 @@ process_annotate_overlaps <- function(cnv_df, exon_granges, gene_df) {
   
   # Calculate sum of exon overlap width for each segment 
   overlapping_ranges$status <- addNA(overlapping_ranges$status)
-  exon_overlap <- aggregate(overlapping_ranges$width.1, by = list(overlapping_ranges$seqnames, overlapping_ranges$start, overlapping_ranges$end, overlapping_ranges$Kids_First_Biospecimen_ID, 
-                                                                 overlapping_ranges$gene_id), sum)
-  names(exon_overlap) <- c('seqnames', 'start', 'end', 'biospecimen_id', 'ensembl', 'overlap_len')
+  # (a grouped sum in place of aggregate(), which took most of the time of
+  # this function; none of the grouping columns can be NA)
+  exon_overlap <- overlapping_ranges %>%
+    dplyr::group_by(seqnames, start, end,
+                    biospecimen_id = Kids_First_Biospecimen_ID,
+                    ensembl = gene_id) %>%
+    dplyr::summarise(overlap_len = sum(width.1), .groups = "drop")
   
   # calculate gene exon lengths gene_lens as sum of interval lengths in gene_df
   gene_lens <- aggregate(gene_df$end - gene_df$start + 1, by = list(ensembl = gene_df$gene_id), sum)
