@@ -11,7 +11,7 @@ set -o pipefail
 RUN_ORIGINAL=${RUN_ORIGINAL:-0}
 
 # Run testing files for circle CI - will not by default
-IS_CI=${OPENPBTA_TESTING:-0}
+IS_CI=${OPC_TESTING:-0}
 
 RUN_FOR_SUBTYPING=${OPENPBTA_BASE_SUBTYPING:-0}
 

@@ -18,7 +18,7 @@ bash analyses/focal-cn-file-preparation/run-prepare-cn.sh
 **Note**: `util/cytoband-coverage.R` computes the coverage of the hg38 UCSC cytobands (`data/hg38.cytoBand.txt.gz`, a reference file that `download-data.sh` gets from the data bucket) by the segments of each sample in the copy number files produced in `02-add-ploidy-consensus.Rmd`.
 It writes the same files as `bedtools coverage` for each sample did (`run-bedtools.snakemake`, removed), in seconds rather than hours.
 
-In CI (`OPENPBTA_TESTING=1`), `02-add-ploidy-consensus.Rmd` reads the testing release's `data/cnv-consensus.seg.gz` in place of the committed full cohort file in `analyses/copy_number_consensus_call/results`.
+In CI (`OPC_TESTING=1`), `02-add-ploidy-consensus.Rmd` reads the testing release's `data/cnv-consensus.seg.gz` in place of the committed full cohort file in `analyses/copy_number_consensus_call/results`.
 
 Running the following from the root directory of the repository will run the steps for the original copy number call files (CNVkit and ControlFreeC) in addition to the consensus SEG file:
 

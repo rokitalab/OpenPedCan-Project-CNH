@@ -42,10 +42,10 @@ if(!dir.exists(output_dir)) {
 
 ```{r}
 # read in the histology and consensus seg file
-# In CI (OPENPBTA_TESTING=1), read the testing release's consensus seg file in
+# In CI (OPC_TESTING=1), read the testing release's consensus seg file in
 # the data directory: the committed results file of copy_number_consensus_call
 # has the full cohort
-if (Sys.getenv("OPENPBTA_TESTING") == "1") {
+if (Sys.getenv("OPC_TESTING") == "1") {
   consensus_seg_file <- file.path("..", "..", "data", "cnv-consensus.seg.gz")
 } else {
   consensus_seg_file <- file.path("..", "copy_number_consensus_call", "results",
