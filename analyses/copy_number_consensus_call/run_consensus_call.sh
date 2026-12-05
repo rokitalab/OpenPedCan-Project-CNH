@@ -16,39 +16,39 @@ SCRATCHDIR=../../scratch/copy_consensus
 mkdir -p $SCRATCHDIR
 mkdir -p results
 
-## Run the python script to go from 1 big gatk file, cnvkit file and freec file into 3 directories.
-## Each directory with individual sample files.
+## The Manta calls of the WGS tumors without GATK calls (the only tumors whose
+## consensus uses Manta): from the parquet copy of the Manta table (data/parquet/,
+## else the release bucket), else from the release file
+
+Rscript --vanilla scripts/manta-without-gatk.R \
+    --histologies ../../data/histologies-base.tsv \
+    --gatk ../../data/cnv-gatk.seg.gz \
+    --manta ../../data/sv-manta.tsv.gz \
+    --output $SCRATCHDIR/sv-manta-without-gatk.tsv
+
+## Run the python script to go from the big gatk, manta, cnvkit and freec files
+## into one directory per caller, with one file per sample.
+## Each WGS tumor is called with CNVkit, Control-FREEC and GATK, or with Manta in
+## place of GATK when the tumor has no GATK calls.
 
 python3 scripts/merged_to_individual_files.py \
     --gatk ../../data/cnv-gatk.seg.gz \
+    --manta $SCRATCHDIR/sv-manta-without-gatk.tsv \
     --cnvkit ../../data/cnv-cnvkit.seg.gz \
     --freec ../../data/cnv-controlfreec.tsv.gz \
     --histologies ../../data/histologies-base.tsv \
-    --snake $SCRATCHDIR/config_snakemake.yaml \
+    --config $SCRATCHDIR/consensus_config.yaml \
     --scratch $SCRATCHDIR \
     --uncalled results/uncalled_samples.tsv
 
-
-## Run the Snakemake pipeline
-## This Snakemake is to produce copy number consensus, it:
-## 1) Filters out the CNVs results of the 3 call methods
+## Run the consensus of each sample, in parallel (one sample per core), then
+## combine the samples. For each sample it:
+## 1) Filters the CNVs of the 3 call methods
 ## 2) Performs a reciprocal comparison between 2 call methods to find common CNVs agreed upon by those 2 methods
 ## 3) Repeats step 2 for all pairs made from the 3 call methods
-## 4) Finally merges the consensus calls together into one big consensus file
+## then merges the consensus calls of all samples into one big consensus file
+## and writes results/cnv-consensus.seg.gz
+## (This replaces the Snakemake pipeline, with the same commands and scripts.)
 
-## The snakemake flag options are:
-## -s : Point to the location of the Snakemake file
-## --configfile : Point to the location of the config file
-## -j : Set available cores, in this case, when $(nproc) is provided, thus use all available cores
-## -p : Print shell command that will be executed
-## --restart-times : Define the times a job restarts when run into an error before giving up
-## --latency-wait: Define the number of seconds to wait for a file to show up after that file has been created
-
-snakemake \
-    -s Snakefile \
-    --configfile $SCRATCHDIR/config_snakemake.yaml \
-    -j $(nproc) \
-    --restart-times 2
-
-# merge cnv files
-Rscript --vanilla scripts/merge_cnv_file.R
+python3 scripts/run_consensus.py \
+    --config $SCRATCHDIR/consensus_config.yaml
