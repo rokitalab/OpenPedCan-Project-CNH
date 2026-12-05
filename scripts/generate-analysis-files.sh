@@ -31,14 +31,11 @@ scratch_dir="$BASEDIR/scratch"
 release_dir="${scratch_dir}/analysis-files-pre-release"
 mkdir -p ${release_dir}
 
-# Run step to generate cnv consensus file
+# Run step to generate cnv consensus file (GATK, or Manta for tumors without
+# GATK calls, with CNVkit and Control-FREEC); start from an empty scratch
+# directory so no intermediate files of an earlier run are reused
 echo "Run copy number consensus calls"
-cd ${analyses_dir}/copy_number_consensus_call_manta
-bash run_consensus_call.sh
 rm -Rf ${scratch_dir}/copy_consensus
-
-# Run step to generate cnv consensus file
-echo "Run copy number consensus calls"
 cd ${analyses_dir}/copy_number_consensus_call
 bash run_consensus_call.sh
 
