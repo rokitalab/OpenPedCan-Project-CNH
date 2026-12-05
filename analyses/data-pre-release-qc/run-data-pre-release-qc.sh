@@ -21,4 +21,9 @@ printf '\nStart data pre-release QC analysis...'
 
 Rscript -e "rmarkdown::render('01-data-harmonization-qc.Rmd', clean = TRUE)"
 
+# Overlapping copy number segments of a sample in the CNVkit and Control-FREEC
+# files (more than one caller run joined under one biospecimen ID); fails the
+# QC if there are any
+bash 02-check-cnv-overlaps.sh
+
 printf '\nAnalysis Done...\n'
