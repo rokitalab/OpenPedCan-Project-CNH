@@ -5,6 +5,10 @@ permissions:
 
 on:
   pull_request:
+    # Only build the image when the image changes (no files are copied in)
+    paths:
+      - 'Dockerfile'
+      - '.github/workflows/build.yml'
 
 jobs:
   build_only:

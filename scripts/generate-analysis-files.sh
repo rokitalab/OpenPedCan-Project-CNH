@@ -82,7 +82,7 @@ if [ "$RUN_LOCAL" -lt "1" ]; then
   # Run step that generates "most focal CN" files (annotation) using the *BASE* histology file
   echo "Run focal CN file preparation"
   cd ${analyses_dir}/focal-cn-file-preparation
-  RUN_ORIGINAL=1 OPENPBTA_BASE_SUBTYPING=1 bash run-prepare-cn.sh
+  RUN_ORIGINAL=1 OPC_BASE_SUBTYPING=1 bash run-prepare-cn.sh
   
   ## Copy over focal CN
   cp ${analyses_dir}/focal-cn-file-preparation/results/consensus_wgs_plus_cnvkit_wxs_plus_freec_tumor_only_autosomes.tsv.gz ${release_dir}

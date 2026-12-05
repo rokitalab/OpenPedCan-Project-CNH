@@ -15,8 +15,10 @@ To run this analysis _only on consensus SEG file_, use the following (from the r
 ```
 bash analyses/focal-cn-file-preparation/run-prepare-cn.sh
 ```
-**Note**: The `run-bedtools.snakemake` script is implemented in `run-prepare-cn.sh` to run the bedtools coverage steps between the UCSC cytoband file and the samples in the copy number files produced in `02-add-ploidy-consensus.Rmd`.
-This script currently takes a while to run, and therefore slows down the processing speed of the main shell script `run-prepare-cn.sh`.
+**Note**: `util/cytoband-coverage.R` computes the coverage of the hg38 UCSC cytobands (`data/hg38.cytoBand.txt.gz`, a reference file that `download-data.sh` gets from the data bucket) by the segments of each sample in the copy number files produced in `02-add-ploidy-consensus.Rmd`.
+It writes the same files as `bedtools coverage` for each sample did (`run-bedtools.snakemake`, removed), in seconds rather than hours.
+
+In CI (`OPC_TESTING=1`), `02-add-ploidy-consensus.Rmd` reads the testing release's `data/cnv-consensus.seg.gz` in place of the committed full cohort file in `analyses/copy_number_consensus_call/results`.
 
 Running the following from the root directory of the repository will run the steps for the original copy number call files (CNVkit and ControlFreeC) in addition to the consensus SEG file:
 
@@ -34,9 +36,9 @@ RUN_ORIGINAL=1 bash analyses/focal-cn-file-preparation/run-prepare-cn.sh
 
 * `02-add-ploidy-consensus.Rmd` - This is very similar to the CNVkit file prep (`01-add-ploidy-cnvkit.Rmd`).
 However, there are instances in the consensus SEG file where `copy.num` is `NA` which are removed.
-See the notebook for more information. This notebook also prepares lists of copy number bed files by sample for use in the implementation of bedtools coverage in `run-bedtools.snakemake`.
+See the notebook for more information. This notebook also prepares lists of copy number bed files by sample for the cytoband coverage in `util/cytoband-coverage.R`.
 
-* `03-add-cytoband-status-consensus.Rmd` - This notebook reads in the bedtools coverage output files and defines the dominant copy number status for each chromosome arm. The output of this notebook is a table with the following columns:
+* `03-add-cytoband-status-consensus.Rmd` - This notebook reads in the cytoband coverage files and defines the dominant copy number status for each chromosome arm. The output of this notebook is a table with the following columns:
 
   | `Kids_First_Biospecimen_ID` | chr | cytoband | dominant_status | band_length | callable_fraction | gain_fraction | loss_fraction | chromosome_arm |
   |----------------|--------|-------------|--------|---------|----------|-------------|---------|---------------|
@@ -159,10 +161,9 @@ focal-cn-file-preparation
 │   ├── consensus_seg_annotated_cn_x_and_y_unresolved.tsv.gz
 │   └── consensus_seg_with_status.tsv
 ├── rna-expression-validation.R
-├── run-bedtools.snakemake
-├── run-prepare-cn-OpenPBTA.sh
 ├── run-prepare-cn.sh
 └── util
+    ├── cytoband-coverage.R
     ├── process_annotate_overlaps.R
     ├── resolve_duplicate_annotations.R
     └── rna-expression-functions.R

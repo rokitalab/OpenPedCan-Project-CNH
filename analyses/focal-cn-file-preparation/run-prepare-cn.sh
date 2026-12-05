@@ -10,10 +10,11 @@ set -o pipefail
 # Run original files - will not by default
 RUN_ORIGINAL=${RUN_ORIGINAL:-0}
 
-# Run testing files for circle CI - will not by default
-IS_CI=${OPENPBTA_TESTING:-0}
+# Testing data in CI - not by default. OPC_TESTING=1 is read by
+# 02-add-ploidy-consensus.Rmd (the consensus seg file of the testing release)
+IS_CI=${OPC_TESTING:-0}
 
-RUN_FOR_SUBTYPING=${OPENPBTA_BASE_SUBTYPING:-0}
+RUN_FOR_SUBTYPING=${OPC_BASE_SUBTYPING:-0}
 
 # This script should always run as if it were being called from
 # the directory it lives in.
@@ -38,12 +39,11 @@ echo "add ploidy to consensus"
 # Prep the consensus SEG file data
 Rscript --vanilla -e "rmarkdown::render('02-add-ploidy-consensus.Rmd', clean = TRUE)"
 
-echo "running bedtools coverage for each sample bed"
-# Run snakemake script implementing `bedtools coverage` for each sample bed file in
+echo "Coverage of the cytobands by the segments of each sample"
+# Coverage of the UCSC cytobands by each sample bed file in
 # `scratch/cytoband_status` -- these files are generated in
 # `02-add-ploidy-consensus.Rmd`
-# currently runs 10 jobs in parallel, which should be fine for most implementations
-snakemake -j 10 --snakefile run-bedtools.snakemake
+Rscript --vanilla util/cytoband-coverage.R ../../scratch
 
 echo "Determine the dominant status for each chromosome arm and compare with GISTIC's arm status calls"
 Rscript --vanilla -e "rmarkdown::render('03-add-cytoband-status-consensus.Rmd', clean = TRUE)"
