@@ -161,10 +161,9 @@ focal-cn-file-preparation
 │   ├── consensus_seg_annotated_cn_x_and_y_unresolved.tsv.gz
 │   └── consensus_seg_with_status.tsv
 ├── rna-expression-validation.R
-├── run-bedtools.snakemake
-├── run-prepare-cn-OpenPBTA.sh
 ├── run-prepare-cn.sh
 └── util
+    ├── cytoband-coverage.R
     ├── process_annotate_overlaps.R
     ├── resolve_duplicate_annotations.R
     └── rna-expression-functions.R
