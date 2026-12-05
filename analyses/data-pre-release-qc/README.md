@@ -16,6 +16,17 @@ bash run-data-pre-release-qc.sh
 
 ```
 
+### `02-check-cnv-overlaps.sh`
+Checks that no sample has overlapping copy number segments on the same chromosome in `../../data/cnv-cnvkit.seg.gz` and `../../data/cnv-controlfreec.tsv.gz`.
+Overlaps mean that more than one caller run of a tumor was joined under its biospecimen ID, e.g. a tumor run against each of two matched normals (in v15, three TARGET Wilms tumors with a blood-derived and a solid tissue normal); keep one tumor-normal pair per tumor (the blood-derived normal).
+Segments that only touch (Control-FREEC) are not overlaps.
+Lists the samples with overlaps, writes them to `results/<file>-overlapping-segments.tsv` and exits with an error; `run-data-pre-release-qc.sh` runs it after the notebook.
+
+Usage:
+```bash
+bash 02-check-cnv-overlaps.sh [cnvkit_seg] [controlfreec_tsv]
+```
+
 ### `data-pre-release-qc.Rmd`
 Performs QC on data pre-release files 
 
