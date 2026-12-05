@@ -10,7 +10,8 @@ set -o pipefail
 # Run original files - will not by default
 RUN_ORIGINAL=${RUN_ORIGINAL:-0}
 
-# Run testing files for circle CI - will not by default
+# Testing data in CI - not by default. OPC_TESTING=1 is read by
+# 02-add-ploidy-consensus.Rmd (the consensus seg file of the testing release)
 IS_CI=${OPC_TESTING:-0}
 
 # This script should always run as if it were being called from
