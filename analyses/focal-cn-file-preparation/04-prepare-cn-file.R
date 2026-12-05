@@ -177,8 +177,9 @@ gencode_gr <- sort(gencode_gr)
 #### Addressing autosomes first ------------------------------------------------
 
 # Exclude the X and Y chromosomes and some other contigs
-# Removing copy neutral segments saves on the RAM required to run this step
-# and file size
+# The neutral filler segments of the consensus SEG file (copy.num NA) are
+# removed in 02-add-ploidy-consensus.Rmd; segments with copy number equal to
+# ploidy (status neutral) are kept: resolve_duplicate_annotations() uses them
 cnv_no_xy_df <- cnv_df %>%
   dplyr::filter(!(chr %in% c("chrX", "chrY")),
                 !grepl("_", chr)) %>%
@@ -254,9 +255,8 @@ readr::write_tsv(autosome_annotated_cn_unresolved, file.path(results_dir, autoso
 #### X&Y -----------------------------------------------------------------------
 
 if(xy_flag){
-  # Filter to just the X and Y chromosomes and remove neutral segments
-  # Removing copy neutral segments saves on the RAM required to run this step
-  # and file size
+  # Filter to just the X and Y chromosomes (neutral segments are kept, as for
+  # the autosomes)
   cnv_sex_chrom_df <- cnv_df %>%
     dplyr::filter(chr %in% c("chrX", "chrY")) %>%
     dplyr::distinct()
