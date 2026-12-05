@@ -1,0 +1,5 @@
+source	call	gap_reason	n_high_conf_biospecimens
+dkfz_v12.8	GCG	class not in crosswalk	3
+nih_v3.1	CSA CC	class not in crosswalk	3
+nih_v3.1	GNT KinF A	class not in crosswalk	1
+nih_v3.1	MNG BAP1	class not in crosswalk	1
