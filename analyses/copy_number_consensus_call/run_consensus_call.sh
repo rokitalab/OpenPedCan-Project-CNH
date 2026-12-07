@@ -17,13 +17,13 @@ mkdir -p $SCRATCHDIR
 mkdir -p results
 
 ## The Manta calls of the WGS tumors without GATK calls (the only tumors whose
-## consensus uses Manta): from the parquet copy of the Manta table (data/parquet/,
-## else the release bucket), else from the release file
+## consensus uses Manta), from the local parquet copy of the Manta table
+## (bash scripts/download-parquet.sh sv-manta)
 
 Rscript --vanilla scripts/manta-without-gatk.R \
     --histologies ../../data/histologies-base.tsv \
     --gatk ../../data/cnv-gatk.seg.gz \
-    --manta ../../data/sv-manta.tsv.gz \
+    --manta ../../data/parquet/sv-manta.parquet \
     --output $SCRATCHDIR/sv-manta-without-gatk.tsv
 
 ## Run the python script to go from the big gatk, manta, cnvkit and freec files

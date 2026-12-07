@@ -1,20 +1,17 @@
 # Write the Manta calls of the WGS tumors without GATK copy number calls (the
 # only tumors whose consensus uses Manta), every column as text, in the column
-# order of the release file, so merged_to_individual_files.py does not have to
-# read the whole Manta file.
+# order of the release table, so merged_to_individual_files.py does not have to
+# read the whole Manta table.
 #
-# The Manta table is read, with duckdb, from the first of:
-#   1. data/parquet/sv-manta.parquet (scripts/download-parquet.sh sv-manta);
-#   2. the parquet copy in the release bucket, read over HTTPS (only the row
-#      groups and columns the query needs are fetched). The release is the one
-#      the Manta file in data/ comes from (data/<release>/sv-manta.tsv.gz), or
-#      OPENPEDCAN_PARQUET_RELEASE; OPENPEDCAN_URL picks the bucket and
-#      OPENPEDCAN_REMOTE=false turns this off;
-#   3. the release file (--manta), read as text.
+# The Manta table is read, with duckdb, from the local parquet copy of the
+# release (data/parquet/sv-manta.parquet, from
+# `bash scripts/download-parquet.sh sv-manta`). It is never read from the
+# bucket, so the file on disk is always the one used, and no duckdb extension
+# is needed.
 #
 # Usage:
 #   Rscript scripts/manta-without-gatk.R --histologies <histologies-base.tsv> \
-#     --gatk <cnv-gatk.seg.gz> --manta <sv-manta.tsv.gz> --output <tsv>
+#     --gatk <cnv-gatk.seg.gz> --manta <sv-manta.parquet> --output <tsv>
 
 suppressPackageStartupMessages({
   library(optparse)
@@ -26,10 +23,15 @@ suppressPackageStartupMessages({
 option_list <- list(
   make_option("--histologies", type = "character", help = "histologies base file"),
   make_option("--gatk", type = "character", help = "GATK copy number calls (cnv-gatk.seg.gz)"),
-  make_option("--manta", type = "character", help = "Manta release file (sv-manta.tsv.gz)"),
+  make_option("--manta", type = "character", help = "parquet copy of the Manta table (sv-manta.parquet)"),
   make_option("--output", type = "character", help = "output TSV")
 )
 opt <- parse_args(OptionParser(option_list = option_list))
+
+if (!file.exists(opt$manta)) {
+  stop("No Manta parquet file at ", opt$manta,
+       "; download it with `bash scripts/download-parquet.sh sv-manta`", call. = FALSE)
+}
 
 con <- dbConnect(duckdb::duckdb())
 
@@ -53,39 +55,11 @@ wanted <- text_tsv(opt$histologies) %>%
   compute()
 message(pull(count(wanted), n), " WGS tumors without GATK calls")
 
-# where to read the Manta table from
-local_parquet <- file.path(dirname(opt$manta), "parquet", "sv-manta.parquet")
-release <- Sys.getenv("OPENPEDCAN_PARQUET_RELEASE",
-                      basename(dirname(normalizePath(opt$manta))))
-remote_parquet <- sprintf("%s/%s/parquet/sv-manta.parquet",
-                          sub("/+$", "", Sys.getenv("OPENPEDCAN_URL",
-                            "https://s3.amazonaws.com/bti-openaccess-us-east-1-prd-opc")),
-                          release)
-remote_ok <- function() {
-  if (!tolower(Sys.getenv("OPENPEDCAN_REMOTE", "true")) %in% c("true", "1", "yes")) {
-    return(FALSE)
-  }
-  tryCatch({
-    colnames(parquet(remote_parquet))
-    TRUE
-  }, error = function(e) {
-    message("No parquet copy in the bucket (", conditionMessage(e), ")")
-    FALSE
-  })
-}
-if (file.exists(local_parquet)) {
-  message("Reading Manta from ", local_parquet)
-  manta <- parquet(normalizePath(local_parquet))
-} else if (remote_ok()) {
-  message("Reading Manta from ", remote_parquet)
-  manta <- parquet(remote_parquet)
-} else {
-  message("Reading Manta from ", opt$manta)
-  manta <- text_tsv(opt$manta)
-}
+message("Reading Manta from ", opt$manta)
+manta <- parquet(normalizePath(opt$manta))
 
 # the calls of those tumors, every column as text in the release column order
-# (NULL, NA in the release file, is written as an empty field, as pandas writes NA)
+# (NULL is written as an empty field, as pandas writes NA)
 manta_without_gatk <- manta %>%
   semi_join(wanted, by = c("Kids.First.Biospecimen.ID.Tumor" = "id")) %>%
   mutate(across(everything(), as.character))

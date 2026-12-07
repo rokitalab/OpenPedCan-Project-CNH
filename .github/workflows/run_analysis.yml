@@ -4,39 +4,6 @@ on:
   pull_request:
 
 jobs:
-  consensus_cn:
-    name: Run Analysis - Consensus CN
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd #v6.0.2
-      - name: free disk space
-        run: |
-          echo "Disk usage before cleanup:" && df -h
-          # Remove swap
-          sudo swapoff -a || true
-          sudo rm -f /swapfile || true
-          # Remove pre-installed tools and caches
-          sudo rm -rf /usr/share/dotnet || true
-          sudo rm -rf /opt/ghc || true
-          sudo rm -rf /usr/local/share/boost || true
-          sudo rm -rf "$AGENT_TOOLSDIRECTORY" || true
-          # Clean apt cache
-          sudo apt-get clean || true
-          # Docker cleanup
-          docker system prune -af || true
-          echo "Disk usage after cleanup:" && df -h
-      - name: Download Data for Consensus CN
-        uses: docker://pgc-images.sbgenomics.com/rokita-lab/openpedcanverse:latest
-        with:
-          entrypoint: ./download-data.sh
-        env:
-          OPENPEDCAN_URL: https://s3.amazonaws.com/bti-openaccess-us-east-1-prd-opc
-          OPENPEDCAN_RELEASE: testing
-      - name: Run Consensus CN
-        uses: docker://pgc-images.sbgenomics.com/rokita-lab/openpedcanverse:latest
-        with:
-          entrypoint: ./analyses/copy_number_consensus_call/run_consensus_call.sh
-
   methylation_preprocessing:
     name: Run Analysis - Methylation Preprocessing
     runs-on: ubuntu-latest
@@ -283,6 +250,16 @@ jobs:
         env:
           OPENPEDCAN_URL: https://s3.amazonaws.com/bti-openaccess-us-east-1-prd-opc
           OPENPEDCAN_RELEASE: v15
+
+      - name: Download the Manta parquet table of the consensus CN (testing copy, from the testing sv-manta.tsv.gz)
+        if: matrix.name == 'Consensus CN'
+        uses: docker://pgc-images.sbgenomics.com/rokita-lab/openpedcanverse:latest
+        with:
+          entrypoint: bash
+          args: scripts/download-parquet.sh sv-manta
+        env:
+          OPENPEDCAN_URL: https://s3.amazonaws.com/bti-openaccess-us-east-1-prd-opc
+          OPENPEDCAN_RELEASE: testing
 
       - name: Run Analysis
         uses: docker://pgc-images.sbgenomics.com/rokita-lab/openpedcanverse:latest

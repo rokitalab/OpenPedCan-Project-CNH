@@ -11,7 +11,7 @@ This analysis uses information from the following files
 * `cnv-cnvkit.seg.gz`
 * `cnv-controlfreec.tsv.gz`
 * `cnv-gatk.seg.gz`
-* `sv-manta.tsv.gz` (only for the WGS tumors without GATK calls)
+* `parquet/sv-manta.parquet`, the parquet copy of `sv-manta.tsv.gz` (`bash scripts/download-parquet.sh sv-manta`; only the WGS tumors without GATK calls are read)
 * `histologies-base.tsv` (to select the WGS tumors)
 
 The analysis produces the following output files
@@ -30,7 +30,7 @@ The analysis produces the following output files
 To run the entire pipeline, make sure to have the latest release of the input files mentioned in the Overview section.
 Go to OpenPedCan-analysis/analyses/copy_number_consensus_call and run `bash run_consensus_call.sh`
 
-The Manta calls are read from the parquet copy of `sv-manta` (`data/parquet/sv-manta.parquet`, from `bash scripts/download-parquet.sh sv-manta`; without it, from the parquet copy in the release bucket over HTTPS, and otherwise from `sv-manta.tsv.gz`), and only for the WGS tumors without GATK calls (`scripts/manta-without-gatk.R`, duckdb).
+The Manta calls are read from the local parquet copy of `sv-manta` (`data/parquet/sv-manta.parquet`, from `bash scripts/download-parquet.sh sv-manta`), and only for the WGS tumors without GATK calls (`scripts/manta-without-gatk.R`, duckdb). The module stops if the file is missing; it does not read the table from the release bucket, so a corrected or pre-release Manta table on disk is always the one used.
 The samples run in parallel, one per core (`python3 scripts/run_consensus.py --cores N` to set the number).
 
 ## Methods
