@@ -1,0 +1,235 @@
+cell_type	group1	group2	p_adj
+B cell	SHH	WNT	0.9859978525341855
+B cell	Group3	WNT	0.14460606324918188
+B cell	Group3	SHH	0.07238098967506149
+B cell	Group4	WNT	0.08229824971364601
+B cell	Group4	SHH	0.011440339833734471
+B cell	Group4	Group3	0.6841602465348195
+B cell memory	SHH	WNT	0.9880686926171921
+B cell memory	Group3	WNT	0.9880686926171921
+B cell memory	Group3	SHH	0.9880686926171921
+B cell memory	Group4	WNT	0.9880686926171921
+B cell memory	Group4	SHH	0.9880686926171921
+B cell memory	Group4	Group3	0.9880686926171921
+B cell naive	SHH	WNT	0.14174277691226364
+B cell naive	Group3	WNT	0.29052620895590475
+B cell naive	Group3	SHH	0.4851660571982837
+B cell naive	Group4	WNT	0.40503444935540717
+B cell naive	Group4	SHH	0.0017149950430787554
+B cell naive	Group4	Group3	0.012011841661787627
+B cell plasma	SHH	WNT	0.04611004021315757
+B cell plasma	Group3	WNT	0.020794064672511686
+B cell plasma	Group3	SHH	6.911062620984001e-7
+B cell plasma	Group4	WNT	6.260195731425176e-4
+B cell plasma	Group4	SHH	2.0472343452851843e-11
+B cell plasma	Group4	Group3	0.6253390258160363
+Cancer associated fibroblast	SHH	WNT	0.9499394876962903
+Cancer associated fibroblast	Group3	WNT	4.460245772925308e-4
+Cancer associated fibroblast	Group3	SHH	4.460245772925308e-4
+Cancer associated fibroblast	Group4	WNT	4.651314919135511e-6
+Cancer associated fibroblast	Group4	SHH	4.853414089842789e-7
+Cancer associated fibroblast	Group4	Group3	0.028805357627215103
+Class-switched memory B cell	SHH	WNT	0.0642571019868009
+Class-switched memory B cell	Group3	WNT	0.19453749828575678
+Class-switched memory B cell	Group3	SHH	0.35831140310817244
+Class-switched memory B cell	Group4	WNT	6.53166495430382e-7
+Class-switched memory B cell	Group4	SHH	9.314555622277383e-8
+Class-switched memory B cell	Group4	Group3	2.351457861741803e-9
+Common lymphoid progenitor	SHH	WNT	0.5259775907563728
+Common lymphoid progenitor	Group3	WNT	0.5259775907563728
+Common lymphoid progenitor	Group3	SHH	1
+Common lymphoid progenitor	Group4	WNT	0.027241099930348952
+Common lymphoid progenitor	Group4	SHH	0.023637908530826993
+Common lymphoid progenitor	Group4	Group3	0.023637908530826993
+Common myeloid progenitor	SHH	WNT	0.8173870690224434
+Common myeloid progenitor	Group3	WNT	0.9271849415171708
+Common myeloid progenitor	Group3	SHH	0.8173870690224434
+Common myeloid progenitor	Group4	WNT	0.9271849415171708
+Common myeloid progenitor	Group4	SHH	0.8173870690224434
+Common myeloid progenitor	Group4	Group3	0.9271849415171708
+Endothelial cell	SHH	WNT	0.751445848747371
+Endothelial cell	Group3	WNT	0.8106145555815121
+Endothelial cell	Group3	SHH	0.5823213154992706
+Endothelial cell	Group4	WNT	0.8106145555815121
+Endothelial cell	Group4	SHH	0.5823213154992706
+Endothelial cell	Group4	Group3	0.8106145555815121
+Eosinophil	SHH	WNT	0.4875792375713748
+Eosinophil	Group3	WNT	0.7266030362834807
+Eosinophil	Group3	SHH	0.18594747503928238
+Eosinophil	Group4	WNT	0.14897004833981028
+Eosinophil	Group4	SHH	0.18594747503928238
+Eosinophil	Group4	Group3	0.0078067907474672574
+Granulocyte-monocyte progenitor	SHH	WNT	0.9608742867711341
+Granulocyte-monocyte progenitor	Group3	WNT	0.9870385685232986
+Granulocyte-monocyte progenitor	Group3	SHH	0.9608742867711341
+Granulocyte-monocyte progenitor	Group4	WNT	0.9608742867711341
+Granulocyte-monocyte progenitor	Group4	SHH	0.9608742867711341
+Granulocyte-monocyte progenitor	Group4	Group3	0.9608742867711341
+Hematopoietic stem cell	SHH	WNT	0.5602398979870792
+Hematopoietic stem cell	Group3	WNT	0.05654055399794736
+Hematopoietic stem cell	Group3	SHH	0.0029449479266333923
+Hematopoietic stem cell	Group4	WNT	4.544648884386721e-8
+Hematopoietic stem cell	Group4	SHH	1.0445744426008325e-13
+Hematopoietic stem cell	Group4	Group3	6.0501097135713e-8
+Macrophage	SHH	WNT	0.018877732621683366
+Macrophage	Group3	WNT	2.327092386689504e-5
+Macrophage	Group3	SHH	0.08884711087662443
+Macrophage	Group4	WNT	2.327092386689504e-5
+Macrophage	Group4	SHH	0.07767790769994623
+Macrophage	Group4	Group3	0.8559371345940668
+Macrophage M1	SHH	WNT	0.17907186502300998
+Macrophage M1	Group3	WNT	0.0011169708357894584
+Macrophage M1	Group3	SHH	0.029179476799727155
+Macrophage M1	Group4	WNT	8.553753397641895e-6
+Macrophage M1	Group4	SHH	6.588851308810719e-5
+Macrophage M1	Group4	Group3	0.029179476799727155
+Macrophage M2	SHH	WNT	4.161378640630739e-4
+Macrophage M2	Group3	WNT	1.9969205481505795e-6
+Macrophage M2	Group3	SHH	0.2781234654349411
+Macrophage M2	Group4	WNT	6.840274765078827e-7
+Macrophage M2	Group4	SHH	0.2781234654349411
+Macrophage M2	Group4	Group3	0.962587568436321
+Mast cell	SHH	WNT	0.5747880430474611
+Mast cell	Group3	WNT	0.34875958139193164
+Mast cell	Group3	SHH	0.4990195549787855
+Mast cell	Group4	WNT	0.5747880430474611
+Mast cell	Group4	SHH	0.7380594235876224
+Mast cell	Group4	Group3	0.34875958139193164
+Monocyte	SHH	WNT	0.7073170828624588
+Monocyte	Group3	WNT	0.7073170828624588
+Monocyte	Group3	SHH	0.7073170828624588
+Monocyte	Group4	WNT	0.7073170828624588
+Monocyte	Group4	SHH	0.9023724406057316
+Monocyte	Group4	Group3	0.7073170828624588
+Myeloid dendritic cell	SHH	WNT	0.6386038584785578
+Myeloid dendritic cell	Group3	WNT	0.9782565112975385
+Myeloid dendritic cell	Group3	SHH	0.6386038584785578
+Myeloid dendritic cell	Group4	WNT	0.9169985425283029
+Myeloid dendritic cell	Group4	SHH	0.6386038584785578
+Myeloid dendritic cell	Group4	Group3	0.8518293156995617
+Myeloid dendritic cell activated	SHH	WNT	0.08439376530913116
+Myeloid dendritic cell activated	Group3	WNT	0.5001052853363896
+Myeloid dendritic cell activated	Group3	SHH	8.843308979927571e-5
+Myeloid dendritic cell activated	Group4	WNT	0.922023620996158
+Myeloid dendritic cell activated	Group4	SHH	0.0012117584820041652
+Myeloid dendritic cell activated	Group4	Group3	0.08907150858048159
+NK cell	SHH	WNT	0.28494019558145967
+NK cell	Group3	WNT	0.137792090094548
+NK cell	Group3	SHH	0.3824871830840394
+NK cell	Group4	WNT	0.458262746856875
+NK cell	Group4	SHH	0.5074434746049109
+NK cell	Group4	Group3	0.137792090094548
+Neutrophil	SHH	WNT	0.9466612935119368
+Neutrophil	Group3	WNT	0.20397812823573142
+Neutrophil	Group3	SHH	0.023373542319950306
+Neutrophil	Group4	WNT	0.14040204682542445
+Neutrophil	Group4	SHH	0.013539324030133875
+Neutrophil	Group4	Group3	0.9360296509170576
+Plasmacytoid dendritic cell	SHH	WNT	0.9958012412657344
+Plasmacytoid dendritic cell	Group3	WNT	0.9958012412657344
+Plasmacytoid dendritic cell	Group3	SHH	0.9958012412657344
+Plasmacytoid dendritic cell	Group4	WNT	1.4502821388352755e-5
+Plasmacytoid dendritic cell	Group4	SHH	2.0200628284172364e-9
+Plasmacytoid dendritic cell	Group4	Group3	2.0200628284172364e-9
+T cell CD4+ (non-regulatory)	SHH	WNT	0.6750009539460685
+T cell CD4+ (non-regulatory)	Group3	WNT	0.06329874958585331
+T cell CD4+ (non-regulatory)	Group3	SHH	0.06329874958585331
+T cell CD4+ (non-regulatory)	Group4	WNT	0.6750009539460685
+T cell CD4+ (non-regulatory)	Group4	SHH	0.7165228575312907
+T cell CD4+ (non-regulatory)	Group4	Group3	0.06329874958585331
+T cell CD4+ Th1	SHH	WNT	0.49614744815563705
+T cell CD4+ Th1	Group3	WNT	0.025219958667251116
+T cell CD4+ Th1	Group3	SHH	0.001450996745840503
+T cell CD4+ Th1	Group4	WNT	0.024756608717553624
+T cell CD4+ Th1	Group4	SHH	0.025219958667251116
+T cell CD4+ Th1	Group4	Group3	1.4750736965795939e-8
+T cell CD4+ Th2	SHH	WNT	0.9042073355344317
+T cell CD4+ Th2	Group3	WNT	0.49772893329893275
+T cell CD4+ Th2	Group3	SHH	0.49772893329893275
+T cell CD4+ Th2	Group4	WNT	0.49772893329893275
+T cell CD4+ Th2	Group4	SHH	0.49772893329893275
+T cell CD4+ Th2	Group4	Group3	0.5872299972851561
+T cell CD4+ central memory	SHH	WNT	0.0025139732618091404
+T cell CD4+ central memory	Group3	WNT	0.11670072418397082
+T cell CD4+ central memory	Group3	SHH	0.022367519373945613
+T cell CD4+ central memory	Group4	WNT	0.25987682277538654
+T cell CD4+ central memory	Group4	SHH	2.810176963642453e-5
+T cell CD4+ central memory	Group4	Group3	0.11844402790419803
+T cell CD4+ effector memory	SHH	WNT	0.0011186510826393754
+T cell CD4+ effector memory	Group3	WNT	0.14889698759429076
+T cell CD4+ effector memory	Group3	SHH	0.0011186510826393754
+T cell CD4+ effector memory	Group4	WNT	0.0013546898595343032
+T cell CD4+ effector memory	Group4	SHH	0.21702083274445935
+T cell CD4+ effector memory	Group4	Group3	0.013142818737356114
+T cell CD4+ memory	SHH	WNT	0.06389988333507815
+T cell CD4+ memory	Group3	WNT	0.019122845569288973
+T cell CD4+ memory	Group3	SHH	0.6302511933307586
+T cell CD4+ memory	Group4	WNT	0.1476547854787348
+T cell CD4+ memory	Group4	SHH	0.48628659196636814
+T cell CD4+ memory	Group4	Group3	0.259456075041652
+T cell CD4+ naive	SHH	WNT	0.05729509955347534
+T cell CD4+ naive	Group3	WNT	0.23030518254953736
+T cell CD4+ naive	Group3	SHH	0.4500928889116036
+T cell CD4+ naive	Group4	WNT	0.8661768796514656
+T cell CD4+ naive	Group4	SHH	0.0027302084326078315
+T cell CD4+ naive	Group4	Group3	0.05729509955347534
+T cell CD8+	SHH	WNT	0.6317471447207879
+T cell CD8+	Group3	WNT	0.5447918828903392
+T cell CD8+	Group3	SHH	0.6317471447207879
+T cell CD8+	Group4	WNT	0.5447918828903392
+T cell CD8+	Group4	SHH	0.7778404932955696
+T cell CD8+	Group4	Group3	0.824297270525955
+T cell CD8+ central memory	SHH	WNT	0.8725036728353484
+T cell CD8+ central memory	Group3	WNT	0.8725036728353484
+T cell CD8+ central memory	Group3	SHH	0.8725036728353484
+T cell CD8+ central memory	Group4	WNT	0.8725036728353484
+T cell CD8+ central memory	Group4	SHH	0.8725036728353484
+T cell CD8+ central memory	Group4	Group3	0.8725036728353484
+T cell CD8+ effector memory	SHH	WNT	0.7911569163963812
+T cell CD8+ effector memory	Group3	WNT	0.5616082924121579
+T cell CD8+ effector memory	Group3	SHH	0.5616082924121579
+T cell CD8+ effector memory	Group4	WNT	0.5859635571345779
+T cell CD8+ effector memory	Group4	SHH	0.5616082924121579
+T cell CD8+ effector memory	Group4	Group3	0.5616082924121579
+T cell CD8+ naive	SHH	WNT	0.16082627980511355
+T cell CD8+ naive	Group3	WNT	0.03968226979742265
+T cell CD8+ naive	Group3	SHH	3.727425564151385e-5
+T cell CD8+ naive	Group4	WNT	0.7775500826354053
+T cell CD8+ naive	Group4	SHH	0.03820246428406551
+T cell CD8+ naive	Group4	Group3	0.009698330238674918
+T cell NK	SHH	WNT	0.3861898207986325
+T cell NK	Group3	WNT	1.3570777248006347e-5
+T cell NK	Group3	SHH	1.3217773718905963e-5
+T cell NK	Group4	WNT	0.04274447789334141
+T cell NK	Group4	SHH	0.16746197622126094
+T cell NK	Group4	Group3	1.3217773718905963e-5
+T cell gamma delta	SHH	WNT	0.5995351869105021
+T cell gamma delta	Group3	WNT	0.3502557481615432
+T cell gamma delta	Group3	SHH	0.4590777627635899
+T cell gamma delta	Group4	WNT	0.9326594238799926
+T cell gamma delta	Group4	SHH	0.4590777627635899
+T cell gamma delta	Group4	Group3	0.18360471748075474
+T cell regulatory (Tregs)	SHH	WNT	0.013131654439587807
+T cell regulatory (Tregs)	Group3	WNT	0.0378724427654934
+T cell regulatory (Tregs)	Group3	SHH	0.5426925324741019
+T cell regulatory (Tregs)	Group4	WNT	0.0012907298661790042
+T cell regulatory (Tregs)	Group4	SHH	0.5426925324741019
+T cell regulatory (Tregs)	Group4	Group3	0.18031623390373727
+immune score	SHH	WNT	0.0029792127738020317
+immune score	Group3	WNT	3.5247656592266315e-6
+immune score	Group3	SHH	0.022960103886354815
+immune score	Group4	WNT	6.757716978278941e-4
+immune score	Group4	SHH	0.9084023546999387
+immune score	Group4	Group3	0.0029792127738020317
+microenvironment score	SHH	WNT	0.23440643629861802
+microenvironment score	Group3	WNT	3.380180796336483e-5
+microenvironment score	Group3	SHH	0.005054204241065246
+microenvironment score	Group4	WNT	4.7451284098316065e-6
+microenvironment score	Group4	SHH	4.4699798512420186e-4
+microenvironment score	Group4	Group3	0.6337491191036175
+stroma score	SHH	WNT	0.9042073355344317
+stroma score	Group3	WNT	0.034818648010474955
+stroma score	Group3	SHH	0.011795232103109406
+stroma score	Group4	WNT	7.941822802381537e-5
+stroma score	Group4	SHH	7.252966136091938e-6
+stroma score	Group4	Group3	0.00356744338057851
