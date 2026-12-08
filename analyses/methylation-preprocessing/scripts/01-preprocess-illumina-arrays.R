@@ -408,6 +408,8 @@ register(SerialParam())
 ####################### Pre-processing and normalization ########################
 message("\nPre-processing and normalizing...\n")
 
+normalization_method <- if (use_funnorm) "preprocessFunnorm" else "preprocessQuantile"
+
 # process data into a GenomicRatioSet object
 if (use_funnorm) {
   # preprocessFunnorm
@@ -513,10 +515,15 @@ write_parquet(detP, p_value_file, compression = "zstd")
 
 # Per-sample QC metric: fraction of probes failing detection (p > 0.01),
 # for a downstream analysis-level sample-exclusion QC step.
+# normalization_method and array_type travel with the samples so that
+# separately preprocessed batches can be checked for comparability before
+# they are merged; the filenames alone do not record either one.
 sample_qc <- detP %>%
   select(-ProbeID) %>%
   summarise(across(everything(), ~ mean(.x > 0.01, na.rm = TRUE))) %>%
-  pivot_longer(everything(), names_to = "Bioassay_ID", values_to = "frac_failed_probes")
+  pivot_longer(everything(), names_to = "Bioassay_ID", values_to = "frac_failed_probes") %>%
+  mutate(normalization_method = .env$normalization_method,
+         array_type = .env$array_type)
 
 write_parquet(sample_qc, sample_qc_file, compression = "zstd")
 
