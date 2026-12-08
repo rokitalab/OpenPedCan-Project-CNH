@@ -1,5 +1,5 @@
 # =============================================================================
-# Medulloblastoma subtype immune cell analysis
+# Immune cell scores across medulloblastoma molecular subtypes
 # J. Perdomo, 2026-12-06
 # =============================================================================
 # Question: do WNT, SHH, Group3 and Group4 tumors differ in immune/stromal cell
@@ -11,7 +11,7 @@
 #
 # Steps: 1 setup | 2 read scores | 3 select MB samples + subtypes |
 #        4 statistics | 5 prevalence filter | 6 labels/captions |
-#        7 boxplots | 8 heatmap | 9 PCA | 10 save one PDF
+#        7 boxplots | 8 heatmap | 9 PCA | 10 library type check | 11 save one PDF
 # =============================================================================
 
 
@@ -57,12 +57,11 @@ method_label <- c(xcell = "xCell", quantiseq = "quanTIseq")[[deconv_method]]
 
 # Output files (method name in each so xCell and quanTIseq runs don't overwrite)
 prefix <- paste0("mb_subtype_", deconv_method)
-stats_file    <- file.path(output_dir, paste0(prefix, "_kruskal.tsv"))
-pairwise_file <- file.path(output_dir, paste0(prefix, "_pairwise_wilcox.tsv"))
-counts_file   <- file.path(output_dir, paste0(prefix, "_sample_counts.tsv"))
-filter_file   <- file.path(output_dir, paste0(prefix, "_cell_type_filters.tsv"))
-pca_tab_file  <- file.path(output_dir, paste0(prefix, "_pca_scores.tsv"))
+# Only three tables are saved; everything else is in the PDF or printed to the console.
 report_file   <- file.path(output_dir, paste0(prefix, "_all_plots.pdf"))
+stats_file    <- file.path(output_dir, paste0(prefix, "_cell_type_stats.tsv"))      # Kruskal-Wallis + prevalence flags
+pairwise_file <- file.path(output_dir, paste0(prefix, "_pairwise_wilcox.tsv"))      # subtype-vs-subtype tests
+lib_adj_file  <- file.path(output_dir, paste0(prefix, "_library_adjusted_tests.tsv")) # results adjusted for library type
 
 # Thresholds (also printed in the figure captions)
 min_samples_per_subtype <- 2   # subtype needs >= 2 samples to be tested
@@ -161,7 +160,6 @@ subtype_n <- count(mb_samples, mb_subtype, name = "n_samples") %>%
   mutate(mb_subtype = as.character(mb_subtype))
 message("Samples per subtype:")
 print(subtype_n)
-write_tsv(subtype_n, counts_file)
 
 # Confounding check: is a subtype mostly one library type or cohort?
 message("RNA library and cohort composition by subtype:")
@@ -210,7 +208,6 @@ if (n_distinct(test_df$mb_subtype) < 2) {
     }) %>%
     ungroup()
 }
-write_tsv(stats_df, stats_file)
 write_tsv(pairwise_df, pairwise_file)
 
 
@@ -229,7 +226,7 @@ cell_filter_df <- prevalence %>%
          passes_significance = !is.na(p_adj) & p_adj < padj_cutoff,
          highlighted = passes_prevalence & passes_significance) %>%
   arrange(p_adj, cell_type)   # most significant first
-write_tsv(cell_filter_df, filter_file)
+write_tsv(cell_filter_df, stats_file)   # includes p, p_adj and the prevalence flags
 
 cell_order <- cell_filter_df$cell_type
 highlight_cells <- cell_filter_df %>% filter(highlighted) %>% pull(cell_type)
@@ -429,7 +426,6 @@ if (nrow(pca_mat) >= 3 && ncol(pca_mat) >= 2) {
     left_join(pca_meta, by = "Kids_First_Biospecimen_ID") %>%
     mutate(mb_subtype = factor(mb_subtype, levels = subtype_levels),
            point_group = as.character(.data[[color_by]]))
-  write_tsv(pca_df, pca_tab_file)
 
   # Rough check: do subtypes differ along PC1 / PC2? (unadjusted p-values)
   pca_test_df <- pca_df %>% filter(mb_subtype %in% keep_subtypes) %>% droplevels()
@@ -481,12 +477,144 @@ if (nrow(pca_mat) >= 3 && ncol(pca_mat) >= 2) {
 }
 
 
-# ---- 10. Save all figures to one PDF -----------------------------------------
-# Page 1: boxplots. Page 2: heatmap (left) + PCA (right). A PDF has one page
-# size, so pages are as tall as the tallest figure.
+# ---- 10. Library type check (possible confounder) ----------------------------
+# Different RNA library types (e.g. poly-A vs stranded vs exome capture) can
+# shift expression-based scores for technical reasons. If a library type is
+# also unevenly spread across subtypes, it could mimic a subtype effect. Three
+# checks:
+#   (a) Is library type evenly distributed across subtypes? (test and table)
+#   (b) Do library types sit in different places on PC1 / PC2? (test and table)
+#   (c) Do the subtype results still hold after adjusting for library type?
+#       (plot, page 3; the p-values from (a) and (b) go in its caption)
+
+lib_samples <- mb_samples %>%
+  mutate(lib = replace_na(as.character(RNA_library), "unknown"),
+         mb_subtype = factor(mb_subtype, levels = subtype_levels))
+
+p_lib_adj <- NULL
+lib_adj_h <- 8
+
+if (n_distinct(lib_samples$lib) >= 2) {
+
+  # (a) Library type composition within each subtype
+  message("Library type counts by subtype:")
+  print(count(lib_samples, mb_subtype, lib))
+
+  # Fisher exact test (simulated p-value because some counts are small)
+  set.seed(42)
+  lib_tab <- table(droplevels(lib_samples$mb_subtype), lib_samples$lib)
+  lib_comp_p <- fisher.test(lib_tab, simulate.p.value = TRUE, B = 1e5)$p.value
+  message("Library type vs subtype (Fisher exact, simulated): p = ", signif(lib_comp_p, 2))
+
+  # Text for the caption of the page-3 plot
+  lib_context_txt <- paste0(
+    "Library type vs subtype (is library type evenly spread across subtypes?): ",
+    "Fisher exact test, simulated p-value, p = ", signif(lib_comp_p, 2), "."
+  )
+
+  # (b) Do library types differ in position on PC1 / PC2?
+  if (!is.null(p_pca)) {
+    pc_df <- pca_df %>%
+      mutate(lib = replace_na(as.character(RNA_library), "unknown")) %>%
+      pivot_longer(c(PC1, PC2), names_to = "PC", values_to = "value")
+
+    pc_tests <- pc_df %>%
+      group_by(PC) %>%
+      summarize(p = kruskal.test(value ~ factor(lib))$p.value, .groups = "drop") %>%
+      mutate(var_explained = unname(c(PC1 = var_expl[1], PC2 = var_expl[2])[PC]))
+    message("Library type vs PCA position (Kruskal-Wallis): ",
+            paste0(pc_tests$PC, " p = ", signif(pc_tests$p, 2), collapse = ", "))
+
+    lib_context_txt <- paste0(
+      lib_context_txt, " Library type vs PCA position (Kruskal-Wallis, unadjusted): ",
+      paste0(pc_tests$PC, " p = ", signif(pc_tests$p, 2), collapse = ", "), "."
+    )
+  }
+
+  # (c) Do the subtype results hold after adjusting for library type?
+  # For each cell type, a rank-transformed linear model tests subtype with and
+  # without library type as a covariate (same test both times, so the two
+  # p-values are directly comparable). Each is BH-adjusted across cell types.
+  if (n_distinct(test_df$mb_subtype) >= 2) {
+    adj_df <- test_df %>%
+      mutate(lib = replace_na(as.character(RNA_library), "unknown")) %>%
+      group_by(cell_type) %>%
+      mutate(r = rank(score)) %>%
+      group_modify(~ {
+        p_without <- anova(lm(r ~ mb_subtype, data = .x))["mb_subtype", "Pr(>F)"]
+        p_with <- if (n_distinct(.x$lib) >= 2) {
+          anova(lm(r ~ lib + mb_subtype, data = .x))["mb_subtype", "Pr(>F)"]
+        } else {
+          NA_real_
+        }
+        tibble(p_subtype = p_without, p_subtype_given_lib = p_with)
+      }) %>%
+      ungroup() %>%
+      mutate(p_adj_subtype = p.adjust(p_subtype, method = "BH"),
+             p_adj_subtype_given_lib = p.adjust(p_subtype_given_lib, method = "BH"),
+             status = case_when(
+               is.na(p_adj_subtype_given_lib) ~ "Not testable",
+               p_adj_subtype < padj_cutoff & p_adj_subtype_given_lib < padj_cutoff ~
+                 "Significant with and without adjustment",
+               p_adj_subtype < padj_cutoff ~ "Lost after adjustment",
+               p_adj_subtype_given_lib < padj_cutoff ~ "Gained after adjustment",
+               TRUE ~ "Not significant"))
+    write_tsv(adj_df, lib_adj_file)
+    message("Subtype results after adjusting for library type:")
+    print(count(adj_df, status))
+
+    status_colors <- c("Significant with and without adjustment" = "#2C7BB6",
+                       "Lost after adjustment" = "#D7191C",
+                       "Gained after adjustment" = "#FDAE61",
+                       "Not significant" = "grey60",
+                       "Not testable" = "black")
+
+    caption_lib_adj <- paste0(
+      "Each point is a cell type. Both axes come from the same rank-based linear model testing subtype: ",
+      "without (x) and with (y) RNA library type as a covariate; BH-adjusted across cell types. ",
+      "Points near the dashed diagonal are unaffected by library type. Dotted lines mark BH p = ",
+      padj_cutoff, ". Labeled cell types changed significance after adjustment. ",
+      lib_context_txt
+    )
+
+    p_lib_adj <- ggplot(adj_df,
+                        aes(x = -log10(pmax(p_adj_subtype, 1e-300)),
+                            y = -log10(pmax(p_adj_subtype_given_lib, 1e-300)),
+                            color = status)) +
+      geom_abline(slope = 1, intercept = 0, linetype = "dashed", color = "grey50") +
+      geom_hline(yintercept = -log10(padj_cutoff), linetype = "dotted") +
+      geom_vline(xintercept = -log10(padj_cutoff), linetype = "dotted") +
+      geom_point(size = 2.2) +
+      ggrepel::geom_text_repel(
+        data = filter(adj_df, status %in% c("Lost after adjustment", "Gained after adjustment")),
+        aes(label = cell_type), size = 3, show.legend = FALSE, max.overlaps = Inf) +
+      scale_color_manual(values = status_colors, name = NULL) +
+      guides(color = guide_legend(ncol = 1)) +
+      labs(x = "-log10 BH p, subtype only",
+           y = "-log10 BH p, subtype adjusted for library type",
+           title = paste0(method_label, ": do subtype differences hold after adjusting for library type?"),
+           subtitle = str_wrap("Cell types staying near the diagonal and above the dotted lines are robust to library type.",
+                               width = 75),
+           caption = wrap_caption(caption_lib_adj, width = 80)) +
+      theme_bw() +
+      theme(legend.position = "bottom",
+            plot.title = element_text(size = 15, face = "bold"),
+            plot.subtitle = element_text(size = 11),
+            plot.title.position = "plot") +
+      caption_theme(10)
+  }
+
+} else {
+  message("Only one RNA library type present; skipping library type check.")
+}
+
+
+# ---- 11. Save all figures to one PDF -----------------------------------------
+# Page 1: boxplots. Page 2: heatmap (left) + PCA (right). Page 3: library type
+# check (one plot). A PDF has one page size, so pages are as tall as the tallest figure.
 
 page_w <- 16
-page_h <- max(box_height, heat_height, pca_height)
+page_h <- max(box_height, heat_height, pca_height, lib_adj_h)
 half_w <- grid::unit(8, "in")
 
 pdf(report_file, width = page_w, height = page_h)
@@ -500,6 +628,13 @@ print(p_heat, vp = grid::viewport(x = 0, y = 1, width = half_w,
 if (!is.null(p_pca)) {
   print(p_pca, vp = grid::viewport(x = 1, y = 1, width = half_w,
                                    height = grid::unit(pca_height, "in"), just = c("right", "top")))
+}
+
+# Page 3: library type adjustment plot
+if (!is.null(p_lib_adj)) {
+  grid::grid.newpage()
+  print(p_lib_adj, vp = grid::viewport(x = 0.5, y = 1, width = half_w,
+                                       height = grid::unit(lib_adj_h, "in"), just = c("center", "top")))
 }
 invisible(dev.off())   # closes and writes the PDF
 

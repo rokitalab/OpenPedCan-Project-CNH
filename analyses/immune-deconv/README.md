@@ -66,23 +66,18 @@ This script analyzes the immune cell content across different medulloblastoma mo
 
 ```
 results/mb_subtype_{deconv_method}_all_plots.pdf
-results/mb_subtype_{deconv_method}_kruskal.tsv
+results/mb_subtype_{deconv_method}_cell_type_stats.tsv
 results/mb_subtype_{deconv_method}_pairwise_wilcox.tsv
-results/mb_subtype_{deconv_method}_sample_counts.tsv
-results/mb_subtype_{deconv_method}_cell_type_filters.tsv
-results/mb_subtype_{deconv_method}_pca_scores.tsv
+results/mb_subtype_{deconv_method}_library_adjusted_tests.tsv
 ```
 
-- `all_plots.pdf`: page 1 has boxplots of all cell types by subtype, ordered
-  by significance. Page 2 has a heatmap of median scores per subtype
-  (z-scored across subtypes) and a PCA of the overall immune profile.
-- `kruskal.tsv`: Kruskal-Wallis p-value and BH-adjusted p-value per cell type.
-- `pairwise_wilcox.tsv`: BH-adjusted pairwise Wilcoxon p-values per cell type
-  for each pair of subtypes.
-- `sample_counts.tsv`: number of samples per subtype.
-- `cell_type_filters.tsv`: per cell type, the fraction of samples with a
-  non-zero score and whether it passes the prevalence and significance filters.
-- `pca_scores.tsv`: PC1 and PC2 coordinates for each sample.
+- `all_plots.pdf`: three pages.
+  - Page 1: boxplots of every cell type by subtype, ordered by significance, with significant pairwise comparisons marked.
+  - Page 2: a heatmap of median scores per subtype (z-scored across subtypes within each cell type) and a PCA of all samples on their cell-type scores.
+  - Page 3: a comparison of subtype significance with and without adjusting for RNA library type, with the results of the library type checks in the caption.
+- `cell_type_stats.tsv`: per cell type, the Kruskal-Wallis p-value and BH-adjusted p-value, the fraction of samples with a non-zero score, and whether it passes the prevalence and significance filters.
+- `pairwise_wilcox.tsv`: BH-adjusted pairwise Wilcoxon p-values for each cell type and pair of subtypes.
+- `library_adjusted_tests.tsv`: per cell type, the subtype test with and without RNA library type as a covariate (rank-based linear model, BH-adjusted), and whether significance changed.
 
 ### Running the analysis
 
