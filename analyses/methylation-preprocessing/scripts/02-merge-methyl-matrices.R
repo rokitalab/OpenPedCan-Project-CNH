@@ -36,6 +36,9 @@ if (length(input_prefixes) == 0L || any(!nzchar(input_prefixes))) {
 data_types <- c("beta-values-masked", "m-values-masked",
                 "m-values-unmasked", "cn-values")
 input_data_types <- c("p-values", data_types)
+# Sample-level metadata, read for the comparability check rather than merged.
+meta_data_types <- "sample-qc"
+required_data_types <- c(input_data_types, meta_data_types)
 array_names <- c(
   EPICv1 = "IlluminaHumanMethylationEPIC",
   EPICv2 = "IlluminaHumanMethylationEPICv2",
@@ -47,8 +50,8 @@ array_names <- c(
 input_files <- lapply(array_names, function(array_name) {
   batches <- lapply(input_prefixes, function(prefix) {
     paths <- setNames(file.path(out_dir, paste0(
-      prefix, "-", array_name, "-methyl-", input_data_types, ".parquet"
-    )), input_data_types)
+      prefix, "-", array_name, "-methyl-", required_data_types, ".parquet"
+    )), required_data_types)
     present <- file.exists(paths)
     if (!any(present)) return(NULL)
     if (!all(present)) {
@@ -58,9 +61,9 @@ input_files <- lapply(array_names, function(array_name) {
     paths
   })
   batches <- Filter(Negate(is.null), batches)
-  setNames(lapply(input_data_types, function(data_type) {
+  setNames(lapply(required_data_types, function(data_type) {
     vapply(batches, function(paths) paths[[data_type]], character(1))
-  }), input_data_types)
+  }), required_data_types)
 })
 array_types <- names(input_files)[vapply(
   input_files, function(x) length(x[["p-values"]]) > 0L, logical(1)
@@ -82,15 +85,47 @@ read_probe_ids <- function(path) {
   ids
 }
 
+# Normalization is run per array type and per batch, so separately
+# preprocessed inputs can carry values that are not on a common scale.
+# 01 records the method it used in the sample QC table; read it back and
+# refuse to merge batches that disagree, rather than producing a matrix that
+# silently mixes funnorm and quantile columns.
+read_batch_method <- function(path, expected_array) {
+  qc <- open_dataset(path) %>%
+    select(any_of(c("normalization_method", "array_type"))) %>%
+    collect()
+  missing_cols <- setdiff(c("normalization_method", "array_type"), names(qc))
+  if (length(missing_cols) > 0L) {
+    stop(basename(path), " is missing ", paste(missing_cols, collapse = ", "),
+         ". Re-run 01-preprocess-illumina-arrays.R to record the ",
+         "normalization method for this batch.")
+  }
+  method <- unique(qc$normalization_method)
+  recorded_array <- unique(qc$array_type)
+  if (length(method) != 1L || is.na(method)) {
+    stop("Expected a single normalization_method in ", basename(path),
+         ", found: ", paste(method, collapse = ", "))
+  }
+  if (length(recorded_array) != 1L || !identical(recorded_array, expected_array)) {
+    stop("Array type recorded in ", basename(path), " (",
+         paste(recorded_array, collapse = ", "),
+         ") does not match the file name's ", expected_array, ".")
+  }
+  method
+}
+
 # Validate sample schemas before writing outputs. Reused sample names must be
 # resolved explicitly rather than silently acquiring .x/.y join suffixes.
 seen_samples <- character()
 array_probes <- list()
+batch_methods <- character()
 for (array_type in array_types) {
   paths <- input_files[[array_type]]
   probe_sets <- list()
   for (batch in seq_along(paths[["p-values"]])) {
     batch_samples <- NULL
+    batch_methods[basename(paths[["sample-qc"]][batch])] <-
+      read_batch_method(paths[["sample-qc"]][batch], array_names[[array_type]])
     for (data_type in input_data_types) {
       path <- paths[[data_type]][batch]
       columns <- colnames(open_dataset(path))
@@ -121,6 +156,15 @@ for (array_type in array_types) {
   }
   array_probes[[array_type]] <- common
 }
+
+if (length(unique(batch_methods)) > 1L) {
+  stop("Inputs were normalized with more than one method and cannot be ",
+       "merged:\n",
+       paste0("  ", names(batch_methods), ": ", batch_methods, collapse = "\n"),
+       "\nRe-run 01-preprocess-illumina-arrays.R with a single --funnorm ",
+       "setting for every batch.")
+}
+message("Normalization method: ", unique(batch_methods))
 
 if (length(array_types) == 1L &&
     length(input_files[[array_types]][["p-values"]]) == 1L) {
