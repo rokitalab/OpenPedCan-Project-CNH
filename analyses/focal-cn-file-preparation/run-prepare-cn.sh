@@ -10,9 +10,9 @@ set -o pipefail
 # Run original files - will not by default
 RUN_ORIGINAL=${RUN_ORIGINAL:-0}
 
-# Testing data in CI - not by default. OPC_TESTING=1 is read by
-# 02-add-ploidy-consensus.Rmd (the consensus seg file of the testing release)
-IS_CI=${OPC_TESTING:-0}
+# Testing data in CI - not by default. OPC_TESTING=1 is read from the
+# environment by 02-add-ploidy-consensus.Rmd (the consensus seg file of the
+# testing release)
 
 RUN_FOR_SUBTYPING=${OPC_BASE_SUBTYPING:-0}
 
@@ -27,6 +27,14 @@ scratch_dir=../../scratch
 data_dir=../../data
 results_dir=../../analyses/focal-cn-file-preparation/results
 gtf_file=${data_dir}/gencode.v39.primary_assembly.annotation.gtf.gz
+cytoband_file=${data_dir}/hg38.cytoBand.txt.gz
+
+# util/cytoband-coverage.R needs the hg38 UCSC cytobands; checkouts made
+# before it was added to the downloads do not have them
+if [[ ! -f "$cytoband_file" ]]; then
+  echo "Missing ${cytoband_file}: run 'bash download-data.sh' from the repository root to download it" >&2
+  exit 1
+fi
 
 if [[ "$RUN_FOR_SUBTYPING" -eq "1" ]]
 then
@@ -43,7 +51,7 @@ echo "Coverage of the cytobands by the segments of each sample"
 # Coverage of the UCSC cytobands by each sample bed file in
 # `scratch/cytoband_status` -- these files are generated in
 # `02-add-ploidy-consensus.Rmd`
-Rscript --vanilla util/cytoband-coverage.R ../../scratch
+Rscript --vanilla util/cytoband-coverage.R ../../scratch "$cytoband_file"
 
 echo "Determine the dominant status for each chromosome arm and compare with GISTIC's arm status calls"
 Rscript --vanilla -e "rmarkdown::render('03-add-cytoband-status-consensus.Rmd', clean = TRUE)"
