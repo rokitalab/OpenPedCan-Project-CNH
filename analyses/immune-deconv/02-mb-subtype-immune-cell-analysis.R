@@ -479,59 +479,18 @@ if (nrow(pca_mat) >= 3 && ncol(pca_mat) >= 2) {
 
 # ---- 10. Library type check (possible confounder) ----------------------------
 # Different RNA library types (e.g. poly-A vs stranded vs exome capture) can
-# shift expression-based scores for technical reasons. If a library type is
-# also unevenly spread across subtypes, it could mimic a subtype effect. Three
-# checks:
-#   (a) Is library type evenly distributed across subtypes? (test and table)
-#   (b) Do library types sit in different places on PC1 / PC2? (test and table)
-#   (c) Do the subtype results still hold after adjusting for library type?
-#       (plot, page 3; the p-values from (a) and (b) go in its caption)
+# shift expression-based scores for technical reasons. This check asks: do the
+# subtype results still hold after adjusting for library type? (plot, page 3)
+# The library/cohort composition by subtype is already printed in step 3.
 
-lib_samples <- mb_samples %>%
-  mutate(lib = replace_na(as.character(RNA_library), "unknown"),
-         mb_subtype = factor(mb_subtype, levels = subtype_levels))
+n_lib_levels <- n_distinct(replace_na(as.character(mb_samples$RNA_library), "unknown"))
 
 p_lib_adj <- NULL
 lib_adj_h <- 8
 
-if (n_distinct(lib_samples$lib) >= 2) {
+if (n_lib_levels >= 2) {
 
-  # (a) Library type composition within each subtype
-  message("Library type counts by subtype:")
-  print(count(lib_samples, mb_subtype, lib))
-
-  # Fisher exact test (simulated p-value because some counts are small)
-  set.seed(42)
-  lib_tab <- table(droplevels(lib_samples$mb_subtype), lib_samples$lib)
-  lib_comp_p <- fisher.test(lib_tab, simulate.p.value = TRUE, B = 1e5)$p.value
-  message("Library type vs subtype (Fisher exact, simulated): p = ", signif(lib_comp_p, 2))
-
-  # Text for the caption of the page-3 plot
-  lib_context_txt <- paste0(
-    "Library type vs subtype (is library type evenly spread across subtypes?): ",
-    "Fisher exact test, simulated p-value, p = ", signif(lib_comp_p, 2), "."
-  )
-
-  # (b) Do library types differ in position on PC1 / PC2?
-  if (!is.null(p_pca)) {
-    pc_df <- pca_df %>%
-      mutate(lib = replace_na(as.character(RNA_library), "unknown")) %>%
-      pivot_longer(c(PC1, PC2), names_to = "PC", values_to = "value")
-
-    pc_tests <- pc_df %>%
-      group_by(PC) %>%
-      summarize(p = kruskal.test(value ~ factor(lib))$p.value, .groups = "drop") %>%
-      mutate(var_explained = unname(c(PC1 = var_expl[1], PC2 = var_expl[2])[PC]))
-    message("Library type vs PCA position (Kruskal-Wallis): ",
-            paste0(pc_tests$PC, " p = ", signif(pc_tests$p, 2), collapse = ", "))
-
-    lib_context_txt <- paste0(
-      lib_context_txt, " Library type vs PCA position (Kruskal-Wallis, unadjusted): ",
-      paste0(pc_tests$PC, " p = ", signif(pc_tests$p, 2), collapse = ", "), "."
-    )
-  }
-
-  # (c) Do the subtype results hold after adjusting for library type?
+  # Do the subtype results hold after adjusting for library type?
   # For each cell type, a rank-transformed linear model tests subtype with and
   # without library type as a covariate (same test both times, so the two
   # p-values are directly comparable). Each is BH-adjusted across cell types.
@@ -573,8 +532,7 @@ if (n_distinct(lib_samples$lib) >= 2) {
       "Each point is a cell type. Both axes come from the same rank-based linear model testing subtype: ",
       "without (x) and with (y) RNA library type as a covariate; BH-adjusted across cell types. ",
       "Points near the dashed diagonal are unaffected by library type. Dotted lines mark BH p = ",
-      padj_cutoff, ". Labeled cell types changed significance after adjustment. ",
-      lib_context_txt
+      padj_cutoff, ". Labeled cell types changed significance after adjustment."
     )
 
     p_lib_adj <- ggplot(adj_df,
