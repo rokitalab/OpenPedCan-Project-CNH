@@ -65,6 +65,8 @@ Not converted: histologies, methylation beta values, TCGA and GTEx expression, r
 
 `scripts/make-methyl-testing-parquet.R [source release] [testing release]` writes `data/testing/parquet/methyl-beta-values.parquet` (with `manifest.tsv` and `md5sum-parquet.txt`) from the release parquet: the arrays that the molecular subtyping investigates (all medulloblastoma arrays, all IDH-mutant astrocytoma arrays, a sample of each non-IDH glioma class and the tumors reviewed for G-CIMP) and the rows it uses (the 1,503 G-CIMP probes and the 20,000 most variable probes of the medulloblastoma arrays). Upload the folder to the `testing` release; the CI job sets `METHYL_PARQUET_RELEASE=testing`, so `run-molecular-subtyping.sh` (which downloads the beta values when the file is missing) fetches this small file instead of the 15 GB release file, while a CI step downloads the other parquet tables the module reads (copy number, fusion, SV, SNV, expression; about 1.9 GB) from the v15 release.
 
+The `testing` release also has `parquet/sv-manta.parquet`, made from the testing `sv-manta.tsv.gz` with `PARQUET_TABLES=sv-manta Rscript scripts/make-parquet.R testing` (556,312 rows, as in the TSV). The Consensus CN CI job downloads it (`OPENPEDCAN_RELEASE=testing bash scripts/download-parquet.sh sv-manta`), since `copy_number_consensus_call` reads the Manta table only from the parquet copy.
+
 
 ## Reference files in the bucket
 
