@@ -1,5 +1,5 @@
 # =============================================================================
-# Immune cell scores across medulloblastoma molecular subtypes
+# Medulloblastoma subtype immune cell analysis
 # J. Perdomo, 2026-12-06
 # =============================================================================
 # Question: do WNT, SHH, Group3 and Group4 tumors differ in immune/stromal cell

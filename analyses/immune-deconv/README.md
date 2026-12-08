@@ -49,6 +49,41 @@ results/{deconv_method}_output.rds
 
 For `xCell`, the results in the rds file are predicted immune scores per cell type per input sample. These scores are not actual cell fractions but arbitrary scores representing enrichment of the cell types which can be compared across various cancer/gtex groups. The `quanTIseq` results, in contrast, provide an absolute score that can be interpreted as a cell fraction and the results in the rds file are the absolute scores per cell type per input sample. Depending on the user requirements, the output can also be used to create various visualizations. 
 
+#### 02-mb-subtype-immune-cell-analysis.R
+
+1 . Inputs from data download
+
+```
+results/{deconv_method}_output.rds
+data/histologies.tsv
+```
+
+2. Function
+
+This script analyzes the immune cell content across different medulloblastoma molecular subtypes. It uses the deconvolution results from `01-immune-deconv.R` and the clinical data to perform statistical tests and generate visualizations.
+
+3. Output: 
+
+```
+results/mb_subtype_{deconv_method}_all_plots.pdf
+results/mb_subtype_{deconv_method}_kruskal.tsv
+results/mb_subtype_{deconv_method}_pairwise_wilcox.tsv
+results/mb_subtype_{deconv_method}_sample_counts.tsv
+results/mb_subtype_{deconv_method}_cell_type_filters.tsv
+results/mb_subtype_{deconv_method}_pca_scores.tsv
+```
+
+- `all_plots.pdf`: page 1 has boxplots of all cell types by subtype, ordered
+  by significance. Page 2 has a heatmap of median scores per subtype
+  (z-scored across subtypes) and a PCA of the overall immune profile.
+- `kruskal.tsv`: Kruskal-Wallis p-value and BH-adjusted p-value per cell type.
+- `pairwise_wilcox.tsv`: BH-adjusted pairwise Wilcoxon p-values per cell type
+  for each pair of subtypes.
+- `sample_counts.tsv`: number of samples per subtype.
+- `cell_type_filters.tsv`: per cell type, the fraction of samples with a
+  non-zero score and whether it passes the prevalence and significance filters.
+- `pca_scores.tsv`: PC1 and PC2 coordinates for each sample.
+
 ### Running the analysis
 
 The following script will run the full analysis using either of the two methods of choice: `xCell` or `quanTIseq`. `xCell` is run by default, so to select `quanTIseq`, see code option in chunk below.
