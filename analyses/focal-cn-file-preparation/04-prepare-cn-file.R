@@ -259,9 +259,12 @@ if(xy_flag){
   sex_chrom_annotated <- annotate_in_slices(cnv_sex_chrom_df, function(cnv_each) {
     # Merge and annotated X&Y
     sex_chrom_annotated_cn_each <- process_annotate_overlaps(cnv_df = cnv_each, exon_granges = gencode_gr, gene_df = gencode_df) %>%
-      # mark possible deep loss in sex chromosome
+      # mark possible deep loss in sex chromosome; a call without status (no
+      # sex for the sample, see 01-add-ploidy-cnvkit.Rmd) stays NA (#191).
+      # status is a factor with an NA level (addNA in process_annotate_overlaps),
+      # on which is.na() is FALSE, hence as.character()
       dplyr::mutate(status = dplyr::case_when(
-        copy_number == 0  ~ "deep deletion",
+        copy_number == 0 & !is.na(as.character(status)) ~ "deep deletion",
         TRUE ~ as.character(status))
       )
 

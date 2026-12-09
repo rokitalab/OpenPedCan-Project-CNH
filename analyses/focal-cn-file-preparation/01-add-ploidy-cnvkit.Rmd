@@ -28,10 +28,11 @@ histologies_df <- readr::read_tsv(histologies_file, guess_max = 100000)
 
 # Edits for https://github.com/PediatricOpenTargets/ticket-tracker/issues/177
 ```{r}
-# Filter to WXS tumor with no germline sex estimate
+# Filter to tumors with no germline sex estimate (NA or "Unknown"; #191: the
+# CNVkit file also has WGS and targeted sequencing tumors with "Unknown")
 no_estimate <- histologies_df %>% 
-  filter(sample_type == "Tumor" & experimental_strategy == "WXS" &
-           is.na(germline_sex_estimate)) %>%
+  filter(sample_type == "Tumor" &
+           (is.na(germline_sex_estimate) | germline_sex_estimate == "Unknown")) %>%
   select(-germline_sex_estimate)
 
 # Extract participant ID with no germline sex estimate
@@ -43,8 +44,10 @@ no_estimate_participants <- no_estimate %>%
 # Use Kids_First_Participant_ID for filtering samples that have WGS, when WXS was performed
 no_estimate_participants_match_wgs <- histologies_df %>% 
   filter(Kids_First_Participant_ID %in% no_estimate_participants & 
-           experimental_strategy == "WGS" & sample_type == "Tumor") %>% 
-  select(Kids_First_Participant_ID, germline_sex_estimate)
+           experimental_strategy == "WGS" & sample_type == "Tumor" &
+           germline_sex_estimate %in% c("Male", "Female")) %>% 
+  select(Kids_First_Participant_ID, germline_sex_estimate) %>%
+  distinct()
 
 # Merge data that was fixed with WGS germline sex estimate
 no_estimate_fixed_through_wgs <- left_join(no_estimate, no_estimate_participants_match_wgs
@@ -88,9 +91,40 @@ histologies_df_final <- histologies_df_rm %>%
 
 ```{r}
 add_ploidy_df <- histologies_df_final  %>%
-  select(Kids_First_Biospecimen_ID, tumor_ploidy, germline_sex_estimate) %>%
+  select(Kids_First_Biospecimen_ID, tumor_ploidy, germline_sex_estimate,
+         cohort, experimental_strategy) %>%
   inner_join(cnvkit_df, by = c("Kids_First_Biospecimen_ID" = "ID")) %>%
   select(-tumor_ploidy, -germline_sex_estimate, everything())
+```
+
+### Copy number of chrX in males (#191)
+
+The CNVkit log2 ratios (`seg.mean`) are relative to a diploid X, so one normal
+X in a male is log2 -1 (as in the WGS consensus). But `copy.num` on male chrX
+was computed as if the reference were haploid X (round(2^log2)), so a normal
+male X has copy number 0. On the autosomes and female chrX, `copy.num` is
+round(2 * 2^log2). Here `copy.num` of male chrX is recomputed the same way, so a
+normal male X has copy number 1; `seg.mean` and chrY (always haploid) are left
+as they are.
+
+TARGET WXS is left out: its male chrX log2 values are not consistently around
+-1 (median -0.38), so the reference may differ by sample (see #191).
+
+```{r}
+male_x <- add_ploidy_df$germline_sex_estimate %in% "Male" &
+  add_ploidy_df$chrom == "chrX" &
+  !(add_ploidy_df$cohort %in% "TARGET" &
+      add_ploidy_df$experimental_strategy %in% "WXS")
+
+add_ploidy_df %>%
+  filter(male_x) %>%
+  count(old_copy_num = pmin(copy.num, 3),
+        new_copy_num = pmin(round(2 * 2^seg.mean), 3),
+        name = "segments")
+
+add_ploidy_df <- add_ploidy_df %>%
+  mutate(copy.num = if_else(male_x, round(2 * 2^seg.mean), copy.num)) %>%
+  select(-cohort, -experimental_strategy)
 ```
 
 ### Add status column
