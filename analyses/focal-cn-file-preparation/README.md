@@ -26,6 +26,10 @@ Running the following from the root directory of the repository will run the ste
 RUN_ORIGINAL=1 bash analyses/focal-cn-file-preparation/run-prepare-cn.sh
 ```
 
+With `RUN_ORIGINAL=1`, the three annotation runs of `04-prepare-cn-file.R` (CNVkit WXS, Control-FREEC WXS and Control-FREEC tumor-only) run at the same time, and so do the two merges of `07-consensus-annotated-merge.R`.
+`04-prepare-cn-file.R` also annotates its slices of 100 samples in parallel: `OPC_FOCAL_CN_CORES` sets how many at once (default: the number of cores, up to 8). The results are bound in slice order, so the output files do not depend on the number of cores.
+Full cohort with `RUN_ORIGINAL=1 OPC_BASE_SUBTYPING=1` on a 32-core, 123 GB machine: 28 min one step after the other, 12 min in parallel, with byte-identical results.
+
 ### Scripts and notebooks
 
 * `01-add-ploidy-cnvkit.Rmd` - The two CNV callers, CNVkit and ControlFreeC, do not handle ploidy in the same way ([A Note on Ploidy](https://github.com/AlexsLemonade/OpenPedCan-analysis/blob/de661fbe740717472fcf01c7d9b74fe1b946aece/doc/data-formats.md#a-note-on-ploidy) in the Data Formats documentation).

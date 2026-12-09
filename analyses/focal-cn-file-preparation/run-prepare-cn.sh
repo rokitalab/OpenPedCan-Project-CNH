@@ -75,64 +75,95 @@ Rscript --vanilla -e "rmarkdown::render('06-find-recurrent-calls.Rmd', clean = T
 # (e.g., CNVkit, ControlFreeC)
 if [ "$RUN_ORIGINAL" -gt "0" ]
 then
-  
-  echo "prep CNVkit WXS data"
-  # Prep the CNVkit data
-  Rscript --vanilla -e "rmarkdown::render('01-add-ploidy-cnvkit.Rmd', clean = TRUE)"
-  
-  echo "annotate CNVkit WXS CNVs"
-  # Run annotation step for CNVkit WXS only
-  Rscript --vanilla 04-prepare-cn-file.R \
-  --cnv_file ${results_dir}/cnvkit_with_status.tsv \
-  --gtf_file $gtf_file \
-  --metadata $histologies_file \
-  --filename_lead "cnvkit_annotated_cn" \
-  --seg \
-  --runWXSonly
-  
-  echo "annotate FREEC WXS CNVs"
-  # Run annotation step for ControlFreeC
-  Rscript --vanilla 04-prepare-cn-file.R \
-  --cnv_file ${data_dir}/cnv-controlfreec.tsv.gz \
-  --gtf_file $gtf_file \
-  --metadata $histologies_file \
-  --filename_lead "controlfreec_annotated_cn" \
-  --controlfreec \
-  --runWXSonly
-  
-  echo "annotate CNVkit tumor only CNVs"
-  # Run annotation step for ControlFreeC tumor only
-  Rscript --vanilla 04-prepare-cn-file.R \
-  --cnv_file ${data_dir}/cnv-controlfreec-tumor-only.tsv.gz \
-  --gtf_file $gtf_file \
-  --metadata $histologies_file \
-  --filename_lead "freec-tumor-only_annotated_cn" \
-  --controlfreec
 
-results_dir=./results
+  # The three annotation runs do not depend on each other, nor do the two
+  # merges: each group runs at the same time (each annotation also annotates
+  # its slices of samples in parallel, see OPC_FOCAL_CN_CORES in
+  # 04-prepare-cn-file.R). run_all waits for all of them and stops if one failed.
+  run_all() {
+    local pids=() failed=0
+    for step in "$@"; do
+      "$step" &
+      pids+=($!)
+    done
+    for pid in "${pids[@]}"; do
+      wait "$pid" || failed=1
+    done
+    if [ "$failed" -ne 0 ]; then
+      echo "A step failed; see the messages above" >&2
+      exit 1
+    fi
+  }
 
-  echo "merge annotated files with cnvkit WXS"
-  # Run merging for all annotated files 
-  Rscript --vanilla 07-consensus-annotated-merge.R \
-  --cnvkit_auto ${results_dir}/cnvkit_annotated_cn_wxs_autosomes.tsv.gz \
-  --cnvkit_x_and_y ${results_dir}/cnvkit_annotated_cn_wxs_x_and_y.tsv.gz \
-  --consensus_auto ${results_dir}/consensus_seg_annotated_cn_autosomes.tsv.gz \
-  --consensus_x_and_y ${results_dir}/consensus_seg_annotated_cn_x_and_y.tsv.gz \
-  --cnv_tumor_auto ${results_dir}/freec-tumor-only_annotated_cn_autosomes.tsv.gz \
-  --cnv_tumor_x_and_y ${results_dir}/freec-tumor-only_annotated_cn_x_and_y.tsv.gz \
-  --cnvkitWXS TRUE \
-  --outdir ${results_dir}
-  
-  echo "merge annotated files with freec WXS"
-  # Run merging for all annotated files 
-  Rscript --vanilla 07-consensus-annotated-merge.R \
-  --freec_auto ${results_dir}/controlfreec_annotated_cn_wxs_autosomes.tsv.gz \
-  --freec_x_and_y ${results_dir}/controlfreec_annotated_cn_wxs_x_and_y.tsv.gz \
-  --consensus_auto ${results_dir}/consensus_seg_annotated_cn_autosomes.tsv.gz \
-  --consensus_x_and_y ${results_dir}/consensus_seg_annotated_cn_x_and_y.tsv.gz \
-  --cnv_tumor_auto ${results_dir}/freec-tumor-only_annotated_cn_autosomes.tsv.gz \
-  --cnv_tumor_x_and_y ${results_dir}/freec-tumor-only_annotated_cn_x_and_y.tsv.gz \
-  --cnvkitWXS FALSE \
-  --outdir ${results_dir}
+  annotate_cnvkit() {
+    echo "prep CNVkit WXS data"
+    # Prep the CNVkit data
+    Rscript --vanilla -e "rmarkdown::render('01-add-ploidy-cnvkit.Rmd', clean = TRUE)"
+
+    echo "annotate CNVkit WXS CNVs"
+    # Run annotation step for CNVkit WXS only
+    Rscript --vanilla 04-prepare-cn-file.R \
+    --cnv_file ${results_dir}/cnvkit_with_status.tsv \
+    --gtf_file $gtf_file \
+    --metadata $histologies_file \
+    --filename_lead "cnvkit_annotated_cn" \
+    --seg \
+    --runWXSonly
+  }
+
+  annotate_freec() {
+    echo "annotate FREEC WXS CNVs"
+    # Run annotation step for ControlFreeC
+    Rscript --vanilla 04-prepare-cn-file.R \
+    --cnv_file ${data_dir}/cnv-controlfreec.tsv.gz \
+    --gtf_file $gtf_file \
+    --metadata $histologies_file \
+    --filename_lead "controlfreec_annotated_cn" \
+    --controlfreec \
+    --runWXSonly
+  }
+
+  annotate_freec_tumor_only() {
+    echo "annotate FREEC tumor only CNVs"
+    # Run annotation step for ControlFreeC tumor only
+    Rscript --vanilla 04-prepare-cn-file.R \
+    --cnv_file ${data_dir}/cnv-controlfreec-tumor-only.tsv.gz \
+    --gtf_file $gtf_file \
+    --metadata $histologies_file \
+    --filename_lead "freec-tumor-only_annotated_cn" \
+    --controlfreec
+  }
+
+  run_all annotate_cnvkit annotate_freec annotate_freec_tumor_only
+
+  merge_with_cnvkit() {
+    echo "merge annotated files with cnvkit WXS"
+    # Run merging for all annotated files
+    Rscript --vanilla 07-consensus-annotated-merge.R \
+    --cnvkit_auto ${results_dir}/cnvkit_annotated_cn_wxs_autosomes.tsv.gz \
+    --cnvkit_x_and_y ${results_dir}/cnvkit_annotated_cn_wxs_x_and_y.tsv.gz \
+    --consensus_auto ${results_dir}/consensus_seg_annotated_cn_autosomes.tsv.gz \
+    --consensus_x_and_y ${results_dir}/consensus_seg_annotated_cn_x_and_y.tsv.gz \
+    --cnv_tumor_auto ${results_dir}/freec-tumor-only_annotated_cn_autosomes.tsv.gz \
+    --cnv_tumor_x_and_y ${results_dir}/freec-tumor-only_annotated_cn_x_and_y.tsv.gz \
+    --cnvkitWXS TRUE \
+    --outdir ${results_dir}
+  }
+
+  merge_with_freec() {
+    echo "merge annotated files with freec WXS"
+    # Run merging for all annotated files
+    Rscript --vanilla 07-consensus-annotated-merge.R \
+    --freec_auto ${results_dir}/controlfreec_annotated_cn_wxs_autosomes.tsv.gz \
+    --freec_x_and_y ${results_dir}/controlfreec_annotated_cn_wxs_x_and_y.tsv.gz \
+    --consensus_auto ${results_dir}/consensus_seg_annotated_cn_autosomes.tsv.gz \
+    --consensus_x_and_y ${results_dir}/consensus_seg_annotated_cn_x_and_y.tsv.gz \
+    --cnv_tumor_auto ${results_dir}/freec-tumor-only_annotated_cn_autosomes.tsv.gz \
+    --cnv_tumor_x_and_y ${results_dir}/freec-tumor-only_annotated_cn_x_and_y.tsv.gz \
+    --cnvkitWXS FALSE \
+    --outdir ${results_dir}
+  }
+
+  run_all merge_with_cnvkit merge_with_freec
 
 fi
