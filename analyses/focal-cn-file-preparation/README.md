@@ -35,7 +35,10 @@ Full cohort with `RUN_ORIGINAL=1 OPC_BASE_SUBTYPING=1` on a 32-core, 123 GB mach
 * `01-add-ploidy-cnvkit.Rmd` - The two CNV callers, CNVkit and ControlFreeC, do not handle ploidy in the same way ([A Note on Ploidy](https://github.com/AlexsLemonade/OpenPedCan-analysis/blob/de661fbe740717472fcf01c7d9b74fe1b946aece/doc/data-formats.md#a-note-on-ploidy) in the Data Formats documentation).
   This notebook adds the ploidy inferred via ControlFreeC to the CNVkit data and adds a status column that defines gain and loss broadly.
 - Specifically, segments with copy number fewer than ploidy are losses, segments with copy number greater than ploidy are marked as a gain, and segments where copy number is equal to ploidy are marked as neutral. 
-- Additionally, WXS samples were updated to use either `germline_sex_estimate` from matched WGS samples or `reported_gender` for xy chromosome copy number calls.
+- Additionally, tumors without a germline sex estimate (NA or `Unknown`, any sequencing strategy) use the `germline_sex_estimate` of a WGS tumor of the same participant or, if there is none, `reported_gender` for the chrX and chrY calls. Samples with neither keep NA status on chrX and chrY.
+- Male chrX copy number ([#191](https://github.com/rokitalab/OpenPedCan-Project-CNH/issues/191)): the CNVkit log2 ratios (`seg.mean`) are relative to a diploid X, so one normal X in a male is log2 -1, as in the WGS consensus. But the `copy.num` of male chrX in the CNVkit file was computed as if the reference were haploid X (round(2^log2)), so a normal male X had copy number 0 and was called a loss (deep deletion in the gene-level files).
+  This notebook recomputes male chrX `copy.num` as round(2 × 2^log2), as on the autosomes and female chrX; `seg.mean` and chrY (always haploid) are unchanged.
+  TARGET WXS is left out: its male chrX log2 values are not consistently around -1 (median -0.38), so the reference may differ by sample. Until that is resolved, the status of male chrX in TARGET WXS is NA.
   (Note that [the logic around sex chromosomes in males when ploidy = 3 leaves something to be desired](https://github.com/AlexsLemonade/OpenPedCan-analysis/pull/259#discussion_r345354403)).
 
 * `02-add-ploidy-consensus.Rmd` - This is very similar to the CNVkit file prep (`01-add-ploidy-cnvkit.Rmd`).
@@ -55,6 +58,7 @@ See the notebook for more information. This notebook also prepares lists of copy
   | biospecimen_id | status | copy_number | ploidy | ensembl | gene_symbol | cytoband | pct_overlap |
   |----------------|--------|-------------|--------|---------|-------------|----------|-------------|
   The `status` values are lowercase (`gain`, `loss`, `neutral`, `amplification`, `deep deletion`). The Control-FREEC tumor-only input reports `Gain`, `Loss` and `Neutral`, which `04-prepare-cn-file.R` lowercases when it reads the file (v15 released with both spellings).
+  Copy number 0 becomes `deep deletion`, except on chrX and chrY when the call has no status (no sex for the sample, or male chrX in TARGET WXS, see `01-add-ploidy-cnvkit.Rmd`): those calls stay NA.
 
   Any segment that is copy neutral is filtered out of this table. In addition, [any segments with copy number > (2 * ploidy) are marked as amplifications](https://github.com/AlexsLemonade/OpenPedCan-analysis/blob/e2058dd43d9b1dd41b609e0c3429c72f79ff3be6/analyses/focal-cn-file-preparation/03-prepare-cn-file.R#L275) in the `status` column.
   

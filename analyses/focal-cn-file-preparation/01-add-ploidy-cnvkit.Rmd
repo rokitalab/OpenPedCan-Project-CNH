@@ -108,13 +108,16 @@ normal male X has copy number 1; `seg.mean` and chrY (always haploid) are left
 as they are.
 
 TARGET WXS is left out: its male chrX log2 values are not consistently around
--1 (median -0.38), so the reference may differ by sample (see #191).
+-1 (median -0.38), so the reference may differ by sample (see #191). Until that
+is resolved, the status of male chrX in TARGET WXS is NA (below).
 
 ```{r}
-male_x <- add_ploidy_df$germline_sex_estimate %in% "Male" &
+target_wxs_male_x <- add_ploidy_df$germline_sex_estimate %in% "Male" &
   add_ploidy_df$chrom == "chrX" &
-  !(add_ploidy_df$cohort %in% "TARGET" &
-      add_ploidy_df$experimental_strategy %in% "WXS")
+  add_ploidy_df$cohort %in% "TARGET" &
+  add_ploidy_df$experimental_strategy %in% "WXS"
+male_x <- add_ploidy_df$germline_sex_estimate %in% "Male" &
+  add_ploidy_df$chrom == "chrX" & !target_wxs_male_x
 
 add_ploidy_df %>%
   filter(male_x) %>%
@@ -123,7 +126,8 @@ add_ploidy_df %>%
         name = "segments")
 
 add_ploidy_df <- add_ploidy_df %>%
-  mutate(copy.num = if_else(male_x, round(2 * 2^seg.mean), copy.num)) %>%
+  mutate(copy.num = if_else(male_x, round(2 * 2^seg.mean), copy.num),
+         target_wxs_male_x = target_wxs_male_x) %>%
   select(-cohort, -experimental_strategy)
 ```
 
@@ -151,6 +155,8 @@ add_autosomes_df <- add_ploidy_df %>%
 add_xy_df <- add_ploidy_df %>%
   filter(chrom %in% c("chrX", "chrY")) %>%  
   mutate(status = case_when(
+    # male chrX of TARGET WXS: copy number not reliable yet (#191)
+    target_wxs_male_x ~ NA_character_,
     germline_sex_estimate == "Male" & copy.num < (0.5 * tumor_ploidy) ~ "loss",
     germline_sex_estimate == "Male" & copy.num > (0.5 * tumor_ploidy) ~ "gain",
     germline_sex_estimate == "Male" & copy.num == (0.5 * tumor_ploidy) ~ "neutral",
@@ -165,7 +171,7 @@ add_xy_df <- add_ploidy_df %>%
   ))
 
 add_status_df <- dplyr::bind_rows(add_autosomes_df, add_xy_df) %>%
-  dplyr::select(-germline_sex_estimate)
+  dplyr::select(-germline_sex_estimate, -target_wxs_male_x)
 ```
 
 ### Write to `scratch`
