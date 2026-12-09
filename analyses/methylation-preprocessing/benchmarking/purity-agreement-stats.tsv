@@ -1,3 +1,0 @@
-metric	n	mean_in_house	sd_in_house	mean_previous	sd_previous	bias	sd_diff	se_diff	loa_lower	loa_upper	mae	rmse	max_abs_diff	mean_abs_pct_diff	max_abs_pct_diff	pearson_r	ccc
-ABSOLUTE	30	0.49048	0.1034	0.49856	0.1076	-0.008077	0.010959	0.0020008	-0.029556	0.013402	0.010848	0.013466	0.035012	2.179	6.0366	0.9954	0.9916
-ESTIMATE	30	0.80944	0.087902	0.81521	0.091594	-0.005766	0.0063368	0.0011569	-0.018186	0.0066542	0.0075683	0.008489	0.015858	0.91755	1.769	0.99835	0.99538
