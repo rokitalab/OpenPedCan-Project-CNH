@@ -43,57 +43,62 @@ else
   histologies_file=${data_dir}/histologies.tsv
 fi
 
-echo "add ploidy to consensus"
-# Prep the consensus SEG file data
-Rscript --vanilla -e "rmarkdown::render('02-add-ploidy-consensus.Rmd', clean = TRUE)"
+# Steps that do not depend on each other run at the same time: with
+# RUN_ORIGINAL=1, the consensus steps (02 to 06) and the three annotations of
+# the original callers, then the two merges (07). Each annotation also
+# annotates its slices of samples in parallel (OPC_FOCAL_CN_CORES in
+# 04-prepare-cn-file.R). run_all waits for all of them and stops if one failed.
+run_all() {
+  local pids=() failed=0
+  for step in "$@"; do
+    "$step" &
+    pids+=($!)
+  done
+  for pid in "${pids[@]}"; do
+    wait "$pid" || failed=1
+  done
+  if [ "$failed" -ne 0 ]; then
+    echo "A step failed; see the messages above" >&2
+    exit 1
+  fi
+}
 
-echo "Coverage of the cytobands by the segments of each sample"
-# Coverage of the UCSC cytobands by each sample bed file in
-# `scratch/cytoband_status` -- these files are generated in
-# `02-add-ploidy-consensus.Rmd`
-Rscript --vanilla util/cytoband-coverage.R ../../scratch "$cytoband_file"
 
-echo "Determine the dominant status for each chromosome arm and compare with GISTIC's arm status calls"
-Rscript --vanilla -e "rmarkdown::render('03-add-cytoband-status-consensus.Rmd', clean = TRUE)"
+# Consensus SEG file: ploidy and status, cytoband status, gene annotation,
+# most focal units and recurrent calls
+consensus_steps() {
+  echo "add ploidy to consensus"
+  # Prep the consensus SEG file data
+  Rscript --vanilla -e "rmarkdown::render('02-add-ploidy-consensus.Rmd', clean = TRUE)"
 
-echo "Run annotation step for consensus file"
-Rscript --vanilla 04-prepare-cn-file.R \
---cnv_file ${results_dir}/consensus_seg_with_status.tsv \
---gtf_file $gtf_file \
---metadata $histologies_file \
---filename_lead "consensus_seg_annotated_cn" \
---seg
+  echo "Coverage of the cytobands by the segments of each sample"
+  # Coverage of the UCSC cytobands by each sample bed file in
+  # `scratch/cytoband_status` -- these files are generated in
+  # `02-add-ploidy-consensus.Rmd`
+  Rscript --vanilla util/cytoband-coverage.R ../../scratch "$cytoband_file"
 
-echo "Define most focal units of recurrent CNVs"
-Rscript --vanilla -e "rmarkdown::render('05-define-most-focal-cn-units.Rmd', clean = TRUE)"
+  echo "Determine the dominant status for each chromosome arm and compare with GISTIC's arm status calls"
+  Rscript --vanilla -e "rmarkdown::render('03-add-cytoband-status-consensus.Rmd', clean = TRUE)"
 
-echo "Define the recurrent calls"
-Rscript --vanilla -e "rmarkdown::render('06-find-recurrent-calls.Rmd', clean = TRUE)"
+  echo "Run annotation step for consensus file"
+  Rscript --vanilla 04-prepare-cn-file.R \
+  --cnv_file ${results_dir}/consensus_seg_with_status.tsv \
+  --gtf_file $gtf_file \
+  --metadata $histologies_file \
+  --filename_lead "consensus_seg_annotated_cn" \
+  --seg
 
+  echo "Define most focal units of recurrent CNVs"
+  Rscript --vanilla -e "rmarkdown::render('05-define-most-focal-cn-units.Rmd', clean = TRUE)"
+
+  echo "Define the recurrent calls"
+  Rscript --vanilla -e "rmarkdown::render('06-find-recurrent-calls.Rmd', clean = TRUE)"
+}
 
 # if we want to process the CNV data from the original callers
 # (e.g., CNVkit, ControlFreeC)
 if [ "$RUN_ORIGINAL" -gt "0" ]
 then
-
-  # The three annotation runs do not depend on each other, nor do the two
-  # merges: each group runs at the same time (each annotation also annotates
-  # its slices of samples in parallel, see OPC_FOCAL_CN_CORES in
-  # 04-prepare-cn-file.R). run_all waits for all of them and stops if one failed.
-  run_all() {
-    local pids=() failed=0
-    for step in "$@"; do
-      "$step" &
-      pids+=($!)
-    done
-    for pid in "${pids[@]}"; do
-      wait "$pid" || failed=1
-    done
-    if [ "$failed" -ne 0 ]; then
-      echo "A step failed; see the messages above" >&2
-      exit 1
-    fi
-  }
 
   annotate_cnvkit() {
     echo "prep CNVkit WXS data"
@@ -134,7 +139,7 @@ then
     --controlfreec
   }
 
-  run_all annotate_cnvkit annotate_freec annotate_freec_tumor_only
+  run_all consensus_steps annotate_cnvkit annotate_freec annotate_freec_tumor_only
 
   merge_with_cnvkit() {
     echo "merge annotated files with cnvkit WXS"
@@ -166,4 +171,6 @@ then
 
   run_all merge_with_cnvkit merge_with_freec
 
+else
+  consensus_steps
 fi

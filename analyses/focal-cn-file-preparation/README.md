@@ -26,9 +26,9 @@ Running the following from the root directory of the repository will run the ste
 RUN_ORIGINAL=1 bash analyses/focal-cn-file-preparation/run-prepare-cn.sh
 ```
 
-With `RUN_ORIGINAL=1`, the three annotation runs of `04-prepare-cn-file.R` (CNVkit WXS, Control-FREEC WXS and Control-FREEC tumor-only) run at the same time, and so do the two merges of `07-consensus-annotated-merge.R`.
+With `RUN_ORIGINAL=1`, the consensus steps (02 to 06) and the three annotation runs of `04-prepare-cn-file.R` for the original callers (CNVkit WXS, Control-FREEC WXS and Control-FREEC tumor-only) run at the same time, then the two merges of `07-consensus-annotated-merge.R`.
 `04-prepare-cn-file.R` also annotates its slices of 100 samples in parallel: `OPC_FOCAL_CN_CORES` sets how many at once (default: the number of cores, up to 8). The results are bound in slice order, so the output files do not depend on the number of cores.
-Full cohort with `RUN_ORIGINAL=1 OPC_BASE_SUBTYPING=1` on a 32-core, 123 GB machine: 28 min one step after the other, 12 min in parallel, with byte-identical results.
+Full cohort with `RUN_ORIGINAL=1 OPC_BASE_SUBTYPING=1` on a 32-core, 123 GB machine: 28 min one step after the other, 8 min in parallel, with byte-identical results.
 
 ### Scripts and notebooks
 
