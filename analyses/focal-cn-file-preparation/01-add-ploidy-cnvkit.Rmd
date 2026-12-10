@@ -100,7 +100,11 @@ add_ploidy_df <- histologies_df_final  %>%
 ### chrX of the CNVkit tumors (#191)
 
 **Targeted sequencing panels are not used** for copy number: their tumors are
-removed here (they are also removed from the release files).
+removed here (they are also removed from the release files). This includes 117
+Mioncoseq tumors labelled WXS that were captured with the onco1500 (OncoSeq)
+gene panel, listed in `input/mioncoseq-onco1500-panel-tumors.tsv`, until their
+`experimental_strategy` is corrected upstream
+([opc-histologies-qc#67](https://github.com/rokitalab/opc-histologies-qc/issues/67)).
 
 **Reference built with the wrong sex.** For each tumor-normal pair, CNVkit 0.9.3
 builds the reference from the matched normal and infers the normal's sex from
@@ -168,11 +172,19 @@ chrx_shift <- chrx_ref %>%
   distinct(tumor, shift)
 stopifnot(!anyDuplicated(chrx_shift$tumor))
 
+panel_tumors <- readr::read_tsv(file.path("input", "mioncoseq-onco1500-panel-tumors.tsv")) %>%
+  pull(Kids_First_Biospecimen_ID)
+
 add_ploidy_df %>%
-  count(experimental_strategy, targeted = experimental_strategy == "Targeted Sequencing")
+  distinct(Kids_First_Biospecimen_ID, experimental_strategy) %>%
+  count(experimental_strategy,
+        panel = experimental_strategy == "Targeted Sequencing" |
+          Kids_First_Biospecimen_ID %in% panel_tumors,
+        name = "tumors")
 
 add_ploidy_df <- add_ploidy_df %>%
-  filter(experimental_strategy != "Targeted Sequencing") %>%
+  filter(experimental_strategy != "Targeted Sequencing",
+         !Kids_First_Biospecimen_ID %in% panel_tumors) %>%
   left_join(chrx_shift, by = c("Kids_First_Biospecimen_ID" = "tumor")) %>%
   mutate(
     # a segment outside the pseudoautosomal regions (by its midpoint)
