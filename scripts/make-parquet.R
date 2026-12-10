@@ -4,7 +4,8 @@
 # Write parquet copies of the large OpenPedCan release tables, for querying
 # with duckdb / duckplyr / arrow (locally or from S3) without reading the whole
 # TSV or RDS file. The TSV / RDS files stay the source of truth; the parquet
-# tables are generated from them and checked against them (row counts).
+# tables are generated from them and checked against them (row counts). The
+# script stops with an error if a source file is missing or a row count differs.
 #
 # Output: data/<release>/parquet/<table>.parquet, plus
 #   manifest.tsv         table, source file, rows, columns, size, md5
@@ -80,7 +81,23 @@ methyl_tables <- list(
 )
 
 only <- Sys.getenv("PARQUET_TABLES", "")
-keep <- function(name) only == "" || name %in% strsplit(only, ",")[[1]]
+only_names <- trimws(strsplit(only, ",")[[1]])
+keep <- function(name) only == "" || name %in% only_names
+known <- vapply(c(tsv_tables, rds_tables, methyl_tables), `[[`, character(1), 1)
+unknown <- setdiff(only_names, known)
+if (length(unknown) > 0) {
+  stop("Unknown table(s) in PARQUET_TABLES: ", paste(unknown, collapse = ", "),
+       "\nKnown tables: ", paste(known, collapse = ", "))
+}
+
+# A release must not ship without one of its parquet tables: stop if a source
+# file is missing (set PARQUET_TABLES to convert only some tables)
+check_source <- function(name, src) {
+  if (!file.exists(src)) {
+    stop("Source of ", name, " not found: ", src,
+         "\nDownload it, or set PARQUET_TABLES to the tables to convert")
+  }
+}
 
 # duckdb >= 1.5.6 prints a note about its temporary extension directory unless
 # shared_home is set; older versions do not have the argument
@@ -114,7 +131,7 @@ for (t in tsv_tables) {
   if (!keep(name)) next
   src <- file.path(data_dir, t[[2]])
   out <- file.path(out_dir, paste0(name, ".parquet"))
-  if (!file.exists(src)) { message("Skipping ", name, ": ", src, " not found"); next }
+  check_source(name, src)
   message("Converting ", name)
   replace_sql <- if (length(t) >= 5) sprintf(" REPLACE (%s)", t[[5]]) else ""
   invisible(dbExecute(con, sprintf(
@@ -135,7 +152,7 @@ for (t in rds_tables) {
   if (!keep(name)) next
   src <- file.path(data_dir, t[[2]])
   out <- file.path(out_dir, paste0(name, ".parquet"))
-  if (!file.exists(src)) { message("Skipping ", name, ": ", src, " not found"); next }
+  check_source(name, src)
   message("Converting ", name)
   mat <- readRDS(src)
   df <- data.frame(gene_symbol = rownames(mat), mat, check.names = FALSE,
@@ -156,7 +173,7 @@ for (t in methyl_tables) {
   if (!keep(name)) next
   src <- file.path(data_dir, t[[2]])
   out <- file.path(out_dir, paste0(name, ".parquet"))
-  if (!file.exists(src)) { message("Skipping ", name, ": ", src, " not found"); next }
+  check_source(name, src)
   message("Converting ", name)
   mat <- readRDS(src)
   if (!"Probe_ID" %in% colnames(mat)) {
@@ -209,6 +226,18 @@ if (only != "" && file.exists(manifest_file)) {
 }
 write.table(manifest_df, file.path(out_dir, "manifest.tsv"), sep = "\t",
             quote = FALSE, row.names = FALSE)
+# A parquet file with a different number of rows than its source is
+# incomplete: stop (after writing manifest.tsv, to inspect) and do not write
+# md5sum-parquet.txt, so the folder is not mistaken for a finished one
+mismatch <- manifest_df[!manifest_df$row_count_matches %in% TRUE, ]
+if (nrow(mismatch) > 0) {
+  unlink(file.path(out_dir, "md5sum-parquet.txt"))
+  dbDisconnect(con, shutdown = TRUE)
+  stop("Row counts differ from the source for: ",
+       paste(sprintf("%s (%s parquet vs %s source rows)", mismatch$table,
+                     mismatch$rows, mismatch$source_rows), collapse = "; "),
+       "\nSee ", manifest_file)
+}
 files <- list.files(out_dir, pattern = "\\.parquet$", full.names = TRUE)
 writeLines(paste(unname(tools::md5sum(files)), basename(files), sep = "  "),
            file.path(out_dir, "md5sum-parquet.txt"))
