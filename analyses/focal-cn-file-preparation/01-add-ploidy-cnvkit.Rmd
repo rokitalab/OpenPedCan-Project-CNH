@@ -126,7 +126,9 @@ are kept.
 (or, without one, reported gender) Female, but the chrX depth of the normal in
 their CNVkit task is male. Which one is right is not known here, so these
 tumors are treated as having no sex: their chrX and chrY calls have no status.
-The table below counts them.
+The table below counts them. A WXS tumor whose task reference has not been
+checked (not in the table; at present 20 Mioncoseq exomes whose CNVkit files
+could not be read) is treated the same way until it is added.
 
 **Copy number of male chrX.** The log2 ratios are relative to a diploid X, so
 one normal X in a male is log2 -1, as in the WGS consensus. But CNVkit's `call`
@@ -160,9 +162,18 @@ sex_conflict <- add_ploidy_df %>%
          tolower(germline_sex_estimate) != normal_sex)
 sex_conflict %>%
   count(germline_sex_estimate, normal_sex, name = "tumors")
+# a WXS tumor whose task reference has not been checked (not in the table)
+# may have a reference built with the wrong sex: it has no sex here either
+no_reference <- add_ploidy_df %>%
+  filter(experimental_strategy == "WXS",
+         !Kids_First_Biospecimen_ID %in% chrx_ref$tumor) %>%
+  distinct(Kids_First_Biospecimen_ID, cohort)
+no_reference %>%
+  count(cohort, name = "WXS tumors without a checked reference")
 add_ploidy_df <- add_ploidy_df %>%
   mutate(germline_sex_estimate = if_else(
-    Kids_First_Biospecimen_ID %in% sex_conflict$Kids_First_Biospecimen_ID,
+    Kids_First_Biospecimen_ID %in% c(sex_conflict$Kids_First_Biospecimen_ID,
+                                     no_reference$Kids_First_Biospecimen_ID),
     NA_character_, germline_sex_estimate))
 
 chrx_shift <- chrx_ref %>%
