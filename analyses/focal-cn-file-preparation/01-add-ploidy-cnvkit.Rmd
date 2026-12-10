@@ -127,8 +127,8 @@ are kept.
 their CNVkit task is male. Which one is right is not known here, so these
 tumors are treated as having no sex: their chrX and chrY calls have no status.
 The table below counts them. A WXS tumor whose task reference has not been
-checked (not in the table; at present 20 Mioncoseq exomes whose CNVkit files
-could not be read) is treated the same way until it is added.
+checked (not in the table; at present none) is treated the same way until it
+is added.
 
 **Copy number of male chrX.** The log2 ratios are relative to a diploid X, so
 one normal X in a male is log2 -1, as in the WGS consensus. But CNVkit's `call`
