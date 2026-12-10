@@ -10,7 +10,7 @@ from anywhere: the shell scripts change to their own directory, and
 | [`download-methyl.sh`](download-methyl.sh) | Downloads the DNA methylation files of a release (`<release>/methyl-md5sum.txt`) and the hg19 to hg38 liftover chain, checks the md5sums and links them in `data/` | `OPENPEDCAN_RELEASE` (default `v15`) and `OPENPEDCAN_URL`. The main data download is [`download-data.sh`](../download-data.sh) in the repository root |
 | [`download-general-testing-files.sh`](download-general-testing-files.sh) | Downloads the small `testing` release used by CI, and the GENCODE and reference files | Replaces the symlinks in `data/` |
 | [`download-methyl-testing.sh`](download-methyl-testing.sh) | Downloads the methylation test IDATs and manifest used by CI into `data/methyl_testing/` | `TESTING_DIR` |
-| [`generate-analysis-files.sh`](generate-analysis-files.sh) | Runs the pre-release analysis modules (copy number consensus, independent samples, fusion filtering, fusion summary, TMB, GSEA, TP53 score) and collects their outputs | `RUN_LOCAL=1` skips the time-intensive steps. Step 3 of the data release process in the root README |
+| [`generate-analysis-files.sh`](generate-analysis-files.sh) | Runs the pre-release analysis modules (copy number consensus, independent samples, fusion filtering, fusion summary, TMB, GSEA, TP53 score) and collects their outputs | `RUN_LOCAL=1` skips the time-intensive steps; `OPENPEDCAN_RELEASE` (default `v15`) sets the `data/` folder the outputs and parquet copies are written to. Step 3 of the data release process in the root README |
 | [`run-for-subtyping.sh`](run-for-subtyping.sh) | Runs the molecular subtyping modules, then `molecular-subtyping-pathology` and `molecular-subtyping-integrate`, and the independent sample list | Step 4 of the data release process. Still runs the legacy per-tumor-type modules |
 | [`make-parquet.R`](make-parquet.R) | Writes parquet copies of the large release tables to `data/<release>/parquet/` | See below |
 | [`download-parquet.sh`](download-parquet.sh) | Downloads the parquet copies (all, or the tables named as arguments), checks the md5s of the files it downloaded against `md5sum-parquet.txt` and links them in `data/parquet/`. Existing files are only re-downloaded when their size differs from the bucket (no re-hashing; resumes partial downloads). Optional for the molecular subtyping: tables that were not downloaded are read from the bucket by duckdb (see the module README) | `OPENPEDCAN_RELEASE` (default `v15`), `OPENPEDCAN_URL` and `VERIFY_ALL=1` (check the md5 of every requested file). The files are not in `md5sum.txt`, so `download-data.sh` does not fetch them |
@@ -35,6 +35,8 @@ Reads the TSV / RDS files in `data/v15/` and writes, to `data/v15/parquet/`:
 - one `<table>.parquet` per table,
 - `manifest.tsv` (table, source file, rows, source rows, columns, size, md5, and whether the row count matches the source),
 - `md5sum-parquet.txt` (md5 and file name, in the `md5sum.txt` format).
+
+It stops with an error if a table named in `PARQUET_TABLES` is unknown, if a source file is missing (set `PARQUET_TABLES` to convert only some tables), or if a parquet file has a different number of rows than its source. In the last case it keeps `manifest.tsv` to inspect and removes `md5sum-parquet.txt`.
 
 | Table | Source | Sorted by |
 |---|---|---|

@@ -24,9 +24,19 @@ suppressPackageStartupMessages({
 #### Parallel annotation in slices ---------------------------------------------
 
 # Number of slices annotated at the same time: OPC_FOCAL_CN_CORES, or the
-# number of cores up to 8 (each worker holds one slice of 100 samples)
-n_cores <- as.integer(Sys.getenv("OPC_FOCAL_CN_CORES",
-                                 min(8, parallel::detectCores(), na.rm = TRUE)))
+# number of cores available up to 8 (each worker holds one slice of 100
+# samples). parallelly::availableCores() follows the CPU limit of a container
+# (and cgroups, mc.cores, scheduler allocations), which detectCores() does not
+cores_env <- Sys.getenv("OPC_FOCAL_CN_CORES", "")
+if (cores_env == "") {
+  n_cores <- min(8L, parallelly::availableCores())
+} else {
+  n_cores <- suppressWarnings(as.integer(cores_env))
+  if (is.na(n_cores) || n_cores < 1 || as.character(n_cores) != trimws(cores_env)) {
+    stop("OPC_FOCAL_CN_CORES must be a whole number of 1 or more (got '",
+         cores_env, "'); unset it to use the number of cores available up to 8")
+  }
+}
 
 # Split cnv_df by Kids_First_Biospecimen_ID into slices of 100 samples (in
 # order of first appearance), run annotate_fun (which returns a list of

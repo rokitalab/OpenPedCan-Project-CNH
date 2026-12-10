@@ -16,6 +16,12 @@ RUN_ORIGINAL=${RUN_ORIGINAL:-0}
 
 RUN_FOR_SUBTYPING=${OPC_BASE_SUBTYPING:-0}
 
+# Run the steps one after another in place of at the same time - not by
+# default. Use on a laptop or small instance: with RUN_ORIGINAL=1, four
+# annotation jobs otherwise run together, each with up to 8 workers
+# (OPC_FOCAL_CN_CORES) and its own copy of the GTF in memory
+OPC_FOCAL_CN_SEQUENTIAL=${OPC_FOCAL_CN_SEQUENTIAL:-0}
+
 # This script should always run as if it were being called from
 # the directory it lives in.
 script_directory="$(perl -e 'use File::Basename;
@@ -47,9 +53,16 @@ fi
 # RUN_ORIGINAL=1, the consensus steps (02 to 06) and the three annotations of
 # the original callers, then the two merges (07). Each annotation also
 # annotates its slices of samples in parallel (OPC_FOCAL_CN_CORES in
-# 04-prepare-cn-file.R). run_all waits for all of them and stops if one failed.
+# 04-prepare-cn-file.R). run_all waits for all of them and stops if one failed;
+# with OPC_FOCAL_CN_SEQUENTIAL=1 it runs them one after another.
 run_all() {
   local pids=() failed=0
+  if [ "$OPC_FOCAL_CN_SEQUENTIAL" -eq "1" ]; then
+    for step in "$@"; do
+      "$step"
+    done
+    return
+  fi
   for step in "$@"; do
     "$step" &
     pids+=($!)
