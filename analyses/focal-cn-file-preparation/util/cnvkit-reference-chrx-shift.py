@@ -27,8 +27,13 @@ d3b-bixu-ops/open-target-target-somatic-mutations-wxs-tumor) and writes:
                         Adding it to the tumor's chrX seg.mean gives the log2 the
                         tumor would have had with a correct reference.
 
-Usage: cnvkit-reference-chrx-shift.py <project folder> <output tsv> [threads] [PAR bed]
+Usage: cnvkit-reference-chrx-shift.py <project folder> <output tsv> [threads] [PAR bed] [tumor IDs] [baseline]
   (PAR bed: default input/hg38-par.bed next to this script's folder)
+  (tumor IDs: a file with one tumor biospecimen ID per line; only those tasks are
+   kept, and the adjusted-male median is taken over them, so a project that mixes
+   capture kits or WGS can be run once per kit)
+  (baseline: the adjusted male reference chrX log2 to use when the tasks have no
+   male normal with an adjusted reference)
 """
 import os
 import statistics
@@ -81,15 +86,30 @@ def main():
         os.path.dirname(os.path.abspath(__file__)), "..", "input", "hg38-par.bed")
     par1_end, par2_start = chrx_par(par_bed)
     suffix = "_cnvkit_reference.cnn"
-    tasks = sorted(f[: -len(suffix)] for f in os.listdir(project) if f.endswith(suffix))
+    files = set(os.listdir(project))
+    tasks = sorted(f[: -len(suffix)] for f in files if f.endswith(suffix))
+    # the tumor ID comes from .call.seg: a task without one is skipped
+    no_seg = [t for t in tasks if t + ".call.seg" not in files]
+    for t in no_seg:
+        print(f"skipped {t}: no {t}.call.seg", file=sys.stderr)
+    tasks = [t for t in tasks if t not in no_seg]
     with ThreadPoolExecutor(threads) as pool:
         rows = list(pool.map(lambda t: summarize(project, t, par1_end, par2_start), tasks))
+    if len(sys.argv) > 5:
+        with open(sys.argv[5]) as f:
+            keep = {line.strip() for line in f if line.strip()}
+        rows = [r for r in rows if r["tumor"] in keep]
     for r in rows:
         r["normal_sex"] = "male" if r["x_depth_ratio"] < 0.85 else "female"
         r["ref_x_as_female"] = r["normal_sex"] == "male" and r["ref_x_log2"] < -0.25
-    adjusted = statistics.median(
-        r["ref_x_log2"] for r in rows if r["normal_sex"] == "male" and not r["ref_x_as_female"]
-    )
+    adjusted_males = [r["ref_x_log2"] for r in rows
+                      if r["normal_sex"] == "male" and not r["ref_x_as_female"]]
+    if adjusted_males:
+        adjusted = statistics.median(adjusted_males)
+    elif len(sys.argv) > 6:
+        adjusted = float(sys.argv[6])
+    else:
+        sys.exit("no male normal with an adjusted reference: give a baseline")
     for r in rows:
         r["shift"] = round(r["ref_x_log2"] - adjusted, 3) if r["ref_x_as_female"] else 0
     cols = ["task", "tumor", "x_depth_ratio", "y_depth_ratio", "ref_x_log2",

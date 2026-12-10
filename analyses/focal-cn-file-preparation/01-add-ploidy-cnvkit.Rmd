@@ -105,21 +105,24 @@ removed here (they are also removed from the release files).
 **Reference built with the wrong sex.** For each tumor-normal pair, CNVkit 0.9.3
 builds the reference from the matched normal and infers the normal's sex from
 its coverage; when targets and antitargets disagree, it prefers the antitargets.
-For 505 of the 677 male normals of the TARGET WXS tasks it decided "female", so
-the reference chrX was not adjusted for one X and the male tumor's chrX log2 is
-about 0.57 too high. `input/cnvkit-wxs-reference-chrx-shift.tsv` (written by
-`util/cnvkit-reference-chrx-shift.py` from the task references) has, for each
-task, the normal's sex from its chrX depth and the shift: the reference chrX
-log2 minus that of the male normals whose reference was adjusted. Adding the
-shift to `seg.mean` outside the pseudoautosomal regions gives the log2 the tumor
-would have had with a correct reference. Because the shift comes from the
-reference and not from the tumor, real chrX gains and losses are kept.
+It decided "female" for 505 of the 677 male normals of the TARGET WXS tasks,
+and for 12 of the PBTA WXS male normals (8 of 18 of one capture kit, all 4 of
+another), so the reference chrX was not adjusted for one X and the male
+tumor's chrX log2 is about 0.5 too high. `input/cnvkit-wxs-reference-chrx-shift.tsv`
+(written by `util/cnvkit-reference-chrx-shift.py` from the task references) has,
+for each task, the normal's sex from its chrX depth and the shift: the
+reference chrX log2 minus that of the male normals of the same capture kit
+whose reference was adjusted (or of the female normals, for a kit with none).
+Adding the shift to `seg.mean` outside the pseudoautosomal regions gives the
+log2 the tumor would have had with a correct reference. Because the shift
+comes from the reference and not from the tumor, real chrX gains and losses
+are kept.
 
-**Sex that disagrees with the normal.** 27 TARGET WXS tumors have germline sex
-estimate Female, and one has reported gender Female, but the chrX and chrY
-depth of the normal in their CNVkit task is male. Which one is right is not
-known here, so these tumors are treated as having no sex: their chrX and chrY
-calls have no status.
+**Sex that disagrees with the normal.** Some tumors have germline sex estimate
+(or, without one, reported gender) Female, but the chrX depth of the normal in
+their CNVkit task is male. Which one is right is not known here, so these
+tumors are treated as having no sex: their chrX and chrY calls have no status.
+The table below counts them.
 
 **Copy number of male chrX.** The log2 ratios are relative to a diploid X, so
 one normal X in a male is log2 -1, as in the WGS consensus. But CNVkit's `call`
