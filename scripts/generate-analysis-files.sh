@@ -7,7 +7,9 @@ printf "Start generating pre-release files...\n\n"
 
 # Set locations for s3 bucket that contains release files
 URL="s3://d3b-openaccess-us-east-1-prd-pbta/open-targets"
-RELEASE="v13"
+# Release folder in data/ that the files are copied to (and the parquet copies
+# written in); same variable and default as download-data.sh
+RELEASE=${OPENPEDCAN_RELEASE:-v15}
 
 # Set the working directory to the directory of this file
 cd "$(dirname "${BASH_SOURCE[0]}")"
@@ -79,7 +81,7 @@ if [ "$RUN_LOCAL" -lt "1" ]; then
   # Run step that generates "most focal CN" files (annotation) using the *BASE* histology file
   echo "Run focal CN file preparation"
   cd ${analyses_dir}/focal-cn-file-preparation
-  RUN_ORIGINAL=1 OPENPBTA_BASE_SUBTYPING=1 bash run-prepare-cn.sh
+  RUN_ORIGINAL=1 OPC_BASE_SUBTYPING=1 bash run-prepare-cn.sh
   
   ## Copy over focal CN
   cp ${analyses_dir}/focal-cn-file-preparation/results/consensus_wgs_plus_cnvkit_wxs_plus_freec_tumor_only_autosomes.tsv.gz ${release_dir}
@@ -94,6 +96,13 @@ if [ "$RUN_LOCAL" -lt "1" ]; then
   cp ${analyses_dir}/focal-cn-file-preparation/results/consensus_seg_with_status.tsv ${data_dir}
   cp ${analyses_dir}/focal-cn-file-preparation/results/cnvkit_with_status.tsv ${release_dir}
   cp ${analyses_dir}/focal-cn-file-preparation/results/cnvkit_with_status.tsv ${data_dir}
+
+  # Parquet copies of the focal CN tables (scripts/make-parquet.R reads them
+  # from data/$RELEASE/ and writes data/$RELEASE/parquet/; upload that folder
+  # to <release>/parquet/ next to the release files)
+  echo "Write parquet copies of the focal CN tables"
+  PARQUET_TABLES=consensus_wgs_plus_cnvkit_wxs_plus_freec_tumor_only,consensus_seg_with_status,cnvkit_with_status \
+    Rscript --vanilla ${BASEDIR}/scripts/make-parquet.R ${RELEASE}
 
 fi
 

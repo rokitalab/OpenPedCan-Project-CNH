@@ -35,15 +35,24 @@ library(tidyverse)
 ```{r}
 scratch_dir <- file.path("..", "..", "scratch")
 output_dir <- file.path(scratch_dir, "cytoband_status", "segments")
-if(!dir.exists(output_dir)) {
-  dir.create(output_dir, recursive = TRUE)
-}
+# start from an empty directory: util/cytoband-coverage.R reads every
+# consensus_*.bed in it, so files of an earlier run (e.g. the full cohort
+# before a testing run, or the reverse) would add their samples
+unlink(output_dir, recursive = TRUE)
+dir.create(output_dir, recursive = TRUE)
 ```
 
 ```{r}
-# read in the histology and consensus seg file from the data directory
-consensus_seg_file <- file.path("..", "copy_number_consensus_call", "results", 
-                                "cnv-consensus.seg.gz")
+# read in the histology and consensus seg file
+# In CI (OPC_TESTING=1), read the testing release's consensus seg file in
+# the data directory: the committed results file of copy_number_consensus_call
+# has the full cohort
+if (Sys.getenv("OPC_TESTING") == "1") {
+  consensus_seg_file <- file.path("..", "..", "data", "cnv-consensus.seg.gz")
+} else {
+  consensus_seg_file <- file.path("..", "copy_number_consensus_call", "results",
+                                  "cnv-consensus.seg.gz")
+}
 histologies_file <- file.path("..", "..", "data", "histologies-base.tsv")
 
 consensus_seg_df <- read_tsv(consensus_seg_file)
@@ -151,7 +160,7 @@ output_file <- file.path("results", "consensus_seg_with_status.tsv")
 write_tsv(add_status_df, output_file)
 ```
 
-### Prepare separate bed files for losses/gains for bedtools coverage function
+### Prepare separate bed files for losses/gains for the cytoband coverage (`util/cytoband-coverage.R`)
 
 ```{r}
 bed_status_df <- add_status_df %>%

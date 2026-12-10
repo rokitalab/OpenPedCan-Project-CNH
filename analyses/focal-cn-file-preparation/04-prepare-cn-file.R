@@ -21,6 +21,42 @@ suppressPackageStartupMessages({
 # Get `magrittr` pipe
 `%>%` <- dplyr::`%>%`
 
+#### Parallel annotation in slices ---------------------------------------------
+
+# Number of slices annotated at the same time: OPC_FOCAL_CN_CORES, or the
+# number of cores available up to 8 (each worker holds one slice of 100
+# samples). parallelly::availableCores() follows the CPU limit of a container
+# (and cgroups, mc.cores, scheduler allocations), which detectCores() does not
+cores_env <- Sys.getenv("OPC_FOCAL_CN_CORES", "")
+if (cores_env == "") {
+  n_cores <- min(8L, parallelly::availableCores())
+} else {
+  n_cores <- suppressWarnings(as.integer(cores_env))
+  if (is.na(n_cores) || n_cores < 1 || as.character(n_cores) != trimws(cores_env)) {
+    stop("OPC_FOCAL_CN_CORES must be a whole number of 1 or more (got '",
+         cores_env, "'); unset it to use the number of cores available up to 8")
+  }
+}
+
+# Split cnv_df by Kids_First_Biospecimen_ID into slices of 100 samples (in
+# order of first appearance), run annotate_fun (which returns a list of
+# resolved_calls and unresolved_calls) on each slice in parallel, and bind the
+# results in slice order
+annotate_in_slices <- function(cnv_df, annotate_fun, slice_size = 100) {
+  ids <- unique(cnv_df$Kids_First_Biospecimen_ID)
+  slices <- split(ids, ceiling(seq_along(ids) / slice_size))
+  results <- parallel::mclapply(slices, function(ids_each) {
+    annotate_fun(dplyr::filter(cnv_df, Kids_First_Biospecimen_ID %in% ids_each))
+  }, mc.cores = n_cores, mc.preschedule = FALSE)
+  failed <- vapply(results, function(r) inherits(r, "try-error") || is.null(r), logical(1))
+  if (any(failed)) {
+    stop("Annotation failed for ", sum(failed), " slice(s): ",
+         paste(unique(unlist(lapply(results[failed], as.character))), collapse = "; "))
+  }
+  list(resolved_calls = dplyr::bind_rows(lapply(results, `[[`, "resolved_calls")),
+       unresolved_calls = dplyr::bind_rows(lapply(results, `[[`, "unresolved_calls")))
+}
+
 #### Command line options ------------------------------------------------------
 
 # Declare command line options
@@ -177,62 +213,31 @@ gencode_gr <- sort(gencode_gr)
 #### Addressing autosomes first ------------------------------------------------
 
 # Exclude the X and Y chromosomes and some other contigs
-# Removing copy neutral segments saves on the RAM required to run this step
-# and file size
+# The neutral filler segments of the consensus SEG file (copy.num NA) are
+# removed in 02-add-ploidy-consensus.Rmd; segments with copy number equal to
+# ploidy (status neutral) are kept: resolve_duplicate_annotations() uses them
 cnv_no_xy_df <- cnv_df %>%
   dplyr::filter(!(chr %in% c("chrX", "chrY")),
                 !grepl("_", chr)) %>%
   dplyr::distinct()
 
-# slice the df to avoid memory exhaust issues
-cnv_df_ids <- cnv_no_xy_df %>% 
-  dplyr::pull(Kids_First_Biospecimen_ID) %>% 
-  unique()
-
-# slice to 100 samples each
-slice_vector <- seq(1, length(cnv_df_ids), 100) 
-
-# define combined dataframe
-#autosome_annotated_cn <- data.frame()
-autosome_annotated_cn_resolved <- data.frame()
-autosome_annotated_cn_unresolved <- data.frame()
-
-for (i in 1:length(slice_vector)){
-  start_id <- as.numeric(slice_vector[i])
-  if(i<length(slice_vector)){
-    end_id <- as.numeric(slice_vector[i+1]-1)
-  } else {
-    end_id <- as.numeric(length(cnv_df_ids))
-  }
-  
-  # get the matching BS IDs
-  cnv_df_ids_each <- cnv_df_ids[start_id:end_id]
-  
-  # get the matching CNV dataframe
-  cnv_no_xy_each <- cnv_no_xy_df %>% 
-    dplyr::filter(Kids_First_Biospecimen_ID %in% cnv_df_ids_each)
-  
+# annotate in slices of 100 samples (to limit memory use), the slices in
+# parallel; the results are bound in slice order, so the output is the same as
+# with one slice after the other
+autosome_annotated <- annotate_in_slices(cnv_no_xy_df, function(cnv_each) {
   # Merge and annotated no X&Y
-  autosome_annotated_cn_each <- process_annotate_overlaps(cnv_df = cnv_no_xy_each, exon_granges = gencode_gr, gene_df = gencode_df) %>%
+  autosome_annotated_cn_each <- process_annotate_overlaps(cnv_df = cnv_each, exon_granges = gencode_gr, gene_df = gencode_df) %>%
     # mark possible amplifications in autosomes
     dplyr::mutate(status = dplyr::case_when(
       copy_number > (2 * ploidy) ~ "amplification",
       copy_number == 0 ~ "deep deletion",
       TRUE ~ as.character(status)))
-  
+
   # Resolve cases of duplicate cn calls for genes
-#  autosome_annotated_cn_each <- resolve_duplicate_annotations(overlap_annotation = autosome_annotated_cn_each)
-  
-#  autosome_annotated_cn <- bind_rows(autosome_annotated_cn, autosome_annotated_cn_each)
-  
-  resolve <- resolve_duplicate_annotations(overlap_annotation = autosome_annotated_cn_each)
-  
-  autosome_resolved <- resolve$resolved_calls
-  autosome_unresolved <- resolve$unresolved_calls
-  
-  autosome_annotated_cn_resolved <- bind_rows(autosome_annotated_cn_resolved, autosome_resolved)
-  autosome_annotated_cn_unresolved <- bind_rows(autosome_annotated_cn_unresolved, autosome_unresolved)
-}
+  resolve_duplicate_annotations(overlap_annotation = autosome_annotated_cn_each)
+})
+autosome_annotated_cn_resolved <- autosome_annotated$resolved_calls
+autosome_annotated_cn_unresolved <- autosome_annotated$unresolved_calls
 
 # Output file name
 if(runWXSonly){
@@ -254,87 +259,40 @@ readr::write_tsv(autosome_annotated_cn_unresolved, file.path(results_dir, autoso
 #### X&Y -----------------------------------------------------------------------
 
 if(xy_flag){
-  # Filter to just the X and Y chromosomes and remove neutral segments
-  # Removing copy neutral segments saves on the RAM required to run this step
-  # and file size
+  # Filter to just the X and Y chromosomes (neutral segments are kept, as for
+  # the autosomes)
   cnv_sex_chrom_df <- cnv_df %>%
     dplyr::filter(chr %in% c("chrX", "chrY")) %>%
     dplyr::distinct()
     	
-  # slice the df to avoid memory exhaust issues
-  cnv_df_ids <- cnv_sex_chrom_df %>%
-    dplyr::pull(Kids_First_Biospecimen_ID) %>%
-    unique()
-
-  # slice to 100 samples each
-  slice_vector <- seq(1, length(cnv_df_ids), 100)
-
-  # define combined dataframe
-  #sex_chrom_annotated_cn <- data.frame()
-  sex_chrom_annotated_cn_resolved <- data.frame()
-  sex_chrom_annotated_cn_unresolved <- data.frame()
-  for (j in 1:length(slice_vector)){
-    start_id <- as.numeric(slice_vector[j])
-    if(j<length(slice_vector)){
-      end_id <- as.numeric(slice_vector[j+1]-1)
-    } else {
-      end_id <- as.numeric(length(cnv_df_ids))
-    }
-    
-    # get the matching BS IDs
-    cnv_df_ids_each <- cnv_df_ids[start_id:end_id]
-    
-    # get the matching CNV dataframe
-    cnv_sex_chrom_each <- cnv_sex_chrom_df %>% 
-      dplyr::filter(Kids_First_Biospecimen_ID %in% cnv_df_ids_each)   
-  
+  # annotate in slices of 100 samples, in parallel (as for the autosomes)
+  sex_chrom_annotated <- annotate_in_slices(cnv_sex_chrom_df, function(cnv_each) {
     # Merge and annotated X&Y
-    sex_chrom_annotated_cn_each <- process_annotate_overlaps(cnv_df = cnv_sex_chrom_each, exon_granges = gencode_gr, gene_df = gencode_df) %>%
+    sex_chrom_annotated_cn_each <- process_annotate_overlaps(cnv_df = cnv_each, exon_granges = gencode_gr, gene_df = gencode_df) %>%
       # mark possible deep loss in sex chromosome
       dplyr::mutate(status = dplyr::case_when(
         copy_number == 0  ~ "deep deletion",
         TRUE ~ as.character(status))
       )
-    
+
     # Resolve cases of duplicate cn calls for genes
-    #sex_chrom_annotated_cn_each <- resolve_duplicate_annotations(overlap_annotation = sex_chrom_annotated_cn_each)
-    
     resolve <- resolve_duplicate_annotations(overlap_annotation = sex_chrom_annotated_cn_each)
-    
-    sex_chrom_resolved <- resolve$resolved_calls
-    sex_chrom_unresolved <- resolve$unresolved_calls
-    
-    # Add germline sex estimate into this data.frame
-    #sex_chrom_annotated_cn_each <- sex_chrom_annotated_cn_each %>%
-    #  dplyr::inner_join(dplyr::select(histologies_df,
-    #                                  Kids_First_Biospecimen_ID,
-    #                                  germline_sex_estimate),
-    #                    by = c("biospecimen_id" = "Kids_First_Biospecimen_ID")) %>%
-    #  dplyr::select(-germline_sex_estimate, dplyr::everything())
-    
-     #Add germline sex estimate into this data.frame
-     sex_chrom_resolved <- sex_chrom_resolved %>%
-      dplyr::inner_join(dplyr::select(histologies_df,
-                                      Kids_First_Biospecimen_ID,
-                                      germline_sex_estimate),
-                        by = c("biospecimen_id" = "Kids_First_Biospecimen_ID")) %>%
-      dplyr::select(-germline_sex_estimate, dplyr::everything())
-     
-     sex_chrom_unresolved <- sex_chrom_unresolved %>%
-       dplyr::inner_join(dplyr::select(histologies_df,
-                                       Kids_First_Biospecimen_ID,
-                                       germline_sex_estimate),
-                         by = c("biospecimen_id" = "Kids_First_Biospecimen_ID")) %>%
-       dplyr::select(-germline_sex_estimate, dplyr::everything())
-    
-    # combine the results
-    #sex_chrom_annotated_cn <- bind_rows(sex_chrom_annotated_cn, sex_chrom_annotated_cn_each)
-    
-    sex_chrom_annotated_cn_resolved <- bind_rows(sex_chrom_annotated_cn_resolved, sex_chrom_resolved)
-    sex_chrom_annotated_cn_unresolved <- bind_rows(sex_chrom_annotated_cn_unresolved, sex_chrom_unresolved)
-    
-  }
-  
+
+    # Add germline sex estimate into the resolved and unresolved calls
+    add_sex <- function(df) {
+      df %>%
+        dplyr::inner_join(dplyr::select(histologies_df,
+                                        Kids_First_Biospecimen_ID,
+                                        germline_sex_estimate),
+                          by = c("biospecimen_id" = "Kids_First_Biospecimen_ID")) %>%
+        dplyr::select(-germline_sex_estimate, dplyr::everything())
+    }
+    list(resolved_calls = add_sex(resolve$resolved_calls),
+         unresolved_calls = add_sex(resolve$unresolved_calls))
+  })
+  sex_chrom_annotated_cn_resolved <- sex_chrom_annotated$resolved_calls
+  sex_chrom_annotated_cn_unresolved <- sex_chrom_annotated$unresolved_calls
+
   # Output file name
   if(runWXSonly){
 #    sex_chrom_output_file <- paste0(filename_lead, "_wxs_x_and_y.tsv.gz")

@@ -173,7 +173,7 @@ jobs:
 
           - name: Consensus CN annotation
             entrypoint: focal-cn-file-preparation/run-prepare-cn.sh
-            openpbta_testing: 1
+            opc_testing: 1
 
           - name: TMB calculation
             entrypoint: tmb-calculation/run_tmb_calculation.sh
@@ -283,6 +283,7 @@ jobs:
         env:
           OPENPBTA_SUBSET: ${{ matrix.openpbta_subset }}
           OPENPBTA_TESTING: ${{ matrix.openpbta_testing }}
+          OPC_TESTING: ${{ matrix.opc_testing }}
           RUN_FOR_SUBTYPING: ${{ matrix.run_for_subtyping }}
           OPENPEDCAN_POLYA_STRAND: ${{ matrix.openpedcan_polya_strand }}
           # the beta values of the molecular subtyping have a small testing copy

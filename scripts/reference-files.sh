@@ -2,7 +2,7 @@
 # Shared by the download scripts (source it, do not run it).
 #
 # Reference files that are the same for every release: the GENCODE annotations, the
-# reference genome and the hg19 to hg38 liftover chain. They come from the data bucket
+# reference genome, the hg19 to hg38 liftover chain and the hg38 UCSC cytobands. They come from the data bucket
 # (reference/ next to the releases), so that the jobs do not depend on an outside server
 # (the EBI ftp server refuses connections now and then and failed whole CI jobs), and from
 # the public server (EBI, UCSC) only when the bucket does not have the file. A file that is
@@ -15,6 +15,7 @@ REF_REPO_DIR=$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)
 REFERENCE_URL=${OPENPEDCAN_REFERENCE_URL:-${OPENPEDCAN_URL:-https://s3.amazonaws.com/bti-openaccess-us-east-1-prd-opc}/reference}
 EBI_GENCODE=https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_human
 UCSC_CHAIN=https://hgdownload.soe.ucsc.edu/goldenPath/hg19/liftOver/hg19ToHg38.over.chain.gz
+UCSC_CYTOBAND=https://hgdownload.soe.ucsc.edu/goldenPath/hg38/database/cytoBand.txt.gz
 
 # check_reference_md5 <directory> <file name>: the md5 of a reference file against the
 # md5sum.txt of the bucket reference/ folder, which goes to a directory in the repository
@@ -71,4 +72,10 @@ fetch_gencode_files() {
 # fetch_liftover_chain <directory>: the hg19 to hg38 liftover chain (EPIC / 450k segments)
 fetch_liftover_chain() {
   fetch_reference "$1" "${UCSC_CHAIN##*/}" "$UCSC_CHAIN"
+}
+
+# fetch_cytoband <directory>: the hg38 UCSC cytobands (focal-cn-file-preparation), as
+# hg38.cytoBand.txt.gz (UCSC does not version the file; the bucket md5 pins the copy)
+fetch_cytoband() {
+  fetch_reference "$1" hg38.cytoBand.txt.gz "$UCSC_CYTOBAND"
 }

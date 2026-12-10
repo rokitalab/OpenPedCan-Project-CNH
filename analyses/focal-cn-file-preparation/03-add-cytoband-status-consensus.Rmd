@@ -8,7 +8,7 @@ author: Chante Bethell for ALSF CCDL
 date: 2020
 ---
 
-This notebook adds dominant status information per cytoband to the consensus SEG files prepared in `run-prepare-cn.sh` using the `bedtools coverage` function (these files are stored in the project's scratch directory as bed files).
+This notebook adds dominant status information per cytoband to the consensus SEG files prepared in `run-prepare-cn.sh` using the coverage of each cytoband by the segments of each sample (computed by `util/cytoband-coverage.R` from the bed files that `02-add-ploidy-consensus.Rmd` writes to the project's scratch directory).
 
 ## Usage
 
@@ -34,7 +34,7 @@ scratch_dir <- file.path("..", "..", "scratch")
 
 ### Read in files 
 
-The files we are reading in here are the bed files prepared in the shell script using `bedtools coverage`.
+The files we are reading in here are the cytoband coverage files written by `util/cytoband-coverage.R` (same format as `bedtools coverage` output).
 
 ```{r message = FALSE}
 all_callable_cytoband_status_df <-

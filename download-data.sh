@@ -32,11 +32,12 @@ do
   fi
 done
 
-# Reference files (GENCODE annotations and the reference genome), the same for every release:
+# Reference files (GENCODE annotations, the reference genome and the hg38 cytobands), the same for every release:
 # from the data bucket (reference/), else from EBI, not downloaded again when in data/
 # (see scripts/reference-files.sh)
 source "$(dirname "${BASH_SOURCE[0]}")/scripts/reference-files.sh"
 fetch_gencode_files data
+fetch_cytoband data
 
 # if in CI, then we want to generate the reference FASTA from the BSgenome.Hsapiens.UCSC.hg38 R package
 # because it is considerably faster to do so
