@@ -97,38 +97,106 @@ add_ploidy_df <- histologies_df_final  %>%
   select(-tumor_ploidy, -germline_sex_estimate, everything())
 ```
 
-### Copy number of chrX in males (#191)
+### chrX of the CNVkit tumors (#191)
 
-The CNVkit log2 ratios (`seg.mean`) are relative to a diploid X, so one normal
-X in a male is log2 -1 (as in the WGS consensus). But `copy.num` on male chrX
-was computed as if the reference were haploid X (round(2^log2)), so a normal
-male X has copy number 0. On the autosomes and female chrX, `copy.num` is
-round(2 * 2^log2). Here `copy.num` of male chrX is recomputed the same way, so a
-normal male X has copy number 1; `seg.mean` and chrY (always haploid) are left
+**Targeted sequencing panels are not used** for copy number: their tumors are
+removed here (they are also removed from the release files).
+
+**Reference built with the wrong sex.** For each tumor-normal pair, CNVkit 0.9.3
+builds the reference from the matched normal and infers the normal's sex from
+its coverage; when targets and antitargets disagree, it prefers the antitargets.
+For 505 of the 677 male normals of the TARGET WXS tasks it decided "female", so
+the reference chrX was not adjusted for one X and the male tumor's chrX log2 is
+about 0.57 too high. `input/cnvkit-wxs-reference-chrx-shift.tsv` (written by
+`util/cnvkit-reference-chrx-shift.py` from the task references) has, for each
+task, the normal's sex from its chrX depth and the shift: the reference chrX
+log2 minus that of the male normals whose reference was adjusted. Adding the
+shift to `seg.mean` outside the pseudoautosomal regions gives the log2 the tumor
+would have had with a correct reference. Because the shift comes from the
+reference and not from the tumor, real chrX gains and losses are kept.
+
+**Sex that disagrees with the normal.** 27 TARGET WXS tumors have germline sex
+estimate Female, and one has reported gender Female, but the chrX and chrY
+depth of the normal in their CNVkit task is male. Which one is right is not
+known here, so these tumors are treated as having no sex: their chrX and chrY
+calls have no status.
+
+**Copy number of male chrX.** The log2 ratios are relative to a diploid X, so
+one normal X in a male is log2 -1, as in the WGS consensus. But CNVkit's `call`
+wrote `copy.num` 0 for it (round(2^log2)), also in tasks with a correct
+reference. On the autosomes and female chrX, `copy.num` is round(2 * 2^log2);
+male chrX outside the pseudoautosomal regions is recomputed the same way, so a
+normal male X has copy number 1. The pseudoautosomal regions and chrY are left
 as they are.
 
-TARGET WXS is left out: its male chrX log2 values are not consistently around
--1 (median -0.38), so the reference may differ by sample (see #191). Until that
-is resolved, the status of male chrX in TARGET WXS is NA (below).
-
 ```{r}
-target_wxs_male_x <- add_ploidy_df$germline_sex_estimate %in% "Male" &
-  add_ploidy_df$chrom == "chrX" &
-  add_ploidy_df$cohort %in% "TARGET" &
-  add_ploidy_df$experimental_strategy %in% "WXS"
-male_x <- add_ploidy_df$germline_sex_estimate %in% "Male" &
-  add_ploidy_df$chrom == "chrX" & !target_wxs_male_x
+# hg38 pseudoautosomal regions (BED, 0-based): a segment (1-based) is outside
+# them if its midpoint is after the end of PAR1 and before the start of PAR2
+par <- readr::read_tsv(file.path("input", "hg38-par.bed"),
+                       col_names = c("chrom", "start", "end", "name")) %>%
+  filter(chrom == "chrX")
+par1_end <- par$end[par$name == "PAR1"]
+par2_start <- par$start[par$name == "PAR2"] + 1
+
+chrx_ref <- readr::read_tsv(file.path("input", "cnvkit-wxs-reference-chrx-shift.tsv"))
+
+# the sex of the normal from its chrX depth; a tumor whose sex (germline
+# estimate, or the fallback above) disagrees with it has no sex here, so its
+# chrX and chrY calls have no status
+normal_sex <- chrx_ref %>%
+  distinct(tumor, normal_sex)
+stopifnot(!anyDuplicated(normal_sex$tumor))
+sex_conflict <- add_ploidy_df %>%
+  distinct(Kids_First_Biospecimen_ID, germline_sex_estimate) %>%
+  inner_join(normal_sex, by = c("Kids_First_Biospecimen_ID" = "tumor")) %>%
+  filter(germline_sex_estimate %in% c("Male", "Female"),
+         tolower(germline_sex_estimate) != normal_sex)
+sex_conflict %>%
+  count(germline_sex_estimate, normal_sex, name = "tumors")
+add_ploidy_df <- add_ploidy_df %>%
+  mutate(germline_sex_estimate = if_else(
+    Kids_First_Biospecimen_ID %in% sex_conflict$Kids_First_Biospecimen_ID,
+    NA_character_, germline_sex_estimate))
+
+chrx_shift <- chrx_ref %>%
+  filter(shift != 0) %>%
+  # tumors with more than one task: the release keeps one, and all such tasks
+  # have shift 0 (checked here)
+  distinct(tumor, shift)
+stopifnot(!anyDuplicated(chrx_shift$tumor))
 
 add_ploidy_df %>%
-  filter(male_x) %>%
-  count(old_copy_num = pmin(copy.num, 3),
-        new_copy_num = pmin(round(2 * 2^seg.mean), 3),
-        name = "segments")
+  count(experimental_strategy, targeted = experimental_strategy == "Targeted Sequencing")
 
 add_ploidy_df <- add_ploidy_df %>%
-  mutate(copy.num = if_else(male_x, round(2 * 2^seg.mean), copy.num),
-         target_wxs_male_x = target_wxs_male_x) %>%
-  select(-cohort, -experimental_strategy)
+  filter(experimental_strategy != "Targeted Sequencing") %>%
+  left_join(chrx_shift, by = c("Kids_First_Biospecimen_ID" = "tumor")) %>%
+  mutate(
+    # a segment outside the pseudoautosomal regions (by its midpoint)
+    x_non_par = chrom == "chrX" &
+      (loc.start + loc.end) / 2 > par1_end & (loc.start + loc.end) / 2 < par2_start,
+    shifted = x_non_par & !is.na(shift),
+    seg.mean = if_else(shifted, seg.mean + shift, seg.mean),
+    male_x = germline_sex_estimate %in% "Male" & x_non_par,
+    old_copy_num = copy.num,
+    copy.num = if_else(male_x | shifted, round(2 * 2^seg.mean), copy.num)
+  )
+
+# tumors and segments corrected for the reference
+add_ploidy_df %>%
+  filter(shifted) %>%
+  summarize(tumors = n_distinct(Kids_First_Biospecimen_ID), segments = n(),
+            median_shift = median(shift))
+
+# copy number of chrX outside the pseudoautosomal regions, before and after
+add_ploidy_df %>%
+  filter(x_non_par, germline_sex_estimate %in% c("Male", "Female")) %>%
+  count(germline_sex_estimate, old_copy_num = pmin(old_copy_num, 3),
+        new_copy_num = pmin(copy.num, 3), name = "segments")
+
+add_ploidy_df <- add_ploidy_df %>%
+  select(-cohort, -experimental_strategy, -shift, -x_non_par, -shifted,
+         -male_x, -old_copy_num)
 ```
 
 ### Add status column
@@ -155,8 +223,6 @@ add_autosomes_df <- add_ploidy_df %>%
 add_xy_df <- add_ploidy_df %>%
   filter(chrom %in% c("chrX", "chrY")) %>%  
   mutate(status = case_when(
-    # male chrX of TARGET WXS: copy number not reliable yet (#191)
-    target_wxs_male_x ~ NA_character_,
     germline_sex_estimate == "Male" & copy.num < (0.5 * tumor_ploidy) ~ "loss",
     germline_sex_estimate == "Male" & copy.num > (0.5 * tumor_ploidy) ~ "gain",
     germline_sex_estimate == "Male" & copy.num == (0.5 * tumor_ploidy) ~ "neutral",
@@ -171,7 +237,7 @@ add_xy_df <- add_ploidy_df %>%
   ))
 
 add_status_df <- dplyr::bind_rows(add_autosomes_df, add_xy_df) %>%
-  dplyr::select(-germline_sex_estimate, -target_wxs_male_x)
+  dplyr::select(-germline_sex_estimate)
 ```
 
 ### Write to `scratch`

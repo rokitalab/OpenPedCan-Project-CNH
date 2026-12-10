@@ -1,0 +1,106 @@
+#!/usr/bin/env python3
+"""chrX shift of the CNVkit WXS tumors whose reference was built with the wrong sex (#191).
+
+The KFDRC somatic workflow (CNVkit 0.9.3) builds one reference per task from the
+matched normal and infers the normal's sex from its coverage. When targets and
+antitargets disagree it prefers the antitargets, and for most male normals of
+some capture kits it decided "female": the reference chrX is then not adjusted
+for one X, and the male tumor's chrX log2 comes out about 0.57 too high.
+
+For each task, this script reads <task>_cnvkit_reference.cnn and
+<task>.call.seg from a project folder (for example a read-only sbfs mount of
+d3b-bixu-ops/open-target-target-somatic-mutations-wxs-tumor) and writes:
+
+  task, tumor           task ID, and the tumor ID from the first row of .call.seg
+  x_depth_ratio         median raw depth of the chrX targets (outside the
+                        pseudoautosomal regions of input/hg38-par.bed) / median
+                        of the autosome targets:
+                        about 0.5-0.7 for a male normal, 1.0-1.2 for a female one
+  y_depth_ratio         the same for chrY
+  ref_x_log2            median reference log2 of the chrX targets (outside the
+                        pseudoautosomal regions)
+  normal_sex            male if x_depth_ratio < 0.85, else female
+  ref_x_as_female       male normal whose reference chrX was not adjusted
+                        (ref_x_log2 < -0.25)
+  shift                 for those tasks, ref_x_log2 minus the median ref_x_log2 of
+                        the male normals whose reference was adjusted; else 0.
+                        Adding it to the tumor's chrX seg.mean gives the log2 the
+                        tumor would have had with a correct reference.
+
+Usage: cnvkit-reference-chrx-shift.py <project folder> <output tsv> [threads] [PAR bed]
+  (PAR bed: default input/hg38-par.bed next to this script's folder)
+"""
+import os
+import statistics
+import sys
+from concurrent.futures import ThreadPoolExecutor
+
+def chrx_par(bed):
+    """(end of PAR1, start of PAR2) of chrX, 0-based, from the PAR BED file"""
+    rows = [l.split("\t") for l in open(bed) if l.startswith("chrX\t")]
+    par = {r[3].strip(): (int(r[1]), int(r[2])) for r in rows}
+    return par["PAR1"][1], par["PAR2"][0]
+
+
+def summarize(project, task, par1_end, par2_start):
+    with open(os.path.join(project, task + ".call.seg")) as f:
+        f.readline()
+        tumor = f.readline().split("\t")[0]
+    auto_depth, x_depth, y_depth, x_log2 = [], [], [], []
+    with open(os.path.join(project, task + "_cnvkit_reference.cnn")) as f:
+        header = f.readline().rstrip("\n").split("\t")
+        ix = {k: i for i, k in enumerate(header)}
+        for line in f:
+            r = line.rstrip("\n").split("\t")
+            if r[ix["gene"]] == "Antitarget":
+                continue
+            chrom, depth = r[ix["chromosome"]], float(r[ix["depth"]])
+            if chrom == "chrX":
+                # bins entirely outside the pseudoautosomal regions (0-based)
+                if int(r[ix["start"]]) >= par1_end and int(r[ix["end"]]) <= par2_start:
+                    x_depth.append(depth)
+                    x_log2.append(float(r[ix["log2"]]))
+            elif chrom == "chrY":
+                y_depth.append(depth)
+            elif "_" not in chrom:
+                auto_depth.append(depth)
+    auto = statistics.median(auto_depth)
+    return {
+        "task": task,
+        "tumor": tumor,
+        "x_depth_ratio": round(statistics.median(x_depth) / auto, 3),
+        "y_depth_ratio": round(statistics.median(y_depth) / auto, 4),
+        "ref_x_log2": round(statistics.median(x_log2), 3),
+    }
+
+
+def main():
+    project, output = sys.argv[1], sys.argv[2]
+    threads = int(sys.argv[3]) if len(sys.argv) > 3 else 8
+    par_bed = sys.argv[4] if len(sys.argv) > 4 else os.path.join(
+        os.path.dirname(os.path.abspath(__file__)), "..", "input", "hg38-par.bed")
+    par1_end, par2_start = chrx_par(par_bed)
+    suffix = "_cnvkit_reference.cnn"
+    tasks = sorted(f[: -len(suffix)] for f in os.listdir(project) if f.endswith(suffix))
+    with ThreadPoolExecutor(threads) as pool:
+        rows = list(pool.map(lambda t: summarize(project, t, par1_end, par2_start), tasks))
+    for r in rows:
+        r["normal_sex"] = "male" if r["x_depth_ratio"] < 0.85 else "female"
+        r["ref_x_as_female"] = r["normal_sex"] == "male" and r["ref_x_log2"] < -0.25
+    adjusted = statistics.median(
+        r["ref_x_log2"] for r in rows if r["normal_sex"] == "male" and not r["ref_x_as_female"]
+    )
+    for r in rows:
+        r["shift"] = round(r["ref_x_log2"] - adjusted, 3) if r["ref_x_as_female"] else 0
+    cols = ["task", "tumor", "x_depth_ratio", "y_depth_ratio", "ref_x_log2",
+            "normal_sex", "ref_x_as_female", "shift"]
+    with open(output, "w") as o:
+        o.write("\t".join(cols) + "\n")
+        for r in sorted(rows, key=lambda r: (r["tumor"], r["task"])):
+            o.write("\t".join(str(r[c]).upper() if isinstance(r[c], bool) else str(r[c]) for c in cols) + "\n")
+    print(f"{len(rows)} tasks, {sum(r['ref_x_as_female'] for r in rows)} with a male normal "
+          f"whose reference chrX was not adjusted; adjusted male reference chrX log2: {adjusted}")
+
+
+if __name__ == "__main__":
+    main()
