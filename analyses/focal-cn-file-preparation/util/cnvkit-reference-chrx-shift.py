@@ -20,12 +20,25 @@ d3b-bixu-ops/open-target-target-somatic-mutations-wxs-tumor) and writes:
   ref_x_log2            median reference log2 of the chrX targets (outside the
                         pseudoautosomal regions)
   normal_sex            male if x_depth_ratio < 0.85, else female
-  ref_x_as_female       male normal whose reference chrX was not adjusted
-                        (ref_x_log2 < -0.25)
-  shift                 for those tasks, ref_x_log2 minus the median ref_x_log2 of
-                        the male normals whose reference was adjusted; else 0.
+  ref_build             how CNVkit built the reference chrX, from ref_x_log2:
+                          male             male normal, chrX adjusted (about 0)
+                          female           female normal (about 0)
+                          female_inferred  male normal taken for female, chrX
+                                           not adjusted (-0.75 to -0.25; about
+                                           -0.45)
+                          male_reference   built with --male-reference (-y),
+                                           any normal (below -0.75; about -1).
+                                           Its male chrX log2 is relative to one
+                                           X, 1 higher than without -y
+  shift                 for female_inferred and male_reference, ref_x_log2 minus
+                        the median ref_x_log2 of the "male" references; else 0.
                         Adding it to the tumor's chrX seg.mean gives the log2 the
-                        tumor would have had with a correct reference.
+                        tumor would have had with a reference built without -y
+                        and the right sex (relative to two X, as in the WGS
+                        consensus). Checked on reruns of 2 male tumors with -y
+                        in batch and call: shift -1.0 and -0.99, and the
+                        shifted chrX segments are within 0.012 of the reruns
+                        without -y.
 
 Usage: cnvkit-reference-chrx-shift.py <project folder> <output tsv> [threads] [PAR bed] [tumor IDs] [baseline]
   (PAR bed: default input/hg38-par.bed next to this script's folder)
@@ -39,6 +52,15 @@ import os
 import statistics
 import sys
 from concurrent.futures import ThreadPoolExecutor
+
+def ref_build(normal_sex, ref_x_log2):
+    """how CNVkit built the reference chrX (see ref_build above)"""
+    if ref_x_log2 < -0.75:
+        return "male_reference"
+    if normal_sex == "male":
+        return "female_inferred" if ref_x_log2 < -0.25 else "male"
+    return "female"
+
 
 def chrx_par(bed):
     """(end of PAR1, start of PAR2) of chrX, 0-based, from the PAR BED file"""
@@ -74,7 +96,8 @@ def summarize(project, task, par1_end, par2_start):
         "task": task,
         "tumor": tumor,
         "x_depth_ratio": round(statistics.median(x_depth) / auto, 3),
-        "y_depth_ratio": round(statistics.median(y_depth) / auto, 4),
+        # NA for a capture kit without chrY targets
+        "y_depth_ratio": round(statistics.median(y_depth) / auto, 4) if y_depth else "NA",
         "ref_x_log2": round(statistics.median(x_log2), 3),
     }
 
@@ -101,9 +124,8 @@ def main():
         rows = [r for r in rows if r["tumor"] in keep]
     for r in rows:
         r["normal_sex"] = "male" if r["x_depth_ratio"] < 0.85 else "female"
-        r["ref_x_as_female"] = r["normal_sex"] == "male" and r["ref_x_log2"] < -0.25
-    adjusted_males = [r["ref_x_log2"] for r in rows
-                      if r["normal_sex"] == "male" and not r["ref_x_as_female"]]
+        r["ref_build"] = ref_build(r["normal_sex"], r["ref_x_log2"])
+    adjusted_males = [r["ref_x_log2"] for r in rows if r["ref_build"] == "male"]
     if adjusted_males:
         adjusted = statistics.median(adjusted_males)
     elif len(sys.argv) > 6:
@@ -111,15 +133,18 @@ def main():
     else:
         sys.exit("no male normal with an adjusted reference: give a baseline")
     for r in rows:
-        r["shift"] = round(r["ref_x_log2"] - adjusted, 3) if r["ref_x_as_female"] else 0
+        r["shift"] = (round(r["ref_x_log2"] - adjusted, 3)
+                      if r["ref_build"] in ("female_inferred", "male_reference") else 0)
     cols = ["task", "tumor", "x_depth_ratio", "y_depth_ratio", "ref_x_log2",
-            "normal_sex", "ref_x_as_female", "shift"]
+            "normal_sex", "ref_build", "shift"]
     with open(output, "w") as o:
         o.write("\t".join(cols) + "\n")
         for r in sorted(rows, key=lambda r: (r["tumor"], r["task"])):
             o.write("\t".join(str(r[c]).upper() if isinstance(r[c], bool) else str(r[c]) for c in cols) + "\n")
-    print(f"{len(rows)} tasks, {sum(r['ref_x_as_female'] for r in rows)} with a male normal "
-          f"whose reference chrX was not adjusted; adjusted male reference chrX log2: {adjusted}")
+    counts = {b: sum(r["ref_build"] == b for r in rows)
+              for b in ("male", "female", "female_inferred", "male_reference")}
+    print(f"{len(rows)} tasks, reference builds {counts}; "
+          f"adjusted male reference chrX log2: {adjusted}")
 
 
 if __name__ == "__main__":
