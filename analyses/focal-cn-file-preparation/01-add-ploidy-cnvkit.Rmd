@@ -152,8 +152,20 @@ pseudoautosomal regions has its own rule, round(2 * 2^log2), so a normal male
 X has copy number 1: a loss needs log2 < -2 and a gain log2 >= -0.415. The
 thresholds would reproduce `call` exactly, but their cut for copy number 0
 (-1.1) lies just below a normal male X (-1), and in this cohort they would call
-copy number 0 on chrX in 1,603 of 2,080 male tumors (rounding: 201). The
-pseudoautosomal regions and chrY are left as they are.
+copy number 0 on chrX in 1,603 of 2,080 male tumors (rounding: 201).
+
+**Male pseudoautosomal regions** get CNVkit's threshold call without the
+halving, which is what reruns with matched `batch` and `call` write there (7 of
+7 PAR segments in two male tumors), and the reference shift like the rest of
+chrX. Caveat: CNVkit 0.9.3 has no pseudoautosomal model and treats all of a
+male's chrX as one copy, so a normal male PAR (one copy on X and one on Y) is
+near log2 -1 and has copy number 1, half the real number. The status is still
+right, because male chrX status is tested against half the ploidy: copy
+number 1 is `neutral`, 0 is a loss (or `deep deletion` in the gene tables) and
+2 or more a gain. Read male PAR copy numbers (CRLF2, P2RY8, SHOX and the other
+PAR genes) as relative to one copy. Their cut for copy number 0 (log2 -1.1) is
+close to a normal male PAR, so male PAR deep deletions are often noise. chrY is
+left as it is.
 
 ```{r}
 # hg38 pseudoautosomal regions (BED, 0-based): a segment (1-based) is outside
@@ -161,6 +173,17 @@ pseudoautosomal regions and chrY are left as they are.
 par <- readr::read_tsv(file.path("input", "hg38-par.bed"),
                        col_names = c("chrom", "start", "end", "name")) %>%
   filter(chrom == "chrX")
+# CNVkit 0.9.3 `call` with its default thresholds and two reference copies:
+# log2 <= -1.1 is 0, <= -0.25 is 1, <= 0.2 is 2, <= 0.7 is 3, above that
+# ceiling(2 * 2^log2)
+cnvkit_threshold <- function(log2) {
+  case_when(log2 <= -1.1 ~ 0,
+            log2 <= -0.25 ~ 1,
+            log2 <= 0.2 ~ 2,
+            log2 <= 0.7 ~ 3,
+            TRUE ~ ceiling(2 * 2^log2))
+}
+
 par1_end <- par$end[par$name == "PAR1"]
 par2_start <- par$start[par$name == "PAR2"] + 1
 
@@ -218,12 +241,27 @@ add_ploidy_df <- add_ploidy_df %>%
     # a segment outside the pseudoautosomal regions (by its midpoint)
     x_non_par = chrom == "chrX" &
       (loc.start + loc.end) / 2 > par1_end & (loc.start + loc.end) / 2 < par2_start,
-    shifted = x_non_par & !is.na(shift),
+    # the reference shift applies to all of chrX: CNVkit adjusts (or fails to
+    # adjust) the pseudoautosomal regions with the rest of chrX
+    shifted = chrom == "chrX" & !is.na(shift),
     seg.mean = if_else(shifted, seg.mean + shift, seg.mean),
     male_x = germline_sex_estimate %in% "Male" & x_non_par,
+    # male chrX in the pseudoautosomal regions: CNVkit's threshold call, as a
+    # rerun with matched batch and call writes it, in place of the halved one
+    male_par = chrom == "chrX" & !x_non_par &
+      (germline_sex_estimate %in% "Male" | shifted),
     old_copy_num = copy.num,
-    copy.num = if_else(male_x | shifted, round(2 * 2^seg.mean), copy.num)
+    copy.num = case_when(
+      male_par ~ cnvkit_threshold(seg.mean),
+      male_x | shifted ~ round(2 * 2^seg.mean),
+      TRUE ~ copy.num)
   )
+
+# male pseudoautosomal regions, before and after
+add_ploidy_df %>%
+  filter(male_par) %>%
+  count(old_copy_num = pmin(old_copy_num, 3), new_copy_num = pmin(copy.num, 3),
+        name = "segments")
 
 # tumors and segments corrected for the reference
 add_ploidy_df %>%
@@ -239,7 +277,7 @@ add_ploidy_df %>%
 
 add_ploidy_df <- add_ploidy_df %>%
   select(-cohort, -experimental_strategy, -shift, -x_non_par, -shifted,
-         -male_x, -old_copy_num)
+         -male_x, -male_par, -old_copy_num)
 ```
 
 ### Add status column
