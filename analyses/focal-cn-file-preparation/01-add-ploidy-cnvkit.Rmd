@@ -28,10 +28,11 @@ histologies_df <- readr::read_tsv(histologies_file, guess_max = 100000)
 
 # Edits for https://github.com/PediatricOpenTargets/ticket-tracker/issues/177
 ```{r}
-# Filter to WXS tumor with no germline sex estimate
+# Filter to tumors with no germline sex estimate (NA or "Unknown"; #191: the
+# CNVkit file also has WGS and targeted sequencing tumors with "Unknown")
 no_estimate <- histologies_df %>% 
-  filter(sample_type == "Tumor" & experimental_strategy == "WXS" &
-           is.na(germline_sex_estimate)) %>%
+  filter(sample_type == "Tumor" &
+           (is.na(germline_sex_estimate) | germline_sex_estimate == "Unknown")) %>%
   select(-germline_sex_estimate)
 
 # Extract participant ID with no germline sex estimate
@@ -43,8 +44,13 @@ no_estimate_participants <- no_estimate %>%
 # Use Kids_First_Participant_ID for filtering samples that have WGS, when WXS was performed
 no_estimate_participants_match_wgs <- histologies_df %>% 
   filter(Kids_First_Participant_ID %in% no_estimate_participants & 
-           experimental_strategy == "WGS" & sample_type == "Tumor") %>% 
-  select(Kids_First_Participant_ID, germline_sex_estimate)
+           experimental_strategy == "WGS" & sample_type == "Tumor" &
+           germline_sex_estimate %in% c("Male", "Female")) %>% 
+  select(Kids_First_Participant_ID, germline_sex_estimate) %>%
+  distinct()
+# one estimate per participant (several WGS tumors must agree), or the join
+# below would duplicate the participant's WXS rows
+stopifnot(!anyDuplicated(no_estimate_participants_match_wgs$Kids_First_Participant_ID))
 
 # Merge data that was fixed with WGS germline sex estimate
 no_estimate_fixed_through_wgs <- left_join(no_estimate, no_estimate_participants_match_wgs
@@ -88,25 +94,212 @@ histologies_df_final <- histologies_df_rm %>%
 
 ```{r}
 add_ploidy_df <- histologies_df_final  %>%
-  select(Kids_First_Biospecimen_ID, tumor_ploidy, germline_sex_estimate) %>%
+  select(Kids_First_Biospecimen_ID, tumor_ploidy, germline_sex_estimate,
+         cohort, experimental_strategy) %>%
   inner_join(cnvkit_df, by = c("Kids_First_Biospecimen_ID" = "ID")) %>%
   select(-tumor_ploidy, -germline_sex_estimate, everything())
 ```
 
+### chrX of the CNVkit tumors (#191)
+
+**Targeted sequencing panels are not used** for copy number: their tumors are
+removed here (they are also removed from the release files). This includes 117
+Mioncoseq tumors labelled WXS that were captured with the onco1500 (OncoSeq)
+gene panel, listed in `input/mioncoseq-onco1500-panel-tumors.tsv`, until their
+`experimental_strategy` is corrected upstream
+([opc-histologies-qc#67](https://github.com/rokitalab/opc-histologies-qc/issues/67)).
+
+**Reference built with the wrong sex.** For each tumor-normal pair, CNVkit 0.9.3
+builds the reference from the matched normal and infers the normal's sex from
+its coverage; when targets and antitargets disagree, it prefers the antitargets.
+It decided "female" for 505 of the 677 male normals of the TARGET WXS tasks,
+and for 12 of the PBTA WXS male normals (8 of 18 of one capture kit, all 4 of
+another), so the reference chrX was not adjusted for one X and the male
+tumor's chrX log2 is about 0.5 too high. `input/cnvkit-wxs-reference-chrx-shift.tsv`
+(written by `util/cnvkit-reference-chrx-shift.py` from the task references) has,
+for each task, the normal's sex from its chrX depth and the shift: the
+reference chrX log2 minus that of the male normals of the same capture kit
+whose reference was adjusted (or of the female normals, for a kit with none).
+Its `ref_build` column says how CNVkit built the reference chrX, from the
+reference chrX log2: `male` or `female` (about 0), `female_inferred` (a male
+normal taken for female; -0.75 to -0.25, about -0.45) or `male_reference`
+(built with `--male-reference`, about -1; none at present). Both of the last
+two are shifted: a `--male-reference` task gets a shift of about -1, which puts
+its male chrX on the same scale (checked on reruns of two male tumors with and
+without `--male-reference`: shifted log2 within 0.012).
+Adding the shift to `seg.mean` outside the pseudoautosomal regions gives the
+log2 the tumor would have had with a correct reference. Because the shift
+comes from the reference and not from the tumor, real chrX gains and losses
+are kept.
+
+**Sex that disagrees with the normal.** Some tumors have germline sex estimate
+(or, without one, reported gender) Female, but the chrX depth of the normal in
+their CNVkit task is male. Which one is right is not known here, so these
+tumors are treated as having no sex: their chrX and chrY calls have no status.
+The table below counts them. A WXS tumor whose task reference has not been
+checked (not in the table; at present none) is treated the same way until it
+is added.
+
+**Copy number of male chrX.** The log2 ratios are relative to a diploid X, so
+one normal X in a male is log2 -1, as in the WGS consensus. The KFDRC tasks
+ran `call --male-reference` on references built without it, so `call` took
+the reference as haploid on chrX and halved its threshold copy number: log2 -1
+gave `copy.num` 0, also in tasks with a correct reference (checked against
+reruns with matched `batch` and `call`, where log2 is identical). On the
+autosomes and female chrX, `copy.num` is CNVkit's threshold call (log2 <= -1.1
+is 0, <= -0.25 is 1, <= 0.2 is 2, <= 0.7 is 3). Male chrX outside the
+pseudoautosomal regions has its own rule, round(2 * 2^log2), so a normal male
+X has copy number 1: a loss needs log2 < -2 and a gain log2 >= -0.415. The
+thresholds would reproduce `call` exactly, but their cut for copy number 0
+(-1.1) lies just below a normal male X (-1), and in this cohort they would call
+copy number 0 on chrX in 1,603 of 2,080 male tumors (rounding: 201).
+
+**Male pseudoautosomal regions** get CNVkit's threshold call without the
+halving, which is what reruns with matched `batch` and `call` write there (7 of
+7 PAR segments in two male tumors), and the reference shift like the rest of
+chrX. Caveat: CNVkit 0.9.3 has no pseudoautosomal model and treats all of a
+male's chrX as one copy, so a normal male PAR (one copy on X and one on Y) is
+near log2 -1 and has copy number 1, half the real number. The status is still
+right, because male chrX status is tested against half the ploidy: copy
+number 1 is `neutral`, 0 is a loss (or `deep deletion` in the gene tables) and
+2 or more a gain. Read male PAR copy numbers (CRLF2, P2RY8, SHOX and the other
+PAR genes) as relative to one copy. Their cut for copy number 0 (log2 -1.1) is
+close to a normal male PAR, so male PAR deep deletions are often noise. chrY is
+left as it is.
+
+```{r}
+# hg38 pseudoautosomal regions (BED, 0-based): a segment (1-based) is outside
+# them if its midpoint is after the end of PAR1 and before the start of PAR2
+par <- readr::read_tsv(file.path("input", "hg38-par.bed"),
+                       col_names = c("chrom", "start", "end", "name")) %>%
+  filter(chrom == "chrX")
+# CNVkit 0.9.3 `call` with its default thresholds and two reference copies:
+# log2 <= -1.1 is 0, <= -0.25 is 1, <= 0.2 is 2, <= 0.7 is 3, above that
+# ceiling(2 * 2^log2)
+cnvkit_threshold <- function(log2) {
+  case_when(log2 <= -1.1 ~ 0,
+            log2 <= -0.25 ~ 1,
+            log2 <= 0.2 ~ 2,
+            log2 <= 0.7 ~ 3,
+            TRUE ~ ceiling(2 * 2^log2))
+}
+
+par1_end <- par$end[par$name == "PAR1"]
+par2_start <- par$start[par$name == "PAR2"] + 1
+
+chrx_ref <- readr::read_tsv(file.path("input", "cnvkit-wxs-reference-chrx-shift.tsv"))
+
+# the sex of the normal from its chrX depth; a tumor whose sex (germline
+# estimate, or the fallback above) disagrees with it has no sex here, so its
+# chrX and chrY calls have no status
+normal_sex <- chrx_ref %>%
+  distinct(tumor, normal_sex)
+stopifnot(!anyDuplicated(normal_sex$tumor))
+sex_conflict <- add_ploidy_df %>%
+  distinct(Kids_First_Biospecimen_ID, germline_sex_estimate) %>%
+  inner_join(normal_sex, by = c("Kids_First_Biospecimen_ID" = "tumor")) %>%
+  filter(germline_sex_estimate %in% c("Male", "Female"),
+         tolower(germline_sex_estimate) != normal_sex)
+sex_conflict %>%
+  count(germline_sex_estimate, normal_sex, name = "tumors")
+# a WXS tumor whose task reference has not been checked (not in the table)
+# may have a reference built with the wrong sex: it has no sex here either
+no_reference <- add_ploidy_df %>%
+  filter(experimental_strategy == "WXS",
+         !Kids_First_Biospecimen_ID %in% chrx_ref$tumor) %>%
+  distinct(Kids_First_Biospecimen_ID, cohort)
+no_reference %>%
+  count(cohort, name = "WXS tumors without a checked reference")
+add_ploidy_df <- add_ploidy_df %>%
+  mutate(germline_sex_estimate = if_else(
+    Kids_First_Biospecimen_ID %in% c(sex_conflict$Kids_First_Biospecimen_ID,
+                                     no_reference$Kids_First_Biospecimen_ID),
+    NA_character_, germline_sex_estimate))
+
+chrx_shift <- chrx_ref %>%
+  filter(shift != 0) %>%
+  # tumors with more than one task: the release keeps one, and all such tasks
+  # have shift 0 (checked here)
+  distinct(tumor, shift)
+stopifnot(!anyDuplicated(chrx_shift$tumor))
+
+panel_tumors <- readr::read_tsv(file.path("input", "mioncoseq-onco1500-panel-tumors.tsv")) %>%
+  pull(Kids_First_Biospecimen_ID)
+
+add_ploidy_df %>%
+  distinct(Kids_First_Biospecimen_ID, experimental_strategy) %>%
+  count(experimental_strategy,
+        panel = experimental_strategy == "Targeted Sequencing" |
+          Kids_First_Biospecimen_ID %in% panel_tumors,
+        name = "tumors")
+
+add_ploidy_df <- add_ploidy_df %>%
+  filter(experimental_strategy != "Targeted Sequencing",
+         !Kids_First_Biospecimen_ID %in% panel_tumors) %>%
+  left_join(chrx_shift, by = c("Kids_First_Biospecimen_ID" = "tumor")) %>%
+  mutate(
+    # a segment outside the pseudoautosomal regions (by its midpoint)
+    x_non_par = chrom == "chrX" &
+      (loc.start + loc.end) / 2 > par1_end & (loc.start + loc.end) / 2 < par2_start,
+    # the reference shift applies to all of chrX: CNVkit adjusts (or fails to
+    # adjust) the pseudoautosomal regions with the rest of chrX
+    shifted = chrom == "chrX" & !is.na(shift),
+    seg.mean = if_else(shifted, seg.mean + shift, seg.mean),
+    male_x = germline_sex_estimate %in% "Male" & x_non_par,
+    # male chrX in the pseudoautosomal regions: CNVkit's threshold call, as a
+    # rerun with matched batch and call writes it, in place of the halved one
+    male_par = chrom == "chrX" & !x_non_par &
+      (germline_sex_estimate %in% "Male" | shifted),
+    old_copy_num = copy.num,
+    copy.num = case_when(
+      male_par ~ cnvkit_threshold(seg.mean),
+      male_x | shifted ~ round(2 * 2^seg.mean),
+      TRUE ~ copy.num)
+  )
+
+# male pseudoautosomal regions, before and after
+add_ploidy_df %>%
+  filter(male_par) %>%
+  count(old_copy_num = pmin(old_copy_num, 3), new_copy_num = pmin(copy.num, 3),
+        name = "segments")
+
+# tumors and segments corrected for the reference
+add_ploidy_df %>%
+  filter(shifted) %>%
+  summarize(tumors = n_distinct(Kids_First_Biospecimen_ID), segments = n(),
+            median_shift = median(shift))
+
+# copy number of chrX outside the pseudoautosomal regions, before and after
+add_ploidy_df %>%
+  filter(x_non_par, germline_sex_estimate %in% c("Male", "Female")) %>%
+  count(germline_sex_estimate, old_copy_num = pmin(old_copy_num, 3),
+        new_copy_num = pmin(copy.num, 3), name = "segments")
+
+add_ploidy_df <- add_ploidy_df %>%
+  select(-cohort, -experimental_strategy, -shift, -x_non_par, -shifted,
+         -male_x, -male_par, -old_copy_num)
+```
+
 ### Add status column
 
-This is intended to mirror the information contained in the ControlFreeC output.
+**Status is against the diploid scale, not `tumor_ploidy` (#199).** CNVkit's
+log2 is relative to the tumor's own average, and its copy number is on a
+diploid scale: log2 0 is copy number 2 whatever the tumor's ploidy. Comparing
+it with Control-FREEC's `tumor_ploidy` called the normal genome of ploidy 3
+and 4 tumors `loss` (92% and 99% of their autosomes). So a CNVkit segment is
+`neutral` at copy number 2 on the autosomes and female chrX, and 1 on male
+chrX and chrY; below is `loss`, above is `gain`. `tumor_ploidy` (Control-FREEC's
+estimate, which may itself be wrong) is kept in the table for reference and is
+not used for CNVkit status. 04 tests CNVkit amplification against 2 x 2.
 
 ```{r}
 add_autosomes_df <- add_ploidy_df %>%
   # x and y chromosomes must be handled differently
   filter(!(chrom %in% c("chrX", "chrY"))) %>%
   mutate(status = case_when(
-    # when the copy number is less than inferred ploidy, mark this as a loss
-    copy.num < tumor_ploidy ~ "loss",
-    # if copy number is higher than ploidy, mark as a gain
-    copy.num > tumor_ploidy ~ "gain",
-    copy.num == tumor_ploidy ~ "neutral"
+    copy.num < 2 ~ "loss",
+    copy.num > 2 ~ "gain",
+    copy.num == 2 ~ "neutral"
   ))
 
 
@@ -117,17 +310,18 @@ add_autosomes_df <- add_ploidy_df %>%
 add_xy_df <- add_ploidy_df %>%
   filter(chrom %in% c("chrX", "chrY")) %>%  
   mutate(status = case_when(
-    germline_sex_estimate == "Male" & copy.num < (0.5 * tumor_ploidy) ~ "loss",
-    germline_sex_estimate == "Male" & copy.num > (0.5 * tumor_ploidy) ~ "gain",
-    germline_sex_estimate == "Male" & copy.num == (0.5 * tumor_ploidy) ~ "neutral",
+    # male chrX and chrY: one copy on the diploid scale
+    germline_sex_estimate == "Male" & copy.num < 1 ~ "loss",
+    germline_sex_estimate == "Male" & copy.num > 1 ~ "gain",
+    germline_sex_estimate == "Male" & copy.num == 1 ~ "neutral",
     # there are some instances where there are chromosome Y segments are in
     # samples where the germline_sex_estimate is Female
     chrom == "chrY" & germline_sex_estimate == "Female" & copy.num > 0 ~ NA_character_,
     chrom == "chrY" & germline_sex_estimate == "Female" & copy.num == 0 ~ "neutral",
-    # mirroring controlfreec, X treated same as autosomes
-    chrom == "chrX" & germline_sex_estimate == "Female" & copy.num < tumor_ploidy ~ "loss",
-    chrom == "chrX" & germline_sex_estimate == "Female" & copy.num > tumor_ploidy ~ "gain",
-    chrom == "chrX" & germline_sex_estimate == "Female" & copy.num == tumor_ploidy ~ "neutral"
+    # female chrX as the autosomes
+    chrom == "chrX" & germline_sex_estimate == "Female" & copy.num < 2 ~ "loss",
+    chrom == "chrX" & germline_sex_estimate == "Female" & copy.num > 2 ~ "gain",
+    chrom == "chrX" & germline_sex_estimate == "Female" & copy.num == 2 ~ "neutral"
   ))
 
 add_status_df <- dplyr::bind_rows(add_autosomes_df, add_xy_df) %>%

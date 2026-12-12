@@ -44,6 +44,7 @@ with open(args.config) as f:
 
 samples = list(config["samples"])  # the config order (sorted)
 third_caller = config["samples"]
+male = set(config.get("male") or [])
 scratch_loc = config["scratch"] + "/"
 scripts = config["scripts"]
 SIZE_CUTOFF = str(config["size_cutoff"])
@@ -88,9 +89,16 @@ def freec_filter(sample):
 
 def cnvkit_filter(sample):
     ## column 7 is the copy number (< 2 loss, > 2 gain); NA for the p-value;
-    ## keep the calls longer than SIZE_CUTOFF; sort; tab-separate
+    ## keep the calls longer than SIZE_CUTOFF; sort; tab-separate.
+    ## In male tumors chrX and chrY have 1 copy (#195): there the test is
+    ## against 1 (merged_to_individual_files.py corrected the chrX copy number)
     events = scratch_loc + "cnvkit_cnvkit/" + sample + str(config["cnvkit_ext"])
-    for test, cnv_type, dupdel in (("$7<2", "DEL", "del"), ("$7>2", "DUP", "dup")):
+    if sample in male:
+        tests = (("$7<(($2==\"chrX\"||$2==\"chrY\")?1:2)", "DEL", "del"),
+                 ("$7>(($2==\"chrX\"||$2==\"chrY\")?1:2)", "DUP", "dup"))
+    else:
+        tests = (("$7<2", "DEL", "del"), ("$7>2", "DUP", "dup"))
+    for test, cnv_type, dupdel in tests:
         sh("awk '" + test + " {print $2,$3,$4,($4-$3 + 1),$7,\"NA\",$6,\"" + cnv_type + "\"}' " + events +
            " | awk '{if ($4 > " + SIZE_CUTOFF + "){print}}' "
            " | sort -k1,1 -k2,2n "

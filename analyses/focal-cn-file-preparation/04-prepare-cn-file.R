@@ -79,6 +79,9 @@ option_list <- list(
   make_option(c("--seg"), 
               type = "logical", action = "store_true", default = FALSE,
               help = "flag used to indicate if the CNV file was original a SEG file that has been prepped by a notebook to include ploidy information"),
+  make_option(c("--cn_baseline"),
+              type = "numeric", default = NA,
+              help = "copy number of a normal autosome when the copy numbers are not on the tumor's ploidy scale (2 for CNVkit, #199): amplification is then copy number > 2 * cn_baseline; default: 2 * ploidy"),
   make_option(c("--runWXSonly"), 
               type = "logical", action = "store_true", default = FALSE,
               help = "flag used to indicate if the annotation was only ran on biospecimens with experiemntal_strategy of WXS"),
@@ -97,6 +100,7 @@ filename_lead <- opt$filename_lead
 controlfreec <- opt$controlfreec
 seg <- opt$seg
 runWXSonly <- opt$runWXSonly
+cn_baseline <- opt$cn_baseline
 xy_flag <- opt$xy
 
 # error handling related to specifying the CNV method
@@ -229,7 +233,7 @@ autosome_annotated <- annotate_in_slices(cnv_no_xy_df, function(cnv_each) {
   autosome_annotated_cn_each <- process_annotate_overlaps(cnv_df = cnv_each, exon_granges = gencode_gr, gene_df = gencode_df) %>%
     # mark possible amplifications in autosomes
     dplyr::mutate(status = dplyr::case_when(
-      copy_number > (2 * ploidy) ~ "amplification",
+      copy_number > (2 * if (is.na(cn_baseline)) ploidy else cn_baseline) ~ "amplification",
       copy_number == 0 ~ "deep deletion",
       TRUE ~ as.character(status)))
 
@@ -269,9 +273,12 @@ if(xy_flag){
   sex_chrom_annotated <- annotate_in_slices(cnv_sex_chrom_df, function(cnv_each) {
     # Merge and annotated X&Y
     sex_chrom_annotated_cn_each <- process_annotate_overlaps(cnv_df = cnv_each, exon_granges = gencode_gr, gene_df = gencode_df) %>%
-      # mark possible deep loss in sex chromosome
+      # mark possible deep loss in sex chromosome; a call without status (no
+      # sex for the sample, see 01-add-ploidy-cnvkit.Rmd) stays NA (#191).
+      # status is a factor with an NA level (addNA in process_annotate_overlaps),
+      # on which is.na() is FALSE, hence as.character()
       dplyr::mutate(status = dplyr::case_when(
-        copy_number == 0  ~ "deep deletion",
+        copy_number == 0 & !is.na(as.character(status)) ~ "deep deletion",
         TRUE ~ as.character(status))
       )
 
