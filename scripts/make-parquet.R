@@ -7,16 +7,22 @@
 # tables are generated from them and checked against them (row counts). The
 # script stops with an error if a source file is missing or a row count differs.
 #
-# Output: data/<release>/parquet/<table>.parquet, plus
-#   manifest.tsv         table, source file, rows, columns, size, md5
-#   md5sum-parquet.txt   md5 and file name, in the md5sum.txt format
+# Output, in the release folder with the other release files (v15a on):
+#   data/<release>/<table>.parquet
+#   data/<release>/manifest.tsv   table, source file, rows, columns, size, md5
+#   data/<release>/md5sum.txt     the lines of the parquet files are added or
+#                                 replaced; the other lines are kept
+# v15 and the testing release keep data/<release>/parquet/ and md5sum-parquet.txt.
 #
 # Tables are sorted by gene (or position) with small row groups, so a gene
 # lookup reads only the matching row groups. Column types are detected over the
 # whole file (sample_size = -1), not from the first rows.
 #
-# Usage: Rscript scripts/make-parquet.R [release]   (default v15)
+# Usage: Rscript scripts/make-parquet.R [release]   (default v15a)
 #   Set PARQUET_TABLES to a comma-separated list of table names to run a subset.
+#   PARQUET_MEMORY (default 10GB) and PARQUET_THREADS (default 4) set duckdb's
+#   memory limit and threads; the large sorts (splice-events-rmats, 9 GB
+#   compressed) spill to scratch/parquet-duckdb-tmp beyond the memory limit.
 ################################################################################
 
 suppressPackageStartupMessages({
@@ -25,11 +31,13 @@ suppressPackageStartupMessages({
 })
 
 args <- commandArgs(trailingOnly = TRUE)
-release <- if (length(args) >= 1) args[1] else "v15"
+release <- if (length(args) >= 1) args[1] else "v15a"
 
 root_dir <- rprojroot::find_root(rprojroot::has_dir(".git"))
 data_dir <- file.path(root_dir, "data", release)
-out_dir <- file.path(data_dir, "parquet")
+legacy <- release %in% c("v15", "testing")
+out_dir <- if (legacy) file.path(data_dir, "parquet") else data_dir
+md5_file <- file.path(out_dir, if (legacy) "md5sum-parquet.txt" else "md5sum.txt")
 tmp_dir <- file.path(root_dir, "scratch", "parquet-duckdb-tmp")
 dir.create(out_dir, recursive = TRUE, showWarnings = FALSE)
 dir.create(tmp_dir, recursive = TRUE, showWarnings = FALSE)
@@ -58,7 +66,27 @@ tsv_tables <- list(
   list("fusion-dgd", "fusion-dgd.tsv.gz", "FusionName, Sample", 50000),
   list("fusion-putative-oncogenic", "fusion-putative-oncogenic.tsv",
        "FusionName, Sample", 50000),
-  list("sv-manta", "sv-manta.tsv.gz", "SV_chrom, SV_start", 100000)
+  list("sv-manta", "sv-manta.tsv.gz", "SV_chrom, SV_start", 100000),
+  # rMATS splicing events, one row per event and sample (v15a: the parquet
+  # copy replaces the TSV in the release)
+  list("splice-events-rmats", "splice-events-rmats.tsv.gz",
+       "geneSymbol, splicing_case, sample_id", 100000),
+  # proteomics (CPTAC, GBM, HOPE): GeneSymbol and NP_id (plus the peptide residue and
+  # site for phospho), then one column per sample; the TSVs stay in the release
+  list("cptac-protein-imputed-prot-expression-abundance", "cptac-protein-imputed-prot-expression-abundance.tsv.gz",
+       "GeneSymbol, NP_id", 5000),
+  list("cptac-protein-imputed-prot-expression-log2-ratio", "cptac-protein-imputed-prot-expression-log2-ratio.tsv.gz",
+       "GeneSymbol, NP_id", 5000),
+  list("cptac-protein-imputed-phospho-expression-log2-ratio", "cptac-protein-imputed-phospho-expression-log2-ratio.tsv.gz",
+       "GeneSymbol, NP_id, Peptide_res_num, Site", 5000),
+  list("gbm-protein-imputed-prot-expression-abundance", "gbm-protein-imputed-prot-expression-abundance.tsv.gz",
+       "GeneSymbol, NP_id", 5000),
+  list("gbm-protein-imputed-phospho-expression-abundance", "gbm-protein-imputed-phospho-expression-abundance.tsv.gz",
+       "GeneSymbol, NP_id, Peptide_res_num, Site", 5000),
+  list("hope-protein-imputed-prot-expression-abundance", "hope-protein-imputed-prot-expression-abundance.tsv.gz",
+       "GeneSymbol, NP_id", 5000),
+  list("hope-protein-imputed-phospho-expression-abundance", "hope-protein-imputed-phospho-expression-abundance.tsv.gz",
+       "GeneSymbol, NP_id, Peptide_res_num, Site", 5000)
 )
 
 # genes x biospecimens matrices: a gene_symbol column and one column per
@@ -66,7 +94,26 @@ tsv_tables <- list(
 rds_tables <- list(
   list("gene-expression-rsem-tpm-collapsed", "gene-expression-rsem-tpm-collapsed.rds"),
   list("gene-counts-rsem-expected_count-collapsed",
-       "gene-counts-rsem-expected_count-collapsed.rds")
+       "gene-counts-rsem-expected_count-collapsed.rds"),
+  # TCGA and GTEx (v15a: the parquet copies replace the RDS in the release).
+  # Their gene sets differ from the pediatric matrices (59,411 TCGA and 54,998
+  # GTEx genes against 60,325 in v15)
+  list("tcga-gene-expression-rsem-tpm-collapsed",
+       "tcga_gene-expression-rsem-tpm-collapsed.rds"),
+  list("tcga-gene-counts-rsem-expected_count-collapsed",
+       "tcga_gene-counts-rsem-expected_count-collapsed.rds"),
+  list("gtex-gene-expression-rsem-tpm-collapsed",
+       "gtex_gene-expression-rsem-tpm-collapsed.rds"),
+  list("gtex-gene-counts-rsem-expected_count-collapsed",
+       "gtex_gene-counts-rsem-expected_count-collapsed.rds"),
+  # miRNA counts (miRNA IDs in the gene_symbol column)
+  list("mirna-expression-counts", "mirna-expression-counts.rds")
+)
+
+# transcripts x biospecimens: transcript_id and gene_symbol columns, then one
+# column per biospecimen, sorted by gene and transcript
+isoform_tables <- list(
+  list("rna-isoform-expression-rsem-tpm", "rna-isoform-expression-rsem-tpm.rds")
 )
 
 # probes x arrays methylation matrices (beta, M and copy number values from
@@ -83,7 +130,8 @@ methyl_tables <- list(
 only <- Sys.getenv("PARQUET_TABLES", "")
 only_names <- trimws(strsplit(only, ",")[[1]])
 keep <- function(name) only == "" || name %in% only_names
-known <- vapply(c(tsv_tables, rds_tables, methyl_tables), `[[`, character(1), 1)
+known <- vapply(c(tsv_tables, rds_tables, isoform_tables, methyl_tables), `[[`,
+                character(1), 1)
 unknown <- setdiff(only_names, known)
 if (length(unknown) > 0) {
   stop("Unknown table(s) in PARQUET_TABLES: ", paste(unknown, collapse = ", "),
@@ -106,11 +154,29 @@ if ("shared_home" %in% names(formals(duckdb::duckdb))) {
   duckdb_args$shared_home <- FALSE
 }
 con <- dbConnect(do.call(duckdb::duckdb, duckdb_args))
-invisible(dbExecute(con, "SET memory_limit = '10GB'"))
-invisible(dbExecute(con, "SET threads = 4"))
+invisible(dbExecute(con, sprintf("SET memory_limit = '%s'",
+                                 Sys.getenv("PARQUET_MEMORY", "10GB"))))
+invisible(dbExecute(con, sprintf("SET threads = %d",
+                                 as.integer(Sys.getenv("PARQUET_THREADS", "4")))))
+# keep the sort order of ORDER BY in the output with many threads
+invisible(dbExecute(con, "SET preserve_insertion_order = true"))
 invisible(dbExecute(con, sprintf("SET temp_directory = '%s'", tmp_dir)))
 
+manifest_file <- file.path(out_dir, "manifest.tsv")
+# rows of earlier runs (another PARQUET_TABLES subset) are kept; a table run
+# again replaces its row. The manifest is rewritten after each table, so a
+# failure keeps the rows of the tables already done
 manifest <- list()
+if (file.exists(manifest_file)) {
+  old <- read.delim(manifest_file, stringsAsFactors = FALSE)
+  for (i in seq_len(nrow(old))) manifest[[old$table[i]]] <- old[i, setdiff(names(old), "row_count_matches")]
+}
+write_manifest <- function() {
+  df <- do.call(rbind, manifest)
+  df$row_count_matches <- df$rows == df$source_rows
+  write.table(df, manifest_file, sep = "\t", quote = FALSE, row.names = FALSE)
+  df
+}
 
 record <- function(name, source, parquet, source_rows = NA_integer_) {
   rows <- dbGetQuery(con, sprintf("SELECT count(*) n FROM read_parquet('%s')",
@@ -124,6 +190,7 @@ record <- function(name, source, parquet, source_rows = NA_integer_) {
   )
   message(sprintf("  %s: %s rows, %d columns, %.1f MB", name,
                   format(rows, big.mark = ","), cols, file.size(parquet) / 1e6))
+  invisible(write_manifest())
 }
 
 for (t in tsv_tables) {
@@ -166,6 +233,52 @@ for (t in rds_tables) {
   duckdb_unregister(con, "mat")
   record(name, t[[2]], out, nrow(mat))
   rm(mat, df); invisible(gc())
+}
+
+for (t in isoform_tables) {
+  name <- t[[1]]
+  if (!keep(name)) next
+  src <- file.path(data_dir, t[[2]])
+  out <- file.path(out_dir, paste0(name, ".parquet"))
+  check_source(name, src)
+  message("Converting ", name)
+  df <- as.data.frame(readRDS(src), check.names = FALSE)
+  stopifnot(identical(colnames(df)[1:2], c("transcript_id", "gene_symbol")),
+            !anyDuplicated(colnames(df)))
+  # v15: 40 pseudoautosomal transcripts (DHRSX, WASH6P, ...) have 2 or 4
+  # rows, because GENCODE's "_PAR_Y" suffix of the chrY copy was dropped
+  # upstream. The rows are equal in all but 284 cells (76 samples), where they
+  # hold two values, probably the chrX and the chrY copy. One row per
+  # transcript is kept, with the larger value in each sample (the expressed
+  # copy where the other is 0); a sum would double the cells where the rows
+  # are copies. The source row count checked is then the number of distinct
+  # transcripts.
+  dup_ids <- unique(df$transcript_id[duplicated(df$transcript_id)])
+  if (length(dup_ids) > 0) {
+    dups <- df[df$transcript_id %in% dup_ids, ]
+    stopifnot(all(tapply(dups$gene_symbol, dups$transcript_id,
+                         function(x) length(unique(x))) == 1))
+    collapsed <- do.call(rbind, lapply(split(dups, dups$transcript_id), function(x) {
+      vals <- vapply(x[, -(1:2), drop = FALSE], max, numeric(1))
+      cbind(x[1, 1:2], as.data.frame(as.list(vals), check.names = FALSE))
+    }))
+    n_changed <- sum(vapply(split(dups, dups$transcript_id), function(x)
+      sum(vapply(x[, -(1:2), drop = FALSE], function(v) length(unique(v)) > 1, logical(1))),
+      integer(1)))
+    df <- rbind(df[!df$transcript_id %in% dup_ids, ], collapsed)
+    message("  ", length(dup_ids), " transcript_ids with repeated rows (PAR_Y copies) ",
+            "collapsed to one row, larger value per sample (", n_changed,
+            " cells where the rows differed)")
+  }
+  stopifnot(!anyDuplicated(df$transcript_id))
+  rownames(df) <- NULL
+  duckdb_register(con, "mat", df)
+  invisible(dbExecute(con, sprintf(
+    "COPY (SELECT * FROM mat ORDER BY gene_symbol, transcript_id)
+     TO '%s' (FORMAT parquet, COMPRESSION zstd, ROW_GROUP_SIZE 5000)", out)))
+  duckdb_unregister(con, "mat")
+  record(name, t[[2]], out, nrow(df))
+  rm(df); invisible(gc())
 }
 
 for (t in methyl_tables) {
@@ -216,31 +329,31 @@ for (t in methyl_tables) {
           " values matches the RDS")
 }
 
-manifest_df <- do.call(rbind, manifest)
-manifest_df$row_count_matches <- manifest_df$rows == manifest_df$source_rows
-manifest_file <- file.path(out_dir, "manifest.tsv")
-if (only != "" && file.exists(manifest_file)) {
-  old <- read.delim(manifest_file, stringsAsFactors = FALSE)
-  manifest_df <- rbind(old[!old$table %in% manifest_df$table, names(manifest_df)],
-                       manifest_df)
-}
-write.table(manifest_df, file.path(out_dir, "manifest.tsv"), sep = "\t",
-            quote = FALSE, row.names = FALSE)
+manifest_df <- write_manifest()
 # A parquet file with a different number of rows than its source is
 # incomplete: stop (after writing manifest.tsv, to inspect) and do not write
-# md5sum-parquet.txt, so the folder is not mistaken for a finished one
+# the md5 lines, so the folder is not mistaken for a finished one
 mismatch <- manifest_df[!manifest_df$row_count_matches %in% TRUE, ]
 if (nrow(mismatch) > 0) {
-  unlink(file.path(out_dir, "md5sum-parquet.txt"))
+  if (legacy) unlink(md5_file)
   dbDisconnect(con, shutdown = TRUE)
   stop("Row counts differ from the source for: ",
        paste(sprintf("%s (%s parquet vs %s source rows)", mismatch$table,
                      mismatch$rows, mismatch$source_rows), collapse = "; "),
        "\nSee ", manifest_file)
 }
-files <- list.files(out_dir, pattern = "\\.parquet$", full.names = TRUE)
-writeLines(paste(unname(tools::md5sum(files)), basename(files), sep = "  "),
-           file.path(out_dir, "md5sum-parquet.txt"))
+# md5 lines of the parquet files (md5s from the manifest, computed when each table
+# was written); other lines of the release md5sum.txt are kept
+files <- file.path(out_dir, paste0(manifest_df$table, ".parquet"))
+stopifnot(all(file.exists(files)))
+parquet_lines <- paste(manifest_df$md5, basename(files), sep = "  ")
+other_lines <- character()
+if (!legacy && file.exists(md5_file)) {
+  other_lines <- readLines(md5_file)
+  other_lines <- other_lines[!grepl("\\.parquet$", other_lines)]
+}
+md5_lines <- c(other_lines, parquet_lines)
+writeLines(md5_lines[order(sub("^\\S+\\s+", "", md5_lines))], md5_file)
 dbDisconnect(con, shutdown = TRUE)
 message("\nDone. ", nrow(manifest_df), " tables in ", out_dir)
 print(manifest_df[, c("table", "rows", "source_rows", "columns", "size_mb",

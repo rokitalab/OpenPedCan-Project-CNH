@@ -2,7 +2,7 @@
 # make-methyl-testing-parquet.R
 #
 # Write a small testing copy of the methylation beta values for the CI jobs of
-# the molecular subtyping, from the release parquet (data/<release>/parquet/
+# the molecular subtyping, from the release parquet (data/<release>/, v15: data/v15/parquet/
 # methyl-beta-values.parquet, about 15 GB, probes in rows and arrays in columns).
 #
 # The subtyping reads the beta values in two places only, so the testing file has
@@ -42,7 +42,10 @@ set.seed(2026)
 
 root_dir <- rprojroot::find_root(rprojroot::has_dir(".git"))
 module_dir <- file.path(root_dir, "analyses", "molecular-subtyping")
-source_file <- file.path(root_dir, "data", source_release, "parquet", "methyl-beta-values.parquet")
+# v15 keeps its parquet files in <release>/parquet/; from v15a they are in the release folder
+source_dir <- file.path(root_dir, "data", source_release)
+if (source_release == "v15") source_dir <- file.path(source_dir, "parquet")
+source_file <- file.path(source_dir, "methyl-beta-values.parquet")
 out_dir <- file.path(root_dir, "data", testing_release, "parquet")
 dir.create(out_dir, recursive = TRUE, showWarnings = FALSE)
 out_file <- file.path(out_dir, "methyl-beta-values.parquet")

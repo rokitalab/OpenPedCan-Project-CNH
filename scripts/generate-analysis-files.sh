@@ -98,8 +98,8 @@ if [ "$RUN_LOCAL" -lt "1" ]; then
   cp ${analyses_dir}/focal-cn-file-preparation/results/cnvkit_with_status.tsv ${data_dir}
 
   # Parquet copies of the focal CN tables (scripts/make-parquet.R reads them
-  # from data/$RELEASE/ and writes data/$RELEASE/parquet/; upload that folder
-  # to <release>/parquet/ next to the release files)
+  # from data/$RELEASE/ and writes the parquet files, manifest.tsv and their
+  # md5sum.txt lines to the same folder; upload them with the release files)
   echo "Write parquet copies of the focal CN tables"
   PARQUET_TABLES=consensus_wgs_plus_cnvkit_wxs_plus_freec_tumor_only,consensus_seg_with_status,cnvkit_with_status \
     Rscript --vanilla ${BASEDIR}/scripts/make-parquet.R ${RELEASE}
