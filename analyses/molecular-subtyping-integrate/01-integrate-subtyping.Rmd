@@ -349,7 +349,8 @@ efo_new_release <- all_cg %>%
   left_join(efo_mondo) %>%
   unique() %>%
   arrange(cancer_group) %>%
-  write_tsv(file.path("..", "..", "analyses", "efo-mondo-mapping", "results", "efo-mondo-map-prefill.tsv"))
+  # (written here since the efo-mondo-mapping module was archived, #197)
+  write_tsv(file.path("results", "efo-mondo-map-prefill.tsv"))
 ```
 
 
