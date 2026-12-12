@@ -171,7 +171,7 @@ _Note: the `download-data.sh` script now has the ability to skip downloads of un
 Once this has been done, run `bash download-data.sh` to acquire the latest release.
 This will create symlinks in `data/` to the latest files.
 It's safe to re-run `bash download-data.sh` to check that you have the most recent release of the data.
-For DNA methylation data, run `bash scripts/download-methyl.sh`: the probe annotation and EPIC manifest files, the liftover chain and, from v15a, the beta, M and copy number parquet tables (about 54 GB; modules can instead read them on demand). 
+For DNA methylation data, run `bash scripts/download-methyl.sh`: the probe annotation and EPIC manifest files and the liftover chain (from v15a reference files, from the bucket's `reference/` folder) and, from v15a, the beta, M and copy number parquet tables (about 54 GB; modules can instead read them on demand). 
 We will update the default release number whenever we produce a new release.
 
 ### Parquet tables and on-demand reads

@@ -2,7 +2,8 @@
 # Shared by the download scripts (source it, do not run it).
 #
 # Reference files that are the same for every release: the GENCODE annotations, the
-# reference genome, the hg19 to hg38 liftover chain and the hg38 UCSC cytobands. They come from the data bucket
+# reference genome, the hg19 to hg38 liftover chain, the hg38 UCSC cytobands and the
+# methylation probe annotation and EPIC manifest. They come from the data bucket
 # (reference/ next to the releases), so that the jobs do not depend on an outside server
 # (the EBI ftp server refuses connections now and then and failed whole CI jobs), and from
 # the public server (EBI, UCSC) only when the bucket does not have the file. A file that is
@@ -72,6 +73,18 @@ fetch_gencode_files() {
 # fetch_liftover_chain <directory>: the hg19 to hg38 liftover chain (EPIC / 450k segments)
 fetch_liftover_chain() {
   fetch_reference "$1" "${UCSC_CHAIN##*/}" "$UCSC_CHAIN"
+}
+
+# fetch_methyl_annotations <directory>: the Illumina EPIC manifest and the probe
+# annotation against GENCODE v39 (analyses/methylation-probe-annotations), shipped with
+# each release up to v15 (methyl-md5sum.txt); the v15 release copy is the fallback
+METHYL_REFERENCE_FILES=(infinium.gencode.v39.probe.annotations.tsv.gz
+                        infinium-methylationepic-v-1-0-b5-manifest-file-csv.zip)
+fetch_methyl_annotations() {
+  local file data_url=${OPENPEDCAN_URL:-https://s3.amazonaws.com/bti-openaccess-us-east-1-prd-opc}
+  for file in "${METHYL_REFERENCE_FILES[@]}"; do
+    fetch_reference "$1" "$file" "$data_url/v15/$file" || return 1
+  done
 }
 
 # fetch_cytoband <directory>: the hg38 UCSC cytobands (focal-cn-file-preparation), as
