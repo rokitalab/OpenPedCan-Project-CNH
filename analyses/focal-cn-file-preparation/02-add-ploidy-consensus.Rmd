@@ -119,9 +119,12 @@ add_autosomes_df <- add_ploidy_df %>%
 add_xy_df <- add_ploidy_df %>%
   filter(chrom %in% c("chrX", "chrY")) %>%  
   mutate(status = case_when(
-    germline_sex_estimate == "Male" & copy.num < (0.5 * tumor_ploidy) ~ "loss",
-    germline_sex_estimate == "Male" & copy.num > (0.5 * tumor_ploidy) ~ "gain",
-    germline_sex_estimate == "Male" & copy.num == (0.5 * tumor_ploidy) ~ "neutral",
+    # male X and Y: half the ploidy; at an odd ploidy (1.5 at ploidy 3)
+    # Control-FREEC must put a normal X on 1 or 2 copies, so both are neutral
+    # (#199)
+    germline_sex_estimate == "Male" & copy.num < floor(0.5 * tumor_ploidy) ~ "loss",
+    germline_sex_estimate == "Male" & copy.num > ceiling(0.5 * tumor_ploidy) ~ "gain",
+    germline_sex_estimate == "Male" & !is.na(tumor_ploidy) ~ "neutral",
     # there are some instances where there are chromosome Y segments are in
     # samples where the germline_sex_estimate is Female
     chrom == "chrY" & germline_sex_estimate == "Female" & copy.num > 0 ~ "unknown",

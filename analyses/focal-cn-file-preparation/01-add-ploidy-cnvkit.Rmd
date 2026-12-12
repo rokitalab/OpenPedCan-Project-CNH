@@ -282,18 +282,24 @@ add_ploidy_df <- add_ploidy_df %>%
 
 ### Add status column
 
-This is intended to mirror the information contained in the ControlFreeC output.
+**Status is against the diploid scale, not `tumor_ploidy` (#199).** CNVkit's
+log2 is relative to the tumor's own average, and its copy number is on a
+diploid scale: log2 0 is copy number 2 whatever the tumor's ploidy. Comparing
+it with Control-FREEC's `tumor_ploidy` called the normal genome of ploidy 3
+and 4 tumors `loss` (92% and 99% of their autosomes). So a CNVkit segment is
+`neutral` at copy number 2 on the autosomes and female chrX, and 1 on male
+chrX and chrY; below is `loss`, above is `gain`. `tumor_ploidy` (Control-FREEC's
+estimate, which may itself be wrong) is kept in the table for reference and is
+not used for CNVkit status. 04 tests CNVkit amplification against 2 x 2.
 
 ```{r}
 add_autosomes_df <- add_ploidy_df %>%
   # x and y chromosomes must be handled differently
   filter(!(chrom %in% c("chrX", "chrY"))) %>%
   mutate(status = case_when(
-    # when the copy number is less than inferred ploidy, mark this as a loss
-    copy.num < tumor_ploidy ~ "loss",
-    # if copy number is higher than ploidy, mark as a gain
-    copy.num > tumor_ploidy ~ "gain",
-    copy.num == tumor_ploidy ~ "neutral"
+    copy.num < 2 ~ "loss",
+    copy.num > 2 ~ "gain",
+    copy.num == 2 ~ "neutral"
   ))
 
 
@@ -304,17 +310,18 @@ add_autosomes_df <- add_ploidy_df %>%
 add_xy_df <- add_ploidy_df %>%
   filter(chrom %in% c("chrX", "chrY")) %>%  
   mutate(status = case_when(
-    germline_sex_estimate == "Male" & copy.num < (0.5 * tumor_ploidy) ~ "loss",
-    germline_sex_estimate == "Male" & copy.num > (0.5 * tumor_ploidy) ~ "gain",
-    germline_sex_estimate == "Male" & copy.num == (0.5 * tumor_ploidy) ~ "neutral",
+    # male chrX and chrY: one copy on the diploid scale
+    germline_sex_estimate == "Male" & copy.num < 1 ~ "loss",
+    germline_sex_estimate == "Male" & copy.num > 1 ~ "gain",
+    germline_sex_estimate == "Male" & copy.num == 1 ~ "neutral",
     # there are some instances where there are chromosome Y segments are in
     # samples where the germline_sex_estimate is Female
     chrom == "chrY" & germline_sex_estimate == "Female" & copy.num > 0 ~ NA_character_,
     chrom == "chrY" & germline_sex_estimate == "Female" & copy.num == 0 ~ "neutral",
-    # mirroring controlfreec, X treated same as autosomes
-    chrom == "chrX" & germline_sex_estimate == "Female" & copy.num < tumor_ploidy ~ "loss",
-    chrom == "chrX" & germline_sex_estimate == "Female" & copy.num > tumor_ploidy ~ "gain",
-    chrom == "chrX" & germline_sex_estimate == "Female" & copy.num == tumor_ploidy ~ "neutral"
+    # female chrX as the autosomes
+    chrom == "chrX" & germline_sex_estimate == "Female" & copy.num < 2 ~ "loss",
+    chrom == "chrX" & germline_sex_estimate == "Female" & copy.num > 2 ~ "gain",
+    chrom == "chrX" & germline_sex_estimate == "Female" & copy.num == 2 ~ "neutral"
   ))
 
 add_status_df <- dplyr::bind_rows(add_autosomes_df, add_xy_df) %>%
