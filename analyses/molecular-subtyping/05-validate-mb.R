@@ -55,11 +55,12 @@ mb_biospecimens <- hist %>%
 
 ### Expression classifier ------------------------------------------------------
 # log2(TPM + 1) of the RNA-seq biospecimens of the cohort
-expr <- readRDS(file.path(data_dir, "gene-expression-rsem-tpm-collapsed.rds"))
+# only the MB RNA-seq columns are read (parquet, local or on demand; or the testing RDS)
 mb_rna_ids <- mb_biospecimens %>%
   filter(experimental_strategy == "RNA-Seq") %>%
-  pull(Kids_First_Biospecimen_ID) %>%
-  intersect(colnames(expr))
+  pull(Kids_First_Biospecimen_ID)
+expr <- read_matrix("gene-expression-rsem-tpm-collapsed", root_dir, cols = mb_rna_ids)
+mb_rna_ids <- intersect(mb_rna_ids, colnames(expr))
 mb_classified <- medulloPackage::classify(log2(expr[, mb_rna_ids, drop = FALSE] + 1)) %>%
   arrange(sample)
 write_tsv(mb_classified, file.path(results_dir, "mb_expression_classifier.tsv"))

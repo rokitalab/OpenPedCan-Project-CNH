@@ -12,7 +12,7 @@
 # The large release tables are read from data/parquet/ when a copy was downloaded
 # (scripts/download-parquet.sh), else straight from the release bucket over HTTPS (duckdb
 # httpfs, nothing is downloaded; OPENPEDCAN_REMOTE=false turns this off), else from the release
-# TSV / RDS files (utils/release-tables.R). The beta values are the exception: they are read
+# TSV / RDS files (scripts/utils/opc-data.R). The beta values are the exception: they are read
 # from data/parquet/ only.
 
 set -e
@@ -27,9 +27,9 @@ cd "$script_directory" || exit
 
 # the G-CIMP scores and the methylation plots read the beta values (about 15 GB for the
 # release; the CI jobs set METHYL_PARQUET_RELEASE=testing for a small testing copy, made by
-# scripts/make-methyl-testing-parquet.R, while the other parquet tables are those of v15)
+# scripts/make-methyl-testing-parquet.R, while the other parquet tables are those of v15a)
 if [ ! -e ../../data/parquet/methyl-beta-values.parquet ]; then
-  OPENPEDCAN_RELEASE=${METHYL_PARQUET_RELEASE:-${OPENPEDCAN_RELEASE:-v15}} \
+  OPENPEDCAN_RELEASE=${METHYL_PARQUET_RELEASE:-${OPENPEDCAN_RELEASE:-v15a}} \
     bash ../../scripts/download-parquet.sh methyl-beta-values
 fi
 

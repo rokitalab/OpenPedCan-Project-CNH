@@ -70,10 +70,9 @@ smarcb1_loss <- DBI::dbGetQuery(
                          root_dir)))$biospecimen_id
 DBI::dbDisconnect(smarcb1_con, shutdown = TRUE)
 
-expression_all <- readRDS(file.path(root_dir, "data",
-                                    "gene-expression-rsem-tpm-collapsed.rds"))
-smarcb1_tpm <- unlist(expression_all["SMARCB1", ])
-rm(expression_all)
+# one row of the TPM matrix (parquet, local or on demand; or the RDS of the testing release)
+smarcb1_tpm <- unlist(read_matrix("gene-expression-rsem-tpm-collapsed", root_dir,
+                                  rows = "SMARCB1")["SMARCB1", ])
 
 smarcb1_status <- chordoma %>%
   mutate(

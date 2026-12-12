@@ -228,7 +228,7 @@ jobs:
           OPENPEDCAN_URL: https://s3.amazonaws.com/bti-openaccess-us-east-1-prd-opc
           OPENPEDCAN_RELEASE: testing
 
-      - name: Download the parquet tables of the molecular subtyping (v15; only the beta values have a testing copy)
+      - name: Download the parquet tables of the molecular subtyping (v15a; only the beta values have a testing copy)
         if: matrix.name == 'Molecular Subtyping'
         uses: docker://pgc-images.sbgenomics.com/rokita-lab/openpedcanverse:latest
         with:
@@ -242,7 +242,7 @@ jobs:
             gene-expression-rsem-tpm-collapsed
         env:
           OPENPEDCAN_URL: https://s3.amazonaws.com/bti-openaccess-us-east-1-prd-opc
-          OPENPEDCAN_RELEASE: v15
+          OPENPEDCAN_RELEASE: v15a
 
       - name: Download the Manta parquet table of the consensus CN (testing copy, from the testing sv-manta.tsv.gz)
         if: matrix.name == 'Consensus CN'
