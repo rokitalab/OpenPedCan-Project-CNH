@@ -13,7 +13,7 @@ from anywhere: the shell scripts change to their own directory, and
 | [`generate-analysis-files.sh`](generate-analysis-files.sh) | Runs the pre-release analysis modules (copy number consensus, independent samples, fusion filtering, fusion summary, TMB, GSEA, TP53 score) and collects their outputs | `RUN_LOCAL=1` skips the time-intensive steps; `OPENPEDCAN_RELEASE` (default `v15`) sets the `data/` folder the outputs and parquet copies are written to. Step 3 of the data release process in the root README |
 | [`run-for-subtyping.sh`](run-for-subtyping.sh) | Runs the molecular subtyping modules, then `molecular-subtyping-pathology` and `molecular-subtyping-integrate`, and the independent sample list | Step 4 of the data release process. Still runs the legacy per-tumor-type modules |
 | [`make-parquet.R`](make-parquet.R) | Writes the parquet tables of a release to `data/<release>/` (v15: `data/v15/parquet/`) | See below |
-| [`download-parquet.sh`](download-parquet.sh) | Downloads the parquet copies (all, or the tables named as arguments), checks the md5s of the files it downloaded against the release `md5sum.txt` (v15 and testing: `parquet/md5sum-parquet.txt`) and links them in `data/parquet/`. Existing files are only re-downloaded when their size differs from the bucket (no re-hashing; resumes partial downloads). Optional: modules read tables that were not downloaded from the bucket (`scripts/utils/opc-data.R`) | `OPENPEDCAN_RELEASE` (default `v15a`), `OPENPEDCAN_URL` and `VERIFY_ALL=1` (check the md5 of every requested file). `download-data.sh` skips the parquet files unless `OPENPEDCAN_PARQUET=1` |
+| [`download-parquet.sh`](download-parquet.sh) | Downloads the parquet copies (all, or the tables named as arguments), checks the md5s of the files it downloaded against the release `md5sum.txt` (v15: `parquet/md5sum-parquet.txt`) and links them in `data/parquet/`. Existing files are only re-downloaded when their size differs from the bucket (no re-hashing; resumes partial downloads). Optional: modules read tables that were not downloaded from the bucket (`scripts/utils/opc-data.R`) | `OPENPEDCAN_RELEASE` (default `v15a`), `OPENPEDCAN_URL` and `VERIFY_ALL=1` (check the md5 of every requested file). `download-data.sh` skips the parquet files unless `OPENPEDCAN_PARQUET=1` |
 | [`reference-files.sh`](reference-files.sh) | Sourced by the download scripts (`download-data.sh`, `download-general-testing-files.sh`, `download-methyl.sh`, `download-methyl-testing.sh`): the GENCODE v27, v38 and v39 annotations, the GRCh38 reference genome, the hg19 to hg38 liftover chain and the hg38 UCSC cytobands (`hg38.cytoBand.txt.gz`) come from the data bucket (`reference/`), and from EBI / UCSC only when the bucket does not have the file; files already in `data/` are not downloaded again; every download is checked against the `md5sum.txt` in the bucket `reference/` folder | `OPENPEDCAN_REFERENCE_URL` (default `<bucket>/reference`) |
 | [`run_in_ci.sh`](run_in_ci.sh) | Builds the Docker image and runs a command inside it, as CI does | Passes the `OPENPBTA_*` environment variables |
 | [`check-python.sh`](check-python.sh) | Checks that the Python packages in the image match `requirements.txt` | Run from CI |
@@ -28,11 +28,11 @@ from anywhere: the shell scripts change to their own directory, and
 Rscript scripts/make-parquet.R v15a
 ```
 
-Reads the TSV / RDS files in `data/v15a/` and writes, to the same folder (v15 and testing: `data/<release>/parquet/`):
+Reads the TSV / RDS files in `data/v15a/` and writes, to the same folder (v15: `data/v15/parquet/`):
 
 - one `<table>.parquet` per table,
 - `manifest.tsv` (table, source file, rows, source rows, columns, size, md5, and whether the row count matches the source),
-- the parquet lines of the release `md5sum.txt`, added or replaced; its other lines are kept (v15 and testing: `md5sum-parquet.txt`).
+- the parquet lines of the release `md5sum.txt`, added or replaced; its other lines are kept (v15: `md5sum-parquet.txt`).
 
 It stops with an error if a table named in `PARQUET_TABLES` is unknown, if a source file is missing (set `PARQUET_TABLES` to convert only some tables), or if a parquet file has a different number of rows than its source. In the last case it keeps `manifest.tsv` to inspect and does not write the md5 lines.
 
@@ -61,11 +61,9 @@ Upload the parquet files, `manifest.tsv` and `md5sum.txt` to the release folder 
 
 v15a adds the TCGA and GTEx expression and counts matrices, isoform expression (`transcript_id` and `gene_symbol` columns, sorted by gene; the 40 PAR transcripts with two rows are collapsed to one, keeping the larger value per biospecimen), miRNA counts and rMATS splice events. Histologies stay TSV.
 
-## Testing copy of the beta values for CI
+## Testing release for CI
 
-`scripts/make-methyl-testing-parquet.R [source release] [testing release]` writes `data/testing/parquet/methyl-beta-values.parquet` (with `manifest.tsv` and `md5sum-parquet.txt`) from the release parquet: the arrays that the molecular subtyping investigates (all medulloblastoma arrays, all IDH-mutant astrocytoma arrays, a sample of each non-IDH glioma class and the tumors reviewed for G-CIMP) and the rows it uses (the 1,503 G-CIMP probes and the 20,000 most variable probes of the medulloblastoma arrays). Upload the folder to the `testing` release; the CI job sets `METHYL_PARQUET_RELEASE=testing`, so `run-molecular-subtyping.sh` (which downloads the beta values when the file is missing) fetches this small file instead of the 15 GB release file, while a CI step downloads the other parquet tables the module reads (copy number, fusion, SV, SNV, expression; about 1.9 GB) from the v15 release.
-
-The `testing` release also has `parquet/sv-manta.parquet`, made from the testing `sv-manta.tsv.gz` with `PARQUET_TABLES=sv-manta Rscript scripts/make-parquet.R testing` (556,312 rows, as in the TSV). The Consensus CN CI job downloads it (`OPENPEDCAN_RELEASE=testing bash scripts/download-parquet.sh sv-manta`), since `copy_number_consensus_call` reads the Manta table only from the parquet copy.
+The `testing` release (the subset that the CI jobs run on, with parquet copies of its tables and the testing copy of the methylation beta values) is made by [`analyses/create-subset-files`](../analyses/create-subset-files/README.md).
 
 
 ## Reference files in the bucket

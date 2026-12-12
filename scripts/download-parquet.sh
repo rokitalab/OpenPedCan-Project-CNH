@@ -4,14 +4,14 @@
 # data/parquet/ (where modules and scripts/utils/opc-data.R look for a local copy).
 # From v15a the parquet files sit in the release folder with the other release
 # files and are listed in its md5sum.txt; download-data.sh skips them unless
-# OPENPEDCAN_PARQUET=1, as modules read them on demand. v15 and the testing
-# release keep them in <release>/parquet/ with md5sum-parquet.txt.
+# OPENPEDCAN_PARQUET=1, as modules read them on demand (the testing release too). v15
+# keeps them in v15/parquet/ with md5sum-parquet.txt.
 #
 # Usage: bash scripts/download-parquet.sh [table ...]
 #   With no arguments every parquet file of the release is downloaded; otherwise
 #   only the named tables (e.g. snv-consensus-plus-hotspots fusion-annoFuse).
 #   Existing files are not re-hashed (see below); VERIFY_ALL=1 checks every md5.
-#   Files are stored in data/<release>/ (data/<release>/parquet/ for v15 and testing).
+#   Files are stored in data/<release>/ (data/v15/parquet/ for v15).
 #   Set OPENPEDCAN_RELEASE (default v15a) and OPENPEDCAN_URL as for the other
 #   download scripts.
 
@@ -25,11 +25,11 @@ RELEASE=${OPENPEDCAN_RELEASE:-v15a}
 cd "$(dirname "${BASH_SOURCE[0]}")/.."
 BASEDIR="$(pwd)"
 
-# v15 and testing: <release>/parquet/ with md5sum-parquet.txt; later releases: the
+# v15: v15/parquet/ with md5sum-parquet.txt; testing and later releases: the
 # release folder and its md5sum.txt
 case "$RELEASE" in
-  v15|testing) SUB="parquet/"; MD5_FILE="md5sum-parquet.txt" ;;
-  *)           SUB="";         MD5_FILE="md5sum.txt" ;;
+  v15) SUB="parquet/"; MD5_FILE="md5sum-parquet.txt" ;;
+  *)   SUB="";         MD5_FILE="md5sum.txt" ;;
 esac
 REMOTE="$URL/$RELEASE/$SUB"
 PARQUET_DIR="$BASEDIR/data/$RELEASE/${SUB%/}"

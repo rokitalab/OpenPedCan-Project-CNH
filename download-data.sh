@@ -42,9 +42,9 @@ source "$(dirname "${BASH_SOURCE[0]}")/scripts/reference-files.sh"
 fetch_gencode_files data
 fetch_cytoband data
 
-# if in CI, then we want to generate the reference FASTA from the BSgenome.Hsapiens.UCSC.hg38 R package
+# if in CI (the testing release: testing, or testing/<release> from v15a), then we want to generate the reference FASTA from the BSgenome.Hsapiens.UCSC.hg38 R package
 # because it is considerably faster to do so
-if [ "$RELEASE" == "testing" ]; then
+if [[ "$RELEASE" == testing* ]]; then
   (cd data && Rscript -e "Biostrings::writeXStringSet(Biostrings::getSeq(BSgenome.Hsapiens.UCSC.hg38::BSgenome.Hsapiens.UCSC.hg38, c('chr21', 'chr22', 'chrX', 'chrY')), 'GRCh38.primary_assembly.genome.fa.gz', format = 'fasta', compress = 'gzip')")
 else
   fetch_reference data GRCh38.primary_assembly.genome.fa.gz \
@@ -52,10 +52,8 @@ else
 fi
 
 # Check the md5s for everything we downloaded except CHANGELOG.md
-cd data/$RELEASE
 echo "Checking MD5 hashes..."
-grep -v '\.parquet$' md5sum.txt | md5sum -c -
-cd ../../
+(cd data/$RELEASE && grep -v '\.parquet$' md5sum.txt | md5sum -c -)
 
 # Make symlinks in data/ to the files in the just downloaded release folder.
 for file in "${FILES[@]}"
@@ -69,6 +67,6 @@ if [ "${OPENPEDCAN_PARQUET:-0}" == "1" ]; then
 fi
 
 # make data directory unwritable in CI
-if [ "$RELEASE" == "testing" ]; then
+if [[ "$RELEASE" == testing* ]]; then
   chmod u-w data
 fi

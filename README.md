@@ -450,7 +450,8 @@ If you would like to work with the files used in GA locally, e.g., for debugging
 bash scripts/download-general-testing-files.sh
 ```
 
-Running this will change the symlinks in `data` to point to the files in `data/testing`.
+Running this will change the symlinks in `data` to point to the files in `data/testing/v15a` (the testing release of v15a; `OPENPEDCAN_TESTING_RELEASE` picks another), and link the testing parquet tables in `data/parquet/`.
+The CI jobs set `OPENPEDCAN_REMOTE=false`: a module that reads a release table the testing release does not have fails instead of reading the full table from the bucket. Set it locally too to reproduce a CI run.
 
 #### Adding Analyses to Github Actions workflow
 

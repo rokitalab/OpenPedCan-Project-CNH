@@ -4,7 +4,9 @@ set -o pipefail
 
 # Use the bucket that contains the CI data
 URL=${OPENPEDCAN_URL:-https://s3.amazonaws.com/bti-openaccess-us-east-1-prd-opc}
-RELEASE="testing"
+# the testing release of v15a is staged in testing/v15a/, while the old testing/ files
+# stay for the branches made before it
+RELEASE=${OPENPEDCAN_TESTING_RELEASE:-testing/v15a}
 
 # Remove symlinks in data
 find data -type l -delete
@@ -27,12 +29,15 @@ source "$(dirname "${BASH_SOURCE[0]}")/reference-files.sh"
 fetch_gencode_files data genome
 
 # Check the md5s for everything we downloaded
-cd data/$RELEASE
-md5sum -c md5sum.txt
-cd ../../
+(cd data/$RELEASE && md5sum -c md5sum.txt)
 
-# Make symlinks in data/ to the files in the just downloaded release folder.
+# Make symlinks in data/ to the files in the just downloaded release folder; the parquet
+# tables are linked in data/parquet/, where modules look for them (scripts/utils/opc-data.R)
+mkdir -p data/parquet
 for file in "${FILES[@]}"
 do
-  ln -sfn $RELEASE/$file data/$file
+  case "$file" in
+    *.parquet) ln -sfn ../$RELEASE/$file data/parquet/$file ;;
+    *)         ln -sfn $RELEASE/$file data/$file ;;
+  esac
 done

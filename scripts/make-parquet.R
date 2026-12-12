@@ -12,7 +12,8 @@
 #   data/<release>/manifest.tsv   table, source file, rows, columns, size, md5
 #   data/<release>/md5sum.txt     the lines of the parquet files are added or
 #                                 replaced; the other lines are kept
-# v15 and the testing release keep data/<release>/parquet/ and md5sum-parquet.txt.
+# v15 keeps data/v15/parquet/ and md5sum-parquet.txt (the testing release is made by
+# analyses/create-subset-files).
 #
 # Tables are sorted by gene (or position) with small row groups, so a gene
 # lookup reads only the matching row groups. Column types are detected over the
@@ -35,7 +36,7 @@ release <- if (length(args) >= 1) args[1] else "v15a"
 
 root_dir <- rprojroot::find_root(rprojroot::has_dir(".git"))
 data_dir <- file.path(root_dir, "data", release)
-legacy <- release %in% c("v15", "testing")
+legacy <- release == "v15"
 out_dir <- if (legacy) file.path(data_dir, "parquet") else data_dir
 md5_file <- file.path(out_dir, if (legacy) "md5sum-parquet.txt" else "md5sum.txt")
 tmp_dir <- file.path(root_dir, "scratch", "parquet-duckdb-tmp")

@@ -26,8 +26,8 @@ script_directory="$(perl -e 'use File::Basename;
 cd "$script_directory" || exit
 
 # the G-CIMP scores and the methylation plots read the beta values (about 15 GB for the
-# release; the CI jobs set METHYL_PARQUET_RELEASE=testing for a small testing copy, made by
-# scripts/make-methyl-testing-parquet.R, while the other parquet tables are those of v15a)
+# release; the CI jobs download the small copy of the testing release with the other testing
+# tables, made by analyses/create-subset-files)
 if [ ! -e ../../data/parquet/methyl-beta-values.parquet ]; then
   OPENPEDCAN_RELEASE=${METHYL_PARQUET_RELEASE:-${OPENPEDCAN_RELEASE:-v15a}} \
     bash ../../scripts/download-parquet.sh methyl-beta-values
