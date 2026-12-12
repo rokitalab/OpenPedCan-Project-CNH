@@ -34,8 +34,10 @@ output_file <- file.path(output_dir, paste0(deconv_method, "_output.rds"))
 if (!(deconv_method %in% c("xcell", "quantiseq")))
   stop("Error: deconv_method must be one of xcell or quantiseq")
 
-# read expression data 
-expr_mat <- readRDS(expr_mat)
+# read expression data (the release parquet on demand, or an existing .rds)
+root_dir <- rprojroot::find_root(rprojroot::has_dir(".git"))
+source(file.path(root_dir, "scripts", "utils", "opc-data.R"))
+expr_mat <- read_matrix_file(expr_mat, root_dir)
 
 # read clinical data
 clin_file <- readr::read_tsv(clin_file, guess_max = 10000)

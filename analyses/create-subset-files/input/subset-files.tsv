@@ -1,0 +1,26 @@
+file	id_column	matched	parquet	keep_regex	notes
+snv-consensus-plus-hotspots.maf.tsv.gz	Tumor_Sample_Barcode	TRUE	snv-consensus-plus-hotspots		
+snv-mutect2-tumor-only-plus-hotspots.maf.tsv.gz	Tumor_Sample_Barcode	FALSE	snv-mutect2-tumor-only-plus-hotspots		
+snv-mutation-tmb-all.tsv	Tumor_Sample_Barcode	FALSE			
+snv-mutation-tmb-coding.tsv	Tumor_Sample_Barcode	FALSE			
+consensus_wgs_plus_cnvkit_wxs_plus_freec_tumor_only.tsv.gz	biospecimen_id	TRUE	consensus_wgs_plus_cnvkit_wxs_plus_freec_tumor_only		
+consensus_wgs_plus_cnvkit_wxs_plus_freec_tumor_only_autosomes.tsv.gz	biospecimen_id	FALSE			
+consensus_wgs_plus_cnvkit_wxs_plus_freec_tumor_only_x_and_y.tsv.gz	biospecimen_id	FALSE			
+consensus_seg_with_status.tsv	Kids_First_Biospecimen_ID	FALSE	consensus_seg_with_status		
+cnvkit_with_status.tsv	Kids_First_Biospecimen_ID	FALSE	cnvkit_with_status		
+cnv-consensus.seg.gz	ID	FALSE			
+cnv-cnvkit.seg.gz	ID	FALSE			
+cnv-gatk.seg.gz	BS_ID	FALSE			
+cnv-controlfreec.tsv.gz	Kids_First_Biospecimen_ID	FALSE			
+cnv-controlfreec-tumor-only.tsv.gz	Kids_First_Biospecimen_ID	FALSE			
+sv-manta.tsv.gz	Kids.First.Biospecimen.ID.Tumor	FALSE	sv-manta		
+fusion-arriba.tsv.gz	tumor_id	TRUE	fusion-arriba		
+fusion-starfusion.tsv.gz	tumor_id	FALSE	fusion-starfusion		
+fusion-annoFuse.tsv.gz	Sample	FALSE	fusion-annoFuse		
+fusion-dgd.tsv.gz	Sample	FALSE	fusion-dgd		
+fusion-putative-oncogenic.tsv	Sample	FALSE	fusion-putative-oncogenic	FusionName:ZFTA|MN1|EWSR1|FGFR1--TACC1|MYB--QKI|BRAF|TP53--TRPS1|TP53--PSMG4	rows of these fusions are kept for every sample (positive examples for the subtyping)
+fusion_summary_ewings_foi.tsv	Kids_First_Biospecimen_ID	FALSE			
+fusion_summary_lgg_hgg_foi.tsv	Kids_First_Biospecimen_ID	FALSE			
+biospecimen_id_to_bed_map.tsv	Kids_First_Biospecimen_ID	FALSE			
+gene-expression-rsem-tpm-collapsed.rds	wide	TRUE	gene-expression-rsem-tpm-collapsed		
+independent-specimens.*.tsv	Kids_First_Biospecimen_ID	FALSE			every list of the release; the methyl lists are subset to the testing arrays

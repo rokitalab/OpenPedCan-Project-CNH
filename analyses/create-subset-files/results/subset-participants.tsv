@@ -1,0 +1,107 @@
+Kids_First_Participant_ID	reason
+PT_DDQCAZJG	library: PBTA exome_capture
+PT_ZH3SBJPZ	library: PBTA exome_capture
+PT_WFQNVJ4Z	library: PBTA poly-A stranded
+PT_JNEV57VK	library: PBTA poly-A stranded
+PT_ZZTQQVCT	library: PBTA stranded
+PT_3KM9W8S8	library: PBTA stranded
+PT_CYVVA9AB	library: PBTA stranded
+PT_0RN3VSXZ	library: PBTA stranded
+PT_Q9VRRAR8	library: PBTA stranded
+PT_TPSMT960	library: PBTA stranded
+PT_8FWP7BR3	library: PBTA stranded
+PT_4EDBZRM2	library: PBTA stranded
+PT_NESAQHB1	library: PBTA stranded
+PT_WMWFCG6J	library: PBTA stranded
+PT_NPETR8RY	library: PBTA stranded
+PT_NBSRQAMS	library: PBTA stranded
+PT_7F3ZPZB7	library: PBTA stranded
+PT_D1WJ3BJX	library: PBTA stranded
+PT_XN1P30ZC	library: DGD exome_capture
+PT_YDFPMXAR	library: DGD exome_capture
+PT_J0SZ1SX5	library: DGD exome_capture
+PT_YJVYZM0H	library: DGD exome_capture
+PT_NME1D79F	library: DGD exome_capture
+PT_S9M3JJVB	library: DGD exome_capture
+PT_ZR8MQRVG	library: DGD exome_capture
+PT_650GZWJR	library: DGD exome_capture
+PT_8EX2R1RB	library: DGD exome_capture
+PT_XQ001FC5	library: DGD exome_capture
+PT_P127TWRS	library: DGD exome_capture
+PT_9RM4HYBZ	library: DGD exome_capture
+PT_YA9XESGF	library: DGD exome_capture
+PT_Y313PAMM	library: DGD exome_capture
+PT_P24ZCVEF	library: DGD exome_capture
+PAUVML	library: GMKF stranded
+PAUIJR	library: GMKF stranded
+PASUVU	library: GMKF stranded
+PAUPMU	library: GMKF stranded
+PAVIZV	library: GMKF stranded
+PASXRJ	library: GMKF stranded
+PAUGVZ	library: GMKF stranded
+PAVLFB	library: GMKF stranded
+PATBMM	library: GMKF stranded
+PATSUL	library: GMKF stranded
+PASXHE	library: GMKF stranded
+PAVHWG	library: GMKF stranded
+PASBDN	library: GMKF stranded
+PATZRF	library: GMKF stranded
+PATNUK	library: GMKF stranded
+PT_EN2RN5Y1	library: PBTA poly-A
+PT_A06JR0E5	library: PBTA poly-A
+Maris_P0017	library: Maris stranded
+Maris_P0004	library: Maris stranded
+PPTC_P0129	library: PPTC poly-A stranded
+PPTC_P0067	library: PPTC poly-A stranded
+PASPER	library: TARGET poly-A
+PANYGR	library: TARGET poly-A
+PAPLDL	library: TARGET poly-A stranded
+PAPZNK	library: TARGET poly-A stranded
+PAPAGK	library: TARGET poly-A stranded
+CAAAAR	library: TARGET poly-A stranded
+PAKVET	library: TARGET poly-A stranded
+PALFME	library: TARGET poly-A stranded
+0A4I3S	library: TARGET poly-A stranded
+PAJNNR	library: TARGET poly-A stranded
+PASNZV	library: TARGET poly-A stranded
+PASFXA	library: TARGET stranded
+PANTSM	library: TARGET stranded
+PAPSPG	library: TARGET stranded
+PASLAB	library: TARGET stranded
+PASHNK	library: TARGET stranded
+PT_XP8AM1CH	histology: Benign tumor
+PT_HFQNKP5X	histology: Chordoma
+PT_HN0AXSZ0	histology: Choroid plexus tumor
+PT_AZFSRAWZ	histology: Diffuse astrocytic and oligodendroglial tumor
+PT_23NZGSRJ	histology: Embryonal tumor
+PT_W17NV5YG	histology: Ependymal tumor
+PT_M6AHSC7C	histology: Germ cell tumor
+PAPLDL	histology: Hematologic malignancy
+PT_PKHG2YFW	histology: Histiocytic tumor
+PT_YZME6QCY	histology: Low-grade astrocytic tumor
+PT_7VSY72EK	histology: Lymphoma
+PT_1NN9AW39	histology: Melanocytic tumor
+PT_0QQ3S7RJ	histology: Meningioma
+PT_NME1D79F	histology: Mesenchymal non-meningothelial tumor
+PT_S9M3JJVB	histology: Metastatic tumors
+PT_2E552BAR	histology: Mixed tumor
+PT_870BRQ8M	histology: Neuronal and mixed neuronal-glial tumor
+PT_EQ5C5TEA	histology: Non-tumor
+PT_C9AY9KQF	histology: Other tumor
+PT_J3B812DT	histology: Pre-cancerous lesion
+PT_650GZWJR	histology: Renal tumor
+PT_GV80KRK3	histology: Tumor of cranial and paraspinal nerves
+PT_4MQT24P4	histology: Tumor of pineal region
+PT_PRSP252Y	histology: Tumors of sellar region
+PT_X7HC5YCY	file: cnv-controlfreec-tumor-only.tsv.gz
+PT_KBDP8ZCR	file: cnv-controlfreec-tumor-only.tsv.gz
+PAUTKJ	extra: not matched
+Maris_P0009	extra: not matched
+PAJNZS	extra: not matched
+PT_3X871YSB	extra: not matched
+PASLSD	extra: not matched
+PAPHYV	extra: not matched
+PPTC_P0021	extra: not matched
+PT_RPC00TAJ	extra: not matched
+PT_4KDRSH98	extra: not matched
+PT_9JXFZWCF	extra: not matched

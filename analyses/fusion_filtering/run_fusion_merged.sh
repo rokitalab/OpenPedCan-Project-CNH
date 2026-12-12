@@ -25,23 +25,8 @@ scratch_path="../../scratch"
 results_path="results/"
 
 
-# fusion files before and after standardization
-arriba_file="${data_path}/fusion-arriba.tsv.gz"
-starfusion_file="${data_path}/fusion-starfusion.tsv.gz"
-annofuse_file="${data_path}/fusion-annoFuse.tsv.gz"
-
-
-# general filtering parameters
-artifact_filter="DGD_PARALOGS|Normal|BodyMap"
-reading_frame_filter="in-frame|frameshift|other"
-spanningFragCountFilter=100
-
-
-# relevant gene expression files
-rna_expression_file="${data_path}/gene-expression-rsem-tpm-collapsed.rds"
-
-# reference expression file
-gtex_file="${data_path}/gtex_gene-expression-rsem-tpm-collapsed.rds"
+# 04 reads data/fusion-annoFuse.tsv.gz itself; the filtering and expression steps that
+# read the arriba, STAR-Fusion and expression files were archived (see archive/)
 
 # independent sample list
 independent_RNA_primary="${data_path}/independent-specimens.rnaseq.primary-pre-release.tsv"

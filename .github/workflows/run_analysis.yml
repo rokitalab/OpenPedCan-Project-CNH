@@ -226,33 +226,11 @@ jobs:
           entrypoint: ./download-data.sh
         env:
           OPENPEDCAN_URL: https://s3.amazonaws.com/bti-openaccess-us-east-1-prd-opc
-          OPENPEDCAN_RELEASE: testing
-
-      - name: Download the parquet tables of the molecular subtyping (v15; only the beta values have a testing copy)
-        if: matrix.name == 'Molecular Subtyping'
-        uses: docker://pgc-images.sbgenomics.com/rokita-lab/openpedcanverse:latest
-        with:
-          entrypoint: bash
-          args: >-
-            scripts/download-parquet.sh
-            consensus_wgs_plus_cnvkit_wxs_plus_freec_tumor_only
-            consensus_seg_with_status cnvkit_with_status
-            fusion-annoFuse fusion-dgd snv-consensus-plus-hotspots
-            snv-mutect2-tumor-only-plus-hotspots sv-manta
-            gene-expression-rsem-tpm-collapsed
-        env:
-          OPENPEDCAN_URL: https://s3.amazonaws.com/bti-openaccess-us-east-1-prd-opc
-          OPENPEDCAN_RELEASE: v15
-
-      - name: Download the Manta parquet table of the consensus CN (testing copy, from the testing sv-manta.tsv.gz)
-        if: matrix.name == 'Consensus CN'
-        uses: docker://pgc-images.sbgenomics.com/rokita-lab/openpedcanverse:latest
-        with:
-          entrypoint: bash
-          args: scripts/download-parquet.sh sv-manta
-        env:
-          OPENPEDCAN_URL: https://s3.amazonaws.com/bti-openaccess-us-east-1-prd-opc
-          OPENPEDCAN_RELEASE: testing
+          # the testing release of v15a (analyses/create-subset-files); testing/ itself keeps the
+          # files of the branches made before v15a
+          OPENPEDCAN_RELEASE: testing/v15a
+          # the parquet copies of the testing tables (and the testing beta values), linked in data/parquet/
+          OPENPEDCAN_PARQUET: 1
 
       - name: Run Analysis
         uses: docker://pgc-images.sbgenomics.com/rokita-lab/openpedcanverse:latest
@@ -264,7 +242,7 @@ jobs:
           OPC_TESTING: ${{ matrix.opc_testing }}
           RUN_FOR_SUBTYPING: ${{ matrix.run_for_subtyping }}
           OPENPEDCAN_POLYA_STRAND: ${{ matrix.openpedcan_polya_strand }}
-          # the beta values of the molecular subtyping have a small testing copy
-          OPENPEDCAN_URL: https://s3.amazonaws.com/bti-openaccess-us-east-1-prd-opc
-          METHYL_PARQUET_RELEASE: testing
+          # read only the testing files: a table missing from data/parquet/ is an error,
+          # not a silent read of the full release table from the bucket
+          OPENPEDCAN_REMOTE: false
           

@@ -119,9 +119,10 @@ run_mb_embedding_plots <- function(embed_fn, prefix, axes) {
         age_at_diagnosis_years < 10 ~ "[5,10)",
         age_at_diagnosis_years < 15 ~ "[10,15)",
         TRUE ~ ">=15"), levels = c("(0,5)", "[5,10)", "[10,15)", ">=15")),
-      # a gene with no gain or amplification record is copy neutral
+      # a gene with no gain or amplification record is copy neutral (as.character: a
+      # column with no record at all, as in the CI testing data, is read as logical)
       across(c(consensus_CN_MYCN, consensus_CN_GLI2, consensus_CN_CCND2,
-               consensus_CN_PTEN), ~ replace_na(.x, "neutral")),
+               consensus_CN_PTEN), ~ replace_na(as.character(.x), "neutral")),
       MYCN_TPM_zscore, GLI2_TPM_zscore, CCND2_TPM_zscore, PTEN_TPM_zscore,
       TP53_TPM_zscore, tp53_status)
 

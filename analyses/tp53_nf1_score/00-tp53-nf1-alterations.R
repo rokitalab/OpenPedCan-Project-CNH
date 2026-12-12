@@ -169,8 +169,9 @@ tp53_nf1_coding <- bind_rows(tp53_nf1_coding,
 write_tsv(tp53_nf1_coding,
           file.path(outputFolder, "TP53_NF1_snv_alteration.tsv"))
 
-# read in expression RDS file
-rna <- readRDS(expFile)
+# read in the expression matrix (the release parquet on demand, or an existing .rds)
+source(file.path(root_dir, "scripts", "utils", "opc-data.R"))
+rna <- read_matrix_file(expFile, root_dir)
 
 # subset hist for those in rna matrix
 hist_rna <- histology %>%

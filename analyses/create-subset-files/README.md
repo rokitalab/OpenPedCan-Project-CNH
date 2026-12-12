@@ -1,62 +1,65 @@
-## Steps for creating subset files for GitHub Actions CI
+# Create subset files (the testing release)
 
-1. Update to the most recent release of the data by running `bash download-data.sh` in the root directory of the repository.
-2. Run the shell script to generate subset files (from the root directory of the repository):
+The CI jobs (`.github/workflows/run_analysis.yml`) run the modules on `testing`, a small subset of a data release, to save download time, run time and memory. This module makes that subset from a release in `data/`.
 
-```
-RELEASE=<RELEASE> ./analyses/create-subset-files/run_create_subset_files.sh
-```
-Alternatively, change the default value for `RELEASE` in the shell script.
-
-3. The files in `data/testing/<RELEASE>` are now ready to be uploaded to S3.
-
-### Overview of approach
-
-The objective of this module is to create files that are used in continuous integration to save on the amount of time it takes to download files and run analyses as well as reducing the amount of RAM that is required.
-
-We create these files by randomly selecting participants that are represented in each file. 
-The number of matched participants (participants that will be represented in _all_ files in CI) is controlled by the `--num_matched` to `01-get_biospecimen_identifiers.R` (Rscript default is `25`) and the `NUM_MATCHED` environmental variable in `create_subset_files.sh` (the default is `15` and therefore this is the default for the module).
-Non-matched samples are also added to each file (10% of `--num_matched`), which allows us to test the realistic scenario where a participant ID is in one file but not another.
-
-Some files are copied over in their entirety (e.g., BED files).
-See `create_subset_files.sh` for more information.
-
-Note: `splice-events-rmats.tsv.gz` and all `methyl*` files are skipped in v13 due to large size and that no modules currently routinely utilize these files.
-
-#### Special considerations
-
-Certain analysis modules have required modifications to the subset file creation steps beyond randomly selecting participants.
-
-* We have four RNA-seq datasets, `stranded`, `poly-A stranded`, `poly-A`, and `exome_capture`. Participant are selected proportional to the composition of RNA-Seq libraries in each cohort.
-* [`sex-prediction-from-RNASeq`](https://github.com/PediatricOpenTargets/OpenPedCan-analysis/tree/dev/analyses/sex-prediction-from-RNASeq) required that we specified `Male` and `Female` samples (`reported_gender`). We stratify the subset data based on the proportions of `reported_gender` in each cohort where applicable. All cohorts are approximately balanced in gender composition (as of v11 data release) except for `GTEx` where sample for `Female` participants are ~50% of those for `Male` participants.
-* `tp53_nf1_module` requires us to include a set of biospecimen IDs for samples that have _TP53_ mutations and are present in the `stranded` RNA-seq dataset.
-See the `00-enrich-tp53-nf1-score-examples.Rmd` notebook for more information.
-* `fusion-summary` requires us to include _FGFR1--TACC1_, _MYB--QKI_, fusions or fusions that involve _BRAF_, _MN1_, _RELA_, or _EWSR1_.
-* `rnaseq-batch-correct` requires us to include _MYCN amp_ and _MYCN non-amp_ Neuroblastoma subtypes and _Diffuse midline glioma_ and _High-grade glioma/astrocytoma_ `cancer groups` balanced for RNA-Seq library types (`stranded`, `poly-A`, and `ploy-A stranded`) for `tumor-only` batch correction. In addition, _Brain Cortex_ and _Brain Cerebellum_ normal samples are required for `tumor-normal` batch correction.
-See the `00-enrich-batch-correction-examples.Rmd` notebook for more information.
-* `methylation-summary` requires us to include samples for patients with both methylation and RNA-Seq data in order to compute the correlation between methylation and RNA-Seq.
-See the `00-enrich-methy-rnaseq-examples.Rmd` notebook for more information.
-
-### Local development
-
-Some of the SNV files are quite large and are not amenable to subsetting with less than 128 GB of RAM.
-
-To skip the larger MAF file (`consensus with hotspots`), you can set the `--local` option of `01-get_biospecimen_identifiers.R` to `1`. 
-
-To run the entire pipeline with skipping those files enabled, one can run (from the root directory of the repository):
+## Run
 
 ```
-RUN_LOCAL=1 ./analyses/create-subset-files/create_subset_files.sh
+bash download-data.sh                      # the release to subset (and OPENPEDCAN_PARQUET=1 for its parquet tables)
+bash analyses/create-subset-files/run_create_subset_files.sh
 ```
 
-### Additional features for convenience
+`RELEASE` (default `v15a`) is the folder in `data/` to subset; files it does not have are taken from `FALLBACK` (default `v15`; every such file is reported). `OUTPUT_DIR` (default `data/testing/<RELEASE>`) must be empty or missing. Then check the file list and upload the folder to `testing/<RELEASE>/` in the bucket (the command is at the end of the run script). The testing release of v15a is `testing/v15a`: `testing/` itself keeps the old files, which the branches made before v15a still read; remove them once no open branch uses them.
 
-Running the following from the root directory of the repository
+The run takes a few minutes: IDs are read with duckdb from the parquet copies of the tables, and the TSV files are filtered in parallel, one `awk` process each, so the run takes about as long as the largest file (the consensus MAF).
 
-```
-SKIP_SUBSETTING=1 ./analyses/create-subset-files/create_subset_files.sh
-```
+## What it writes
 
-will skip the subsetting file steps that are implemented in R and only copy files that are included in full (e.g., `histologies.tsv`) and generate a new `md5sum.txt`.
-This is intended to be used when the only files that need to be updated are those that are copied over without being reduced in size in anyway.
+| Step | Output |
+|---|---|
+| `01-select-samples.R` | `results/subset-participants.tsv` (participant, reason), `results/subset-biospecimens.tsv`, `results/subset-methyl-arrays.tsv` (array, reason, array type), `results/methyl-array-types.tsv` |
+| `02-subset-files.R` | `data/testing/<RELEASE>/`: the subset files, the files copied whole, `md5sum.txt` and `manifest.tsv`; `results/testing-file-sizes.tsv` |
 
+From v15a the testing release has the layout of a release: the parquet tables sit next to the other files and are listed in `md5sum.txt`. `download-data.sh` with `OPENPEDCAN_PARQUET=1` (as the CI jobs run it) or `scripts/download-general-testing-files.sh` links them in `data/parquet/`, where modules read them (`scripts/utils/opc-data.R`). The CI jobs set `OPENPEDCAN_REMOTE=false`, so a table that is not in the testing release is an error, not a silent read of the full release table from the bucket.
+
+## Samples
+
+Every biospecimen of a selected participant is kept in every file, so the files agree with each other. TCGA and GTEx participants are not selected (no CI job reads their matrices). The participants are chosen by:
+
+- **library**: per cohort and RNA library, half female and half male, from the participants with DNA and RNA data (in every file marked `matched` in `input/subset-files.tsv`: consensus SNV, consensus copy number, Arriba fusions, expression) and, if a stratum has none, from any participant with data. The share of each stratum is the one of the earlier subset scripts (`library_share`), at least 2 participants.
+- **histology**: one matched participant per broad histology, so the disease branches of the subtyping modules get tumors.
+- **file**: at least 2 participants of every data file (e.g. the tumor-only copy number, which has 17).
+- **extra**: 10% more participants without matched data, to test the code on samples missing from some files.
+
+Plus the biospecimens of the positive examples (these biospecimens only, not every sample of their participants):
+
+- TP53 mutant tumors for `tp53_nf1_score` (see `00-enrich-tp53-nf1-score-examples.Rmd`)
+- chordoma and high-LIN28A embryonal tumors for the subtyping
+- MYCN amplified and non-amplified neuroblastoma, DMG and HGG per RNA library, for batch correction (see `00-enrich-batch-correction-examples.Rmd`)
+- two samples without GATK copy number, for the consensus copy number
+
+Every positive example must be in histologies (else the run stops); one that is in none of the subset files gives a warning.
+
+In `fusion-putative-oncogenic.tsv` the rows of a few fusions (ZFTA, MN1, EWSR1, BRAF, FGFR1--TACC1, MYB--QKI, TP53 fusions) are kept for every sample, as positive examples for the subtyping (`keep_regex` in `input/subset-files.tsv`).
+
+### Methylation
+
+The beta values are subset by array:
+
+- the arrays the molecular subtyping reads: all medulloblastoma arrays (for `10-plot-mb-methylation.R`), all IDH-mutant astrocytoma arrays, 6 arrays per non-IDH glioma class and the tumors reviewed for G-CIMP (for `08-score-gcimp.R`). This needs `analyses/molecular-subtyping/results/methylation_calls.tsv`.
+- the arrays of the selected participants
+- at least 10 arrays (`--methyl_per_type`) of each array type (450k, EPIC, EPICv2), from the independent-specimen methyl lists first. Histologies has no array type, so it is read from the beta values: each array type has values in its own set of rows (EPICv2 arrays have their own copy of the probe rows, so every probe ID is in the table twice). The type whose rows are shared with no other type is EPICv2; of the other two, the one with fewer rows is 450k.
+
+The rows are the probes the subtyping reads: the G-CIMP probes (`analyses/molecular-subtyping/input/gcimp_probes.tsv`) and the 20,000 most variable probes of the medulloblastoma arrays. The independent-specimen methyl lists are cut to the selected arrays. The M values and the methylation copy number are not in the testing release (no CI job reads them). The CI job of the methylation preprocessing uses its own test IDATs (`scripts/download-methyl-testing.sh`).
+
+## Files
+
+`input/subset-files.tsv` lists the files that are subset: the file name, the column with the biospecimen ID (`wide` for a matrix with one column per biospecimen), whether it defines the matched participants, the name of its parquet table in the release (if it has one), and an optional `column:regex` of rows kept for every sample.
+
+- TSV files are filtered line by line, so the kept lines are byte for byte those of the release file.
+- Files with a parquet table get a parquet copy too, cut with the same filter; the TSV and the parquet copy must have the same number of rows, or the run stops.
+- The expression matrix is written as RDS and parquet.
+
+Copied whole: `histologies.tsv`, `histologies-base.tsv`, the bed files, `efo-mondo-map.tsv`, `cnv-consensus-gistic.zip` and the release notes.
+
+Not in the testing release, since no CI job reads them: proteomics, miRNA, isoform, rMATS, TCGA and GTEx matrices, expected counts, M values and methylation copy number, the FOI summaries for embryonal tumors and ependymoma, `cnv-consensus-gistic-only.seg.gz`, the UBERON and gene mapping files. To add a file, add a line to `input/subset-files.tsv` (or to the copied files in `02-subset-files.R`).
