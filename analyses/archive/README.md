@@ -20,3 +20,7 @@ The archived scripts were not changed, so their paths (`analyses/molecular-subty
 - `../molecular-subtyping-integrate/00-derive-integrated-diagnosis.R`: `compiled_molecular_subtypes.tsv`, for comparison. (`../molecular-subtyping/09-compare-to-legacy.R` compares with the subtypes of the previous release, `data/histologies.tsv`, and does not read the archived modules.)
 
 Tumors added in a later release are not in these frozen tables, so they have no legacy label; only the base diagnosis applies to them.
+
+## Molecular Targets Platform modules
+
+The 14 MTP table modules are in [`mtp/`](mtp/), with their own README (#197).
