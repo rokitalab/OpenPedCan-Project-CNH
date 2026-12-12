@@ -149,15 +149,17 @@ They can be viewed as _derivatives_ of Processed data files.
 Collapsed expression matrices are products of the [`analyses/collapse-rnaseq`](https://github.com/PediatricOpenTargets/OpenPedCan-analysis/tree/dev/analyses/collapse-rnaseq) analysis module.
 In cases where more than one Ensembl gene identifier maps to the same gene symbol, the instance of the gene symbol with the maximum mean FPKM in the RSEM FPKM file is retained to produce the following files:
 
-* `gene-counts-rsem-expected_count-collapsed.rds`  
-* `gene-expression-rsem-tpm-collapsed.rds`
-* `rna-isoform-expression-rsem-tpm.rds`
+* `gene-counts-rsem-expected_count-collapsed.parquet`
+* `gene-expression-rsem-tpm-collapsed.parquet`
+* `rna-isoform-expression-rsem-tpm.parquet`
 
 Additionally, available TCGA and GTEx gene expression files with same format are included:
-* `tcga-gene-counts-rsem-expected_count.rds`
-* `tcga-gene-expression-rsem-tpm.rds`
-* `gtex_gene-counts-rsem-expected_count-collapsed.rds`
-* `gtex_gene-expression-rsem-tpm-collapsed.rds`
+* `tcga-gene-counts-rsem-expected_count-collapsed.parquet`
+* `tcga-gene-expression-rsem-tpm-collapsed.parquet`
+* `gtex-gene-counts-rsem-expected_count-collapsed.parquet`
+* `gtex-gene-expression-rsem-tpm-collapsed.parquet`
+
+From v15a these matrices are released as parquet only (until v15 as RDS, with `tcga_` / `gtex_` prefixes). Each gene matrix has a `gene_symbol` column and one column per biospecimen, sorted by gene symbol; the isoform matrix has `transcript_id` and `gene_symbol` (the transcript name) columns. `read_matrix()` in [`scripts/utils/opc-data.R`](../scripts/utils/opc-data.R) returns them as the RDS held them (gene symbols as row names), reading only the genes or biospecimens asked for.
 
 ### Derived Copy Number Files
 

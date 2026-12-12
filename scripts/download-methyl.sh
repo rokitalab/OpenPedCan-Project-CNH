@@ -5,9 +5,13 @@ set -o pipefail
 
 # download methylation files from the OpenPedCan data release s3 bucket
 # (includes hg19ToHg38.over.chain.gz, used to lift EPIC/450k segments to hg38)
+# From v15a methyl-md5sum.txt lists the probe annotation and EPIC manifest files, and
+# the beta, M and copy number matrices are parquet tables of the release (about 54 GB,
+# fetched with scripts/download-parquet.sh at the end; modules can also read them on
+# demand, see scripts/utils/opc-data.R). v15 shipped the matrices as RDS.
 
 URL=${OPENPEDCAN_URL:-https://s3.amazonaws.com/bti-openaccess-us-east-1-prd-opc}
-RELEASE=${OPENPEDCAN_RELEASE:-v15}
+RELEASE=${OPENPEDCAN_RELEASE:-v15a}
 
 # the reference files (liftover chain): bucket first, public server as fallback
 source "$(dirname "${BASH_SOURCE[0]}")/reference-files.sh"
@@ -60,3 +64,10 @@ done
 
 # Same for the chain file, which is not always listed in methyl-md5sum.txt.
 ln -sfn $RELEASE/${UCSC_CHAIN##*/} data/${UCSC_CHAIN##*/}
+
+# From v15a the matrices are parquet tables of the release (md5 checked, linked in
+# data/parquet/)
+if [ "$RELEASE" != "v15" ]; then
+  OPENPEDCAN_RELEASE=$RELEASE OPENPEDCAN_URL=$URL \
+    bash "$BASEDIR/scripts/download-parquet.sh" methyl-beta-values methyl-m-values methyl-cn-values
+fi
