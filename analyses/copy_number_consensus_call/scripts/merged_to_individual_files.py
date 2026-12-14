@@ -9,7 +9,8 @@
 # gets one consensus call.
 #
 # Male chrX (#195): the CNVkit copy numbers of male tumors (germline sex
-# estimate Male, as in 02-add-ploidy-consensus.Rmd of focal-cn-file-preparation)
+# estimate Male or, for a tumor without an estimate, the participant's WGS
+# estimate, then reported gender, as in 01 and 02 of focal-cn-file-preparation)
 # are corrected here as in 01-add-ploidy-cnvkit.Rmd of that module (#191): the
 # KFDRC tasks halved them on chrX, so a normal male X had copy number 0. Outside
 # the pseudoautosomal regions the copy number is round(2 * 2^log2), so a normal
@@ -86,10 +87,44 @@ WGS_all_samples = set(
 )
 print(f"{len(WGS_all_samples)} WGS tumors in the histologies file")
 
-# The male WGS tumors (germline sex estimate Male; other tumors are unchanged)
-male_samples = set(
-    histologies[histologies["germline_sex_estimate"] == "Male"]["Kids_First_Biospecimen_ID"]
-) & WGS_all_samples
+def tumor_sex(histologies):
+    ## The sex used for chrX and chrY, as fill_germline_sex() in
+    ## focal-cn-file-preparation/util/germline-sex.R (change both together):
+    ## a tumor without a germline sex estimate (NA or "Unknown") takes the
+    ## estimate of a WGS tumor of the same participant or, if there is none,
+    ## reported_gender
+    sex = histologies["germline_sex_estimate"]
+    no_estimate = (histologies["sample_type"] == "Tumor") & (
+        sex.isna() | (sex == "Unknown")
+    )
+    wgs_sex = histologies[
+        histologies["Kids_First_Participant_ID"].isin(
+            histologies.loc[no_estimate, "Kids_First_Participant_ID"]
+        )
+        & (histologies["experimental_strategy"] == "WGS")
+        & (histologies["sample_type"] == "Tumor")
+        & sex.isin(["Male", "Female"])
+    ][["Kids_First_Participant_ID", "germline_sex_estimate"]].drop_duplicates()
+    # one estimate per participant (several WGS tumors must agree)
+    assert not wgs_sex["Kids_First_Participant_ID"].duplicated().any()
+    wgs_sex = histologies["Kids_First_Participant_ID"].map(
+        wgs_sex.set_index("Kids_First_Participant_ID")["germline_sex_estimate"]
+    )
+    reported = histologies["reported_gender"].where(
+        histologies["reported_gender"].isin(["Male", "Female"])
+    )
+    filled = sex.where(~no_estimate, wgs_sex.fillna(reported))
+    return dict(zip(histologies["Kids_First_Biospecimen_ID"], filled))
+
+
+# The male WGS tumors (with the fallback above; other tumors are unchanged)
+sex_of = tumor_sex(histologies)
+male_samples = {s for s in WGS_all_samples if sex_of.get(s) == "Male"}
+print(
+    f"{len(male_samples)} male WGS tumors, "
+    f"{sum(histologies.set_index('Kids_First_Biospecimen_ID').loc[sorted(male_samples), 'germline_sex_estimate'] != 'Male')}"
+    " of them by the fallback"
+)
 
 # hg38 chrX pseudoautosomal regions (1-based ends of PAR1 and start of PAR2)
 PAR1_END = 2781479

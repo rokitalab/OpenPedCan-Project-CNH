@@ -12,7 +12,9 @@ The `histologies.tsv` file contains a `tumor_ploidy` column, which is tumor ploi
 The copy number information should be interpreted in the light of this information (see: [current version of Data Formats file](https://github.com/AlexsLemonade/OpenPBTA-analysis/blob/0e642ef0602ad04b8d0fbd80be626d4374fee928/doc/data-formats.md#a-note-on-ploidy)).
 
 This notebook adds ploidy information to the consensus SEG file and adds a status column that defines gain and loss broadly.
-**Note** that the consensus SEG file does not have copy number information for sex chromosomes.
+**Note** that the neutral filler segments of the consensus SEG file have no copy number (see below).
+
+**Two copy number scales (#199).** The consensus copy number is Control-FREEC's, on the tumor's ploidy scale, or CNVkit's when Control-FREEC has no call for the segment (`bed_to_segfile.R` of `copy_number_consensus_call`). CNVkit's copy number is on a diploid scale whatever the tumor's ploidy (log2 0 is copy number 2). So the status of a segment whose copy number comes from CNVkit is tested against 2 on the autosomes and female chrX and against 1 on male chrX and chrY, as in `01-add-ploidy-cnvkit.Rmd`; Control-FREEC's against `tumor_ploidy` (half of it on male chrX and chrY), as before.
 
 ## Usage
 
@@ -54,8 +56,13 @@ if (Sys.getenv("OPC_TESTING") == "1") {
                                   "cnv-consensus.seg.gz")
 }
 histologies_file <- file.path("..", "..", "data", "histologies-base.tsv")
+# the consensus calls with the segments of each caller: which caller each
+# consensus copy number comes from
+consensus_calls_file <- file.path("..", "copy_number_consensus_call", "results",
+                                  "cnv_consensus.tsv")
 
 consensus_seg_df <- read_tsv(consensus_seg_file)
+consensus_calls_df <- read_tsv(consensus_calls_file)
 histologies_df <- read_tsv(histologies_file,
 			   guess_max = 100000,
                            col_types = cols(
@@ -65,11 +72,13 @@ histologies_df <- read_tsv(histologies_file,
 
 ## Add ploidy and status
 
-As noted above, the sex chromosomes do not have copy number information included in the consensus SEG file, but other copy number values can be missing.
+As noted above, the neutral filler segments of the consensus SEG file have no copy number.
 
 From the [consensus SEG file methods](https://github.com/AlexsLemonade/OpenPBTA-analysis/tree/0e642ef0602ad04b8d0fbd80be626d4374fee928/analyses/copy_number_consensus_call#consensus-cnv-creation): 
 
-> The `copy.num` column is the weighted median of CNVkit segment values where they exist, or Control-FREEC values in the absence of CNVkit data. Because some software (notably GISTIC) requires all samples to have the same regions called, the copy number variants from `cnv_consensus.tsv` are supplementented with "neutral" segments where no call was made. These include all non-variant regions present in `ref/cnv_callable.bed` The neutral regions are assigned copy.num 2, except on chrX and chrY, where the copy number is left NA.
+> The `copy.num` column is the weighted median of CNVkit segment values where they exist, or Control-FREEC values in the absence of CNVkit data.
+
+(This is the other way round in the code: `bed_to_segfile.R` uses Control-FREEC's copy number where Control-FREEC has a call and CNVkit's otherwise, see above. The neutral filler segments have no copy number on any chromosome.) Because some software (notably GISTIC) requires all samples to have the same regions called, the copy number variants from `cnv_consensus.tsv` are supplementented with "neutral" segments where no call was made. These include all non-variant regions present in `ref/cnv_callable.bed` The neutral regions are assigned copy.num 2, except on chrX and chrY, where the copy number is left NA.
 
 For segments with missing `copy.num`, what chromosomes are they on?
 
@@ -80,19 +89,68 @@ consensus_seg_df %>%
   tally()
 ```
 
-The majority are on the sex chromosomes, which is expected.
+These are the neutral filler segments (no consensus call).
 We can remove these, as we can not add status using the ploidy information without the `copy.num` information.
-We need to add in the `tumor_ploidy` column from the histologies file.
+We need to add in the `tumor_ploidy` column from the histologies file, and the sex used for chrX and chrY.
+Tumors without a germline sex estimate take that of a WGS tumor of the same participant or, if there is none, `reported_gender` (`util/germline-sex.R`), as in `01-add-ploidy-cnvkit.Rmd` and in the consensus (`merged_to_individual_files.py`, which corrects the CNVkit chrX copy number of the same male tumors).
 
 ```{r}
+source(file.path("util", "germline-sex.R"))
+histologies_sex_df <- fill_germline_sex(histologies_df)
+
 add_ploidy_df <- consensus_seg_df %>%
   filter(!is.na(copy.num)) %>%
-  inner_join(select(histologies_df, 
+  inner_join(select(histologies_sex_df, 
                     Kids_First_Biospecimen_ID, 
                     tumor_ploidy,
                     germline_sex_estimate), 
              by = c("ID" = "Kids_First_Biospecimen_ID")) %>%
   select(-tumor_ploidy, -germline_sex_estimate, everything())
+```
+
+### The caller of each copy number
+
+As in `bed_to_segfile.R`: the length-weighted median of the Control-FREEC copy numbers of the call, if it is finite, otherwise that of CNVkit.
+
+```{r}
+# weighted median copy number of the segments of one caller
+# ("start:end:copies:segmean,..."; NULL when the caller has no segment)
+caller_cn <- function(segments) {
+  purrr::map_dbl(stringr::str_split(segments, ","), function(segs) {
+    fields <- stringr::str_split(segs, ":", simplify = TRUE)
+    if (ncol(fields) != 4) return(NA_real_)
+    copies <- suppressWarnings(as.numeric(fields[, 3]))
+    len <- abs(as.numeric(fields[, 2]) - as.numeric(fields[, 1]))
+    matrixStats::weightedMedian(copies, len, interpolate = FALSE)
+  })
+}
+
+cn_source_df <- consensus_calls_df %>%
+  mutate(cn_from_cnvkit = !is.finite(caller_cn(freec_CNVs))) %>%
+  select(ID = Biospecimen, chrom, loc.start = start, loc.end = end,
+         cn_from_cnvkit)
+stopifnot(!anyDuplicated(select(cn_source_df, -cn_from_cnvkit)))
+
+add_ploidy_df <- add_ploidy_df %>%
+  left_join(cn_source_df, by = c("ID", "chrom", "loc.start", "loc.end"))
+
+# every segment with a copy number is a consensus call; in CI (OPC_TESTING=1)
+# the testing release's segments may come from another consensus run than the
+# committed cnv_consensus.tsv: those without a match keep the test against
+# tumor_ploidy
+unmatched <- sum(is.na(add_ploidy_df$cn_from_cnvkit))
+if (Sys.getenv("OPC_TESTING") != "1") {
+  stopifnot(unmatched == 0)
+} else {
+  message(unmatched, " segments not in cnv_consensus.tsv")
+}
+add_ploidy_df <- add_ploidy_df %>%
+  mutate(cn_from_cnvkit = coalesce(cn_from_cnvkit, FALSE))
+
+add_ploidy_df %>%
+  count(autosome = !(chrom %in% c("chrX", "chrY")),
+        copy_number_from = if_else(cn_from_cnvkit, "CNVkit", "Control-FREEC"),
+        name = "segments")
 ```
 
 ### Handle autosomes first
@@ -101,12 +159,15 @@ add_ploidy_df <- consensus_seg_df %>%
 add_autosomes_df <- add_ploidy_df %>%
   # x and y chromosomes must be handled differently
   filter(!(chrom %in% c("chrX", "chrY"))) %>%
-  mutate(status = case_when(
-    # when the copy number is less than inferred ploidy, mark this as a loss
-    copy.num < tumor_ploidy ~ "loss",
-    # if copy number is higher than ploidy, mark as a gain
-    copy.num > tumor_ploidy ~ "gain",
-    copy.num == tumor_ploidy ~ "neutral"
+  # a normal autosome: tumor_ploidy copies on Control-FREEC's scale, 2 on
+  # CNVkit's (#199)
+  mutate(baseline = if_else(cn_from_cnvkit, 2, tumor_ploidy),
+         status = case_when(
+    # when the copy number is less than the baseline, mark this as a loss
+    copy.num < baseline ~ "loss",
+    # if copy number is higher than the baseline, mark as a gain
+    copy.num > baseline ~ "gain",
+    copy.num == baseline ~ "neutral"
   ))
 ```
 
@@ -118,7 +179,13 @@ add_autosomes_df <- add_ploidy_df %>%
 # appear to be treated the same way as autosomes
 add_xy_df <- add_ploidy_df %>%
   filter(chrom %in% c("chrX", "chrY")) %>%  
-  mutate(status = case_when(
+  # female chrX: as the autosomes; male chrX and chrY: 1 copy on CNVkit's
+  # scale, half the ploidy on Control-FREEC's (#199)
+  mutate(baseline = if_else(cn_from_cnvkit, 2, tumor_ploidy),
+         status = case_when(
+    germline_sex_estimate == "Male" & cn_from_cnvkit & copy.num < 1 ~ "loss",
+    germline_sex_estimate == "Male" & cn_from_cnvkit & copy.num > 1 ~ "gain",
+    germline_sex_estimate == "Male" & cn_from_cnvkit & copy.num == 1 ~ "neutral",
     # male X and Y: half the ploidy; at an odd ploidy (1.5 at ploidy 3)
     # Control-FREEC must put a normal X on 1 or 2 copies, so both are neutral
     # (#199)
@@ -130,13 +197,19 @@ add_xy_df <- add_ploidy_df %>%
     chrom == "chrY" & germline_sex_estimate == "Female" & copy.num > 0 ~ "unknown",
     chrom == "chrY" & germline_sex_estimate == "Female" & copy.num == 0 ~ "neutral",
     # mirroring controlfreec, X treated same as autosomes
-    chrom == "chrX" & germline_sex_estimate == "Female" & copy.num < tumor_ploidy ~ "loss",
-    chrom == "chrX" & germline_sex_estimate == "Female" & copy.num > tumor_ploidy ~ "gain",
-    chrom == "chrX" & germline_sex_estimate == "Female" & copy.num == tumor_ploidy ~ "neutral"
+    chrom == "chrX" & germline_sex_estimate == "Female" & copy.num < baseline ~ "loss",
+    chrom == "chrX" & germline_sex_estimate == "Female" & copy.num > baseline ~ "gain",
+    chrom == "chrX" & germline_sex_estimate == "Female" & copy.num == baseline ~ "neutral"
   ))
 
+# status by the caller of the copy number and the tumor's ploidy
+bind_rows(add_autosomes_df, add_xy_df) %>%
+  count(copy_number_from = if_else(cn_from_cnvkit, "CNVkit", "Control-FREEC"),
+        tumor_ploidy, status, name = "segments") %>%
+  pivot_wider(names_from = status, values_from = segments, values_fill = 0)
+
 add_status_df <- bind_rows(add_autosomes_df, add_xy_df) %>%
-  select(-germline_sex_estimate) %>%
+  select(-germline_sex_estimate, -cn_from_cnvkit, -baseline) %>%
   rename(Kids_First_Biospecimen_ID = ID)
 ```
 
