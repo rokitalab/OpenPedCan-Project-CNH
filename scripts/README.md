@@ -20,9 +20,7 @@ from anywhere: the shell scripts change to their own directory, and
 
 ### Archived scripts
 
-[`archive/`](archive/) holds scripts that are no longer part of the release process and are kept for reference:
-
-- [`archive/generate-mtp-tables.sh`](archive/generate-mtp-tables.sh) ran the fusion, SNV, CNV and TPM frequency modules and copied the Open Targets (MTP) tables to the release folder (last used for v12; the paths were adjusted for its new location).
+`generate-mtp-tables.sh`, which made the Open Targets (MTP) tables for the release (last used for v12), is archived with the MTP modules in [`analyses/archive/mtp/`](../analyses/archive/mtp/).
 
 ### Parquet copies of the release tables
 
@@ -55,7 +53,7 @@ How the tables are built:
 - The only value change is `status` in the consensus copy number table, lowercased (the v15 Control-FREEC tumor-only input had `Gain` / `Loss` / `Neutral`; fixed upstream in `analyses/focal-cn-file-preparation/04-prepare-cn-file.R`). The script marks this in a comment next to the table definition.
 - Row counts are compared with the source files and reported in `manifest.tsv`. Check that `row_count_matches` is `TRUE` for every table before uploading.
 
-The methylation matrices are read whole by `readRDS()` (tens of GB in memory), so convert them on a large-memory machine (`PARQUET_TABLES=methyl-beta-values`); the script compares 100 random values of each with the RDS and stops on a mismatch. In v15 the matrices stack the arrays of two array types (2,656 and 126 arrays in the beta matrix, with NA for the other type), so a probe has two rows and the parquet table has 1,702,675 rows for 867,251 probes. A query for some arrays then reads only their columns. Code that reads `methyl-beta-values.parquet` when it is in `data/parquet/` (and otherwise the RDS): `analyses/molecular-subtyping/09-plot-mb-methylation-umap.R`, `analyses/methylation-summary/02-calculate-methly-quantiles.R` (probes and independent-sample arrays only) and `analyses/data-pre-release-qc/01-data-harmonization-qc.Rmd` (probe and array IDs only). `analyses/methylation-summary/03-methyl-tpm-correlation.py` still reads the RDS.
+The methylation matrices are read whole by `readRDS()` (tens of GB in memory), so convert them on a large-memory machine (`PARQUET_TABLES=methyl-beta-values`); the script compares 100 random values of each with the RDS and stops on a mismatch. In v15 the matrices stack the arrays of two array types (2,656 and 126 arrays in the beta matrix, with NA for the other type), so a probe has two rows and the parquet table has 1,702,675 rows for 867,251 probes. A query for some arrays then reads only their columns. Code that reads `methyl-beta-values.parquet` when it is in `data/parquet/` (and otherwise the RDS): `analyses/molecular-subtyping/09-plot-mb-methylation-umap.R`, `analyses/archive/mtp/methylation-summary/02-calculate-methly-quantiles.R` (archived; probes and independent-sample arrays only) and `analyses/data-pre-release-qc/01-data-harmonization-qc.Rmd` (probe and array IDs only). `analyses/methylation-summary/03-methyl-tpm-correlation.py` still reads the RDS.
 
 To run only some tables, set `PARQUET_TABLES` to a comma-separated list of table names; the manifest keeps the other rows. The conversion needs `duckdb` (and `dbplyr` 2.6.0 with `duckdb` 1.5.6, as in the Dockerfile) and about 10 GB of memory; larger-than-memory sorts spill to `scratch/parquet-duckdb-tmp/`.
 

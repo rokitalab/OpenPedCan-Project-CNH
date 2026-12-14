@@ -7,11 +7,21 @@
 # The third caller of each WGS tumor is GATK when the tumor has GATK calls,
 # and Manta (DEL and DUP structural variants) otherwise, so that each tumor
 # gets one consensus call.
+#
+# Male chrX (#195): the CNVkit copy numbers of male tumors (germline sex
+# estimate Male, as in 02-add-ploidy-consensus.Rmd of focal-cn-file-preparation)
+# are corrected here as in 01-add-ploidy-cnvkit.Rmd of that module (#191): the
+# KFDRC tasks halved them on chrX, so a normal male X had copy number 0. Outside
+# the pseudoautosomal regions the copy number is round(2 * 2^log2), so a normal
+# male X is 1; in them it is CNVkit's threshold call without the halving. chrY
+# is left as it is (a normal male Y is 1). The config lists the male tumors, so
+# that run_consensus.py tests their chrX and chrY CNVkit calls against 1 copy.
 ################
 
 import argparse
 import os
 
+import numpy as np
 import pandas as pd
 
 ## Define the callers and the extension to give the intermediate files
@@ -76,12 +86,51 @@ WGS_all_samples = set(
 )
 print(f"{len(WGS_all_samples)} WGS tumors in the histologies file")
 
+# The male WGS tumors (germline sex estimate Male; other tumors are unchanged)
+male_samples = set(
+    histologies[histologies["germline_sex_estimate"] == "Male"]["Kids_First_Biospecimen_ID"]
+) & WGS_all_samples
+
+# hg38 chrX pseudoautosomal regions (1-based ends of PAR1 and start of PAR2)
+PAR1_END = 2781479
+PAR2_START = 155701383
+
+
+def cnvkit_threshold(log2):
+    ## CNVkit's default threshold call (call -m threshold) for 2 copies
+    return np.select(
+        [log2 <= -1.1, log2 <= -0.25, log2 <= 0.2, log2 <= 0.7],
+        [0, 1, 2, 3],
+        default=np.ceil(2 * 2 ** log2),
+    )
+
+
+def correct_male_chrx(cnvkit_df):
+    ## the copy number of male chrX, as in 01-add-ploidy-cnvkit.Rmd: a segment
+    ## is outside the pseudoautosomal regions if its midpoint is
+    log2 = cnvkit_df["seg.mean"].astype(float)
+    mid = (cnvkit_df["loc.start"].astype(int) + cnvkit_df["loc.end"].astype(int)) / 2
+    male_x = cnvkit_df["ID"].isin(male_samples) & (cnvkit_df["chrom"] == "chrX")
+    non_par = male_x & (mid > PAR1_END) & (mid < PAR2_START)
+    par = male_x & ~non_par
+    # np.round rounds half to even, as R's round() in 01
+    new = cnvkit_df["copy.num"].copy()
+    new[non_par] = np.round(2 * 2 ** log2[non_par]).astype(int).astype(str)
+    new[par] = cnvkit_threshold(log2[par]).astype(int).astype(str)
+    changed = (new != cnvkit_df["copy.num"]).sum()
+    print(f"CNVkit male chrX: {male_x.sum()} segments, {changed} copy numbers changed")
+    cnvkit_df = cnvkit_df.copy()
+    cnvkit_df["copy.num"] = new
+    return cnvkit_df
+
 # Read the copy number files and get the samples of each
 caller_dfs = {}
 samples = {}
 for caller in ["gatk", "cnvkit", "freec"]:
     # use vars() to access args Namespace as dictionary
     my_df = pd.read_csv(vars(args)[caller], delimiter="\t", dtype=str)
+    if caller == "cnvkit":
+        my_df = correct_male_chrx(my_df)
     caller_dfs[caller] = my_df
     samples[caller] = set(my_df[id_headers[caller]])
 
@@ -155,6 +204,13 @@ with open(args.config, "w") as file:
     file.write("samples:" + "\n")
     for sample in WGS_all_samples_to_run:
         file.write("  " + str(sample) + ": " + third_caller[sample] + "\n")
+
+    ## The male tumors: their chrX and chrY CNVkit calls are tested against
+    ## 1 copy
+    file.write("male:" + "\n")
+    for sample in WGS_all_samples_to_run:
+        if sample in male_samples:
+            file.write("  - " + str(sample) + "\n")
 
     ## Define the extension for the config file
     for caller in extensions.keys():
