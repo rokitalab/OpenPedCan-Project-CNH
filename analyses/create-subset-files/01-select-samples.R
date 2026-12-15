@@ -13,7 +13,7 @@
 #   histology  1 matched participant of every broad histology, so the disease
 #              branches of the subtyping modules get tumors
 # plus the biospecimens of the positive examples that modules need (TP53/NF1
-# classifier, chordoma, embryonal, batch correction, non-GATK SV): these biospecimens
+# classifier, chordoma, embryonal, non-GATK SV): these biospecimens
 # only, not every sample of their participants, to keep the files small.
 #   file       at least 2 participants of every data file
 #   extra      10% more participants without matched data, to test the code on
@@ -59,8 +59,9 @@ con <- duckdb_connect()
 on.exit(dbDisconnect(con, shutdown = TRUE), add = TRUE)
 
 #### Positive examples -----------------------------------------------------------
-# See the 00-enrich-*.Rmd notebooks for how the TP53 and batch correction examples
-# were chosen.
+# Fixed lists, kept small. The TP53 examples are tumors with TP53 alterations and
+# their RNA-seq, so the tp53_nf1_score evaluation in CI has positives (chosen in the
+# former 00-enrich-tp53-nf1-score-examples notebook, in the git history; #23).
 controls <- list(
   tp53_dnaseq = c("BS_16FT8V4B", "BS_B9QP40ER", "BS_7KR13R3P", "BS_K2K5YSDS",
                   "TARGET-30-PAPBGH-01A-01W", "TARGET-40-PARGTM-01A-01D",
@@ -74,20 +75,6 @@ controls <- list(
                   "TARGET-40-PATEEM-01A-01R"),
   chordoma = c("BS_JTBM5TSE", "BS_9GN1QA3Q", "BS_67PX06P3", "BS_YB07VF1X"),
   embryonal_lin28a = c("BS_MVQYCQMP", "BS_KHHXRWMZ", "BS_685DACMS"),
-  batch_polya_mycn_amp = c("TARGET-30-PALKUC-01A-01R", "TARGET-30-PAMMXF-01A-01R",
-                           "TARGET-30-PAMZGT-01A-01R", "TARGET-30-PAPBJE-01A-01R",
-                           "TARGET-30-PAPTFZ-01A-01R"),
-  batch_polya_mycn_nonamp = c("TARGET-30-PAISNS-01A-01R", "TARGET-30-PARZCJ-01A-01R",
-                              "TARGET-30-PASFGG-01A-01R", "TARGET-30-PASSRS-01A-01R",
-                              "TARGET-30-PASTKC-01A-01R"),
-  batch_stranded_dmg = c("BS_1A6MQ9ZA", "BS_D29RPBSZ", "BS_MB7WN0ZB", "BS_TM9MH0RP",
-                         "BS_ZVWE73JZ"),
-  batch_polya_dmg = c("BS_0VXZCRJS", "BS_G3NN392N", "BS_XM1AHBDJ", "BS_Z3RCA1T9",
-                      "BS_ZF6BSFNF"),
-  batch_stranded_hgg = c("BS_49FQXT2E", "BS_FEV5A0HN", "BS_M8EA6R2A", "BS_T9A8JJW5",
-                         "BS_X23724NJ"),
-  batch_polya_hgg = c("BS_4PPHAQXF", "BS_58YXHGAJ", "BS_HWGWYCY7", "BS_R7NTZR4C",
-                      "BS_SNVM7CZT"),
   non_gatk_sv = c("BS_Y4CC9PKT", "BS_4QH8B0VS")
 )
 

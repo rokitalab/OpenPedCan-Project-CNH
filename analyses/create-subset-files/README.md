@@ -33,9 +33,8 @@ Every biospecimen of a selected participant is kept in every file, so the files 
 
 Plus the biospecimens of the positive examples (these biospecimens only, not every sample of their participants):
 
-- TP53 mutant tumors for `tp53_nf1_score` (see `00-enrich-tp53-nf1-score-examples.Rmd`)
+- TP53 mutant tumors and their RNA-seq for `tp53_nf1_score`
 - chordoma and high-LIN28A embryonal tumors for the subtyping
-- MYCN amplified and non-amplified neuroblastoma, DMG and HGG per RNA library, for batch correction (see `00-enrich-batch-correction-examples.Rmd`)
 - two samples without GATK copy number, for the consensus copy number
 
 Every positive example must be in histologies (else the run stops); one that is in none of the subset files gives a warning.
