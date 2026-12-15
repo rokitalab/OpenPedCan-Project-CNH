@@ -33,3 +33,28 @@ fill_germline_sex <- function(histologies_df) {
     ) %>%
     dplyr::select(-wgs_sex)
 }
+
+# The last fallback, for CNVkit WXS tumors only (#192 review): a tumor that
+# still has no sex takes that of the matched normal in its CNVkit task, from
+# the normal's chrX depth (normal_sex in input/cnvkit-wxs-reference-chrx-shift.tsv).
+# In v15 this is 288 TARGET tumors with no WGS estimate and no reported gender.
+# The chrX depth call agrees with the sex above in 907 of the 915 tumors that
+# have both, and normals separate cleanly (chrX depth ratio 0.48-0.82 in males,
+# 0.98-1.60 in females). A tumor sexed this way cannot be flagged as
+# disagreeing with its normal (01).
+#
+# df needs Kids_First_Biospecimen_ID and germline_sex_estimate; chrx_ref needs
+# tumor and normal_sex ("male" or "female").
+fill_normal_sex <- function(df, chrx_ref) {
+  normal_sex <- chrx_ref %>%
+    dplyr::distinct(Kids_First_Biospecimen_ID = tumor,
+                    normal_sex = stringr::str_to_title(normal_sex))
+  stopifnot(!anyDuplicated(normal_sex$Kids_First_Biospecimen_ID),
+            normal_sex$normal_sex %in% c("Male", "Female"))
+
+  df %>%
+    dplyr::left_join(normal_sex, by = "Kids_First_Biospecimen_ID") %>%
+    dplyr::mutate(germline_sex_estimate = dplyr::coalesce(
+      as.character(germline_sex_estimate), normal_sex)) %>%
+    dplyr::select(-normal_sex)
+}

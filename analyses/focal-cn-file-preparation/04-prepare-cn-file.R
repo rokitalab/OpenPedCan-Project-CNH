@@ -82,6 +82,9 @@ option_list <- list(
   make_option(c("--cn_baseline"),
               type = "numeric", default = NA,
               help = "copy number of a normal autosome when the copy numbers are not on the tumor's ploidy scale (2 for CNVkit, #199): amplification is then copy number > 2 * cn_baseline; default: 2 * ploidy"),
+  make_option(c("--normal_sex_file"),
+              type = "character", default = NULL,
+              help = "CNVkit only: input/cnvkit-wxs-reference-chrx-shift.tsv, so that tumors with no WGS sex estimate and no reported gender get the sex of their normal, as in 01 (util/germline-sex.R)"),
   make_option(c("--runWXSonly"), 
               type = "logical", action = "store_true", default = FALSE,
               help = "flag used to indicate if the annotation was only ran on biospecimens with experiemntal_strategy of WXS"),
@@ -157,6 +160,10 @@ histologies_df <- readr::read_tsv(metadata, guess_max = 100000)
 # the sex written with the chrX and chrY calls: the WGS estimate or reported
 # gender, as 01 and 02 use (util/germline-sex.R)
 histologies_sex_df <- fill_germline_sex(histologies_df)
+if (!is.null(opt$normal_sex_file)) {
+  histologies_sex_df <- fill_normal_sex(histologies_sex_df,
+                                        readr::read_tsv(opt$normal_sex_file))
+}
 
 #### Subset the CNV files to contain only WXS specimens when runWXSonly parameter is set to TRUE
 if(runWXSonly){

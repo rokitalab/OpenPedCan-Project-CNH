@@ -147,6 +147,17 @@ chrx_ref <- readr::read_tsv(file.path("input", "cnvkit-wxs-reference-chrx-shift.
 normal_sex <- chrx_ref %>%
   distinct(tumor, normal_sex)
 stopifnot(!anyDuplicated(normal_sex$tumor))
+
+# a tumor with no WGS estimate and no reported gender takes the sex of its
+# normal (util/germline-sex.R); it then agrees with the normal by definition
+no_sex <- add_ploidy_df %>%
+  filter(is.na(germline_sex_estimate)) %>%
+  distinct(Kids_First_Biospecimen_ID)
+add_ploidy_df <- fill_normal_sex(add_ploidy_df, chrx_ref)
+add_ploidy_df %>%
+  filter(Kids_First_Biospecimen_ID %in% no_sex$Kids_First_Biospecimen_ID) %>%
+  distinct(Kids_First_Biospecimen_ID, cohort, germline_sex_estimate) %>%
+  count(cohort, germline_sex_estimate, name = "tumors sexed from the normal")
 sex_conflict <- add_ploidy_df %>%
   distinct(Kids_First_Biospecimen_ID, germline_sex_estimate) %>%
   inner_join(normal_sex, by = c("Kids_First_Biospecimen_ID" = "tumor")) %>%

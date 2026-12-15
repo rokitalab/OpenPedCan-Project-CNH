@@ -78,7 +78,7 @@ From the [consensus SEG file methods](https://github.com/AlexsLemonade/OpenPBTA-
 
 > The `copy.num` column is the weighted median of CNVkit segment values where they exist, or Control-FREEC values in the absence of CNVkit data.
 
-(This is the other way round in the code: `bed_to_segfile.R` uses Control-FREEC's copy number where Control-FREEC has a call and CNVkit's otherwise, see above. The neutral filler segments have no copy number on any chromosome.) Because some software (notably GISTIC) requires all samples to have the same regions called, the copy number variants from `cnv_consensus.tsv` are supplementented with "neutral" segments where no call was made. These include all non-variant regions present in `ref/cnv_callable.bed` The neutral regions are assigned copy.num 2, except on chrX and chrY, where the copy number is left NA.
+(This is the other way round in the code: `bed_to_segfile.R` uses Control-FREEC's copy number where Control-FREEC has a call and CNVkit's otherwise, see above. Because some software (notably GISTIC) requires all samples to have the same regions called, the copy number variants from `cnv_consensus.tsv` are supplemented with "neutral" segments where no call was made. These include all non-variant regions present in `ref/cnv_callable.bed`. The neutral filler segments have no copy number (NA) on any chromosome.)
 
 For segments with missing `copy.num`, what chromosomes are they on?
 
