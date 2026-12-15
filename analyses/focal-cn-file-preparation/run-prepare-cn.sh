@@ -126,6 +126,8 @@ then
     --metadata $histologies_file \
     --filename_lead "cnvkit_annotated_cn" \
     --seg \
+    --cn_baseline 2 \
+    --normal_sex_file input/cnvkit-wxs-reference-chrx-shift.tsv \
     --runWXSonly
   }
 

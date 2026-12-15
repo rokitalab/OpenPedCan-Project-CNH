@@ -79,6 +79,12 @@ option_list <- list(
   make_option(c("--seg"), 
               type = "logical", action = "store_true", default = FALSE,
               help = "flag used to indicate if the CNV file was original a SEG file that has been prepped by a notebook to include ploidy information"),
+  make_option(c("--cn_baseline"),
+              type = "numeric", default = NA,
+              help = "copy number of a normal autosome when the copy numbers are not on the tumor's ploidy scale (2 for CNVkit, #199): amplification is then copy number > 2 * cn_baseline; default: 2 * ploidy"),
+  make_option(c("--normal_sex_file"),
+              type = "character", default = NULL,
+              help = "CNVkit only: input/cnvkit-wxs-reference-chrx-shift.tsv, so that tumors with no WGS sex estimate and no reported gender get the sex of their normal, as in 01 (util/germline-sex.R)"),
   make_option(c("--runWXSonly"), 
               type = "logical", action = "store_true", default = FALSE,
               help = "flag used to indicate if the annotation was only ran on biospecimens with experiemntal_strategy of WXS"),
@@ -97,6 +103,7 @@ filename_lead <- opt$filename_lead
 controlfreec <- opt$controlfreec
 seg <- opt$seg
 runWXSonly <- opt$runWXSonly
+cn_baseline <- opt$cn_baseline
 xy_flag <- opt$xy
 
 # error handling related to specifying the CNV method
@@ -123,6 +130,7 @@ dir.create(results_dir, showWarnings = F, recursive = T) # identical to mkdir -p
 # source function to annotate overlaps
 source(file.path(analysis_dir, "util", "process_annotate_overlaps.R"))
 source(file.path(analysis_dir, "util", "resolve_duplicate_annotations.R"))
+source(file.path(analysis_dir, "util", "germline-sex.R"))
 
 #### Format CNV file and overlap with hg38 genome annotations ------------------
 
@@ -149,6 +157,13 @@ if(controlfreec){
 
 #### Read in metadata file -----------------------------------------------------
 histologies_df <- readr::read_tsv(metadata, guess_max = 100000)
+# the sex written with the chrX and chrY calls: the WGS estimate or reported
+# gender, as 01 and 02 use (util/germline-sex.R)
+histologies_sex_df <- fill_germline_sex(histologies_df)
+if (!is.null(opt$normal_sex_file)) {
+  histologies_sex_df <- fill_normal_sex(histologies_sex_df,
+                                        readr::read_tsv(opt$normal_sex_file))
+}
 
 #### Subset the CNV files to contain only WXS specimens when runWXSonly parameter is set to TRUE
 if(runWXSonly){
@@ -229,7 +244,7 @@ autosome_annotated <- annotate_in_slices(cnv_no_xy_df, function(cnv_each) {
   autosome_annotated_cn_each <- process_annotate_overlaps(cnv_df = cnv_each, exon_granges = gencode_gr, gene_df = gencode_df) %>%
     # mark possible amplifications in autosomes
     dplyr::mutate(status = dplyr::case_when(
-      copy_number > (2 * ploidy) ~ "amplification",
+      copy_number > (2 * if (is.na(cn_baseline)) ploidy else cn_baseline) ~ "amplification",
       copy_number == 0 ~ "deep deletion",
       TRUE ~ as.character(status)))
 
@@ -269,9 +284,12 @@ if(xy_flag){
   sex_chrom_annotated <- annotate_in_slices(cnv_sex_chrom_df, function(cnv_each) {
     # Merge and annotated X&Y
     sex_chrom_annotated_cn_each <- process_annotate_overlaps(cnv_df = cnv_each, exon_granges = gencode_gr, gene_df = gencode_df) %>%
-      # mark possible deep loss in sex chromosome
+      # mark possible deep loss in sex chromosome; a call without status (no
+      # sex for the sample, see 01-add-ploidy-cnvkit.Rmd) stays NA (#191).
+      # status is a factor with an NA level (addNA in process_annotate_overlaps),
+      # on which is.na() is FALSE, hence as.character()
       dplyr::mutate(status = dplyr::case_when(
-        copy_number == 0  ~ "deep deletion",
+        copy_number == 0 & !is.na(as.character(status)) ~ "deep deletion",
         TRUE ~ as.character(status))
       )
 
@@ -281,7 +299,7 @@ if(xy_flag){
     # Add germline sex estimate into the resolved and unresolved calls
     add_sex <- function(df) {
       df %>%
-        dplyr::inner_join(dplyr::select(histologies_df,
+        dplyr::inner_join(dplyr::select(histologies_sex_df,
                                         Kids_First_Biospecimen_ID,
                                         germline_sex_estimate),
                           by = c("biospecimen_id" = "Kids_First_Biospecimen_ID")) %>%

@@ -18,7 +18,12 @@
 #
 # Usage: Rscript --vanilla util/cytoband-coverage.R [scratch_dir] [cytoband_file]
 
-suppressPackageStartupMessages(library(data.table))
+suppressPackageStartupMessages({
+  library(dplyr)
+  library(readr)
+  library(stringr)
+  library(tidyr)
+})
 
 args <- commandArgs(trailingOnly = TRUE)
 scratch_dir <- if (length(args) > 0) args[1] else file.path("..", "..", "scratch")
@@ -32,69 +37,71 @@ to_float <- function(x) {
 
 # hg38 UCSC cytobands (BED: 0-based start, end not included) of the canonical
 # chromosomes, keeping the lines as text for the output
-band_lines <- readLines(gzfile(cytoband_file))
-band_lines <- grep("^chr[0-9XY]+\\s", band_lines, value = TRUE)
-bands <- fread(text = band_lines, header = FALSE, sep = "\t",
-               select = 1:3, col.names = c("chr", "band_start", "band_end"))
-bands[, band := .I]
+band_lines <- read_lines(cytoband_file) %>%
+  str_subset("^chr[0-9XY]+\\s")
+bands <- read_tsv(I(band_lines), col_names = c("chr", "band_start", "band_end"),
+                  col_select = 1:3, col_types = "cii") %>%
+  mutate(band = row_number())
+
+# overlap of a segment and a band: at least 1 base in common
+overlaps_band <- join_by(chr, start < band_end, end > band_start)
 
 for (set in c("callable", "gain", "loss")) {
-  files <- list.files(segments_dir,
-                      pattern = paste0("^consensus_", set, "\\..+\\.bed$"),
-                      full.names = TRUE)
-  samples <- sub(paste0("^consensus_", set, "\\.(.+)\\.bed$"), "\\1", basename(files))
-  # sample order of the joined bedtools output (C locale)
-  ord <- order(samples, method = "radix")
-  files <- files[ord]
-  samples <- samples[ord]
-  out_file <- file.path(scratch_dir, paste0("intersect_with_cytoband_", set, ".bed"))
-  if (length(files) == 0) {
+  pattern <- str_c("^consensus_", set, "\\.(.+)\\.bed$")
+  # the sample files in sample order (C locale), as the joined bedtools output
+  files <- tibble(path = list.files(segments_dir, pattern = pattern, full.names = TRUE)) %>%
+    mutate(sample = str_match(basename(path), pattern)[, 2]) %>%
+    arrange(sample)
+  out_file <- file.path(scratch_dir, str_c("intersect_with_cytoband_", set, ".bed"))
+  if (nrow(files) == 0) {
     file.create(out_file)
     next
   }
+  samples <- files$sample
 
-  segs <- rbindlist(lapply(seq_along(files), function(i) {
-    seg <- fread(files[i], header = FALSE, sep = "\t", select = 1:3,
-                 col.names = c("chr", "start", "end"))
-    seg[, sample := samples[i]]
-  }))
+  # the first three columns (chromosome, start, end) of every sample file;
+  # coordinates as doubles (write_tsv() in 02 can write 1e+05)
+  segs <- read_tsv(files$path, col_names = FALSE, id = "path", progress = FALSE,
+                   col_types = cols_only(X1 = col_character(), X2 = col_double(),
+                                         X3 = col_double())) %>%
+    rename(chr = X1, start = X2, end = X3) %>%
+    left_join(files, by = "path") %>%
+    select(sample, chr, start, end)
 
   # number of segments that overlap each band (at least 1 base)
-  counts <- segs[bands, on = .(chr, start < band_end, end > band_start),
-                 nomatch = NULL, .(sample = x.sample, band = i.band)][
-                   , .(count = .N), by = .(sample, band)]
+  counts <- segs %>%
+    inner_join(bands, by = overlaps_band) %>%
+    count(sample, band, name = "count")
 
   # merge the overlapping segments of each sample, then sum the overlap of each
   # band with the merged segments
-  setorder(segs, sample, chr, start, end)
-  # a new block starts at a segment that begins after the end of all the
-  # segments before it
-  segs[, block := cumsum(c(TRUE, start[-1L] > cummax(end)[-.N])), by = .(sample, chr)]
-  merged <- segs[, .(start = min(start), end = max(end)), by = .(sample, chr, block)]
-  covered <- merged[bands, on = .(chr, start < band_end, end > band_start),
-                    nomatch = NULL,
-                    .(sample = x.sample, band = i.band,
-                      bases = pmin(x.end, i.band_end) - pmax(x.start, i.band_start))][
-                      , .(covered = sum(bases)), by = .(sample, band)]
+  covered <- segs %>%
+    arrange(sample, chr, start, end) %>%
+    # a new block starts at a segment that begins after the end of all the
+    # segments before it
+    mutate(block = cumsum(c(TRUE, start[-1L] > cummax(end)[-n()])),
+           .by = c(sample, chr)) %>%
+    summarise(start = min(start), end = max(end), .by = c(sample, chr, block)) %>%
+    inner_join(bands, by = overlaps_band) %>%
+    mutate(bases = pmin(end, band_end) - pmax(start, band_start)) %>%
+    summarise(covered = sum(bases), .by = c(sample, band))
 
   # all bands for each sample, in sample then band order
-  out <- CJ(sample = samples, band = bands$band, sorted = FALSE)
-  out <- merge(out, counts, by = c("sample", "band"), all.x = TRUE, sort = FALSE)
-  out <- merge(out, covered, by = c("sample", "band"), all.x = TRUE, sort = FALSE)
-  out[is.na(count), count := 0L]
-  out[is.na(covered), covered := 0]
-  out[, sample_order := match(sample, samples)]
-  setorder(out, sample_order, band)
-  out[, band_length := bands$band_end[band] - bands$band_start[band]]
+  out <- expand_grid(sample = samples, band = bands$band) %>%
+    left_join(counts, by = c("sample", "band")) %>%
+    left_join(covered, by = c("sample", "band")) %>%
+    replace_na(list(count = 0L, covered = 0)) %>%
+    mutate(band_length = bands$band_end[band] - bands$band_start[band])
 
-  writeLines(paste(band_lines[out$band],
-                   out$count,
-                   format(out$covered, scientific = FALSE, trim = TRUE),
-                   out$band_length,
-                   # bedtools divides in single precision
-                   sprintf("%.7f", to_float(to_float(out$covered) /
-                                              to_float(out$band_length))),
-                   out$sample,
-                   sep = "\t"),
-             out_file)
+  out %>%
+    mutate(line = str_c(band_lines[band],
+                        count,
+                        format(covered, scientific = FALSE, trim = TRUE),
+                        band_length,
+                        # bedtools divides in single precision
+                        sprintf("%.7f", to_float(to_float(covered) / to_float(band_length))),
+                        sample,
+                        sep = "\t")) %>%
+    pull(line) %>%
+    write_lines(out_file)
 }
