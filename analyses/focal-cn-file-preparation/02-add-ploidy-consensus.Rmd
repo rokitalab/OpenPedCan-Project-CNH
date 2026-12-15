@@ -92,7 +92,7 @@ consensus_seg_df %>%
 These are the neutral filler segments (no consensus call).
 We can remove these, as we can not add status using the ploidy information without the `copy.num` information.
 We need to add in the `tumor_ploidy` column from the histologies file, and the sex used for chrX and chrY.
-Tumors without a germline sex estimate take that of a WGS tumor of the same participant or, if there is none, `reported_gender` (`util/germline-sex.R`), as in `01-add-ploidy-cnvkit.Rmd` and in the consensus (`merged_to_individual_files.py`, which corrects the CNVkit chrX copy number of the same male tumors).
+Each tumor takes the germline sex estimate of a WGS sample of the same participant or, if there is none, `reported_gender`; a WXS or panel estimate is not used (`util/germline-sex.R`), as in `01-add-ploidy-cnvkit.Rmd` and in the consensus (`merged_to_individual_files.py`, which corrects the CNVkit chrX copy number of the same male tumors).
 
 ```{r}
 source(file.path("util", "germline-sex.R"))

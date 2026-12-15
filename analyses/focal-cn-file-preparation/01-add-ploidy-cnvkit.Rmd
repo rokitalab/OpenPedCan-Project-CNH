@@ -28,10 +28,12 @@ histologies_df <- readr::read_tsv(histologies_file, guess_max = 100000)
 
 # Edits for https://github.com/PediatricOpenTargets/ticket-tracker/issues/177
 ```{r}
-# Tumors without a germline sex estimate (NA or "Unknown"; #191: the CNVkit
-# file also has WGS and targeted sequencing tumors with "Unknown") take the
-# estimate of a WGS tumor of the same participant or, if there is none,
-# reported_gender. The same rule is used for the consensus (02 and
+# Only a germline sex estimate made from WGS is used: each tumor takes the
+# estimate of a WGS sample of the same participant or, if there is none,
+# reported_gender. A WXS or panel estimate is not used (in v15, 39 WXS tumors
+# estimated Female are reported Male, and most WXS-only "Unknown" are reported
+# Male). #191: the CNVkit file also has WGS and targeted sequencing tumors with
+# "Unknown". The same rule is used for the consensus (02 and
 # merged_to_individual_files.py of copy_number_consensus_call).
 source(file.path("util", "germline-sex.R"))
 histologies_df_final <- fill_germline_sex(histologies_df)
@@ -82,8 +84,8 @@ log2 the tumor would have had with a correct reference. Because the shift
 comes from the reference and not from the tumor, real chrX gains and losses
 are kept.
 
-**Sex that disagrees with the normal.** Some tumors have germline sex estimate
-(or, without one, reported gender) Female, but the chrX depth of the normal in
+**Sex that disagrees with the normal.** Some tumors are Female by the WGS
+germline sex estimate (or, without one, reported gender), but the chrX depth of the normal in
 their CNVkit task is male. Which one is right is not known here, so these
 tumors are treated as having no sex: their chrX and chrY calls have no status.
 The table below counts them. A WXS tumor whose task reference has not been
@@ -140,7 +142,7 @@ par2_start <- par$start[par$name == "PAR2"] + 1
 chrx_ref <- readr::read_tsv(file.path("input", "cnvkit-wxs-reference-chrx-shift.tsv"))
 
 # the sex of the normal from its chrX depth; a tumor whose sex (germline
-# estimate, or the fallback above) disagrees with it has no sex here, so its
+# estimate, or reported gender) disagrees with it has no sex here, so its
 # chrX and chrY calls have no status
 normal_sex <- chrx_ref %>%
   distinct(tumor, normal_sex)

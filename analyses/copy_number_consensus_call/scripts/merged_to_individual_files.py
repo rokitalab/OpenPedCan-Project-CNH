@@ -8,9 +8,9 @@
 # and Manta (DEL and DUP structural variants) otherwise, so that each tumor
 # gets one consensus call.
 #
-# Male chrX (#195): the CNVkit copy numbers of male tumors (germline sex
-# estimate Male or, for a tumor without an estimate, the participant's WGS
-# estimate, then reported gender, as in 01 and 02 of focal-cn-file-preparation)
+# Male chrX (#195): the CNVkit copy numbers of male tumors (the participant's
+# WGS germline sex estimate or, without one, reported gender; never a WXS or
+# panel estimate; as in 01 and 02 of focal-cn-file-preparation)
 # are corrected here as in 01-add-ploidy-cnvkit.Rmd of that module (#191): the
 # KFDRC tasks halved them on chrX, so a normal male X had copy number 0. Outside
 # the pseudoautosomal regions the copy number is round(2 * 2^log2), so a normal
@@ -90,22 +90,15 @@ print(f"{len(WGS_all_samples)} WGS tumors in the histologies file")
 def tumor_sex(histologies):
     ## The sex used for chrX and chrY, as fill_germline_sex() in
     ## focal-cn-file-preparation/util/germline-sex.R (change both together):
-    ## a tumor without a germline sex estimate (NA or "Unknown") takes the
-    ## estimate of a WGS tumor of the same participant or, if there is none,
-    ## reported_gender
+    ## only a germline sex estimate made from WGS is used. A tumor takes the
+    ## estimate of a WGS sample (tumor or normal) of the same participant or,
+    ## if there is none, reported_gender; a WXS or panel estimate is not used
     sex = histologies["germline_sex_estimate"]
-    no_estimate = (histologies["sample_type"] == "Tumor") & (
-        sex.isna() | (sex == "Unknown")
-    )
     wgs_sex = histologies[
-        histologies["Kids_First_Participant_ID"].isin(
-            histologies.loc[no_estimate, "Kids_First_Participant_ID"]
-        )
-        & (histologies["experimental_strategy"] == "WGS")
-        & (histologies["sample_type"] == "Tumor")
+        (histologies["experimental_strategy"] == "WGS")
         & sex.isin(["Male", "Female"])
     ][["Kids_First_Participant_ID", "germline_sex_estimate"]].drop_duplicates()
-    # one estimate per participant (several WGS tumors must agree)
+    # one estimate per participant (the WGS samples must agree)
     assert not wgs_sex["Kids_First_Participant_ID"].duplicated().any()
     wgs_sex = histologies["Kids_First_Participant_ID"].map(
         wgs_sex.set_index("Kids_First_Participant_ID")["germline_sex_estimate"]
@@ -113,7 +106,9 @@ def tumor_sex(histologies):
     reported = histologies["reported_gender"].where(
         histologies["reported_gender"].isin(["Male", "Female"])
     )
-    filled = sex.where(~no_estimate, wgs_sex.fillna(reported))
+    filled = sex.where(
+        histologies["sample_type"] != "Tumor", wgs_sex.fillna(reported)
+    )
     return dict(zip(histologies["Kids_First_Biospecimen_ID"], filled))
 
 

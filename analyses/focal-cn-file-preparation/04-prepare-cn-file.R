@@ -127,6 +127,7 @@ dir.create(results_dir, showWarnings = F, recursive = T) # identical to mkdir -p
 # source function to annotate overlaps
 source(file.path(analysis_dir, "util", "process_annotate_overlaps.R"))
 source(file.path(analysis_dir, "util", "resolve_duplicate_annotations.R"))
+source(file.path(analysis_dir, "util", "germline-sex.R"))
 
 #### Format CNV file and overlap with hg38 genome annotations ------------------
 
@@ -153,6 +154,9 @@ if(controlfreec){
 
 #### Read in metadata file -----------------------------------------------------
 histologies_df <- readr::read_tsv(metadata, guess_max = 100000)
+# the sex written with the chrX and chrY calls: the WGS estimate or reported
+# gender, as 01 and 02 use (util/germline-sex.R)
+histologies_sex_df <- fill_germline_sex(histologies_df)
 
 #### Subset the CNV files to contain only WXS specimens when runWXSonly parameter is set to TRUE
 if(runWXSonly){
@@ -288,7 +292,7 @@ if(xy_flag){
     # Add germline sex estimate into the resolved and unresolved calls
     add_sex <- function(df) {
       df %>%
-        dplyr::inner_join(dplyr::select(histologies_df,
+        dplyr::inner_join(dplyr::select(histologies_sex_df,
                                         Kids_First_Biospecimen_ID,
                                         germline_sex_estimate),
                           by = c("biospecimen_id" = "Kids_First_Biospecimen_ID")) %>%
