@@ -28,64 +28,15 @@ histologies_df <- readr::read_tsv(histologies_file, guess_max = 100000)
 
 # Edits for https://github.com/PediatricOpenTargets/ticket-tracker/issues/177
 ```{r}
-# Filter to tumors with no germline sex estimate (NA or "Unknown"; #191: the
-# CNVkit file also has WGS and targeted sequencing tumors with "Unknown")
-no_estimate <- histologies_df %>% 
-  filter(sample_type == "Tumor" &
-           (is.na(germline_sex_estimate) | germline_sex_estimate == "Unknown")) %>%
-  select(-germline_sex_estimate)
-
-# Extract participant ID with no germline sex estimate
-no_estimate_participants <- no_estimate %>% 
-  pull(Kids_First_Participant_ID) %>% 
-  unique()
-
-# Find out matching WGS
-# Use Kids_First_Participant_ID for filtering samples that have WGS, when WXS was performed
-no_estimate_participants_match_wgs <- histologies_df %>% 
-  filter(Kids_First_Participant_ID %in% no_estimate_participants & 
-           experimental_strategy == "WGS" & sample_type == "Tumor" &
-           germline_sex_estimate %in% c("Male", "Female")) %>% 
-  select(Kids_First_Participant_ID, germline_sex_estimate) %>%
-  distinct()
-# one estimate per participant (several WGS tumors must agree), or the join
-# below would duplicate the participant's WXS rows
-stopifnot(!anyDuplicated(no_estimate_participants_match_wgs$Kids_First_Participant_ID))
-
-# Merge data that was fixed with WGS germline sex estimate
-no_estimate_fixed_through_wgs <- left_join(no_estimate, no_estimate_participants_match_wgs
-                                           , by = "Kids_First_Participant_ID") %>% 
-  filter(!is.na(germline_sex_estimate))
-
-# Identify data that was not fixed due to NA
-no_estimate_still_na <- left_join(no_estimate, no_estimate_participants_match_wgs
-                                  , by = "Kids_First_Participant_ID") %>%
-  filter(is.na(germline_sex_estimate))
-
-# Fix NA data using gender
-no_estimate_still_na_fixed <- no_estimate_still_na %>% 
-  mutate(germline_sex_estimate = case_when(
-                                  reported_gender == "Female" ~ "Female", 
-                                  reported_gender == "Male" ~ "Male",
-                                  TRUE ~ as.character(NA))
-         )
-
-# Define column type to avoid error
-no_estimate_fixed_through_wgs$germline_sex_estimate <- as.character(no_estimate_fixed_through_wgs$germline_sex_estimate)
-
-# Merge back fixed_wgs, fixed_na, and exist_germline_estimate data
-histologies_df_fixed <- bind_rows(no_estimate_fixed_through_wgs, no_estimate_still_na_fixed)
-
-# remove samples in histologies_df_fixed from histologies_df
-histologies_df_rm <- histologies_df %>%
-  anti_join(histologies_df_fixed, by = "Kids_First_Biospecimen_ID")
-
-# Define column type to avoid error
-histologies_df_rm$germline_sex_estimate <- as.character(histologies_df_rm$germline_sex_estimate)
-
-# add new rows back
-histologies_df_final <- histologies_df_rm %>% 
-  bind_rows(histologies_df_fixed)
+# Only a germline sex estimate made from WGS is used: each tumor takes the
+# estimate of a WGS sample of the same participant or, if there is none,
+# reported_gender. A WXS or panel estimate is not used (in v15, 39 WXS tumors
+# estimated Female are reported Male, and most WXS-only "Unknown" are reported
+# Male). #191: the CNVkit file also has WGS and targeted sequencing tumors with
+# "Unknown". The same rule is used for the consensus (02 and
+# merged_to_individual_files.py of copy_number_consensus_call).
+source(file.path("util", "germline-sex.R"))
+histologies_df_final <- fill_germline_sex(histologies_df)
 
 ```
 
@@ -127,13 +78,14 @@ normal taken for female; -0.75 to -0.25, about -0.45) or `male_reference`
 two are shifted: a `--male-reference` task gets a shift of about -1, which puts
 its male chrX on the same scale (checked on reruns of two male tumors with and
 without `--male-reference`: shifted log2 within 0.012).
-Adding the shift to `seg.mean` outside the pseudoautosomal regions gives the
+Adding the shift to `seg.mean` on all of chrX (CNVkit adjusts, or fails to
+adjust, the pseudoautosomal regions with the rest of chrX) gives the
 log2 the tumor would have had with a correct reference. Because the shift
 comes from the reference and not from the tumor, real chrX gains and losses
 are kept.
 
-**Sex that disagrees with the normal.** Some tumors have germline sex estimate
-(or, without one, reported gender) Female, but the chrX depth of the normal in
+**Sex that disagrees with the normal.** Some tumors are Female by the WGS
+germline sex estimate (or, without one, reported gender), but the chrX depth of the normal in
 their CNVkit task is male. Which one is right is not known here, so these
 tumors are treated as having no sex: their chrX and chrY calls have no status.
 The table below counts them. A WXS tumor whose task reference has not been
@@ -160,8 +112,8 @@ halving, which is what reruns with matched `batch` and `call` write there (7 of
 chrX. Caveat: CNVkit 0.9.3 has no pseudoautosomal model and treats all of a
 male's chrX as one copy, so a normal male PAR (one copy on X and one on Y) is
 near log2 -1 and has copy number 1, half the real number. The status is still
-right, because male chrX status is tested against half the ploidy: copy
-number 1 is `neutral`, 0 is a loss (or `deep deletion` in the gene tables) and
+right, because male chrX status is tested against 1 copy at every ploidy
+(#199): copy number 1 is `neutral`, 0 is a loss (or `deep deletion` in the gene tables) and
 2 or more a gain. Read male PAR copy numbers (CRLF2, P2RY8, SHOX and the other
 PAR genes) as relative to one copy. Their cut for copy number 0 (log2 -1.1) is
 close to a normal male PAR, so male PAR deep deletions are often noise. chrY is
@@ -190,11 +142,22 @@ par2_start <- par$start[par$name == "PAR2"] + 1
 chrx_ref <- readr::read_tsv(file.path("input", "cnvkit-wxs-reference-chrx-shift.tsv"))
 
 # the sex of the normal from its chrX depth; a tumor whose sex (germline
-# estimate, or the fallback above) disagrees with it has no sex here, so its
+# estimate, or reported gender) disagrees with it has no sex here, so its
 # chrX and chrY calls have no status
 normal_sex <- chrx_ref %>%
   distinct(tumor, normal_sex)
 stopifnot(!anyDuplicated(normal_sex$tumor))
+
+# a tumor with no WGS estimate and no reported gender takes the sex of its
+# normal (util/germline-sex.R); it then agrees with the normal by definition
+no_sex <- add_ploidy_df %>%
+  filter(is.na(germline_sex_estimate)) %>%
+  distinct(Kids_First_Biospecimen_ID)
+add_ploidy_df <- fill_normal_sex(add_ploidy_df, chrx_ref)
+add_ploidy_df %>%
+  filter(Kids_First_Biospecimen_ID %in% no_sex$Kids_First_Biospecimen_ID) %>%
+  distinct(Kids_First_Biospecimen_ID, cohort, germline_sex_estimate) %>%
+  count(cohort, germline_sex_estimate, name = "tumors sexed from the normal")
 sex_conflict <- add_ploidy_df %>%
   distinct(Kids_First_Biospecimen_ID, germline_sex_estimate) %>%
   inner_join(normal_sex, by = c("Kids_First_Biospecimen_ID" = "tumor")) %>%
