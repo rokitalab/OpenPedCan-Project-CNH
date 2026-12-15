@@ -8,10 +8,15 @@
 # every other byte of the files stays as it is in v15.
 #
 # Changes:
-#   1. Mioncoseq onco1500 panel tumors (rokitalab/opc-histologies-qc#67, #68):
+#   1. Mioncoseq onco1500 panel tumors and their normals (rokitalab/opc-histologies-qc#67, #68):
 #      experimental_strategy WXS -> Targeted Sequencing for the tumors whose
 #      capture in biospecimen_id_to_bed_map.tsv is an onco1500 panel (117 in v15).
 #      Their copy number was already removed in v15a (#192).
+#      Their matched normals get the same change: the 117 WXS normals listed in
+#      scripts/input/mioncoseq-onco1500-matched-normals.tsv, each the matched normal of
+#      a panel tumor in the v15 consensus MAF (one, whose panel tumor has no MAF rows,
+#      is its participant's only normal). The 3 other WXS normals of these
+#      participants are paired with Agilent v4 exome tumors and stay WXS.
 #   2. DGD double registration (#18): ET_DRG8ESCE has one fusion panel aliquot
 #      (ET_DRG8ESCE_DGD_FUSIP_64) registered under two participants, PT_BZ0KR7Q1
 #      (no sex, race or ethnicity) and PT_P6GA1ZBD. The PT_BZ0KR7Q1 row
@@ -46,6 +51,12 @@ panel_ids <- bed_map %>%
   pull(Kids_First_Biospecimen_ID) %>%
   unique()
 stopifnot(length(panel_ids) == 117)
+panel_normals <- read_tsv(file.path(root_dir, "scripts", "input",
+                                    "mioncoseq-onco1500-matched-normals.tsv"),
+                          col_types = cols(.default = "c"))
+normal_ids <- panel_normals$Kids_First_Biospecimen_ID
+stopifnot(length(normal_ids) == 117, !anyDuplicated(normal_ids),
+          all(panel_normals$panel_tumor_biospecimen_id %in% panel_ids))
 
 # set field `column` of the rows in `ids` to `value`, checking the old value
 edit_field <- function(lines, column, ids, old, value) {
@@ -90,7 +101,7 @@ drop_rows <- function(lines, id, expected = NULL) {
 changes <- list()
 for (file in c("histologies-base.tsv", "histologies.tsv")) {
   lines <- read_lines(file.path(in_dir, file))
-  res <- edit_field(lines, "experimental_strategy", panel_ids,
+  res <- edit_field(lines, "experimental_strategy", c(panel_ids, normal_ids),
                     old = "WXS", value = "Targeted Sequencing")
   dropped <- drop_rows(res$lines, drop_id, drop_expected)
   stopifnot(dropped$n == 1)
@@ -99,14 +110,17 @@ for (file in c("histologies-base.tsv", "histologies.tsv")) {
   writeLines(dropped$lines, out_file, sep = "\n", useBytes = TRUE)
   # nothing but the edited rows differs from v15
   stopifnot(length(res$lines) == length(lines),
-            sum(res$lines != lines) == length(panel_ids),
+            sum(res$lines != lines) == length(panel_ids) + length(normal_ids),
             length(dropped$lines) == length(lines) - 1)
   changes[[file]] <- bind_rows(
-    mutate(res$changes, reason = "Mioncoseq onco1500 panel tumor (opc-histologies-qc#67)"),
+    mutate(res$changes, reason = if_else(Kids_First_Biospecimen_ID %in% normal_ids,
+                                         "matched normal of a Mioncoseq onco1500 panel tumor (opc-histologies-qc#67)",
+                                         "Mioncoseq onco1500 panel tumor (opc-histologies-qc#67)")),
     tibble(Kids_First_Biospecimen_ID = drop_id, column = "row", v15 = "present", v15a = "dropped",
            reason = "DGD double registration of ET_DRG8ESCE under PT_BZ0KR7Q1 (#18)")) %>%
     mutate(file = file, .before = 1)
-  message(file, ": ", length(panel_ids), " rows changed (experimental_strategy WXS -> Targeted Sequencing), ",
+  message(file, ": ", length(panel_ids), " tumors and ", length(normal_ids),
+          " normals changed (experimental_strategy WXS -> Targeted Sequencing), ",
           drop_id, " dropped")
 }
 
