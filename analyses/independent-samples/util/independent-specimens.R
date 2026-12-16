@@ -20,9 +20,9 @@ rna_library_rank <- c("stranded" = 1, "poly-A stranded" = 2, "poly-A" = 3,
 methyl_high_confidence <- 0.8
 
 # DKFZ v12 classes of non-tumor tissue (control tissue, inflammatory
-# environment). Arrays with a high-confidence call of one of these are not
-# picked; a low-confidence one (possibly a tumor of low purity) is picked only
-# when the event has no tumor call
+# environment, often normal tissue in multi-region autopsy cases). An array with
+# one of these calls is picked only when the participant has no array with a
+# tumor call among the candidates
 is_control_class <- function(subclass) {
   grepl("^(CTRL|INFLAM)_", subclass)
 }

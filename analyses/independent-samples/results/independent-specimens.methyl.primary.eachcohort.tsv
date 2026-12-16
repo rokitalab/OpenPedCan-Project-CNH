@@ -27,6 +27,7 @@ PT_H6E09982	BS_0K0R2RHX	PBTA	Medulloblastoma	Methylation	Initial CNS Tumor
 PT_XP8AM1CH	BS_0K182R15	PBTA	NA	Methylation	Initial CNS Tumor
 PT_G8DRDA33	BS_0KHQTY67	PBTA	NA	Methylation	Initial CNS Tumor
 PT_G4YH2YTZ	BS_0MV6XKWC	PBTA	Ependymoma	Methylation	Initial CNS Tumor
+PT_KX84KH6K	BS_0NHZ9HY6	PBTA	High-grade glioma	Methylation	Initial CNS Tumor
 PT_TVTG8E8N	BS_0NPQFPZ9	PBTA	Glial-neuronal tumor NOS	Methylation	Initial CNS Tumor
 PT_JV9G8MFD	BS_0Q1FFAM2	PBTA	Atypical Teratoid Rhabdoid Tumor	Methylation	Initial CNS Tumor
 PT_0SPKM4S8	BS_0QDG4N14	PBTA	High-grade glioma	Methylation	Initial CNS Tumor
@@ -61,12 +62,14 @@ PT_K0YWXDH1	BS_1D4N9CKA	PBTA	Diffuse midline glioma	Methylation	Initial CNS Tumo
 PT_MA0J8DSN	BS_1DH8SJ7B	PBTA	Dysembryoplastic neuroepithelial tumor	Methylation	Initial CNS Tumor
 PT_3KK1F95W	BS_1DW2M2Y3	PBTA	Low-grade glioma	Methylation	Initial CNS Tumor
 PT_81N5VZGB	BS_1F3DXREP	PBTA	High-grade glioma	Methylation	Initial CNS Tumor
+PT_H0HWHRPB	BS_1FQYBQ1P	PBTA	Low-grade glioma	Methylation	Initial CNS Tumor
 PT_YXJQGT69	BS_1G2DAFZY	PBTA	Low-grade glioma	Methylation	Initial CNS Tumor
 PT_3VVNQSB6	BS_1GQZ81B4	PBTA	Ependymoma	Methylation	Initial CNS Tumor
 PT_NWC0P29C	BS_1J1D25PY	PBTA	Medulloblastoma	Methylation	Initial CNS Tumor
 PT_RSDTCFDA	BS_1JXKQ1VD	PBTA	High-grade glioma	Methylation	Initial CNS Tumor
 PT_H4H6RD7Y	BS_1PD8RD2N	PBTA	Glial-neuronal tumor NOS	Methylation	Initial CNS Tumor
 PT_HMF8J4EG	BS_1PTQFNW5	PBTA	Diffuse midline glioma	Methylation	Initial CNS Tumor
+PT_YQWG98Z5	BS_1RDN5JVD	PBTA	NA	Methylation	Initial CNS Tumor
 PT_CWA1405H	BS_1SRBJ4WH	PBTA	Medulloblastoma	Methylation	Initial CNS Tumor
 PT_JWA81AEJ	BS_1TQ40P4Z	PBTA	Atypical Teratoid Rhabdoid Tumor	Methylation	Initial CNS Tumor
 PT_84Q11Z5X	BS_1V5C9YRJ	PBTA	Diffuse midline glioma	Methylation	Initial CNS Tumor
@@ -96,6 +99,7 @@ PT_F8N9Y4JR	BS_2FDZH6C1	PBTA	Dysembryoplastic neuroepithelial tumor	Methylation	
 PT_TT8M3GB6	BS_2GAJWRRT	PBTA	Dysembryoplastic neuroepithelial tumor	Methylation	Initial CNS Tumor
 PT_WB9N3RHA	BS_2GGG6ZVT	PBTA	High-grade glioma	Methylation	Initial CNS Tumor
 PT_NBSRQAMS	BS_2H4A2AK9	PBTA	Ewing sarcoma	Methylation	Initial CNS Tumor
+PT_NZFFMZ0B	BS_2HBXV5K6	PBTA	Low-grade glioma	Methylation	Initial CNS Tumor
 PT_4W0BP7F3	BS_2HT9GT2Y	PBTA	Atypical Teratoid Rhabdoid Tumor	Methylation	Initial CNS Tumor
 PT_YKVK5HTK	BS_2KGQCKGS	PBTA	Low-grade glioma	Methylation	Initial CNS Tumor
 PT_AY2BVCYP	BS_2NCEKP94	PBTA	Ependymoma	Methylation	Initial CNS Tumor
@@ -107,6 +111,7 @@ PT_HEGTYPQJ	BS_2VFTZSTQ	PBTA	Medulloblastoma	Methylation	Initial CNS Tumor
 PT_Y97DX151	BS_2XFFHEWQ	PBTA	Schwannoma	Methylation	Initial CNS Tumor
 PT_XRQHMBHB	BS_2XKEWVAT	PBTA	Atypical Teratoid Rhabdoid Tumor	Methylation	Initial CNS Tumor
 PT_SYYWZPQR	BS_2YPAYY78	PBTA	Atypical Teratoid Rhabdoid Tumor	Methylation	Initial CNS Tumor
+PT_R50DPWF5	BS_2YPFPTV3	PBTA	Choroid plexus tumor	Methylation	Initial CNS Tumor
 PT_QH1MHYD6	BS_2ZBTJ8FB	PBTA	Choroid plexus tumor	Methylation	Initial CNS Tumor
 PT_Z3G5RX6Y	BS_307ZEZE0	PBTA	Ependymoma	Methylation	Initial CNS Tumor
 PT_CGAQ7KKY	BS_32NR982Z	PBTA	Medulloblastoma	Methylation	Initial CNS Tumor
@@ -117,6 +122,7 @@ PT_7JQ24F35	BS_37AFTBAM	PBTA	NA	Methylation	Initial CNS Tumor
 PT_V29SWCXF	BS_38TKJC25	PBTA	Ependymoma	Methylation	Initial CNS Tumor
 PT_M2J30CF7	BS_39499N16	PBTA	Sarcoma	Methylation	Initial CNS Tumor
 PT_7KN71GBN	BS_39M951RF	PBTA	Atypical Teratoid Rhabdoid Tumor	Methylation	Initial CNS Tumor
+PT_GK725SCY	BS_3A7KKC1V	PBTA	Ependymoma	Methylation	Initial CNS Tumor
 PT_NXX0M835	BS_3BKVEDV4	PBTA	Schwannoma	Methylation	Initial CNS Tumor
 PT_6RX3FNT4	BS_3D0XD278	PBTA	Choroid plexus tumor	Methylation	Initial CNS Tumor
 PT_6A1W2SZJ	BS_3EHET1C1	PBTA	Ependymoma	Methylation	Initial CNS Tumor
@@ -185,6 +191,7 @@ PT_GSSQYQKV	BS_4SNB1PB5	PBTA	Neurofibroma/Plexiform	Methylation	Initial CNS Tumo
 PT_K6S2YJ8Y	BS_4T7PPKM0	PBTA	Medulloblastoma	Methylation	Initial CNS Tumor
 PT_RV0RDER2	BS_4TB5ER2V	PBTA	Low-grade glioma	Methylation	Initial CNS Tumor
 PT_GERCQ0JG	BS_4TFNECS4	PBTA	Dysembryoplastic neuroepithelial tumor	Methylation	Initial CNS Tumor
+PT_QEMT1845	BS_4THVWHBK	PBTA	NA	Methylation	Initial CNS Tumor
 PT_5AF1501D	BS_4TKBBY4C	PBTA	Medulloblastoma	Methylation	Initial CNS Tumor
 PT_DW6V5V8E	BS_4TXDH2S8	PBTA	Low-grade glioma	Methylation	Initial CNS Tumor
 PT_9KRSSPSF	BS_4VD4ZEQQ	PBTA	Medulloblastoma	Methylation	Initial CNS Tumor
@@ -209,6 +216,7 @@ PT_3A0B29QT	BS_580ZPA5T	PBTA	Dysembryoplastic neuroepithelial tumor	Methylation	
 PT_SKXEJZ6T	BS_58QXGDP3	PBTA	Atypical Teratoid Rhabdoid Tumor	Methylation	Initial CNS Tumor
 PT_PHKSYE6Q	BS_5BM9MXP9	PBTA	Choroid plexus tumor	Methylation	Initial CNS Tumor
 PT_80NVYCBS	BS_5C2TBN5R	PBTA	CNS Embryonal tumor	Methylation	Initial CNS Tumor
+PT_RRT2E7HK	BS_5CWT1AFF	PBTA	Low-grade glioma	Methylation	Initial CNS Tumor
 PT_FXCSG8EY	BS_5DWJ1PDX	PBTA	Medulloblastoma	Methylation	Initial CNS Tumor
 PT_V4MF99XB	BS_5E0DHGMD	PBTA	Medulloblastoma	Methylation	Initial CNS Tumor
 PT_WH5PD8ZK	BS_5EBCN02A	PBTA	Medulloblastoma	Methylation	Initial CNS Tumor
@@ -240,6 +248,7 @@ PT_B5K3A4F4	BS_66FVH3K0	PBTA	Ependymoma	Methylation	Initial CNS Tumor
 PT_25Z2NX27	BS_68RWNB7N	PBTA	NA	Methylation	Initial CNS Tumor
 PT_0XN6EYXZ	BS_69KSKWE4	PBTA	Adamantinomatous Craniopharyngioma	Methylation	Initial CNS Tumor
 PT_D46SNAQ7	BS_69VN9F8C	PBTA	Atypical Teratoid Rhabdoid Tumor	Methylation	Initial CNS Tumor
+PT_WWZWD4KC	BS_6AC8SY86	PBTA	Craniopharyngioma	Methylation	Initial CNS Tumor
 PT_F9RMHEXV	BS_6AQ17V84	PBTA	Ependymoma	Methylation	Initial CNS Tumor
 PT_QQZXYR4M	BS_6AS03QVQ	PBTA	High-grade glioma	Methylation	Initial CNS Tumor
 PT_FSR10RSN	BS_6CG1C04V	PBTA	Ependymoma	Methylation	Initial CNS Tumor
@@ -257,6 +266,7 @@ PT_S2CXXZCF	BS_6T4MGRKD	PBTA	Low-grade glioma	Methylation	Initial CNS Tumor
 PT_5SNX4PMK	BS_6WRGGY1Y	PBTA	NA	Methylation	Initial CNS Tumor
 PT_PHY9WJR1	BS_6YWZ165E	PBTA	Medulloblastoma	Methylation	Initial CNS Tumor
 PT_WE1CHTWK	BS_6YY5FQJX	PBTA	CNS Embryonal tumor	Methylation	Initial CNS Tumor
+PT_K39HM2JF	BS_71966GA8	PBTA	Low-grade glioma	Methylation	Initial CNS Tumor
 PT_TRXF649Z	BS_71STZY0A	PBTA	Dysembryoplastic neuroepithelial tumor	Methylation	Initial CNS Tumor
 PT_65B5CGQG	BS_72TN2CTK	PBTA	Medulloblastoma	Methylation	Initial CNS Tumor
 PT_CBTW4E3X	BS_73R1MRMX	PBTA	Adamantinomatous Craniopharyngioma	Methylation	Initial CNS Tumor
@@ -296,6 +306,7 @@ PT_D5C09HMR	BS_7VBB4CMK	PBTA	Choroid plexus tumor	Methylation	Initial CNS Tumor
 PT_06ERX8Z7	BS_7VBT9G8F	PBTA	Subependymal Giant Cell Astrocytoma	Methylation	Initial CNS Tumor
 PT_D5PE7B2H	BS_7VRTRJRE	PBTA	Diffuse midline glioma	Methylation	Initial CNS Tumor
 PT_ZS2WCK6W	BS_7WSYNSPD	PBTA	High-grade glioma	Methylation	Initial CNS Tumor
+PT_3WA1XB8G	BS_7Y1A2J3B	PBTA	Low-grade glioma	Methylation	Initial CNS Tumor
 PT_97F1YCGF	BS_7YFAMEK4	PBTA	Diffuse midline glioma	Methylation	Initial CNS Tumor
 PT_AP658JQV	BS_7YW8W58B	PBTA	Diffuse hemispheric glioma	Methylation	Initial CNS Tumor
 PT_QZN7FZER	BS_7ZC1599X	PBTA	Ependymoma	Methylation	Initial CNS Tumor
@@ -317,12 +328,15 @@ PT_N8W26H19	BS_8F5SCRM3	PBTA	Low-grade glioma	Methylation	Initial CNS Tumor
 PT_4XVA57J7	BS_8FGT5MK8	PBTA	Low-grade glioma	Methylation	Initial CNS Tumor
 PT_HRHWFPW7	BS_8G3PYYR7	PBTA	Medulloblastoma	Methylation	Initial CNS Tumor
 PT_VY45XTT7	BS_8GB5AH2Z	PBTA	Medulloblastoma	Methylation	Initial CNS Tumor
+PT_C4P0F36E	BS_8GFRJ12Y	PBTA	Ependymoma	Methylation	Initial CNS Tumor
 PT_CZRDBM1Q	BS_8H4AWHDV	PBTA	Medulloblastoma	Methylation	Initial CNS Tumor
 PT_92YX7KK9	BS_8HSSAPP9	PBTA	Germinoma	Methylation	Initial CNS Tumor
 PT_XTVQB9S4	BS_8HTKD2CD	PBTA	Atypical Teratoid Rhabdoid Tumor	Methylation	Initial CNS Tumor
 PT_D8D108NY	BS_8JXYP5CV	PBTA	Schwannoma	Methylation	Initial CNS Tumor
+PT_9KH4MRBK	BS_8K4E6C7A	PBTA	NA	Methylation	Initial CNS Tumor
 PT_6A7123NH	BS_8KNTNGZF	PBTA	Medulloblastoma	Methylation	Initial CNS Tumor
 PT_NTEKMKTX	BS_8KX1Y9WX	PBTA	Medulloblastoma	Methylation	Initial CNS Tumor
+PT_WYR1DVHX	BS_8KXCKTRY	PBTA	Adamantinomatous Craniopharyngioma	Methylation	Initial CNS Tumor
 PT_JEA0AEMZ	BS_8KZ641MM	PBTA	Medulloblastoma	Methylation	Initial CNS Tumor
 PT_3WA7SBQ6	BS_8P1KGX5M	PBTA	Choroid plexus tumor	Methylation	Initial CNS Tumor
 PT_PZVE3FWF	BS_8Q26HK82	PBTA	Neurofibroma/Plexiform	Methylation	Initial CNS Tumor
@@ -420,6 +434,7 @@ PT_CMPNS3BQ	BS_B5AQJ9XV	PBTA	Medulloblastoma	Methylation	Initial CNS Tumor
 PT_67R1AF5R	BS_B5Y1FDFX	PBTA	Ependymoma	Methylation	Initial CNS Tumor
 PT_4RJ2EATN	BS_B7Y5KSZF	PBTA	Craniopharyngioma	Methylation	Initial CNS Tumor
 PT_JPWVCTAJ	BS_B81HY49C	PBTA	Low-grade glioma	Methylation	Initial CNS Tumor
+PT_Y8HSH496	BS_B8KDVBBS	PBTA	Low-grade glioma	Methylation	Initial CNS Tumor
 PT_7BJBEBZT	BS_BDDFJP8C	PBTA	Medulloblastoma	Methylation	Initial CNS Tumor
 PT_203ZY782	BS_BDRTMHBR	PBTA	Choroid plexus tumor	Methylation	Initial CNS Tumor
 PT_8B4ZJDFH	BS_BE0X09CF	PBTA	Diffuse midline glioma	Methylation	Initial CNS Tumor
@@ -441,6 +456,7 @@ PT_T3REPTTC	BS_BRPND7SC	PBTA	Medulloblastoma	Methylation	Initial CNS Tumor
 PT_B5WHKQFP	BS_BSVJX27R	PBTA	Choroid plexus tumor	Methylation	Initial CNS Tumor
 PT_GHFG41Q2	BS_BTVH61CD	PBTA	Medulloblastoma	Methylation	Initial CNS Tumor
 PT_9YMRNZHH	BS_BWY9FK7V	PBTA	Medulloblastoma	Methylation	Initial CNS Tumor
+PT_5S029SZM	BS_BWZGR3T4	PBTA	Ependymoma	Methylation	Initial CNS Tumor
 PT_ED13K2GD	BS_BX39T8MB	PBTA	Medulloblastoma	Methylation	Initial CNS Tumor
 PT_ND34A6PR	BS_BZVRE7D2	PBTA	Atypical Teratoid Rhabdoid Tumor	Methylation	Initial CNS Tumor
 PT_V2F0865M	BS_C1JWJ626	PBTA	Low-grade glioma	Methylation	Initial CNS Tumor
@@ -457,6 +473,7 @@ PT_SJ4G8KS2	BS_C8X8B8HV	PBTA	Pineoblastoma	Methylation	Initial CNS Tumor
 PT_T93J9EGZ	BS_CAQMF903	PBTA	Medulloblastoma	Methylation	Initial CNS Tumor
 PT_MR5ZNP8K	BS_CB4QGWRF	PBTA	Medulloblastoma	Methylation	Initial CNS Tumor
 PT_0K0DPVF6	BS_CBT428EZ	PBTA	Low-grade glioma	Methylation	Initial CNS Tumor
+PT_8BXEQY0V	BS_CCC607HX	PBTA	Ependymoma	Methylation	Initial CNS Tumor
 PT_91PDAFH0	BS_CD906YAB	PBTA	Diffuse hemispheric glioma	Methylation	Initial CNS Tumor
 PT_F6ER2107	BS_CDX945Y7	PBTA	Glial-neuronal tumor NOS	Methylation	Initial CNS Tumor
 PT_4TASAQKA	BS_CEFWNECZ	PBTA	Low-grade glioma	Methylation	Initial CNS Tumor
@@ -540,6 +557,7 @@ PT_ZM9F20SY	BS_EEN15FNV	PBTA	Medulloblastoma	Methylation	Initial CNS Tumor
 PT_B7QRTN72	BS_EFBDT6ZE	PBTA	Medulloblastoma	Methylation	Initial CNS Tumor
 PT_DDFAZ345	BS_EGHNMZ9V	PBTA	Ganglioglioma	Methylation	Initial CNS Tumor
 PT_7FKXCQAX	BS_EHVF48Z2	PBTA	Atypical Teratoid Rhabdoid Tumor	Methylation	Initial CNS Tumor
+PT_0RN3VSXZ	BS_EJK71EEZ	PBTA	Meningioma	Methylation	Initial CNS Tumor
 PT_7ENND7B2	BS_EJYCZT6V	PBTA	Medulloblastoma	Methylation	Initial CNS Tumor
 PT_39HBKSGG	BS_EKJTEJAR	PBTA	Medulloblastoma	Methylation	Initial CNS Tumor
 PT_X1XVE1XX	BS_ENCVX9ZP	PBTA	Medulloblastoma	Methylation	Initial CNS Tumor
@@ -586,6 +604,7 @@ PT_24DDXEB5	BS_FJCWXV37	PBTA	Medulloblastoma	Methylation	Initial CNS Tumor
 PT_NESAQHB1	BS_FJEQ3VXY	PBTA	CNS neuroblastoma	Methylation	Initial CNS Tumor
 PT_6TKJRSPW	BS_FKX650EV	PBTA	Low-grade glioma	Methylation	Initial CNS Tumor
 PT_RM8V31DA	BS_FM94M3PS	PBTA	Medulloblastoma	Methylation	Initial CNS Tumor
+PT_3PSG2DQT	BS_FMYA3W47	PBTA	NA	Methylation	Initial CNS Tumor
 PT_Q25V9Y6M	BS_FNQVK8W6	PBTA	Low-grade glioma	Methylation	Initial CNS Tumor
 PT_BTTM2HS5	BS_FP4757SN	PBTA	Medulloblastoma	Methylation	Initial CNS Tumor
 PT_G9XKWA3N	BS_FPZ63KF4	PBTA	Medulloblastoma	Methylation	Initial CNS Tumor
@@ -627,6 +646,7 @@ PT_KFYJBQB8	BS_GJCT6WCH	PBTA	Infant-type hemispheric glioma	Methylation	Initial 
 PT_2E552BAR	BS_GK5CJFEQ	PBTA	Neurofibroma/Plexiform	Methylation	Initial CNS Tumor
 PT_PB4Q0ZX1	BS_GN4KVTPQ	PBTA	Ependymoma	Methylation	Initial CNS Tumor
 PT_2FK75B27	BS_GNAPV1MP	PBTA	Medulloblastoma	Methylation	Initial CNS Tumor
+PT_976P4557	BS_GQRBK39P	PBTA	Meningioma	Methylation	Initial CNS Tumor
 PT_K2PD4VT2	BS_GQXY6MDC	PBTA	Glial-neuronal tumor NOS	Methylation	Initial CNS Tumor
 PT_A64KYWHR	BS_GWGDB4AM	PBTA	High-grade glioma	Methylation	Initial CNS Tumor
 PT_BPKVVWVB	BS_GX9FSY4V	PBTA	Medulloblastoma	Methylation	Initial CNS Tumor
@@ -745,6 +765,7 @@ PT_F822DBA0	BS_KQCXTBDN	PBTA	Ewing sarcoma	Methylation	Initial CNS Tumor
 PT_K94ZVZMX	BS_KQER6QAE	PBTA	Medulloblastoma	Methylation	Initial CNS Tumor
 PT_YK7AD0KK	BS_KQVSXPZR	PBTA	Adamantinomatous Craniopharyngioma	Methylation	Initial CNS Tumor
 PT_Y98Q8XKV	BS_KRJA08HJ	PBTA	Dysembryoplastic neuroepithelial tumor	Methylation	Initial CNS Tumor
+PT_14Z5353Q	BS_KRQS22S1	PBTA	Ependymoma	Methylation	Initial CNS Tumor
 PT_DF8P04Y1	BS_KTAJPKN4	PBTA	High-grade glioma	Methylation	Initial CNS Tumor
 PT_DZ0X4KM1	BS_KTBPR8X2	PBTA	Diffuse midline glioma	Methylation	Initial CNS Tumor
 PT_PS6X90CZ	BS_KTW793QB	PBTA	Pleomorphic xanthoastrocytoma	Methylation	Initial CNS Tumor
@@ -758,6 +779,7 @@ PT_HM2GMT2H	BS_M1MPGKYJ	PBTA	Medulloblastoma	Methylation	Initial CNS Tumor
 PT_VTG1S395	BS_M20XH5MH	PBTA	Atypical Teratoid Rhabdoid Tumor	Methylation	Initial CNS Tumor
 PT_DTP4MMRA	BS_M255G2TR	PBTA	Schwannoma	Methylation	Initial CNS Tumor
 PT_NXNCY5KD	BS_M31DEPFZ	PBTA	Atypical Teratoid Rhabdoid Tumor	Methylation	Initial CNS Tumor
+PT_DVXE38EX	BS_M35XE9YP	PBTA	Atypical Teratoid Rhabdoid Tumor	Methylation	Initial CNS Tumor
 PT_WPQF0B3M	BS_M37MAAEE	PBTA	High-grade glioma	Methylation	Initial CNS Tumor
 PT_RJ1TJ2KH	BS_M4GKP5G2	PBTA	Atypical Teratoid Rhabdoid Tumor	Methylation	Initial CNS Tumor
 PT_9C2G356W	BS_M4PAPSSW	PBTA	Low-grade glioma	Methylation	Initial CNS Tumor
@@ -828,6 +850,7 @@ PT_RWF4AB4X	BS_NXHJF4KR	PBTA	Atypical Teratoid Rhabdoid Tumor	Methylation	Initia
 PT_6G1D0K5Z	BS_NYFQ7DW3	PBTA	Intraneural perineuroma	Methylation	Initial CNS Tumor
 PT_0DR71Q13	BS_NZ133AHZ	PBTA	Ganglioneuroblastoma	Methylation	Initial CNS Tumor
 PT_YDGG20RS	BS_P0DQGW6A	PBTA	Ependymoma	Methylation	Initial CNS Tumor
+PT_TVK2KY36	BS_P0KXVQ8K	PBTA	Medulloblastoma	Methylation	Initial CNS Tumor
 PT_W4M7YD0J	BS_P14GK1PS	PBTA	Medulloblastoma	Methylation	Initial CNS Tumor
 PT_G5RA8E3N	BS_P21X975Q	PBTA	Meningioma	Methylation	Initial CNS Tumor
 PT_XY404K0D	BS_P26GF314	PBTA	Extraventricular neurocytoma	Methylation	Initial CNS Tumor
@@ -868,6 +891,7 @@ PT_TXFYRDP4	BS_PYSXW993	PBTA	Low-grade glioma	Methylation	Initial CNS Tumor
 PT_2S6A3RV8	BS_PYTJAVWN	PBTA	Medulloblastoma	Methylation	Initial CNS Tumor
 PT_EDWA0XTP	BS_PYZ9Z042	PBTA	Medulloblastoma	Methylation	Initial CNS Tumor
 PT_124TTG01	BS_PZ6ZDNV1	PBTA	NA	Methylation	Initial CNS Tumor
+PT_R4T1V1K4	BS_Q0PBV7W5	PBTA	Diffuse midline glioma	Methylation	Initial CNS Tumor
 PT_WWZ2Q14R	BS_Q1AHDMR6	PBTA	Medulloblastoma	Methylation	Initial CNS Tumor
 PT_S4YNE17X	BS_Q2CFP829	PBTA	Schwannoma	Methylation	Initial CNS Tumor
 PT_CWD717Q0	BS_Q37DRN94	PBTA	Ganglioglioma	Methylation	Initial CNS Tumor
@@ -948,6 +972,7 @@ PT_QK4XB83F	BS_S0CRDFF4	PBTA	Subependymal Giant Cell Astrocytoma	Methylation	Ini
 PT_DB800CE1	BS_S0MW751E	PBTA	Ganglioglioma	Methylation	Initial CNS Tumor
 PT_1NN9AW39	BS_S0NFY0XQ	PBTA	Melanocytic tumor	Methylation	Initial CNS Tumor
 PT_EK3N3FMR	BS_S1FNE351	PBTA	Atypical Teratoid Rhabdoid Tumor	Methylation	Initial CNS Tumor
+PT_R10BSB9F	BS_S1JQYAAW	PBTA	Ganglioglioma	Methylation	Initial CNS Tumor
 PT_GFGHFJ3S	BS_S26W7E5B	PBTA	Medulloblastoma	Methylation	Initial CNS Tumor
 PT_8J4EYY40	BS_S27Q9QZC	PBTA	High-grade glioma	Methylation	Initial CNS Tumor
 PT_NCDHZ8H8	BS_S2QR3V7R	PBTA	Medulloblastoma	Methylation	Initial CNS Tumor
@@ -990,6 +1015,7 @@ PT_R1DHB0ZT	BS_SQCV0X97	PBTA	Low-grade glioma	Methylation	Initial CNS Tumor
 PT_2DEB3637	BS_SQZYGY3C	PBTA	Ependymoma	Methylation	Initial CNS Tumor
 PT_FYECBRPP	BS_SRXD3BH3	PBTA	Atypical Teratoid Rhabdoid Tumor	Methylation	Initial CNS Tumor
 PT_V5P306EC	BS_STM8KGG0	PBTA	Craniopharyngioma	Methylation	Initial CNS Tumor
+PT_PY4QFHHV	BS_STP5K7T2	PBTA	Dysembryoplastic neuroepithelial tumor	Methylation	Initial CNS Tumor
 PT_765TC2XG	BS_SX1P2BVF	PBTA	Ependymoma	Methylation	Initial CNS Tumor
 PT_6WZ8RVRQ	BS_SZBPACG3	PBTA	Ependymoma	Methylation	Initial CNS Tumor
 PT_R0H8JTQR	BS_SZGPXK0G	PBTA	Medulloblastoma	Methylation	Initial CNS Tumor
@@ -1098,6 +1124,7 @@ PT_RQ21EBK9	BS_WKNHM9QK	PBTA	Medulloblastoma	Methylation	Initial CNS Tumor
 PT_2SHG28W2	BS_WNX4YZ5R	PBTA	High-grade glioma	Methylation	Initial CNS Tumor
 PT_4NVTPQ65	BS_WP2YKR14	PBTA	Atypical Teratoid Rhabdoid Tumor	Methylation	Initial CNS Tumor
 PT_Y660CKCB	BS_WPJKS5T6	PBTA	Diffuse midline glioma	Methylation	Initial CNS Tumor
+PT_6VJ5PNKS	BS_WQ90DGQT	PBTA	Low-grade glioma	Methylation	Initial CNS Tumor
 PT_G16J1RA8	BS_WQPCGFZF	PBTA	Choroid plexus tumor	Methylation	Initial CNS Tumor
 PT_FHGDAACP	BS_WR25KFQG	PBTA	Medulloblastoma	Methylation	Initial CNS Tumor
 PT_59FJRPVX	BS_WRAG947K	PBTA	High-grade glioma	Methylation	Initial CNS Tumor
@@ -1112,6 +1139,7 @@ PT_673WYA9X	BS_WZY34KWZ	PBTA	Meningioma	Methylation	Initial CNS Tumor
 PT_AYVKQZRB	BS_WZY641ZC	PBTA	Low-grade glioma	Methylation	Initial CNS Tumor
 PT_7DP91QDJ	BS_X08QR472	PBTA	NA	Methylation	Initial CNS Tumor
 PT_5CKDR2SF	BS_X2FVRH45	PBTA	Atypical Teratoid Rhabdoid Tumor	Methylation	Initial CNS Tumor
+PT_MQHST8YC	BS_X2S37Y4C	PBTA	Craniopharyngioma	Methylation	Initial CNS Tumor
 PT_K2YDNZDA	BS_X3CRNZWC	PBTA	Ependymoma	Methylation	Initial CNS Tumor
 PT_BXXZE0CQ	BS_X3Q9E03X	PBTA	Low-grade glioma	Methylation	Initial CNS Tumor
 PT_CX58G6P6	BS_X4FED3TW	PBTA	Meningioma	Methylation	Initial CNS Tumor
@@ -1129,15 +1157,18 @@ PT_T4VKB29K	BS_XFR2X7D2	PBTA	Ependymoma	Methylation	Initial CNS Tumor
 PT_GHTSGFCT	BS_XHSXZ5EQ	PBTA	High-grade glioma	Methylation	Initial CNS Tumor
 PT_BK06Z2Q1	BS_XK0FGTT0	PBTA	Medulloblastoma	Methylation	Initial CNS Tumor
 PT_9AHA6KW3	BS_XK4YDR2S	PBTA	Ganglioglioma	Methylation	Initial CNS Tumor
+PT_GVDMG7KC	BS_XKSDEG8D	PBTA	Low-grade glioma	Methylation	Initial CNS Tumor
 PT_CM32ZCX6	BS_XMHRZM1M	PBTA	Low-grade glioma	Methylation	Initial CNS Tumor
 PT_6R7AE0P3	BS_XNJRS08G	PBTA	Langerhans Cell histiocytosis	Methylation	Initial CNS Tumor
 PT_C2D4JXS1	BS_XPBRB9S7	PBTA	High-grade glioma	Methylation	Initial CNS Tumor
 PT_713K0PC1	BS_XPMXG9GX	PBTA	Diffuse hemispheric glioma	Methylation	Initial CNS Tumor
 PT_0WMP712K	BS_XPV22DSD	PBTA	Medulloblastoma	Methylation	Initial CNS Tumor
+PT_Z0JKP1GY	BS_XPZXMMEG	PBTA	Diffuse midline glioma	Methylation	Initial CNS Tumor
 PT_DESHZ91V	BS_XQ5CSC8B	PBTA	Medulloblastoma	Methylation	Initial CNS Tumor
 PT_RMK36R2E	BS_XT819MS0	PBTA	Low-grade glioma	Methylation	Initial CNS Tumor
 PT_K63972GG	BS_XVE841YY	PBTA	Low-grade glioma	Methylation	Initial CNS Tumor
 PT_PNED3GG3	BS_XVGVAJW4	PBTA	Adamantinomatous Craniopharyngioma	Methylation	Initial CNS Tumor
+PT_409Y4N1N	BS_XWG2E2Z3	PBTA	Low-grade glioma	Methylation	Initial CNS Tumor
 PT_G2CH3Z17	BS_XX681CXV	PBTA	Craniopharyngioma	Methylation	Initial CNS Tumor
 PT_84ZTC7PV	BS_XXQKWJQR	PBTA	Medulloblastoma	Methylation	Initial CNS Tumor
 PT_N56EYD4Z	BS_XYW5TDGJ	PBTA	Medulloblastoma	Methylation	Initial CNS Tumor
@@ -1211,6 +1242,7 @@ PT_39V0DG4H	BS_ZD9P085G	PBTA	Choroid plexus tumor	Methylation	Initial CNS Tumor
 PT_97EQQMT9	BS_ZDJB4BK4	PBTA	Medulloblastoma	Methylation	Initial CNS Tumor
 PT_VZT2KXZ6	BS_ZE5SA1H4	PBTA	Ependymoma	Methylation	Initial CNS Tumor
 PT_FFRHWB74	BS_ZEE8T4N1	PBTA	Low-grade glioma	Methylation	Initial CNS Tumor
+PT_7KTAH3RD	BS_ZEVFYYB9	PBTA	Adamantinomatous Craniopharyngioma	Methylation	Initial CNS Tumor
 PT_0CRPE7YP	BS_ZGR0PYE5	PBTA	Craniopharyngioma	Methylation	Initial CNS Tumor
 PT_Z4GS3ZQQ	BS_ZH0HTV7S	PBTA	Ependymoma	Methylation	Initial CNS Tumor
 PT_G8ZTC724	BS_ZJARR92P	PBTA	Diffuse midline glioma	Methylation	Initial CNS Tumor

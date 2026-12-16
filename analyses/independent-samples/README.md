@@ -54,14 +54,16 @@ Tumors only (`sample_type == "Tumor"`), without derived cell lines, PDX, or meta
 
 | Lists | Candidates | Preferences |
 |---|---|---|
-| `wgs` | WGS | (tie-break only) |
-| `wgswxspanel ... prefer.wgs` | WGS, WXS, Targeted Sequencing (DNA, no `RNA_library`) | WGS > WXS > panel |
-| `wgswxspanel ... prefer.wxs` | the same | WXS > WGS > panel |
+| `wgs` | WGS | a tumor event (`match_id`) with RNA |
+| `wgswxspanel ... prefer.wgs` | WGS, WXS, Targeted Sequencing (DNA, no `RNA_library`) | WGS > WXS > panel > a tumor event with RNA |
+| `wgswxspanel ... prefer.wxs` | the same | WXS > WGS > panel > a tumor event with RNA |
 | `rnaseqpanel` | RNA-Seq and Targeted Sequencing with `RNA_library` stranded, poly-A stranded, poly-A or exome_capture. Participants in the `wgswxspanel primary-plus prefer.wgs` list (all-cohorts or each-cohort, as the RNA list): any of their RNA (primary or relapse only for those lists); other participants: the timepoint's candidates | the same event (`match_id`) as the DNA pick > a primary tumor > stranded > poly-A stranded > poly-A > exome capture ([#171](https://github.com/rokitalab/OpenPedCan-Project-CNH/issues/171)) |
-| `methyl` | Methylation arrays, matched to the `rnaseqpanel primary-plus` picks as RNA is to DNA. Arrays with a high-confidence (DKFZ v12 score ≥ 0.8) call of a control or inflammatory class (`CTRL_*`, `INFLAM_*`, normal tissue, often in multi-region autopsy cases) are not candidates | the same event as the RNA pick > a primary tumor > a tumor class over a low-confidence control class > the higher `dkfz_v12_methylation_subclass_score` ([#176](https://github.com/rokitalab/OpenPedCan-Project-CNH/issues/176)) |
+| `methyl` | Methylation arrays, matched to the `rnaseqpanel primary-plus` picks as RNA is to DNA | the same event as the RNA pick > a primary tumor > a tumor class over a control or inflammatory class (`CTRL_*`, `INFLAM_*`: normal tissue, often in multi-region autopsy cases; picked only when the participant has no other candidate array) > the higher `dkfz_v12_methylation_subclass_score` ([#176](https://github.com/rokitalab/OpenPedCan-Project-CNH/issues/176)) |
 | `rnaseq ... pre-release` | RNA-Seq, from `histologies-base.tsv`, not matched | stranded > poly-A stranded > poly-A > exome capture |
 
-Methylation arrays of one event with high-confidence calls of different tumor subclasses are listed in `results/methyl-subclass-conflicts.tsv` for review; the pick takes the higher score.
+The DNA pick prefers an event with RNA so that DNA and RNA come from one event where possible. They still differ when no DNA specimen shares an event with the participant's RNA, or when that DNA is of a less preferred data type or timepoint (in v15, 84 participants in the all-cohorts `primary-plus` lists: 31, 35 and 18).
+
+Methylation arrays of one event with high-confidence (score ≥ 0.8) calls of different tumor subclasses are listed in `results/methyl-subclass-conflicts.tsv` for review; the pick takes the higher score.
 
 ## Outputs
 
@@ -85,4 +87,4 @@ The 33 list files of earlier releases are written from the table, with the same 
 
 ## Changes from v15
 
-Against the v15 lists, on the same histologies: every list has the same participants except the methylation lists (42 participants in `primary-plus` whose arrays all have a high-confidence control or inflammatory call) and the pre-release RNA-Seq lists (the v15 files were made from an earlier `histologies-base.tsv`; the old script gives the same participants as this one on the v15 file). Picks change by tie-break (#202), RNA library (#171), methylation score (#176), the same event as the DNA or RNA pick, and, in the `primary-plus` RNA and methylation lists, a primary tumor preferred for participants with a DNA or RNA pick. `02-compare-previous-release.R` lists every change.
+Against the v15 lists, on the same histologies: every list has the same participants except the pre-release relapse RNA-Seq list (the v15 files were made from an earlier `histologies-base.tsv`; the old script gives the same participants as this one on the v15 file). Picks change by tie-break (#202), RNA library (#171), methylation class and score (#176), a DNA event with RNA, the same event as the DNA or RNA pick, and, in the `primary-plus` RNA and methylation lists, a primary tumor preferred for participants with a DNA or RNA pick. `02-compare-previous-release.R` lists every change.

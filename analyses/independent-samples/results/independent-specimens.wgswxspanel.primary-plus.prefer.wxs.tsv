@@ -151,7 +151,6 @@ PT_NTYAXPY3	BS_1WMB11MH	PBTA	High-grade glioma	Targeted Sequencing	Initial CNS T
 PT_3PVE9CBR	BS_1WY6405N	PBTA	High-grade glioma	WGS	Primary Tumor
 PT_062ZW10V	BS_1XSM0T7R	PBTA	Glial-neuronal tumor NOS	WGS	Deceased
 PT_CWVNNBPH	BS_1XT92Z85	PBTA	Diffuse midline glioma	WXS	Initial CNS Tumor
-PT_DPVW4M1W	BS_1Y62MR17	PBTA	Sarcoma	WGS	Recurrence
 PT_9MVNPJF4	BS_1Y7E3173	PBTA	Schwannoma	WGS	Initial CNS Tumor
 PASKCS	BS_1YD0ZQ4R	GMKF	Neuroblastoma	WGS	Primary Tumor
 PT_279D9QZ8	BS_1YTHM07J	PBTA	Ganglioglioma	WGS	Recurrence
@@ -218,7 +217,6 @@ PAVBLT	BS_2NPW3A08	GMKF	Neuroblastoma	WGS	Primary Tumor
 PT_EG7PH32E	BS_2P7MJGM7	PBTA	Ependymoma	WGS	Initial CNS Tumor
 PT_RFN96J7C	BS_2PVRG3RW	PBTA	Low-grade glioma	WGS	Initial CNS Tumor
 PAUKLK	BS_2R0QBATZ	GMKF	Neuroblastoma	WGS	Primary Tumor
-PT_R24KKSND	BS_2R26GDT2	PBTA	Sarcoma	WGS	Initial CNS Tumor
 PT_ARBPVCGH	BS_2R346AP1	PBTA	Adamantinomatous Craniopharyngioma	WGS	Initial CNS Tumor
 PT_ZVV78QP5	BS_2RJN5Z4W	PBTA	Low-grade glioma	WGS	Initial CNS Tumor
 PT_FED9T9NH	BS_2RKFDHEG	PBTA	Pineoblastoma	WXS	Recurrence
@@ -318,7 +316,6 @@ PT_71SJ26YX	BS_3W3Y6DEG	PBTA	Rosette-forming glioneuronal tumor	WGS	Initial CNS 
 PT_47YEHV75	BS_3WFQ25XJ	PBTA	Choroid plexus tumor	WGS	Initial CNS Tumor
 PT_G7YHHH4J	BS_3WQJ4WP6	PBTA	Low-grade glioma	WGS	Initial CNS Tumor
 PT_TKWF5MDW	BS_3WR2BK11	PBTA	NA	WGS	Recurrence
-PT_BTS1T9E8	BS_3X3951CM	PBTA	Low-grade glioma	WGS	Progressive
 PT_QA00MAJ9	BS_3XJNGJ8X	PBTA	Low-grade glioma	WGS	Initial CNS Tumor
 PT_D7FS86D8	BS_3ZASRA3A	PBTA	NA	WGS	Initial CNS Tumor
 PT_HXEDE0JJ	BS_3ZEXZFSP	PBTA	Ganglioglioma	WGS	Initial CNS Tumor
@@ -465,6 +462,7 @@ PT_EK4VZ6AY	BS_5K90SKY4	PBTA	Dysembryoplastic neuroepithelial tumor	WGS	Initial 
 PT_8RB3EKNP	BS_5KFAEMQJ	PBTA	Medulloblastoma	WGS	Initial CNS Tumor
 PT_16EJ7BZ9	BS_5KK9P7XD	PBTA	Meningioma	WGS	Initial CNS Tumor
 PT_J0SZ1SX5	BS_5NAKYS1S	PBTA	Low-grade glioma	WGS	Initial CNS Tumor
+PT_7HGY5W67	BS_5NK9RCM7	PBTA	Glial-neuronal tumor NOS	WGS	Recurrence
 PT_7DVYFX8F	BS_5NWFBV9M	PBTA	Ganglioglioma	WGS	Initial CNS Tumor
 PASBPN	BS_5PEA35TB	GMKF	Neuroblastoma	WGS	Primary Tumor
 PT_7YM9EBCK	BS_5PTCMTJ0	PBTA	Oligodendroglioma	WGS	Initial CNS Tumor
@@ -718,7 +716,6 @@ PT_H62STE27	BS_91DWR97R	PBTA	Diffuse midline glioma	WGS	Initial CNS Tumor
 PT_V482NWB8	BS_91HP99HY	PBTA	Diffuse midline glioma	WXS	Initial CNS Tumor
 PT_T6H5RWH5	BS_91P6RMCF	PBTA	Oligodendroglioma	WGS	Recurrence
 PT_MXASQ2GW	BS_922YMFYK	PBTA	Neurofibroma/Plexiform	WGS	Progressive
-PT_4NVTPQ65	BS_923BXNR2	PBTA	Atypical Teratoid Rhabdoid Tumor	WGS	Initial CNS Tumor
 PT_RDJ40M73	BS_928HWFFM	PBTA	Diffuse hemispheric glioma	WGS	Recurrence
 PT_F4DBSRRC	BS_92JCRXPC	PBTA	Ganglioglioma	WGS	Initial CNS Tumor
 PT_ZRZRHGQJ	BS_92K4T45D	PBTA	Diffuse hemispheric glioma	WGS	Initial CNS Tumor
@@ -827,7 +824,6 @@ PT_R635HCWF	BS_A56NFNSJ	PBTA	Low-grade glioma	WGS	Progressive
 PATLKI	BS_A5AQFAFA	GMKF	Ganglioneuroblastoma	WGS	Primary Tumor
 PT_C1HRBJJD	BS_A68G6S29	PBTA	Schwannoma	WGS	Initial CNS Tumor
 PT_017WC8PS	BS_A6E869SH	PBTA	Embryonal tumor with multilayer rosettes	WXS	Initial CNS Tumor
-PT_K18Z7QK3	BS_A6P809SK	PBTA	Pilocytic astrocytoma	WGS	Recurrence
 PT_C5FKRB1P	BS_A6YJ3WG2	PBTA	High-grade glioma	WXS	Initial CNS Tumor
 PT_NJAPD3M9	BS_A7RHB19J	DGD	Germ Cell Tumor	Targeted Sequencing	Primary Tumor
 PT_VTG1S395	BS_A86314EJ	PBTA	Atypical Teratoid Rhabdoid Tumor	WGS	Initial CNS Tumor
@@ -884,6 +880,7 @@ PT_8GXNED2T	BS_ATFZZCPD	PBTA	Meningioma	WGS	Initial CNS Tumor
 PT_RGX0DPJY	BS_AVFSX65M	PBTA	Diffuse midline glioma	WGS	Initial CNS Tumor
 PT_N9W4GT6D	BS_AVS4DSZW	PBTA	Ependymoma	WGS	Initial CNS Tumor
 PT_A4Q2TSC5	BS_AVXJSWEN	PBTA	Medulloblastoma	WXS	Initial CNS Tumor
+PT_K18Z7QK3	BS_AW1G0X6Y	PBTA	Low-grade glioma	WGS	Recurrence
 PT_M2J30CF7	BS_AWDQEKK1	PBTA	Sarcoma	WGS	Initial CNS Tumor
 PT_V147WRJR	BS_AWZ2XZ49	PBTA	Pilocytic astrocytoma	WGS	Initial CNS Tumor
 PT_TC4ZC42Z	BS_AX1ACH6G	PBTA	Oligodendroglioma	WGS	Primary Tumor
@@ -1087,7 +1084,6 @@ PT_N32BYY8A	BS_D6XHKZDZ	PBTA	High-grade glioma	WGS	Progressive
 PT_DW2XRPC9	BS_D7PRJEMD	PBTA	High-grade glioma	WGS	Progressive
 PT_HFPCMNKX	BS_D86YY06H	PBTA	Medulloblastoma	WGS	Initial CNS Tumor
 PASFHI	BS_D8H43Q28	GMKF	Neuroblastoma	WGS	Primary Tumor
-PT_1VQWQ0TC	BS_D94ZCKWJ	PBTA	Pilocytic astrocytoma	WGS	Progressive
 PATTWT	BS_D9BP1QN2	GMKF	Neuroblastoma	WGS	Primary Tumor
 PT_1RYJXGCY	BS_D9T75W2D	PBTA	Low-grade glioma	WGS	Initial CNS Tumor
 PT_EYWDFKA7	BS_DAEM3WRX	PBTA	Schwannoma	WGS	Initial CNS Tumor
@@ -1176,7 +1172,6 @@ PATVHJ	BS_EDGSP4V6	GMKF	Neuroblastoma	WGS	Primary Tumor
 PT_AQWDQW27	BS_EDZCAHR2	PBTA	Meningioma	WGS	Initial CNS Tumor
 PT_ZTQCCXFH	BS_EE2GKGNE	PBTA	Choroid plexus tumor	WGS	Recurrence
 PATPXF	BS_EE2YW499	GMKF	Neuroblastoma	WGS	Primary Tumor
-PT_1FP0ZWQB	BS_EEH04G1F	PBTA	Chordoma	WGS	Initial CNS Tumor
 PT_9AW9EWHA	BS_EFBBP9H3	PBTA	Ependymoma	WGS	Recurrence
 PT_673WYA9X	BS_EFRXNDWX	PBTA	Meningioma	WGS	Initial CNS Tumor
 PT_BN8RWJEV	BS_EFSP12H7	PBTA	High-grade glioma	WGS	Initial CNS Tumor
@@ -1282,6 +1277,7 @@ PT_R6JT89KD	BS_FT0J7DDS	PBTA	Langerhans Cell histiocytosis	WGS	Initial CNS Tumor
 PT_NDVJE438	BS_FT95T4YP	PBTA	Medulloblastoma	WGS	Initial CNS Tumor
 PT_Y91BW08F	BS_FTDHW11X	PBTA	Low-grade glioma	WGS	Initial CNS Tumor
 PASJUU	BS_FV0C303D	GMKF	Neuroblastoma	WGS	Primary Tumor
+PT_J6CREPMB	BS_FVX5BSXD	PBTA	Medulloblastoma	WGS	Initial CNS Tumor
 PT_GY0QSY4H	BS_FWCKP4X1	PBTA	Adamantinomatous Craniopharyngioma	WGS	Initial CNS Tumor
 PT_KZ56XHJT	BS_FWP8ZA4K	PBTA	Diffuse midline glioma	WXS	Initial CNS Tumor
 PT_YND59052	BS_FWVSVP0T	PBTA	Low-grade glioma	WXS	Recurrence
@@ -1352,7 +1348,6 @@ PT_HRGZ2XGQ	BS_GNGG3GK3	PBTA	Schwannoma	WGS	Initial CNS Tumor
 PT_FXYXK8JQ	BS_GNMPCGSN	PBTA	NA	WGS	Progressive
 PT_2NH8AXVB	BS_GNQDW8AB	PBTA	Adamantinomatous Craniopharyngioma	WGS	Progressive
 PAUCXF	BS_GPNWSW71	GMKF	Neuroblastoma	WGS	Primary Tumor
-PT_7HGY5W67	BS_GPPREVAD	PBTA	CNS Embryonal tumor	WGS	Recurrence
 PT_HVXYKN8E	BS_GPX0HD13	PBTA	High-grade glioma	WGS	Initial CNS Tumor
 PATYAU	BS_GPXZ2NQB	GMKF	Ganglioneuroblastoma	WGS	Primary Tumor
 PT_R0R6VWX9	BS_GQFPB8F3	PBTA	Diffuse midline glioma	WXS	Initial CNS Tumor
@@ -1438,7 +1433,6 @@ PAUCMD	BS_HQYHVPC9	GMKF	Neuroblastoma	WGS	Primary Tumor
 PT_MSWWCWZP	BS_HRAPJC76	PBTA	Medulloblastoma	WXS	Recurrence
 PT_FXD4BKRF	BS_HRS9SDFF	PBTA	Teratoma	WGS	Progressive
 PT_2KBBSP56	BS_HSWKASWK	PBTA	Choroid plexus tumor	WGS	Initial CNS Tumor
-PT_5SKQHRC5	BS_HSXARQ1K	PBTA	High-grade glioma	WXS	Initial CNS Tumor
 PT_1T7WF5S1	BS_HSYF7G2D	PBTA	Medulloblastoma	WGS	Initial CNS Tumor
 PT_MBM8765W	BS_HT421K89	PBTA	Hemangioblastoma	WGS	Initial CNS Tumor
 PT_MYNKT1TK	BS_HT74FBJ2	PBTA	Medulloblastoma	WGS	Deceased
@@ -1530,6 +1524,7 @@ PT_BPV7SF10	BS_JV0VW2GK	PBTA	Dysembryoplastic neuroepithelial tumor	Targeted Seq
 PAVGYW	BS_JV1GTZ1Q	GMKF	Neuroblastoma	WGS	Primary Tumor
 PT_K84J9401	BS_JVDGE9S5	PBTA	Ependymoma	WGS	Progressive
 PT_8V3360DR	BS_JVTQD8HH	PBTA	Schwannoma	WGS	Initial CNS Tumor
+PT_4NVTPQ65	BS_JW4M16YF	PBTA	Atypical Teratoid Rhabdoid Tumor	WGS	Initial CNS Tumor
 PT_WMWFCG6J	BS_JWDK21ED	PBTA	High-grade glioma	WXS	Initial CNS Tumor
 PT_38FS37DP	BS_JX1PK0VW	PBTA	Ewing sarcoma	WGS	Initial CNS Tumor
 PT_T5ZETVQ0	BS_JXM2WHP6	PBTA	Pilocytic astrocytoma	WGS	Initial CNS Tumor
@@ -1800,6 +1795,7 @@ PAUVTG	BS_P4C0QJ9K	GMKF	Neuroblastoma	WGS	Primary Tumor
 PT_RA6AGBA7	BS_P4K6WK9Y	PBTA	Diffuse midline glioma	WGS	Progressive
 PT_X79W5C99	BS_P4N9P7VP	PBTA	High-grade glioma	WGS	Deceased
 PT_KRMVPYJ9	BS_P4QW91TT	PBTA	Adamantinomatous Craniopharyngioma	WGS	Initial CNS Tumor
+PT_1FP0ZWQB	BS_P5M7K1JD	PBTA	Chordoma	WGS	Initial CNS Tumor
 PT_EV33K8AN	BS_P5TGV0HD	PBTA	Schwannoma	WGS	Progressive
 PAVLFB	BS_P5VHEN5Q	GMKF	Neuroblastoma	WGS	Primary Tumor
 PT_M6AHSC7C	BS_P655C3QA	PBTA	Teratoma	WGS	Initial CNS Tumor
@@ -1822,6 +1818,7 @@ PT_JCFBT5TR	BS_PC1SQ3P7	PBTA	Ependymoma	WGS	Initial CNS Tumor
 PT_E24DN34J	BS_PC2FAWCJ	PBTA	Diffuse midline glioma	WGS	Initial CNS Tumor
 PT_YJBPEF4V	BS_PC2YQ4F6	PBTA	Low-grade glioma	WGS	Initial CNS Tumor
 PT_A3N82JTH	BS_PCMHH474	PBTA	Embryonal tumor with multilayer rosettes	WGS	Initial CNS Tumor
+PT_5SKQHRC5	BS_PCVV9GJG	PBTA	High-grade glioma	WXS	Initial CNS Tumor
 PT_CTC9ZDNY	BS_PD37THK0	PBTA	Low-grade glioma	WGS	Initial CNS Tumor
 PT_XZGWKXC5	BS_PDF449DD	PBTA	Low-grade glioma	WGS	Initial CNS Tumor
 PT_J9B6VRH8	BS_PDK85C2J	PBTA	Adamantinomatous Craniopharyngioma	WGS	Recurrence
@@ -1846,6 +1843,7 @@ PT_A9YAZJNN	BS_PNXDHDF3	PBTA	Meningioma	WGS	Recurrence
 PT_RFF7MKTC	BS_PP4WJBNR	PBTA	Low-grade glioma	WGS	Initial CNS Tumor
 PT_4DE1981X	BS_PPAGQPMZ	PBTA	Oligodendroglioma	WGS	Initial CNS Tumor
 PT_33DV5RT4	BS_PPC82HCS	PBTA	High-grade glioma	WXS	Initial CNS Tumor
+PT_BTS1T9E8	BS_PPQG9YYR	PBTA	Low-grade glioma	WGS	Progressive
 PT_8D8V9PBH	BS_PPV9X2VE	PBTA	Ependymoma	WGS	Initial CNS Tumor
 PT_PR4YBBH3	BS_PPY0EWPG	PBTA	Diffuse midline glioma	WGS	Initial CNS Tumor
 PT_AEWCDSC4	BS_PQ9NMVNW	PBTA	Congenital malignant brain tumor	WGS	Initial CNS Tumor
@@ -1949,6 +1947,7 @@ PAVKZC	BS_QWX24M4X	GMKF	Ganglioneuroblastoma	WGS	Primary Tumor
 PT_EZEW2AGY	BS_QX04DGFB	PBTA	NA	WGS	Initial CNS Tumor
 PT_5KRVE8E4	BS_QX754ADQ	PBTA	Adamantinomatous Craniopharyngioma	WGS	Initial CNS Tumor
 PT_K0C8VSD9	BS_QXTEDK0V	PBTA	NA	WGS	Initial CNS Tumor
+PT_1VQWQ0TC	BS_QXZTRMWM	PBTA	Low-grade glioma	WGS	Recurrence
 PT_NC2X0HJS	BS_QXZVH619	PBTA	High-grade glioma	WGS	Deceased
 PAUDFJ	BS_QXZZY4SJ	GMKF	Ganglioneuroblastoma	WGS	Primary Tumor
 PT_2Z7GVDTM	BS_QYWGB52C	PBTA	Low-grade glioma	WGS	Initial CNS Tumor
@@ -2093,6 +2092,7 @@ PT_9HEAQ2BG	BS_SPN3A4M0	PBTA	Ganglioglioma	WGS	Progressive
 PT_0NHK26KP	BS_SQ2FFGA1	PBTA	Diffuse midline glioma	WXS	Initial CNS Tumor
 PT_X0514H3P	BS_SQJ3P9JM	PBTA	NA	WGS	Initial CNS Tumor
 PT_D6AJHDST	BS_SQMBER92	PBTA	Ependymoma	WGS	Progressive
+PT_DPVW4M1W	BS_SQSH5G7A	PBTA	Sarcoma	WGS	Recurrence
 PT_9Z1C5K9Z	BS_SQW4VY3F	PBTA	Low-grade glioma	Targeted Sequencing	Initial CNS Tumor
 PT_DHZ5KCNN	BS_SR0TJ11R	PBTA	Ganglioneuroblastoma	WGS	Recurrence
 PT_GFGHFJ3S	BS_SRX5AC1J	PBTA	Medulloblastoma	WGS	Initial CNS Tumor
@@ -2125,6 +2125,7 @@ PT_CRTJW8WQ	BS_T1NQGNEX	PBTA	Diffuse midline glioma	WXS	Initial CNS Tumor
 PT_CYBYN18G	BS_T1SNKF50	PBTA	Ependymoma	WGS	Initial CNS Tumor
 PT_BT43XECV	BS_T2ASQ6ZF	PBTA	High-grade glioma	WXS	Initial CNS Tumor
 PT_YKB6MF7P	BS_T2K51XED	PBTA	Pilocytic astrocytoma	WGS	Initial CNS Tumor
+PT_R24KKSND	BS_T2NDC3EY	PBTA	Sarcoma	WGS	Initial CNS Tumor
 PT_N5J8REP8	BS_T37FFSF2	PBTA	NA	WGS	Progressive
 PT_0FNG5FK3	BS_T3K5H9NK	PBTA	High-grade glioma	WGS	Initial CNS Tumor
 PT_X4TT75N8	BS_T45AJSTV	PBTA	Medulloblastoma	WGS	Initial CNS Tumor
@@ -2594,7 +2595,6 @@ PT_DXET8FM2	BS_ZK8DW7Y1	PBTA	Oligodendroglioma	WGS	Initial CNS Tumor
 PT_DFQAH7RS	BS_ZKFEMJZ8	PBTA	Ganglioglioma	WGS	Recurrence
 PT_3QP5FWMC	BS_ZKNJZEDR	PBTA	Ganglioglioma	WGS	Initial CNS Tumor
 PT_A9F8Y6MA	BS_ZKZACPVV	PBTA	Low-grade glioma	WGS	Initial CNS Tumor
-PT_J6CREPMB	BS_ZM9SHRR0	PBTA	Medulloblastoma	WGS	Initial CNS Tumor
 PT_1B1Z7BRQ	BS_ZMM11DCC	PBTA	High-grade glioma	WGS	Initial CNS Tumor
 PT_X5AEX1N4	BS_ZMP8QPX4	PBTA	Diffuse midline glioma	WGS	Deceased
 PT_V4MF99XB	BS_ZMV0AF4H	PBTA	Medulloblastoma	WGS	Initial CNS Tumor

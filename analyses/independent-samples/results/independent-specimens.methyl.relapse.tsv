@@ -3,11 +3,13 @@ PT_KDW5HHWQ	BS_03EY696E	PBTA	Oligodendroglioma	Methylation	Recurrence
 PT_3KM9W8S8	BS_03G6PJKJ	PBTA	Atypical Teratoid Rhabdoid Tumor	Methylation	Deceased
 PT_4YWZ538V	BS_05YAF3YQ	PBTA	Diffuse midline glioma	Methylation	Deceased
 PT_FBP5QAT5	BS_0890HJY2	PBTA	Diffuse midline glioma	Methylation	Deceased
+PT_GDE98S17	BS_08TS9717	PBTA	Ependymoma	Methylation	Recurrence
 PT_6XWCT04R	BS_0DG68A8N	PBTA	Ependymoma	Methylation	Recurrence
 PT_4ZSR5DY8	BS_0HMQNWT6	PBTA	Low-grade glioma	Methylation	Progressive
 PT_8FBR94AD	BS_0K1E1H3F	PBTA	Diffuse midline glioma	Methylation	Deceased
 PT_ZPE3RXF0	BS_0N5F0CR5	PBTA	Meningioma	Methylation	Progressive
 PT_R935Q332	BS_0PYT2GFF	PBTA	High-grade glioma	Methylation	Progressive
+PT_EN4G7A9Z	BS_0RN1W1Q3	PBTA	High-grade glioma	Methylation	Progressive
 PT_3AR6AW9N	BS_0SQ5T1DR	PBTA	Diffuse midline glioma	Methylation	Deceased
 PT_QP4BVCX4	BS_10N6X5N8	PBTA	Adamantinomatous Craniopharyngioma	Methylation	Recurrence
 PT_9F58PWB3	BS_1D9VXFXY	PBTA	Neuroblastoma	Methylation	Progressive
@@ -107,6 +109,7 @@ PT_BFJRXMYZ	BS_78RQ01QQ	PBTA	High-grade glioma	Methylation	Deceased
 PT_2RKZ6HKQ	BS_792BA1SM	PBTA	High-grade glioma	Methylation	Deceased
 PT_V1PVYRHP	BS_7BRX0YCQ	PBTA	CNS Embryonal tumor	Methylation	Deceased
 PT_4A2H0KNR	BS_7FZA386P	PBTA	Infant-type hemispheric glioma	Methylation	Recurrence
+PT_WP871F5S	BS_7HASJ8Z2	PBTA	Hemangioblastoma	Methylation	Progressive
 PT_NZ85YSJ1	BS_7M1ZAZ7B	PBTA	Medulloblastoma	Methylation	Deceased
 PT_F168VFAE	BS_7N0Y7G6V	PBTA	Dysembryoplastic neuroepithelial tumor	Methylation	Progressive
 PT_7DTGJYA7	BS_7NPV770K	PBTA	Diffuse midline glioma	Methylation	Deceased
@@ -155,9 +158,11 @@ PT_26V72ZXB	BS_AEX9TT0Z	PBTA	Medulloblastoma	Methylation	Progressive
 PT_VJZN69T9	BS_AJ8937QY	PBTA	Medulloblastoma	Methylation	Progressive
 PT_VD2DHTMY	BS_AM1YZ3FP	PBTA	Ependymoma	Methylation	Recurrence
 PT_CWVNNBPH	BS_ASQSA9JQ	PBTA	Diffuse midline glioma	Methylation	Deceased
+PT_G1TZ75GC	BS_AVD6SX1D	PBTA	High-grade glioma	Methylation	Progressive
 PT_JJ8QNAM8	BS_AW4FGY4C	PBTA	High-grade glioma	Methylation	Deceased
 PT_R1N5M7NH	BS_B1EB1F4K	PBTA	NA	Methylation	Recurrence
 PT_829V3YNC	BS_B5K5M3KH	PBTA	Ependymoma	Methylation	Recurrence
+PT_2VSDT9CK	BS_B5V1MQ2M	PBTA	Low-grade glioma	Methylation	Progressive
 PT_1JP2ANQK	BS_B70XXJRP	PBTA	Ewing sarcoma	Methylation	Progressive
 PT_38VE3A9X	BS_BANDCP3Y	PBTA	Atypical Teratoid Rhabdoid Tumor	Methylation	Deceased
 PT_0J07HTRF	BS_BE9VKEJP	PBTA	Diffuse midline glioma	Methylation	Deceased
@@ -173,6 +178,7 @@ PT_NPETR8RY	BS_C5CHG1S8	PBTA	Ependymoma	Methylation	Recurrence
 PT_342RRJVB	BS_CJ9FZSK4	PBTA	Mesenchymal tumor	Methylation	Recurrence
 PT_P9RT6693	BS_CN7NVE6K	PBTA	Low-grade glioma	Methylation	Recurrence
 PT_HHG37M6W	BS_CPBKXP86	PBTA	High-grade glioma	Methylation	Recurrence
+PT_KBDP8ZCR	BS_CRWYJ73G	PBTA	Diffuse midline glioma	Methylation	Deceased
 PT_V5ASTHRH	BS_CTV7V6RC	PBTA	Mixed germ cell tumor	Methylation	Progressive
 PT_YMN5GV47	BS_CXV7X7WN	PBTA	Low-grade glioma	Methylation	Progressive
 PT_PTTBTPS6	BS_CZNXC2S4	PBTA	Medulloblastoma	Methylation	Recurrence
@@ -226,6 +232,7 @@ PT_XA98HG1C	BS_FZ2SY1NJ	PBTA	Medulloblastoma	Methylation	Progressive
 PT_H3WWDMW9	BS_FZ3J46KM	PBTA	Medulloblastoma	Methylation	Deceased
 PT_FDQHEKJB	BS_G2Y7FCXS	PBTA	Adamantinomatous Craniopharyngioma	Methylation	Progressive
 PT_28TM5WBD	BS_G5W0Q8Q2	PBTA	Infant-type hemispheric glioma	Methylation	Deceased
+PT_NME1D79F	BS_G61KHHGG	PBTA	High-grade glioma	Methylation	Recurrence
 PT_ESWK06KQ	BS_G7JJJPM8	PBTA	Diffuse midline glioma	Methylation	Deceased
 PT_B04PRJTQ	BS_GB1XQAD2	PBTA	Ependymoma	Methylation	Recurrence
 PT_3FWKC70D	BS_GBH5465S	PBTA	Low-grade glioma	Methylation	Recurrence
@@ -385,9 +392,12 @@ PT_DFQAH7RS	BS_W6VHMNJP	PBTA	Ganglioglioma	Methylation	Recurrence
 PT_GB5MHYE2	BS_W7KHEVBY	PBTA	Ependymoma	Methylation	Recurrence
 PT_EB0D3BXG	BS_W808K35Z	PBTA	Neuroblastoma	Methylation	Progressive
 PT_C94VR1Y2	BS_W871TM75	PBTA	Ependymoma	Methylation	Recurrence
+PT_1N6ATKJS	BS_WDE40ZAY	PBTA	Low-grade glioma	Methylation	Progressive
 PT_DRR78VTX	BS_WG9NBSJM	PBTA	Diffuse midline glioma	Methylation	Deceased
 PT_67X59TQK	BS_WHEVP8BJ	PBTA	High-grade glioma	Methylation	Deceased
 PT_9YNQJZ5G	BS_WMSJC65B	PBTA	Dysembryoplastic neuroepithelial tumor	Methylation	Progressive
+PT_NS7A3YXQ	BS_WPNFMPYD	PBTA	Diffuse intrinsic pontine glioma	Methylation	Deceased
+PT_DS0HZCSD	BS_WX2BE8KZ	PBTA	Diffuse midline glioma	Methylation	Deceased
 PT_VR8T8JX8	BS_X09QGCHP	PBTA	Ependymoma	Methylation	Recurrence
 PT_FMK5VFYW	BS_X11BE7CV	PBTA	CNS Embryonal tumor	Methylation	Progressive
 PT_W6AWJJK7	BS_X1J980CP	PBTA	Ganglioglioma	Methylation	Recurrence
@@ -408,6 +418,7 @@ PT_AWMZ12NP	BS_Y73NVFF4	PBTA	Ganglioglioma	Methylation	Progressive
 PT_RGX23JFP	BS_Y8P23T9M	PBTA	Ganglioglioma	Methylation	Progressive
 PT_AP9P5D7N	BS_YBZ421J5	PBTA	Dysembryoplastic neuroepithelial tumor	Methylation	Recurrence
 PT_XWVQW6JX	BS_YDHW508X	PBTA	Low-grade glioma	Methylation	Progressive
+PT_2MVB33S1	BS_YEJ0SYES	PBTA	Diffuse intrinsic pontine glioma	Methylation	Deceased
 PT_W2G4Y7HG	BS_YG39AE0N	PBTA	Medulloblastoma	Methylation	Recurrence
 PT_7FSE9DD5	BS_YKFX7YSV	PBTA	Ependymoma	Methylation	Recurrence
 PT_5W2PKFK6	BS_YKWSNZ5A	PBTA	Ependymoma	Methylation	Recurrence
@@ -442,6 +453,7 @@ PT_EJ8TKG2Z	BS_ZTEV2216	PBTA	Craniopharyngioma	Methylation	Progressive
 PT_02J5CWN5	BS_ZTMGC2AC	PBTA	Low-grade glioma	Methylation	Progressive
 PT_WPYCXMDA	BS_ZTWT62DX	PBTA	Adamantinomatous Craniopharyngioma	Methylation	Progressive
 PT_PN05NGWX	BS_ZV23QCBQ	PBTA	Ependymoma	Methylation	Progressive
+PT_6512WHW7	BS_ZW5K42J8	PBTA	High-grade glioma	Methylation	Deceased
 PABLDZ	TARGET-20-PABLDZ-04A-03D.M	TARGET	Acute Myeloid Leukemia	Methylation	Recurrence
 PADYIR	TARGET-20-PADYIR-04A-01D.M	TARGET	Acute Myeloid Leukemia	Methylation	Recurrence
 PADZCG	TARGET-20-PADZCG-04A-02D.M	TARGET	Acute Myeloid Leukemia	Methylation	Recurrence

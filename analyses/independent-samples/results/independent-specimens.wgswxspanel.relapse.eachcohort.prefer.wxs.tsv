@@ -5,7 +5,6 @@ PT_VTM2STE3	BS_02YBZSBY	PBTA	High-grade glioma	WGS	Progressive
 PT_J06X17XH	BS_02ZSVZCB	PBTA	Sarcoma	WGS	Recurrence
 PT_RAWTAK5M	BS_03HN86PW	PBTA	Low-grade glioma	Targeted Sequencing	Recurrence
 PT_3SF3NQ43	BS_04KM3N3S	PBTA	Low-grade glioma	WGS	Progressive
-PT_GHTSGFCT	BS_04WYH6JX	PBTA	High-grade glioma	WGS	Progressive
 PT_YGN06RPZ	BS_060QB7XB	PBTA	Diffuse leptomeningeal glioneuronal tumor	WGS	Progressive
 PT_G6H7DC0C	BS_09983DA9	PBTA	Diffuse midline glioma	WXS	Recurrence
 PT_RX1EWBP9	BS_0FQKT8EY	PBTA	Atypical Teratoid Rhabdoid Tumor	WGS	Progressive
@@ -17,7 +16,6 @@ PT_DRVY2FQQ	BS_0KP6JYPD	PBTA	Oligodendroglioma	WGS	Recurrence
 PT_SD4RJ57T	BS_0NGRECX0	PBTA	Diffuse midline glioma	WGS	Deceased
 PT_8FWP7BR3	BS_0QEBZX3M	PBTA	Low-grade glioma	WGS	Progressive
 PT_8ZKFTBZS	BS_0RTP9JV1	PBTA	Diffuse midline glioma	WGS	Deceased
-PT_WP871F5S	BS_0S7SKQCR	PBTA	Hemangioblastoma	WGS	Progressive
 PT_MMMAKJJH	BS_0W0G7PYS	PBTA	High-grade glioma	WXS	Recurrence
 PT_ZZWYKZZ8	BS_11PGDQ89	PBTA	Ependymoma	WGS	Deceased
 PT_QP4BVCX4	BS_14P5D735	PBTA	Adamantinomatous Craniopharyngioma	WGS	Recurrence
@@ -32,7 +30,6 @@ PT_YEXTH21W	BS_1SV5KG4Y	PBTA	Oligodendroglioma	WGS	Recurrence
 PT_12F67WNN	BS_1VJM3GM1	PBTA	Teratoma	Targeted Sequencing	Progressive
 PT_E50ZPGSJ	BS_1WC7MCRT	PBTA	Diffuse midline glioma	WGS	Progressive
 PT_062ZW10V	BS_1XSM0T7R	PBTA	Glial-neuronal tumor NOS	WGS	Deceased
-PT_DPVW4M1W	BS_1Y62MR17	PBTA	Sarcoma	WGS	Recurrence
 PT_279D9QZ8	BS_1YTHM07J	PBTA	Ganglioglioma	WGS	Recurrence
 PT_Q3EP24V1	BS_235QEYMQ	PBTA	Low-grade glioma	WGS	Progressive
 PT_R4T1V1K4	BS_23ZE42Q3	PBTA	Diffuse midline glioma	WGS	Deceased
@@ -64,6 +61,7 @@ PT_E99F32RF	BS_3BW37RT7	PBTA	High-grade glioma	WGS	Deceased
 PT_75HRTX4S	BS_3CDQYJ5Q	PBTA	Chordoma	WGS	Deceased
 PT_CXT81GRM	BS_3CG2N4PD	PBTA	Medulloblastoma	WGS	Deceased
 PT_GKPGR452	BS_3CW6E0W8	PBTA	Meningioma	WXS	Recurrence
+PT_04V47WFC	BS_3E1HC152	PBTA	Ependymoma	WGS	Progressive
 PT_T6VPPYVY	BS_3FMM6P58	PBTA	High-grade glioma	WXS	Recurrence
 PT_32JK6Z61	BS_3GPKDE4K	PBTA	Ependymoma	WGS	Deceased
 PT_NCF47KJM	BS_3HE9PKX9	PBTA	Ganglioglioma	WGS	Progressive
@@ -74,7 +72,6 @@ PT_DRR78VTX	BS_3Q5V3KJC	PBTA	Diffuse midline glioma	WGS	Deceased
 PT_3RTY57SF	BS_3QKV3K04	PBTA	Low-grade glioma	WGS	Deceased
 PT_0WQFCZ6S	BS_3VE9VCSN	PBTA	Atypical Teratoid Rhabdoid Tumor	WGS	Recurrence
 PT_TKWF5MDW	BS_3WR2BK11	PBTA	NA	WGS	Recurrence
-PT_BTS1T9E8	BS_3X3951CM	PBTA	Low-grade glioma	WGS	Progressive
 PT_W6AWJJK7	BS_3Y44RJXS	PBTA	Ganglioglioma	WGS	Recurrence
 PT_SABX4PZ2	BS_41Q1D6PV	PBTA	Diffuse midline glioma	WXS	Recurrence
 PT_GWX2XSM0	BS_41SWNWAG	PBTA	Low-grade glioma	WGS	Progressive
@@ -97,6 +94,7 @@ PT_HFQNKP5X	BS_5B6XZ7YP	PBTA	Chordoma	WGS	Deceased
 PT_TP6GS00H	BS_5FS4BERE	PBTA	Ependymoma	WGS	Progressive
 PT_XA98HG1C	BS_5JC116NM	PBTA	Medulloblastoma	WGS	Progressive
 PT_KZ6ATQV2	BS_5K4ZBESS	PBTA	Ganglioglioma	Targeted Sequencing	Progressive
+PT_7HGY5W67	BS_5NK9RCM7	PBTA	Glial-neuronal tumor NOS	WGS	Recurrence
 PT_PYEA9WXV	BS_5Q7FJSTX	PBTA	High-grade glioma	Targeted Sequencing	Progressive
 PT_3MNY9BRY	BS_5R0HHQ1Y	PBTA	Low-grade glioma	WGS	Progressive
 PT_2Y3R515E	BS_5RD8KEED	PBTA	Teratoma	WGS	Progressive
@@ -184,7 +182,6 @@ PT_DA6JGBFJ	BS_9YSTCMG0	PBTA	Atypical Teratoid Rhabdoid Tumor	WGS	Deceased
 PT_26V72ZXB	BS_A024WSJX	PBTA	Medulloblastoma	WGS	Progressive
 PT_S0GT3XD3	BS_A0R18CS1	PBTA	Atypical Teratoid Rhabdoid Tumor	WXS	Recurrence
 PT_R635HCWF	BS_A56NFNSJ	PBTA	Low-grade glioma	WGS	Progressive
-PT_K18Z7QK3	BS_A6P809SK	PBTA	Pilocytic astrocytoma	WGS	Recurrence
 PT_4ZWS0R9N	BS_A8P99605	PBTA	Oligodendroglioma	WGS	Recurrence
 PT_ESHACWF6	BS_A94A7EJ4	PBTA	Atypical Teratoid Rhabdoid Tumor	WGS	Progressive
 PT_5Q52M9W8	BS_AB4QGN7R	PBTA	High-grade glioma	WGS	Progressive
@@ -201,13 +198,13 @@ PT_00G007DM	BS_AQMKA8NC	PBTA	Embryonal tumor with multilayer rosettes	WGS	Recurr
 PT_A0F23R7E	BS_AR2BH0Z4	PBTA	Ganglioglioma	WGS	Progressive
 PT_PFFQ4M1W	BS_ASM5MB3F	PBTA	Sarcoma	WGS	Progressive
 PT_S9YT3GSS	BS_AVMVWGX0	PBTA	Sarcoma	WGS	Recurrence
+PT_K18Z7QK3	BS_AW1G0X6Y	PBTA	Low-grade glioma	WGS	Recurrence
 PT_Z4GS3ZQQ	BS_AWV1EDYB	PBTA	Dysembryoplastic neuroepithelial tumor	WGS	Recurrence
 PT_FRQDS43E	BS_AXAG34K6	PBTA	Low-grade glioma	WGS	Progressive
 PT_7H3HK9WJ	BS_AYDXB2NA	PBTA	Choroid plexus tumor	WXS	Recurrence
-PT_NJQ26FHN	BS_AYR6PJN0	PBTA	Ependymoma	WGS	Deceased
 PT_HGG8X8QE	BS_B1163H1W	PBTA	Diffuse midline glioma	WGS	Deceased
 PT_T0MRCE9A	BS_B3JHHP3X	PBTA	Medulloblastoma	WGS	Deceased
-PT_S4YNE17X	BS_B4Z69W5J	PBTA	NA	WGS	Deceased
+PT_HHG37M6W	BS_B5T9CFX0	PBTA	High-grade glioma	WGS	Recurrence
 PT_PTTBTPS6	BS_B5V3KSQY	PBTA	Medulloblastoma	WGS	Recurrence
 PT_DH8A0SNQ	BS_B5Z2XV03	PBTA	Teratoma	WGS	Progressive
 PT_B1J3PZXF	BS_B64J2XCQ	PBTA	Ependymoma	WXS	Recurrence
@@ -217,7 +214,6 @@ PT_287JKJ5R	BS_B9V9296D	PBTA	Embryonal tumor with multilayer rosettes	WGS	Deceas
 PT_YWFFHZD5	BS_BAPPHCYQ	PBTA	Choroid plexus tumor	WGS	Progressive
 PT_7M2PGCBV	BS_BBTT7DH4	PBTA	Meningioma	WGS	Recurrence
 PT_ZFKQKGME	BS_BDHJ5CXX	PBTA	Diffuse midline glioma	WGS	Deceased
-PT_04V47WFC	BS_BHWE8S84	PBTA	Ependymoma	WGS	Progressive
 PT_164RNWTT	BS_BJ9WKXWQ	PBTA	Ependymoma	WGS	Progressive
 PT_3VQ5CZ5A	BS_BVMYEQ8W	PBTA	Diffuse midline glioma	WGS	Deceased
 PT_DY2GNA83	BS_C08DKZFP	PBTA	Medulloblastoma	WGS	Deceased
@@ -241,12 +237,12 @@ PT_KKE7HAEH	BS_CV1QXWG1	PBTA	Adamantinomatous Craniopharyngioma	WGS	Recurrence
 PT_WFQNVJ4Z	BS_CW567XAP	PBTA	Low-grade glioma	Targeted Sequencing	Progressive
 PT_QC4M7SGJ	BS_CY3P3Z2T	PBTA	Low-grade glioma	WGS	Recurrence
 PT_MDWPRDBT	BS_D368BNRD	PBTA	High-grade glioma	WGS	Progressive
+PT_S4YNE17X	BS_D3XVXF05	PBTA	Schwannoma	WGS	Progressive
 PT_7G7G1B27	BS_D4844MVS	PBTA	Oligodendroglioma	WGS	Recurrence
 PT_ER1C7KPB	BS_D59VEERR	PBTA	Ganglioglioma	WGS	Progressive
 PT_WWZWD4KC	BS_D6FEADYR	PBTA	Adamantinomatous Craniopharyngioma	WGS	Progressive
 PT_N32BYY8A	BS_D6XHKZDZ	PBTA	High-grade glioma	WGS	Progressive
 PT_DW2XRPC9	BS_D7PRJEMD	PBTA	High-grade glioma	WGS	Progressive
-PT_1VQWQ0TC	BS_D94ZCKWJ	PBTA	Pilocytic astrocytoma	WGS	Progressive
 PT_A9E0SJZB	BS_DD08M2NA	PBTA	NA	WGS	Progressive
 PT_XTVQB9S4	BS_DE26D072	PBTA	Atypical Teratoid Rhabdoid Tumor	WGS	Progressive
 PT_BZCJMEX8	BS_DF6VTW0D	PBTA	Ependymoma	WGS	Recurrence
@@ -268,6 +264,7 @@ PT_59D00MBQ	BS_E3B3926M	PBTA	Diffuse midline glioma	WGS	Deceased
 PT_GR02DP0Q	BS_E4C16ZWG	PBTA	High-grade glioma	WGS	Progressive
 PT_WJCD2NS0	BS_E5D4TMHP	PBTA	Ewing sarcoma	WGS	Recurrence
 PT_650GZWJR	BS_E7J6CYVN	PBTA	Atypical Teratoid Rhabdoid Tumor	WGS	Progressive
+PT_WP871F5S	BS_E971M51Z	PBTA	Hemangioblastoma	WGS	Progressive
 PT_MKR211TP	BS_EBCAN257	DGD	Rhabdomyosarcoma	Targeted Sequencing	Progressive
 PT_5ZPPR06P	BS_EBW10QNH	PBTA	Ganglioneuroblastoma	WGS	Progressive
 PT_ZTQCCXFH	BS_EE2GKGNE	PBTA	Choroid plexus tumor	WGS	Recurrence
@@ -300,7 +297,6 @@ PT_3GYW6P6P	BS_FN0GD79J	PBTA	Glial-neuronal tumor NOS	WGS	Progressive
 PT_NPETR8RY	BS_FSM39DXA	PBTA	Ependymoma	WGS	Recurrence
 PT_TETJ9DDR	BS_FSRYGAR8	PBTA	Low-grade glioma	WGS	Recurrence
 PT_YND59052	BS_FWVSVP0T	PBTA	Low-grade glioma	WXS	Recurrence
-PT_HHG37M6W	BS_FXWGAQQ1	PBTA	High-grade glioma	WGS	Recurrence
 PT_3FH27J1X	BS_FZPNPDQQ	PBTA	Oligodendroglioma	WGS	Recurrence
 PT_ZG4J0EK0	BS_G14MSJYQ	PBTA	Medulloblastoma	WGS	Recurrence
 PT_N0KJ1CR2	BS_G753Z42N	PBTA	Oligodendroglioma	WGS	Recurrence
@@ -315,7 +311,6 @@ PT_B0FJS4XX	BS_GM5ZCMXV	PBTA	Low-grade glioma	WGS	Progressive
 PT_K1YK24PP	BS_GMVP7K9F	PBTA	Diffuse midline glioma	WGS	Deceased
 PT_FXYXK8JQ	BS_GNMPCGSN	PBTA	NA	WGS	Progressive
 PT_2NH8AXVB	BS_GNQDW8AB	PBTA	Adamantinomatous Craniopharyngioma	WGS	Progressive
-PT_7HGY5W67	BS_GPPREVAD	PBTA	CNS Embryonal tumor	WGS	Recurrence
 PT_Y7F2JZMQ	BS_GS9JCK55	PBTA	Ganglioglioma	WGS	Recurrence
 PT_G0CGYF8E	BS_GTF9WBNM	PBTA	Ependymoma	WGS	Recurrence
 PT_QKXDPDTZ	BS_GVZPVW85	PBTA	Choroid plexus tumor	WXS	Recurrence
@@ -365,6 +360,7 @@ PT_M46KNKV7	BS_JSA4ETSP	PBTA	Low-grade glioma	WGS	Deceased
 PT_K84J9401	BS_JVDGE9S5	PBTA	Ependymoma	WGS	Progressive
 PT_F6DWBRT6	BS_JY43K2NQ	PBTA	Low-grade glioma	WGS	Progressive
 PT_HF824BSM	BS_JZ40GV74	PBTA	High-grade glioma	WGS	Recurrence
+PT_NJQ26FHN	BS_JZ61AA7Z	PBTA	Ependymoma	WGS	Recurrence
 PT_0QQ3S7RJ	BS_JZCJ7BWV	PBTA	Meningioma	WGS	Progressive
 PT_E8XM8JFZ	BS_JZRZG8KJ	PBTA	Ganglioglioma	WGS	Progressive
 PT_0KTVJ74J	BS_K5XA5N93	PBTA	Medulloblastoma	WGS	Deceased
@@ -389,6 +385,7 @@ PT_BQAR0KHK	BS_KWHEFBG0	PBTA	Diffuse midline glioma	WGS	Deceased
 PT_P5HHJJPH	BS_KXGJ1HMG	PBTA	Pleomorphic xanthoastrocytoma	WGS	Progressive
 PT_JSFBMK5V	BS_KY1CTGJ3	PBTA	Diffuse midline glioma	WGS	Progressive
 PT_1DSX4VJM	BS_KYPMZZSY	PBTA	Diffuse midline glioma	WGS	Deceased
+PT_GHTSGFCT	BS_KYVZWYMS	PBTA	High-grade glioma	WGS	Deceased
 PT_A0STSHYB	BS_M3KA4SSE	PBTA	High-grade glioma	WXS	Recurrence
 PT_Y76A7PBA	BS_M4E4H6NG	PBTA	High-grade glioma	WGS	Recurrence
 PT_FDQHEKJB	BS_M5YAF092	PBTA	Adamantinomatous Craniopharyngioma	WGS	Progressive
@@ -438,6 +435,7 @@ PT_17PX8NQ8	BS_PJSVC15B	PBTA	Teratoma	WGS	Progressive
 PT_98T18T3B	BS_PKBE5QX6	PBTA	Pineoblastoma	WGS	Recurrence
 PT_N673SYWW	BS_PMFR8NPN	PBTA	Craniopharyngioma	WGS	Progressive
 PT_A9YAZJNN	BS_PNXDHDF3	PBTA	Meningioma	WGS	Recurrence
+PT_BTS1T9E8	BS_PPQG9YYR	PBTA	Low-grade glioma	WGS	Progressive
 PT_548918FZ	BS_PRKKCSRV	PBTA	Low-grade glioma	WGS	Progressive
 PT_C1XZKXCN	BS_PRRX1BK8	PBTA	Meningioma	WGS	Recurrence
 PT_QEP13FH4	BS_PWFV4AMD	PBTA	NA	WGS	Recurrence
@@ -459,6 +457,7 @@ PT_FS1GKF9Y	BS_QV60J6XZ	PBTA	Diffuse midline glioma	WXS	Recurrence
 PT_XP27KRP0	BS_QVXGDEPP	PBTA	High-grade glioma	WGS	Recurrence
 PT_V75NCPJE	BS_QW10D8NY	PBTA	Low-grade glioma	WGS	Deceased
 PT_3BCCR1WZ	BS_QWRKADEJ	PBTA	Low-grade glioma	Targeted Sequencing	Progressive
+PT_1VQWQ0TC	BS_QXZTRMWM	PBTA	Low-grade glioma	WGS	Recurrence
 PT_NC2X0HJS	BS_QXZVH619	PBTA	High-grade glioma	WGS	Deceased
 PT_BTYG7JR9	BS_R0Z82GZX	PBTA	Medulloblastoma	WGS	Progressive
 PT_ATS9XDJ5	BS_R1ZBTEAG	PBTA	Schwannoma	WGS	Recurrence
@@ -491,6 +490,7 @@ PT_X8SK8120	BS_SNC5WMVN	PBTA	Central neurocytoma	WGS	Progressive
 PT_62G82T6Q	BS_SPGPM2EW	PBTA	Low-grade glioma	WGS	Progressive
 PT_9HEAQ2BG	BS_SPN3A4M0	PBTA	Ganglioglioma	WGS	Progressive
 PT_D6AJHDST	BS_SQMBER92	PBTA	Ependymoma	WGS	Progressive
+PT_DPVW4M1W	BS_SQSH5G7A	PBTA	Sarcoma	WGS	Recurrence
 PT_DHZ5KCNN	BS_SR0TJ11R	PBTA	Ganglioneuroblastoma	WGS	Recurrence
 PT_67JEDH01	BS_SS8KGYFF	PBTA	Low-grade glioma	Targeted Sequencing	Progressive
 PT_1795S8AX	BS_STW7TF1J	PBTA	Diffuse midline glioma	WGS	Deceased

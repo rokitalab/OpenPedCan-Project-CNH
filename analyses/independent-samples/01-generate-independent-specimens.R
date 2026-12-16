@@ -9,16 +9,16 @@
 # - no dependence on row order (#202): candidates are sorted by the preferences
 #   below, then by a hash of the biospecimen ID (util/independent-specimens.R)
 # - DNA: wgs lists take WGS only; wgswxspanel lists take WGS > WXS > targeted
-#   panel (prefer.wgs) or WXS > WGS > panel (prefer.wxs)
+#   panel (prefer.wgs) or WXS > WGS > panel (prefer.wxs). Then a tumor event
+#   (match_id) that has RNA, so that the RNA pick can be of the same event
 # - RNA (rnaseqpanel): matched to the wgswxspanel primary-plus prefer.wgs picks.
 #   A specimen of the same event (match_id) as the DNA pick first, then a primary
 #   tumor, then stranded > poly-A stranded > poly-A > exome capture (#171)
-# - methylation: matched to the rnaseqpanel primary-plus picks. Arrays with a
-#   high-confidence (score >= 0.8) DKFZ v12 call of a control or inflammatory
-#   class (CTRL_*, INFLAM_*: normal tissue, often in multi-region autopsy cases)
-#   are not picked. Then the same event as the RNA pick first, a primary tumor, a
-#   tumor class over a low-confidence control class, and the higher DKFZ v12
-#   subclass score (#176)
+# - methylation: matched to the rnaseqpanel primary-plus picks. The same event as
+#   the RNA pick first, then a primary tumor, then a tumor class over a control
+#   or inflammatory class (CTRL_*, INFLAM_*: normal tissue, often in
+#   multi-region autopsy cases; picked only when the participant has nothing
+#   else), then the higher DKFZ v12 subclass score (#176)
 # - pre-release RNA-Seq lists (from histologies-base.tsv, for the subtyping
 #   run): RNA-Seq only, not matched, stranded first
 #
@@ -81,9 +81,14 @@ if (!pre_release_only) {
   tumors <- read_histologies("histologies.tsv") %>% eligible_tumors()
 
   #### DNA ---------------------------------------------------------------------
+  rna <- tumors %>%
+    dplyr::filter(experimental_strategy %in% c("RNA-Seq", "Targeted Sequencing"),
+                  RNA_library %in% names(rna_library_rank))
   dna <- tumors %>%
     dplyr::filter(experimental_strategy %in% c("WGS", "WXS", "Targeted Sequencing"),
-                  is.na(RNA_library))
+                  is.na(RNA_library)) %>%
+    # events with RNA are preferred, so that DNA and RNA picks can be of one event
+    dplyr::mutate(event_has_rna = match_id %in% rna$match_id)
   strategy_rank <- list(
     wgs = c("WGS" = 1, "WXS" = 2, "Targeted Sequencing" = 3),
     wxs = c("WXS" = 1, "WGS" = 2, "Targeted Sequencing" = 3))
@@ -97,12 +102,12 @@ if (!pre_release_only) {
     for (sc in scopes) {
       by_strategy %>%
         dplyr::filter(experimental_strategy == "WGS") %>%
-        pick_one(unit_of(sc, "wgs")) %>%
+        pick_one(unit_of(sc, "wgs"), !event_has_rna) %>%
         add_list("wgs", tp, sc)
       for (pref in names(strategy_rank)) {
         by_strategy %>%
           pick_one(unit_of(sc, "wgswxspanel"),
-                   strategy_rank[[pref]][experimental_strategy]) %>%
+                   strategy_rank[[pref]][experimental_strategy], !event_has_rna) %>%
           add_list("wgswxspanel", tp, sc, preference = pref)
       }
     }
@@ -114,9 +119,6 @@ if (!pre_release_only) {
                      by = "Kids_First_Biospecimen_ID")
 
   #### RNA, matched to the DNA picks --------------------------------------------
-  rna <- tumors %>%
-    dplyr::filter(experimental_strategy %in% c("RNA-Seq", "Targeted Sequencing"),
-                  RNA_library %in% names(rna_library_rank))
   for (sc in scopes) {
     for (tp in timepoints) {
       rna %>%
@@ -132,16 +134,12 @@ if (!pre_release_only) {
                      by = "Kids_First_Biospecimen_ID")
 
   #### Methylation, matched to the RNA picks ------------------------------------
-  methyl_all <- tumors %>%
+  methyl <- tumors %>%
     dplyr::filter(experimental_strategy == "Methylation") %>%
     dplyr::mutate(
       control = is_control_class(dkfz_v12_methylation_subclass),
       high_confidence = dplyr::coalesce(
         dkfz_v12_methylation_subclass_score >= methyl_high_confidence, FALSE))
-  methyl <- dplyr::filter(methyl_all, !(control & high_confidence))
-  message(sum(!methyl_all$Kids_First_Biospecimen_ID %in% methyl$Kids_First_Biospecimen_ID),
-          " methylation arrays with a high-confidence control or inflammatory call",
-          " are not picked")
   for (sc in scopes) {
     for (tp in timepoints) {
       methyl %>%

@@ -7,6 +7,8 @@
 #   timepoint                     one pick is a primary tumor, the other is not
 #   same event as DNA/RNA pick    the new pick is of the event of the DNA (RNA
 #                                 lists) or RNA (methylation lists) pick
+#   event with RNA                DNA lists: the new pick's event has RNA, the
+#                                 old one's has not
 #   RNA library                   the picks differ in RNA library (#171)
 #   methylation score             the new pick has the higher DKFZ v12 score (#176)
 #   tie-break                     none of the above: the order of the histology
@@ -42,6 +44,11 @@ attributes <- c("histologies.tsv", "histologies-base.tsv") %>%
   dplyr::distinct(Kids_First_Biospecimen_ID, .keep_all = TRUE) %>%
   dplyr::select(Kids_First_Biospecimen_ID, experimental_strategy, tumor_descriptor,
                 match_id, RNA_library, dkfz_v12_methylation_subclass_score)
+rna_events <- readr::read_tsv(file.path(root_dir, "data", "histologies.tsv"),
+                              guess_max = 100000, show_col_types = FALSE) %>%
+  dplyr::filter(sample_type == "Tumor", RNA_library %in% names(rna_library_rank)) %>%
+  dplyr::pull(match_id) %>%
+  unique()
 
 table <- readr::read_tsv(file.path(out_dir, "independent-specimens.tsv"),
                          show_col_types = FALSE)
@@ -120,6 +127,8 @@ compare_list <- function(file) {
         experimental_strategy_old != experimental_strategy_new ~ "experimental_strategy",
         (tumor_descriptor_old %in% primary_descs) != (tumor_descriptor_new %in% primary_descs) ~ "timepoint",
         new_same & !old_same ~ if (grepl("methyl", file)) "same event as RNA pick" else "same event as DNA pick",
+        grepl("\\.(wgs|wgswxspanel)\\.", file) & match_id_new %in% rna_events &
+          !match_id_old %in% rna_events ~ "event with RNA",
         dplyr::coalesce(RNA_library_old, "") != dplyr::coalesce(RNA_library_new, "") ~ "RNA library",
         dplyr::coalesce(dkfz_v12_methylation_subclass_score_old, -1) !=
           dplyr::coalesce(dkfz_v12_methylation_subclass_score_new, -1) ~ "methylation score",

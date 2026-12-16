@@ -1,43 +1,26 @@
 list	Kids_First_Participant_ID	cohort	bs_old	bs_new	reason
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_FWWRWTV2	PBTA	BS_07YB4SN1,BS_H1YVXKC0	BS_07YB4SN1,BS_908AZ1XQ	tie-break
-independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_GDE98S17	PBTA	BS_08TS9717	NA	participant removed
-independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_KX84KH6K	PBTA	BS_0NHZ9HY6	NA	participant removed
-independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_EN4G7A9Z	PBTA	BS_0RN1W1Q3	NA	participant removed
-independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_RRAXRH8B	PBTA	BS_0TSD8W2N	NA	participant removed
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_2YT37G8P	PBTA	BS_0YB6N1PA	BS_T12T8R20	same event as RNA pick
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_440E1XW5	PBTA	BS_13VNAV6C	BS_Q4M92BQ1	methylation score
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_3KM9W8S8	PBTA	BS_15R0SQRN	BS_Q8NDZ7KK	timepoint
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_0RA03KG6	PBTA	BS_1FB32X31	BS_ZDGMTDWY	methylation score
-independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_H0HWHRPB	PBTA	BS_1FQYBQ1P	NA	participant removed
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_S2SQJVGK	PBTA	BS_1Q2TAKTX	BS_VBPNA1QT	same event as RNA pick
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_JP1FDKN9	PBTA	BS_1R8Y46A9	BS_0JV00K8V	timepoint
-independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_YQWG98Z5	PBTA	BS_1RDN5JVD	NA	participant removed
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_DW2XRPC9	PBTA	BS_1TPEKAK9	BS_W0FSAQJ5	same event as RNA pick
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_8ED5MJR2	PBTA	BS_2HBMTAR9	BS_M3CVNQJX	methylation score
-independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_NZFFMZ0B	PBTA	BS_2HBXV5K6	NA	participant removed
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_QWR0EECG	PBTA	BS_2Q8Q7P8V	BS_EANQNMYY	timepoint
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_EYWDFKA7	PBTA	BS_2W29VZ0Q	BS_NAHRYB7F	same event as RNA pick
-independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_R50DPWF5	PBTA	BS_2YPFPTV3	NA	participant removed
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_7JQ24F35	PBTA	BS_37AFTBAM,BS_FBPGKMX5	BS_37AFTBAM,BS_ERZJP66A	tie-break
-independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_GK725SCY	PBTA	BS_3A7KKC1V	NA	participant removed
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_Y3T7H1R2	PBTA	BS_4MNBDGES	BS_645MT0R5	methylation score
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_EQX0VT4F	PBTA	BS_4N2R4TNP	BS_9DRWBVV9	timepoint
-independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_QEMT1845	PBTA	BS_4THVWHBK	NA	participant removed
-independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_RRT2E7HK	PBTA	BS_5CWT1AFF	NA	participant removed
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_ESWK06KQ	PBTA	BS_5TPXNSKY	BS_G7JJJPM8	methylation score
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_23NZGSRJ	PBTA	BS_623A1X2V	BS_8VP3HW1B	timepoint
-independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_WWZWD4KC	PBTA	BS_6AC8SY86,BS_BSGFQJ2X	BS_BSGFQJ2X	timepoint
-independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_K39HM2JF	PBTA	BS_71966GA8	NA	participant removed
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_NZ85YSJ1	PBTA	BS_7M1ZAZ7B	BS_DX75YHQE	timepoint
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_7DTGJYA7	PBTA	BS_7NPV770K	BS_RFJWSR7P	timepoint
-independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_3WA1XB8G	PBTA	BS_7Y1A2J3B	NA	participant removed
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_30EX0QAT	PBTA	BS_81KRVBJ1	BS_3TWC4ACP	timepoint
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_962TCBVR	PBTA	BS_846RA6HX	BS_WHKQBZG4	timepoint
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_59D00MBQ	PBTA	BS_86MPXAX5	BS_PW855N8A	timepoint
-independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_C4P0F36E	PBTA	BS_8GFRJ12Y	NA	participant removed
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_1H2REHT2	PBTA	BS_8GJ6K5QY,BS_V1PQAKJT	BS_2NZKGP9F,BS_V1PQAKJT	same event as RNA pick
-independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_9KH4MRBK	PBTA	BS_8K4E6C7A	NA	participant removed
-independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_WYR1DVHX	PBTA	BS_8KXCKTRY	NA	participant removed
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_AXMVG8QE	PBTA	BS_8SAH8JDS	BS_JD5VKMAH	timepoint
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_PMEXVDFJ	PBTA	BS_8WG0HR0E	BS_VW79B0QX	methylation score
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_04V47WFC	PBTA	BS_95XVF293	BS_TFPBSRP7	timepoint
@@ -46,25 +29,15 @@ independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_MGJJBG0T	PBTA	BS_9SF
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_CXT81GRM	PBTA	BS_9SVG5Q6R	BS_RRMTKV48	timepoint
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_E99F32RF	PBTA	BS_A8DZAC7V	BS_5K50ZZVF	methylation score
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_7WYPEC3Q	PBTA	BS_AAHD7HKE	BS_VJF0JW0Y	timepoint
-independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_G1TZ75GC	PBTA	BS_AVD6SX1D	NA	participant removed
-independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_2VSDT9CK	PBTA	BS_B5V1MQ2M	NA	participant removed
-independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_Y8HSH496	PBTA	BS_B8KDVBBS	NA	participant removed
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_S0Q27J13	PBTA	BS_BSZBVXQ2	BS_RJMW12ZA	timepoint
-independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_5S029SZM	PBTA	BS_BWZGR3T4	NA	participant removed
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_ZPE3RXF0	PBTA	BS_C08EHVE0	BS_D0KV2X28	methylation score
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_NPETR8RY	PBTA	BS_C5CHG1S8	BS_NWASTET4	timepoint
-independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_8BXEQY0V	PBTA	BS_CCC607HX	NA	participant removed
-independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_KBDP8ZCR	PBTA	BS_CRWYJ73G	NA	participant removed
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_R24KKSND	PBTA	BS_DC4MVDEJ	BS_DJF7TN3E	same event as RNA pick
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_6MWPJ96F	PBTA	BS_DRRS3234	BS_8TRTBPW9	same event as RNA pick
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_8FBR94AD	PBTA	BS_E4HBQSCW	BS_0K1E1H3F	methylation score
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_23JJKZPS	PBTA	BS_EDDWGEHP	BS_3348KB23	methylation score
-independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_0RN3VSXZ	PBTA	BS_EJK71EEZ	NA	participant removed
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_DVXE38EX	PBTA	BS_FGT1HY56	BS_FJCG5W3E	same event as RNA pick
-independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_3PSG2DQT	PBTA	BS_FMYA3W47	NA	participant removed
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_XA98HG1C	PBTA	BS_FZ2SY1NJ	BS_1Y8941MS	timepoint
-independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_NME1D79F	PBTA	BS_G61KHHGG	NA	participant removed
-independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_976P4557	PBTA	BS_GQRBK39P	NA	participant removed
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_37B5JRP1	PBTA	BS_H3MYZY2E	BS_5W21AWMR	timepoint
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_0J07HTRF	PBTA	BS_HB6Y8Y2A	BS_BE9VKEJP	methylation score
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_NMZBRFYS	PBTA	BS_HCRJR7YP	BS_PW40TSTA	timepoint
@@ -79,25 +52,21 @@ independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_TPDB1WC8	PBTA	BS_KDD
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_XTVQB9S4	PBTA	BS_KF5Q3K89	BS_8HTKD2CD	timepoint
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_N9P7RARB	PBTA	BS_KH679HCS	BS_YREMKDJA	methylation score
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_TKWTTRQ7	PBTA	BS_KP5F3FTJ	BS_YG0FSCMM	timepoint
-independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_14Z5353Q	PBTA	BS_KRQS22S1	NA	participant removed
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_6N825561	PBTA	BS_KZTMGEMZ	BS_JYJFGVXK	methylation score
-independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_40KF771K	PBTA	BS_M1QNTVPM	NA	participant removed
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_C5EZXTB6	PBTA	BS_MDFVK37B	BS_HR4P2SYZ	methylation score
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_Y572BRC1	PBTA	BS_MYT6NAAB	BS_48VF55QR	same event as RNA pick
-independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_TVK2KY36	PBTA	BS_P0KXVQ8K	NA	participant removed
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_B5DQ8FF0	PBTA	BS_P3EHKA6H	BS_DQEQPEHF	timepoint
+independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_R4T1V1K4	PBTA	BS_PM73CEV7	BS_Q0PBV7W5	timepoint
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_AJJT23CF	PBTA	BS_PSMS1RNK	BS_26XTJTTF	methylation score
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_9S6WMQ92	PBTA	BS_Q400D66E	BS_EZZZ4AQH	timepoint
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_GTHZF21E	PBTA	BS_QAW4T296	BS_N6EPKXEX	methylation score
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_HFQNKP5X	PBTA	BS_RA65J4RZ	BS_SVQPY6QM	same event as RNA pick
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_BC6JG69J	PBTA	BS_RDR36VG5	BS_Y97NJDFK	timepoint
-independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_R10BSB9F	PBTA	BS_S1JQYAAW	NA	participant removed
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_GB5MHYE2	PBTA	BS_S2XWRWNT	BS_W7KHEVBY	methylation score
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_H45M7M2T	PBTA	BS_S6VZ053E	BS_B0GKQAWP	same event as RNA pick
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_RJ1TJ2KH	PBTA	BS_SK7VDHHN	BS_M4GKP5G2	timepoint
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_5E0ZXETV	PBTA	BS_SKJ6HZAK	BS_VE6TETQZ	methylation score
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_HJMP6PH2	PBTA	BS_STN5XQAC	BS_P9G0E57D	timepoint
-independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_PY4QFHHV	PBTA	BS_STP5K7T2	NA	participant removed
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_R604JG6B	PBTA	BS_SWJRXYQ1	BS_YZ736WBP	methylation score
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_GHTSGFCT	PBTA	BS_TD96FDCK	BS_XHSXZ5EQ	timepoint
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_D6AJHDST	PBTA	BS_TDXY6H8G	BS_YYQBP148	same event as RNA pick
@@ -106,35 +75,24 @@ independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_VCD0W8HG	PBTA	BS_TSC
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_DPVW4M1W	PBTA	BS_V2BZYFY4	BS_8B8KDQJJ	same event as RNA pick
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_PRSP252Y	PBTA	BS_VNST53WV	BS_DXCHRCF6	same event as RNA pick
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_KMHGNCNR	PBTA	BS_VQ4E0ZSM	BS_XC11GCHB	timepoint
-independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_1N6ATKJS	PBTA	BS_WDE40ZAY	NA	participant removed
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_DY2GNA83	PBTA	BS_WJP330JF	BS_A46S5GG6	methylation score
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_G1EVC9DA	PBTA	BS_WNGTPP3E	BS_X4W7RWVN	same event as RNA pick
-independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_NS7A3YXQ	PBTA	BS_WPNFMPYD	NA	participant removed
-independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_6VJ5PNKS	PBTA	BS_WQ90DGQT	NA	participant removed
-independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_DS0HZCSD	PBTA	BS_WX2BE8KZ	NA	participant removed
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_W6AWJJK7	PBTA	BS_X1J980CP	BS_G1M10SBX	timepoint
-independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_MQHST8YC	PBTA	BS_X2S37Y4C	NA	participant removed
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_B38P3Y5T	PBTA	BS_XD92SDCX	BS_XWAT4JQM	timepoint
-independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_GVDMG7KC	PBTA	BS_XKSDEG8D	NA	participant removed
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_25Z2NX27	PBTA	BS_XM6P6866	BS_68RWNB7N	timepoint
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_1JP2ANQK	PBTA	BS_XP53Q0KM	BS_B70XXJRP	same event as RNA pick
-independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_Z0JKP1GY	PBTA	BS_XPZXMMEG	NA	participant removed
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_2FVTD0WR	PBTA	BS_XSME1PXF	BS_MZ9K49VT	timepoint
-independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_409Y4N1N	PBTA	BS_XWG2E2Z3	NA	participant removed
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_2ECVKTTQ	PBTA	BS_Y0WK0609	BS_XERG58K3	same event as RNA pick
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_2E552BAR	PBTA	BS_Y3Q4A90V	BS_GK5CJFEQ	same event as RNA pick
-independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_2MVB33S1	PBTA	BS_YEJ0SYES	NA	participant removed
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_C1RDBCVM	PBTA	BS_YJZKM7PD	BS_1ZTSEGTW	same event as RNA pick
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_J50NZYZF	PBTA	BS_YQR6Q53H	BS_ND6FZ65Y	same event as RNA pick
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_19GCSK2S	PBTA	BS_YVWA1G4P	BS_Z5AD9WRE	timepoint
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_HE8FBFNA	PBTA	BS_YZGBDN88	BS_AHX3C7QS	timepoint
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_XRQHMBHB	PBTA	BS_Z6GNQNWF	BS_2XKEWVAT	same event as RNA pick
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_3D74J8RZ	PBTA	BS_Z8BJAPNR	BS_7ADKRVHT	same event as RNA pick
-independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_7KTAH3RD	PBTA	BS_ZEVFYYB9	NA	participant removed
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_PKYY553K	PBTA	BS_ZH2V8YQH	BS_VB39JC7F	methylation score
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_B2KF59PQ	PBTA	BS_ZNPPWNFE	BS_FR4K7JTC	same event as RNA pick
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_02J5CWN5	PBTA	BS_ZTMGC2AC	BS_5XP7ZGRB	timepoint
-independent-specimens.methyl.primary-plus.eachcohort.tsv	PT_6512WHW7	PBTA	BS_ZW5K42J8	NA	participant removed
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PABLDZ	TARGET	TARGET-20-PABLDZ-09A-03D.M	TARGET-20-PABLDZ-04A-03D.M	timepoint
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PAEDKB	TARGET	TARGET-20-PAEDKB-09A-01D.M	TARGET-20-PAEDKB-04A-01D.M	timepoint
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PAKIWK	TARGET	TARGET-20-PAKIWK-04A-01D.M	TARGET-20-PAKIWK-09A-01D.M	timepoint
@@ -161,46 +119,30 @@ independent-specimens.methyl.primary-plus.eachcohort.tsv	PAUDDK	TARGET	TARGET-30
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PAJNGH	TARGET	TARGET-50-PAJNGH-02A-01D.M	TARGET-50-PAJNGH-01A-01D.M	timepoint
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PALFME	TARGET	TARGET-50-PALFME-02A-01D.M	TARGET-50-PALFME-01A-01D.M	timepoint
 independent-specimens.methyl.primary-plus.eachcohort.tsv	PALJIP	TARGET	TARGET-50-PALJIP-02A-01D.M	TARGET-50-PALJIP-01A-01D.M	timepoint
-independent-specimens.methyl.primary-plus.tsv	PT_GDE98S17	NA	BS_08TS9717	NA	participant removed
 independent-specimens.methyl.primary-plus.tsv	PT_9PJR0ZK7	NA	BS_0E539XNH	BS_BEH6A0QS	same event as RNA pick
 independent-specimens.methyl.primary-plus.tsv	PT_98QMQZY7	NA	BS_0J8Y837K	BS_PDNXHWQ8	timepoint
-independent-specimens.methyl.primary-plus.tsv	PT_KX84KH6K	NA	BS_0NHZ9HY6	NA	participant removed
-independent-specimens.methyl.primary-plus.tsv	PT_EN4G7A9Z	NA	BS_0RN1W1Q3	NA	participant removed
-independent-specimens.methyl.primary-plus.tsv	PT_RRAXRH8B	NA	BS_0TSD8W2N	NA	participant removed
 independent-specimens.methyl.primary-plus.tsv	PT_2YT37G8P	NA	BS_0YB6N1PA	BS_T12T8R20	same event as RNA pick
 independent-specimens.methyl.primary-plus.tsv	PT_440E1XW5	NA	BS_13VNAV6C	BS_Q4M92BQ1	methylation score
 independent-specimens.methyl.primary-plus.tsv	PT_3KM9W8S8	NA	BS_15R0SQRN	BS_Q8NDZ7KK	timepoint
 independent-specimens.methyl.primary-plus.tsv	PT_0RA03KG6	NA	BS_1FB32X31	BS_ZDGMTDWY	methylation score
-independent-specimens.methyl.primary-plus.tsv	PT_H0HWHRPB	NA	BS_1FQYBQ1P	NA	participant removed
 independent-specimens.methyl.primary-plus.tsv	PT_S2SQJVGK	NA	BS_1Q2TAKTX	BS_VBPNA1QT	same event as RNA pick
 independent-specimens.methyl.primary-plus.tsv	PT_JP1FDKN9	NA	BS_1R8Y46A9	BS_0JV00K8V	timepoint
-independent-specimens.methyl.primary-plus.tsv	PT_YQWG98Z5	NA	BS_1RDN5JVD	NA	participant removed
 independent-specimens.methyl.primary-plus.tsv	PT_DW2XRPC9	NA	BS_1TPEKAK9	BS_W0FSAQJ5	same event as RNA pick
 independent-specimens.methyl.primary-plus.tsv	PT_5Q52M9W8	NA	BS_29G6HM88	BS_PKCV80C3	timepoint
 independent-specimens.methyl.primary-plus.tsv	PT_8ED5MJR2	NA	BS_2HBMTAR9	BS_M3CVNQJX	methylation score
-independent-specimens.methyl.primary-plus.tsv	PT_NZFFMZ0B	NA	BS_2HBXV5K6	NA	participant removed
 independent-specimens.methyl.primary-plus.tsv	PT_QWR0EECG	NA	BS_2Q8Q7P8V	BS_EANQNMYY	timepoint
 independent-specimens.methyl.primary-plus.tsv	PT_EYWDFKA7	NA	BS_2W29VZ0Q	BS_NAHRYB7F	same event as RNA pick
-independent-specimens.methyl.primary-plus.tsv	PT_R50DPWF5	NA	BS_2YPFPTV3	NA	participant removed
-independent-specimens.methyl.primary-plus.tsv	PT_GK725SCY	NA	BS_3A7KKC1V	NA	participant removed
 independent-specimens.methyl.primary-plus.tsv	PT_Y3T7H1R2	NA	BS_4MNBDGES	BS_645MT0R5	methylation score
 independent-specimens.methyl.primary-plus.tsv	PT_EQX0VT4F	NA	BS_4N2R4TNP	BS_9DRWBVV9	timepoint
-independent-specimens.methyl.primary-plus.tsv	PT_QEMT1845	NA	BS_4THVWHBK	NA	participant removed
-independent-specimens.methyl.primary-plus.tsv	PT_RRT2E7HK	NA	BS_5CWT1AFF	NA	participant removed
 independent-specimens.methyl.primary-plus.tsv	PT_ESWK06KQ	NA	BS_5TPXNSKY	BS_G7JJJPM8	methylation score
 independent-specimens.methyl.primary-plus.tsv	PT_23NZGSRJ	NA	BS_623A1X2V	BS_8VP3HW1B	timepoint
 independent-specimens.methyl.primary-plus.tsv	PT_D5KKHPAE	NA	BS_6WPS513V	BS_RZ4SDMXA	timepoint
-independent-specimens.methyl.primary-plus.tsv	PT_K39HM2JF	NA	BS_71966GA8	NA	participant removed
 independent-specimens.methyl.primary-plus.tsv	PT_NZ85YSJ1	NA	BS_7M1ZAZ7B	BS_DX75YHQE	timepoint
 independent-specimens.methyl.primary-plus.tsv	PT_7DTGJYA7	NA	BS_7NPV770K	BS_RFJWSR7P	timepoint
-independent-specimens.methyl.primary-plus.tsv	PT_3WA1XB8G	NA	BS_7Y1A2J3B	NA	participant removed
 independent-specimens.methyl.primary-plus.tsv	PT_30EX0QAT	NA	BS_81KRVBJ1	BS_3TWC4ACP	timepoint
 independent-specimens.methyl.primary-plus.tsv	PT_962TCBVR	NA	BS_846RA6HX	BS_WHKQBZG4	timepoint
 independent-specimens.methyl.primary-plus.tsv	PT_59D00MBQ	NA	BS_86MPXAX5	BS_PW855N8A	timepoint
-independent-specimens.methyl.primary-plus.tsv	PT_C4P0F36E	NA	BS_8GFRJ12Y	NA	participant removed
 independent-specimens.methyl.primary-plus.tsv	PT_1H2REHT2	NA	BS_8GJ6K5QY	BS_2NZKGP9F	same event as RNA pick
-independent-specimens.methyl.primary-plus.tsv	PT_9KH4MRBK	NA	BS_8K4E6C7A	NA	participant removed
-independent-specimens.methyl.primary-plus.tsv	PT_WYR1DVHX	NA	BS_8KXCKTRY	NA	participant removed
 independent-specimens.methyl.primary-plus.tsv	PT_AXMVG8QE	NA	BS_8SAH8JDS	BS_JD5VKMAH	timepoint
 independent-specimens.methyl.primary-plus.tsv	PT_PMEXVDFJ	NA	BS_8WG0HR0E	BS_VW79B0QX	methylation score
 independent-specimens.methyl.primary-plus.tsv	PT_J06X17XH	NA	BS_8X8Y85AR	BS_8TEAVCT6	timepoint
@@ -210,27 +152,17 @@ independent-specimens.methyl.primary-plus.tsv	PT_MGJJBG0T	NA	BS_9SF86CS6	BS_VQAP
 independent-specimens.methyl.primary-plus.tsv	PT_CXT81GRM	NA	BS_9SVG5Q6R	BS_RRMTKV48	timepoint
 independent-specimens.methyl.primary-plus.tsv	PT_E99F32RF	NA	BS_A8DZAC7V	BS_5K50ZZVF	methylation score
 independent-specimens.methyl.primary-plus.tsv	PT_7WYPEC3Q	NA	BS_AAHD7HKE	BS_VJF0JW0Y	timepoint
-independent-specimens.methyl.primary-plus.tsv	PT_G1TZ75GC	NA	BS_AVD6SX1D	NA	participant removed
-independent-specimens.methyl.primary-plus.tsv	PT_2VSDT9CK	NA	BS_B5V1MQ2M	NA	participant removed
-independent-specimens.methyl.primary-plus.tsv	PT_Y8HSH496	NA	BS_B8KDVBBS	NA	participant removed
 independent-specimens.methyl.primary-plus.tsv	PT_S0Q27J13	NA	BS_BSZBVXQ2	BS_RJMW12ZA	timepoint
-independent-specimens.methyl.primary-plus.tsv	PT_5S029SZM	NA	BS_BWZGR3T4	NA	participant removed
 independent-specimens.methyl.primary-plus.tsv	PT_ZPE3RXF0	NA	BS_C08EHVE0	BS_D0KV2X28	methylation score
 independent-specimens.methyl.primary-plus.tsv	PT_NPETR8RY	NA	BS_C5CHG1S8	BS_NWASTET4	timepoint
-independent-specimens.methyl.primary-plus.tsv	PT_8BXEQY0V	NA	BS_CCC607HX	NA	participant removed
-independent-specimens.methyl.primary-plus.tsv	PT_KBDP8ZCR	NA	BS_CRWYJ73G	NA	participant removed
 independent-specimens.methyl.primary-plus.tsv	PT_R24KKSND	NA	BS_DC4MVDEJ	BS_DJF7TN3E	same event as RNA pick
 independent-specimens.methyl.primary-plus.tsv	PT_6MWPJ96F	NA	BS_DRRS3234	BS_8TRTBPW9	same event as RNA pick
 independent-specimens.methyl.primary-plus.tsv	PT_89HXDTTW	NA	BS_DSZSFTR6	BS_WFN3ZZK2	same event as RNA pick
 independent-specimens.methyl.primary-plus.tsv	PT_8FBR94AD	NA	BS_E4HBQSCW	BS_0K1E1H3F	methylation score
 independent-specimens.methyl.primary-plus.tsv	PT_23JJKZPS	NA	BS_EDDWGEHP	BS_3348KB23	methylation score
-independent-specimens.methyl.primary-plus.tsv	PT_0RN3VSXZ	NA	BS_EJK71EEZ	NA	participant removed
 independent-specimens.methyl.primary-plus.tsv	PT_7JQ24F35	NA	BS_FBPGKMX5	BS_37AFTBAM	same event as RNA pick
 independent-specimens.methyl.primary-plus.tsv	PT_DVXE38EX	NA	BS_FGT1HY56	BS_FJCG5W3E	same event as RNA pick
-independent-specimens.methyl.primary-plus.tsv	PT_3PSG2DQT	NA	BS_FMYA3W47	NA	participant removed
 independent-specimens.methyl.primary-plus.tsv	PT_XA98HG1C	NA	BS_FZ2SY1NJ	BS_1Y8941MS	timepoint
-independent-specimens.methyl.primary-plus.tsv	PT_NME1D79F	NA	BS_G61KHHGG	NA	participant removed
-independent-specimens.methyl.primary-plus.tsv	PT_976P4557	NA	BS_GQRBK39P	NA	participant removed
 independent-specimens.methyl.primary-plus.tsv	PT_FWWRWTV2	NA	BS_H1YVXKC0	BS_07YB4SN1	timepoint
 independent-specimens.methyl.primary-plus.tsv	PT_37B5JRP1	NA	BS_H3MYZY2E	BS_5W21AWMR	timepoint
 independent-specimens.methyl.primary-plus.tsv	PT_0J07HTRF	NA	BS_HB6Y8Y2A	BS_BE9VKEJP	methylation score
@@ -245,26 +177,22 @@ independent-specimens.methyl.primary-plus.tsv	PT_TPDB1WC8	NA	BS_KDDYKDV6	BS_CK5J
 independent-specimens.methyl.primary-plus.tsv	PT_XTVQB9S4	NA	BS_KF5Q3K89	BS_8HTKD2CD	timepoint
 independent-specimens.methyl.primary-plus.tsv	PT_N9P7RARB	NA	BS_KH679HCS	BS_YREMKDJA	methylation score
 independent-specimens.methyl.primary-plus.tsv	PT_TKWTTRQ7	NA	BS_KP5F3FTJ	BS_YG0FSCMM	timepoint
-independent-specimens.methyl.primary-plus.tsv	PT_14Z5353Q	NA	BS_KRQS22S1	NA	participant removed
 independent-specimens.methyl.primary-plus.tsv	PT_6N825561	NA	BS_KZTMGEMZ	BS_JYJFGVXK	methylation score
-independent-specimens.methyl.primary-plus.tsv	PT_40KF771K	NA	BS_M1QNTVPM	NA	participant removed
 independent-specimens.methyl.primary-plus.tsv	PT_C5EZXTB6	NA	BS_MDFVK37B	BS_HR4P2SYZ	methylation score
 independent-specimens.methyl.primary-plus.tsv	PT_Y572BRC1	NA	BS_MYT6NAAB	BS_48VF55QR	same event as RNA pick
-independent-specimens.methyl.primary-plus.tsv	PT_TVK2KY36	NA	BS_P0KXVQ8K	NA	participant removed
 independent-specimens.methyl.primary-plus.tsv	PT_B5DQ8FF0	NA	BS_P3EHKA6H	BS_DQEQPEHF	timepoint
+independent-specimens.methyl.primary-plus.tsv	PT_R4T1V1K4	NA	BS_PM73CEV7	BS_Q0PBV7W5	timepoint
 independent-specimens.methyl.primary-plus.tsv	PT_AJJT23CF	NA	BS_PSMS1RNK	BS_26XTJTTF	methylation score
 independent-specimens.methyl.primary-plus.tsv	PT_9S6WMQ92	NA	BS_Q400D66E	BS_EZZZ4AQH	timepoint
 independent-specimens.methyl.primary-plus.tsv	PT_GTHZF21E	NA	BS_QAW4T296	BS_N6EPKXEX	methylation score
 independent-specimens.methyl.primary-plus.tsv	PT_HFQNKP5X	NA	BS_RA65J4RZ	BS_SVQPY6QM	same event as RNA pick
 independent-specimens.methyl.primary-plus.tsv	PT_BC6JG69J	NA	BS_RDR36VG5	BS_Y97NJDFK	timepoint
-independent-specimens.methyl.primary-plus.tsv	PT_R10BSB9F	NA	BS_S1JQYAAW	NA	participant removed
 independent-specimens.methyl.primary-plus.tsv	PT_GB5MHYE2	NA	BS_S2XWRWNT	BS_W7KHEVBY	methylation score
 independent-specimens.methyl.primary-plus.tsv	PT_YGN06RPZ	NA	BS_S60ZPQZM	BS_9MHDYSCV	timepoint
 independent-specimens.methyl.primary-plus.tsv	PT_H45M7M2T	NA	BS_S6VZ053E	BS_B0GKQAWP	same event as RNA pick
 independent-specimens.methyl.primary-plus.tsv	PT_RJ1TJ2KH	NA	BS_SK7VDHHN	BS_M4GKP5G2	timepoint
 independent-specimens.methyl.primary-plus.tsv	PT_5E0ZXETV	NA	BS_SKJ6HZAK	BS_VE6TETQZ	methylation score
 independent-specimens.methyl.primary-plus.tsv	PT_HJMP6PH2	NA	BS_STN5XQAC	BS_P9G0E57D	timepoint
-independent-specimens.methyl.primary-plus.tsv	PT_PY4QFHHV	NA	BS_STP5K7T2	NA	participant removed
 independent-specimens.methyl.primary-plus.tsv	PT_R604JG6B	NA	BS_SWJRXYQ1	BS_YZ736WBP	methylation score
 independent-specimens.methyl.primary-plus.tsv	PT_GHTSGFCT	NA	BS_TD96FDCK	BS_XHSXZ5EQ	timepoint
 independent-specimens.methyl.primary-plus.tsv	PT_D6AJHDST	NA	BS_TDXY6H8G	BS_YYQBP148	same event as RNA pick
@@ -273,35 +201,24 @@ independent-specimens.methyl.primary-plus.tsv	PT_VCD0W8HG	NA	BS_TSCQZE80	BS_55PH
 independent-specimens.methyl.primary-plus.tsv	PT_DPVW4M1W	NA	BS_V2BZYFY4	BS_8B8KDQJJ	same event as RNA pick
 independent-specimens.methyl.primary-plus.tsv	PT_PRSP252Y	NA	BS_VNST53WV	BS_DXCHRCF6	same event as RNA pick
 independent-specimens.methyl.primary-plus.tsv	PT_KMHGNCNR	NA	BS_VQ4E0ZSM	BS_XC11GCHB	timepoint
-independent-specimens.methyl.primary-plus.tsv	PT_1N6ATKJS	NA	BS_WDE40ZAY	NA	participant removed
 independent-specimens.methyl.primary-plus.tsv	PT_DY2GNA83	NA	BS_WJP330JF	BS_A46S5GG6	methylation score
 independent-specimens.methyl.primary-plus.tsv	PT_G1EVC9DA	NA	BS_WNGTPP3E	BS_X4W7RWVN	same event as RNA pick
-independent-specimens.methyl.primary-plus.tsv	PT_NS7A3YXQ	NA	BS_WPNFMPYD	NA	participant removed
-independent-specimens.methyl.primary-plus.tsv	PT_6VJ5PNKS	NA	BS_WQ90DGQT	NA	participant removed
-independent-specimens.methyl.primary-plus.tsv	PT_DS0HZCSD	NA	BS_WX2BE8KZ	NA	participant removed
 independent-specimens.methyl.primary-plus.tsv	PT_W6AWJJK7	NA	BS_X1J980CP	BS_G1M10SBX	timepoint
-independent-specimens.methyl.primary-plus.tsv	PT_MQHST8YC	NA	BS_X2S37Y4C	NA	participant removed
 independent-specimens.methyl.primary-plus.tsv	PT_B38P3Y5T	NA	BS_XD92SDCX	BS_XWAT4JQM	timepoint
-independent-specimens.methyl.primary-plus.tsv	PT_GVDMG7KC	NA	BS_XKSDEG8D	NA	participant removed
 independent-specimens.methyl.primary-plus.tsv	PT_25Z2NX27	NA	BS_XM6P6866	BS_68RWNB7N	timepoint
 independent-specimens.methyl.primary-plus.tsv	PT_1JP2ANQK	NA	BS_XP53Q0KM	BS_B70XXJRP	same event as RNA pick
-independent-specimens.methyl.primary-plus.tsv	PT_Z0JKP1GY	NA	BS_XPZXMMEG	NA	participant removed
 independent-specimens.methyl.primary-plus.tsv	PT_2FVTD0WR	NA	BS_XSME1PXF	BS_MZ9K49VT	timepoint
-independent-specimens.methyl.primary-plus.tsv	PT_409Y4N1N	NA	BS_XWG2E2Z3	NA	participant removed
 independent-specimens.methyl.primary-plus.tsv	PT_2ECVKTTQ	NA	BS_Y0WK0609	BS_XERG58K3	same event as RNA pick
 independent-specimens.methyl.primary-plus.tsv	PT_2E552BAR	NA	BS_Y3Q4A90V	BS_GK5CJFEQ	same event as RNA pick
-independent-specimens.methyl.primary-plus.tsv	PT_2MVB33S1	NA	BS_YEJ0SYES	NA	participant removed
 independent-specimens.methyl.primary-plus.tsv	PT_C1RDBCVM	NA	BS_YJZKM7PD	BS_1ZTSEGTW	same event as RNA pick
 independent-specimens.methyl.primary-plus.tsv	PT_J50NZYZF	NA	BS_YQR6Q53H	BS_ND6FZ65Y	same event as RNA pick
 independent-specimens.methyl.primary-plus.tsv	PT_19GCSK2S	NA	BS_YVWA1G4P	BS_Z5AD9WRE	timepoint
 independent-specimens.methyl.primary-plus.tsv	PT_HE8FBFNA	NA	BS_YZGBDN88	BS_AHX3C7QS	timepoint
 independent-specimens.methyl.primary-plus.tsv	PT_XRQHMBHB	NA	BS_Z6GNQNWF	BS_2XKEWVAT	same event as RNA pick
 independent-specimens.methyl.primary-plus.tsv	PT_3D74J8RZ	NA	BS_Z8BJAPNR	BS_J68XEJAD	methylation score
-independent-specimens.methyl.primary-plus.tsv	PT_7KTAH3RD	NA	BS_ZEVFYYB9	NA	participant removed
 independent-specimens.methyl.primary-plus.tsv	PT_PKYY553K	NA	BS_ZH2V8YQH	BS_VB39JC7F	methylation score
 independent-specimens.methyl.primary-plus.tsv	PT_B2KF59PQ	NA	BS_ZNPPWNFE	BS_FR4K7JTC	same event as RNA pick
 independent-specimens.methyl.primary-plus.tsv	PT_02J5CWN5	NA	BS_ZTMGC2AC	BS_5XP7ZGRB	timepoint
-independent-specimens.methyl.primary-plus.tsv	PT_6512WHW7	NA	BS_ZW5K42J8	NA	participant removed
 independent-specimens.methyl.primary-plus.tsv	PABLDZ	NA	TARGET-20-PABLDZ-09A-03D.M	TARGET-20-PABLDZ-04A-03D.M	timepoint
 independent-specimens.methyl.primary-plus.tsv	PAEDKB	NA	TARGET-20-PAEDKB-09A-01D.M	TARGET-20-PAEDKB-04A-01D.M	timepoint
 independent-specimens.methyl.primary-plus.tsv	PAKIWK	NA	TARGET-20-PAKIWK-04A-01D.M	TARGET-20-PAKIWK-09A-01D.M	timepoint
@@ -329,95 +246,29 @@ independent-specimens.methyl.primary-plus.tsv	PAUDDK	NA	TARGET-30-PAUDDK-02A-01D
 independent-specimens.methyl.primary-plus.tsv	PAJNGH	NA	TARGET-50-PAJNGH-02A-01D.M	TARGET-50-PAJNGH-01A-01D.M	timepoint
 independent-specimens.methyl.primary-plus.tsv	PALFME	NA	TARGET-50-PALFME-02A-01D.M	TARGET-50-PALFME-01A-01D.M	timepoint
 independent-specimens.methyl.primary-plus.tsv	PALJIP	NA	TARGET-50-PALJIP-02A-01D.M	TARGET-50-PALJIP-01A-01D.M	timepoint
-independent-specimens.methyl.primary.eachcohort.tsv	PT_KX84KH6K	PBTA	BS_0NHZ9HY6	NA	participant removed
-independent-specimens.methyl.primary.eachcohort.tsv	PT_H0HWHRPB	PBTA	BS_1FQYBQ1P	NA	participant removed
-independent-specimens.methyl.primary.eachcohort.tsv	PT_YQWG98Z5	PBTA	BS_1RDN5JVD	NA	participant removed
-independent-specimens.methyl.primary.eachcohort.tsv	PT_NZFFMZ0B	PBTA	BS_2HBXV5K6	NA	participant removed
 independent-specimens.methyl.primary.eachcohort.tsv	PT_EYWDFKA7	PBTA	BS_2W29VZ0Q	BS_NAHRYB7F	same event as RNA pick
-independent-specimens.methyl.primary.eachcohort.tsv	PT_R50DPWF5	PBTA	BS_2YPFPTV3	NA	participant removed
 independent-specimens.methyl.primary.eachcohort.tsv	PT_7JQ24F35	PBTA	BS_37AFTBAM,BS_FBPGKMX5	BS_37AFTBAM,BS_ERZJP66A	tie-break
-independent-specimens.methyl.primary.eachcohort.tsv	PT_GK725SCY	PBTA	BS_3A7KKC1V	NA	participant removed
-independent-specimens.methyl.primary.eachcohort.tsv	PT_QEMT1845	PBTA	BS_4THVWHBK	NA	participant removed
-independent-specimens.methyl.primary.eachcohort.tsv	PT_RRT2E7HK	PBTA	BS_5CWT1AFF	NA	participant removed
-independent-specimens.methyl.primary.eachcohort.tsv	PT_WWZWD4KC	PBTA	BS_6AC8SY86	NA	participant removed
-independent-specimens.methyl.primary.eachcohort.tsv	PT_K39HM2JF	PBTA	BS_71966GA8	NA	participant removed
-independent-specimens.methyl.primary.eachcohort.tsv	PT_3WA1XB8G	PBTA	BS_7Y1A2J3B	NA	participant removed
-independent-specimens.methyl.primary.eachcohort.tsv	PT_C4P0F36E	PBTA	BS_8GFRJ12Y	NA	participant removed
-independent-specimens.methyl.primary.eachcohort.tsv	PT_9KH4MRBK	PBTA	BS_8K4E6C7A	NA	participant removed
-independent-specimens.methyl.primary.eachcohort.tsv	PT_WYR1DVHX	PBTA	BS_8KXCKTRY	NA	participant removed
-independent-specimens.methyl.primary.eachcohort.tsv	PT_Y8HSH496	PBTA	BS_B8KDVBBS	NA	participant removed
-independent-specimens.methyl.primary.eachcohort.tsv	PT_5S029SZM	PBTA	BS_BWZGR3T4	NA	participant removed
 independent-specimens.methyl.primary.eachcohort.tsv	PT_ZPE3RXF0	PBTA	BS_C08EHVE0	BS_D0KV2X28	methylation score
-independent-specimens.methyl.primary.eachcohort.tsv	PT_8BXEQY0V	PBTA	BS_CCC607HX	NA	participant removed
 independent-specimens.methyl.primary.eachcohort.tsv	PT_R24KKSND	PBTA	BS_DC4MVDEJ	BS_DJF7TN3E	same event as RNA pick
 independent-specimens.methyl.primary.eachcohort.tsv	PT_6MWPJ96F	PBTA	BS_DRRS3234	BS_8TRTBPW9	same event as RNA pick
-independent-specimens.methyl.primary.eachcohort.tsv	PT_0RN3VSXZ	PBTA	BS_EJK71EEZ	NA	participant removed
-independent-specimens.methyl.primary.eachcohort.tsv	PT_3PSG2DQT	PBTA	BS_FMYA3W47	NA	participant removed
-independent-specimens.methyl.primary.eachcohort.tsv	PT_976P4557	PBTA	BS_GQRBK39P	NA	participant removed
-independent-specimens.methyl.primary.eachcohort.tsv	PT_14Z5353Q	PBTA	BS_KRQS22S1	NA	participant removed
-independent-specimens.methyl.primary.eachcohort.tsv	PT_DVXE38EX	PBTA	BS_M35XE9YP	NA	participant removed
-independent-specimens.methyl.primary.eachcohort.tsv	PT_TVK2KY36	PBTA	BS_P0KXVQ8K	NA	participant removed
 independent-specimens.methyl.primary.eachcohort.tsv	PT_AJJT23CF	PBTA	BS_PSMS1RNK	BS_26XTJTTF	methylation score
-independent-specimens.methyl.primary.eachcohort.tsv	PT_R4T1V1K4	PBTA	BS_Q0PBV7W5	NA	participant removed
-independent-specimens.methyl.primary.eachcohort.tsv	PT_R10BSB9F	PBTA	BS_S1JQYAAW	NA	participant removed
 independent-specimens.methyl.primary.eachcohort.tsv	PT_H45M7M2T	PBTA	BS_S6VZ053E	BS_B0GKQAWP	same event as RNA pick
 independent-specimens.methyl.primary.eachcohort.tsv	PT_5E0ZXETV	PBTA	BS_SKJ6HZAK	BS_VE6TETQZ	methylation score
-independent-specimens.methyl.primary.eachcohort.tsv	PT_PY4QFHHV	PBTA	BS_STP5K7T2	NA	participant removed
-independent-specimens.methyl.primary.eachcohort.tsv	PT_6VJ5PNKS	PBTA	BS_WQ90DGQT	NA	participant removed
-independent-specimens.methyl.primary.eachcohort.tsv	PT_MQHST8YC	PBTA	BS_X2S37Y4C	NA	participant removed
-independent-specimens.methyl.primary.eachcohort.tsv	PT_GVDMG7KC	PBTA	BS_XKSDEG8D	NA	participant removed
-independent-specimens.methyl.primary.eachcohort.tsv	PT_Z0JKP1GY	PBTA	BS_XPZXMMEG	NA	participant removed
-independent-specimens.methyl.primary.eachcohort.tsv	PT_409Y4N1N	PBTA	BS_XWG2E2Z3	NA	participant removed
 independent-specimens.methyl.primary.eachcohort.tsv	PT_2E552BAR	PBTA	BS_Y3Q4A90V	BS_GK5CJFEQ	same event as RNA pick
 independent-specimens.methyl.primary.eachcohort.tsv	PT_XRQHMBHB	PBTA	BS_Z6GNQNWF	BS_2XKEWVAT	same event as RNA pick
-independent-specimens.methyl.primary.eachcohort.tsv	PT_7KTAH3RD	PBTA	BS_ZEVFYYB9	NA	participant removed
 independent-specimens.methyl.primary.eachcohort.tsv	PARKGJ	TARGET	TARGET-30-PARKGJ-01A-01D.M	TARGET-30-PARKGJ-01A-02D.M	tie-break
-independent-specimens.methyl.primary.tsv	PT_KX84KH6K	NA	BS_0NHZ9HY6	NA	participant removed
-independent-specimens.methyl.primary.tsv	PT_H0HWHRPB	NA	BS_1FQYBQ1P	NA	participant removed
-independent-specimens.methyl.primary.tsv	PT_YQWG98Z5	NA	BS_1RDN5JVD	NA	participant removed
-independent-specimens.methyl.primary.tsv	PT_NZFFMZ0B	NA	BS_2HBXV5K6	NA	participant removed
 independent-specimens.methyl.primary.tsv	PT_EYWDFKA7	NA	BS_2W29VZ0Q	BS_NAHRYB7F	same event as RNA pick
-independent-specimens.methyl.primary.tsv	PT_R50DPWF5	NA	BS_2YPFPTV3	NA	participant removed
-independent-specimens.methyl.primary.tsv	PT_GK725SCY	NA	BS_3A7KKC1V	NA	participant removed
-independent-specimens.methyl.primary.tsv	PT_QEMT1845	NA	BS_4THVWHBK	NA	participant removed
-independent-specimens.methyl.primary.tsv	PT_RRT2E7HK	NA	BS_5CWT1AFF	NA	participant removed
-independent-specimens.methyl.primary.tsv	PT_WWZWD4KC	NA	BS_6AC8SY86	NA	participant removed
-independent-specimens.methyl.primary.tsv	PT_K39HM2JF	NA	BS_71966GA8	NA	participant removed
-independent-specimens.methyl.primary.tsv	PT_3WA1XB8G	NA	BS_7Y1A2J3B	NA	participant removed
-independent-specimens.methyl.primary.tsv	PT_C4P0F36E	NA	BS_8GFRJ12Y	NA	participant removed
-independent-specimens.methyl.primary.tsv	PT_9KH4MRBK	NA	BS_8K4E6C7A	NA	participant removed
-independent-specimens.methyl.primary.tsv	PT_WYR1DVHX	NA	BS_8KXCKTRY	NA	participant removed
-independent-specimens.methyl.primary.tsv	PT_Y8HSH496	NA	BS_B8KDVBBS	NA	participant removed
-independent-specimens.methyl.primary.tsv	PT_5S029SZM	NA	BS_BWZGR3T4	NA	participant removed
 independent-specimens.methyl.primary.tsv	PT_ZPE3RXF0	NA	BS_C08EHVE0	BS_D0KV2X28	methylation score
-independent-specimens.methyl.primary.tsv	PT_8BXEQY0V	NA	BS_CCC607HX	NA	participant removed
 independent-specimens.methyl.primary.tsv	PT_R24KKSND	NA	BS_DC4MVDEJ	BS_DJF7TN3E	same event as RNA pick
 independent-specimens.methyl.primary.tsv	PT_6MWPJ96F	NA	BS_DRRS3234	BS_8TRTBPW9	same event as RNA pick
 independent-specimens.methyl.primary.tsv	PT_89HXDTTW	NA	BS_DSZSFTR6	BS_WFN3ZZK2	same event as RNA pick
-independent-specimens.methyl.primary.tsv	PT_0RN3VSXZ	NA	BS_EJK71EEZ	NA	participant removed
 independent-specimens.methyl.primary.tsv	PT_7JQ24F35	NA	BS_FBPGKMX5	BS_37AFTBAM	same event as RNA pick
-independent-specimens.methyl.primary.tsv	PT_3PSG2DQT	NA	BS_FMYA3W47	NA	participant removed
-independent-specimens.methyl.primary.tsv	PT_976P4557	NA	BS_GQRBK39P	NA	participant removed
-independent-specimens.methyl.primary.tsv	PT_14Z5353Q	NA	BS_KRQS22S1	NA	participant removed
-independent-specimens.methyl.primary.tsv	PT_DVXE38EX	NA	BS_M35XE9YP	NA	participant removed
-independent-specimens.methyl.primary.tsv	PT_TVK2KY36	NA	BS_P0KXVQ8K	NA	participant removed
 independent-specimens.methyl.primary.tsv	PT_AJJT23CF	NA	BS_PSMS1RNK	BS_26XTJTTF	methylation score
-independent-specimens.methyl.primary.tsv	PT_R4T1V1K4	NA	BS_Q0PBV7W5	NA	participant removed
-independent-specimens.methyl.primary.tsv	PT_R10BSB9F	NA	BS_S1JQYAAW	NA	participant removed
 independent-specimens.methyl.primary.tsv	PT_H45M7M2T	NA	BS_S6VZ053E	BS_B0GKQAWP	same event as RNA pick
 independent-specimens.methyl.primary.tsv	PT_5E0ZXETV	NA	BS_SKJ6HZAK	BS_VE6TETQZ	methylation score
-independent-specimens.methyl.primary.tsv	PT_PY4QFHHV	NA	BS_STP5K7T2	NA	participant removed
-independent-specimens.methyl.primary.tsv	PT_6VJ5PNKS	NA	BS_WQ90DGQT	NA	participant removed
-independent-specimens.methyl.primary.tsv	PT_MQHST8YC	NA	BS_X2S37Y4C	NA	participant removed
-independent-specimens.methyl.primary.tsv	PT_GVDMG7KC	NA	BS_XKSDEG8D	NA	participant removed
-independent-specimens.methyl.primary.tsv	PT_Z0JKP1GY	NA	BS_XPZXMMEG	NA	participant removed
-independent-specimens.methyl.primary.tsv	PT_409Y4N1N	NA	BS_XWG2E2Z3	NA	participant removed
 independent-specimens.methyl.primary.tsv	PT_2E552BAR	NA	BS_Y3Q4A90V	BS_GK5CJFEQ	same event as RNA pick
 independent-specimens.methyl.primary.tsv	PT_XRQHMBHB	NA	BS_Z6GNQNWF	BS_2XKEWVAT	same event as RNA pick
-independent-specimens.methyl.primary.tsv	PT_7KTAH3RD	NA	BS_ZEVFYYB9	NA	participant removed
 independent-specimens.methyl.primary.tsv	PARKGJ	NA	TARGET-30-PARKGJ-01A-01D.M	TARGET-30-PARKGJ-01A-02D.M	tie-break
-independent-specimens.methyl.relapse.eachcohort.tsv	PT_GDE98S17	PBTA	BS_08TS9717	NA	participant removed
-independent-specimens.methyl.relapse.eachcohort.tsv	PT_EN4G7A9Z	PBTA	BS_0RN1W1Q3	NA	participant removed
 independent-specimens.methyl.relapse.eachcohort.tsv	PT_2YT37G8P	PBTA	BS_0YB6N1PA	BS_T12T8R20	same event as RNA pick
 independent-specimens.methyl.relapse.eachcohort.tsv	PT_440E1XW5	PBTA	BS_13VNAV6C	BS_Q4M92BQ1	methylation score
 independent-specimens.methyl.relapse.eachcohort.tsv	PT_3KM9W8S8	PBTA	BS_15R0SQRN	BS_03G6PJKJ	methylation score
@@ -430,20 +281,15 @@ independent-specimens.methyl.relapse.eachcohort.tsv	PT_Y3T7H1R2	PBTA	BS_4MNBDGES
 independent-specimens.methyl.relapse.eachcohort.tsv	PT_ESWK06KQ	PBTA	BS_5TPXNSKY	BS_G7JJJPM8	methylation score
 independent-specimens.methyl.relapse.eachcohort.tsv	PT_ZZRBX5JT	PBTA	BS_5ZECW8YX	BS_ZGAEK877	methylation score
 independent-specimens.methyl.relapse.eachcohort.tsv	PT_23NZGSRJ	PBTA	BS_623A1X2V	BS_D18GZP8M	methylation score
-independent-specimens.methyl.relapse.eachcohort.tsv	PT_WP871F5S	PBTA	BS_7HASJ8Z2	NA	participant removed
 independent-specimens.methyl.relapse.eachcohort.tsv	PT_1H2REHT2	PBTA	BS_8GJ6K5QY,BS_V1PQAKJT	BS_2NZKGP9F,BS_V1PQAKJT	same event as RNA pick
 independent-specimens.methyl.relapse.eachcohort.tsv	PT_PMEXVDFJ	PBTA	BS_8WG0HR0E	BS_VW79B0QX	methylation score
 independent-specimens.methyl.relapse.eachcohort.tsv	PT_MTVXXQTG	PBTA	BS_9NAHFT6J	BS_KM2PVNE3	methylation score
 independent-specimens.methyl.relapse.eachcohort.tsv	PT_MGJJBG0T	PBTA	BS_9SF86CS6	BS_VQAPSJCN	same event as RNA pick
 independent-specimens.methyl.relapse.eachcohort.tsv	PT_E99F32RF	PBTA	BS_A8DZAC7V	BS_5K50ZZVF	methylation score
-independent-specimens.methyl.relapse.eachcohort.tsv	PT_G1TZ75GC	PBTA	BS_AVD6SX1D	NA	participant removed
-independent-specimens.methyl.relapse.eachcohort.tsv	PT_2VSDT9CK	PBTA	BS_B5V1MQ2M	NA	participant removed
 independent-specimens.methyl.relapse.eachcohort.tsv	PT_S0Q27J13	PBTA	BS_BSZBVXQ2	BS_YSQA737H	methylation score
-independent-specimens.methyl.relapse.eachcohort.tsv	PT_KBDP8ZCR	PBTA	BS_CRWYJ73G	NA	participant removed
 independent-specimens.methyl.relapse.eachcohort.tsv	PT_8FBR94AD	PBTA	BS_E4HBQSCW	BS_0K1E1H3F	methylation score
 independent-specimens.methyl.relapse.eachcohort.tsv	PT_23JJKZPS	PBTA	BS_EDDWGEHP	BS_3348KB23	methylation score
 independent-specimens.methyl.relapse.eachcohort.tsv	PT_DVXE38EX	PBTA	BS_FGT1HY56	BS_FJCG5W3E	same event as RNA pick
-independent-specimens.methyl.relapse.eachcohort.tsv	PT_NME1D79F	PBTA	BS_G61KHHGG	NA	participant removed
 independent-specimens.methyl.relapse.eachcohort.tsv	PT_FWWRWTV2	PBTA	BS_H1YVXKC0	BS_908AZ1XQ	methylation score
 independent-specimens.methyl.relapse.eachcohort.tsv	PT_0J07HTRF	PBTA	BS_HB6Y8Y2A	BS_BE9VKEJP	methylation score
 independent-specimens.methyl.relapse.eachcohort.tsv	PT_4W0BP7F3	PBTA	BS_JDAF806P	BS_26Q3RNP6	methylation score
@@ -465,22 +311,15 @@ independent-specimens.methyl.relapse.eachcohort.tsv	PT_D6AJHDST	PBTA	BS_TDXY6H8G
 independent-specimens.methyl.relapse.eachcohort.tsv	PT_AQWDQW27	PBTA	BS_TT0R88ZT	BS_FGFXGS44	methylation score
 independent-specimens.methyl.relapse.eachcohort.tsv	PT_DPVW4M1W	PBTA	BS_V2BZYFY4	BS_8B8KDQJJ	same event as RNA pick
 independent-specimens.methyl.relapse.eachcohort.tsv	PT_PRSP252Y	PBTA	BS_VNST53WV	BS_DXCHRCF6	same event as RNA pick
-independent-specimens.methyl.relapse.eachcohort.tsv	PT_1N6ATKJS	PBTA	BS_WDE40ZAY	NA	participant removed
 independent-specimens.methyl.relapse.eachcohort.tsv	PT_DY2GNA83	PBTA	BS_WJP330JF	BS_A46S5GG6	methylation score
 independent-specimens.methyl.relapse.eachcohort.tsv	PT_G1EVC9DA	PBTA	BS_WNGTPP3E	BS_X4W7RWVN	same event as RNA pick
-independent-specimens.methyl.relapse.eachcohort.tsv	PT_NS7A3YXQ	PBTA	BS_WPNFMPYD	NA	participant removed
-independent-specimens.methyl.relapse.eachcohort.tsv	PT_DS0HZCSD	PBTA	BS_WX2BE8KZ	NA	participant removed
 independent-specimens.methyl.relapse.eachcohort.tsv	PT_1JP2ANQK	PBTA	BS_XP53Q0KM	BS_B70XXJRP	same event as RNA pick
-independent-specimens.methyl.relapse.eachcohort.tsv	PT_2MVB33S1	PBTA	BS_YEJ0SYES	NA	participant removed
 independent-specimens.methyl.relapse.eachcohort.tsv	PT_C1RDBCVM	PBTA	BS_YJZKM7PD	BS_1ZTSEGTW	same event as RNA pick
 independent-specimens.methyl.relapse.eachcohort.tsv	PT_J50NZYZF	PBTA	BS_YQR6Q53H	BS_ND6FZ65Y	same event as RNA pick
 independent-specimens.methyl.relapse.eachcohort.tsv	PT_19GCSK2S	PBTA	BS_YVWA1G4P	BS_E9PJZ7VC	methylation score
 independent-specimens.methyl.relapse.eachcohort.tsv	PT_3D74J8RZ	PBTA	BS_Z8BJAPNR	BS_7ADKRVHT	same event as RNA pick
 independent-specimens.methyl.relapse.eachcohort.tsv	PT_PKYY553K	PBTA	BS_ZH2V8YQH	BS_VB39JC7F	methylation score
 independent-specimens.methyl.relapse.eachcohort.tsv	PT_B2KF59PQ	PBTA	BS_ZNPPWNFE	BS_FR4K7JTC	same event as RNA pick
-independent-specimens.methyl.relapse.eachcohort.tsv	PT_6512WHW7	PBTA	BS_ZW5K42J8	NA	participant removed
-independent-specimens.methyl.relapse.tsv	PT_GDE98S17	NA	BS_08TS9717	NA	participant removed
-independent-specimens.methyl.relapse.tsv	PT_EN4G7A9Z	NA	BS_0RN1W1Q3	NA	participant removed
 independent-specimens.methyl.relapse.tsv	PT_2YT37G8P	NA	BS_0YB6N1PA	BS_T12T8R20	same event as RNA pick
 independent-specimens.methyl.relapse.tsv	PT_440E1XW5	NA	BS_13VNAV6C	BS_Q4M92BQ1	methylation score
 independent-specimens.methyl.relapse.tsv	PT_3KM9W8S8	NA	BS_15R0SQRN	BS_03G6PJKJ	methylation score
@@ -493,20 +332,15 @@ independent-specimens.methyl.relapse.tsv	PT_Y3T7H1R2	NA	BS_4MNBDGES	BS_645MT0R5	
 independent-specimens.methyl.relapse.tsv	PT_ESWK06KQ	NA	BS_5TPXNSKY	BS_G7JJJPM8	methylation score
 independent-specimens.methyl.relapse.tsv	PT_ZZRBX5JT	NA	BS_5ZECW8YX	BS_ZGAEK877	methylation score
 independent-specimens.methyl.relapse.tsv	PT_23NZGSRJ	NA	BS_623A1X2V	BS_D18GZP8M	methylation score
-independent-specimens.methyl.relapse.tsv	PT_WP871F5S	NA	BS_7HASJ8Z2	NA	participant removed
 independent-specimens.methyl.relapse.tsv	PT_1H2REHT2	NA	BS_8GJ6K5QY	BS_2NZKGP9F	same event as RNA pick
 independent-specimens.methyl.relapse.tsv	PT_PMEXVDFJ	NA	BS_8WG0HR0E	BS_VW79B0QX	methylation score
 independent-specimens.methyl.relapse.tsv	PT_MTVXXQTG	NA	BS_9NAHFT6J	BS_KM2PVNE3	methylation score
 independent-specimens.methyl.relapse.tsv	PT_MGJJBG0T	NA	BS_9SF86CS6	BS_VQAPSJCN	same event as RNA pick
 independent-specimens.methyl.relapse.tsv	PT_E99F32RF	NA	BS_A8DZAC7V	BS_5K50ZZVF	methylation score
-independent-specimens.methyl.relapse.tsv	PT_G1TZ75GC	NA	BS_AVD6SX1D	NA	participant removed
-independent-specimens.methyl.relapse.tsv	PT_2VSDT9CK	NA	BS_B5V1MQ2M	NA	participant removed
 independent-specimens.methyl.relapse.tsv	PT_S0Q27J13	NA	BS_BSZBVXQ2	BS_YSQA737H	methylation score
-independent-specimens.methyl.relapse.tsv	PT_KBDP8ZCR	NA	BS_CRWYJ73G	NA	participant removed
 independent-specimens.methyl.relapse.tsv	PT_8FBR94AD	NA	BS_E4HBQSCW	BS_0K1E1H3F	methylation score
 independent-specimens.methyl.relapse.tsv	PT_23JJKZPS	NA	BS_EDDWGEHP	BS_3348KB23	methylation score
 independent-specimens.methyl.relapse.tsv	PT_DVXE38EX	NA	BS_FGT1HY56	BS_FJCG5W3E	same event as RNA pick
-independent-specimens.methyl.relapse.tsv	PT_NME1D79F	NA	BS_G61KHHGG	NA	participant removed
 independent-specimens.methyl.relapse.tsv	PT_FWWRWTV2	NA	BS_H1YVXKC0	BS_908AZ1XQ	methylation score
 independent-specimens.methyl.relapse.tsv	PT_0J07HTRF	NA	BS_HB6Y8Y2A	BS_BE9VKEJP	methylation score
 independent-specimens.methyl.relapse.tsv	PT_4W0BP7F3	NA	BS_JDAF806P	BS_26Q3RNP6	methylation score
@@ -527,20 +361,15 @@ independent-specimens.methyl.relapse.tsv	PT_D6AJHDST	NA	BS_TDXY6H8G	BS_YYQBP148	
 independent-specimens.methyl.relapse.tsv	PT_AQWDQW27	NA	BS_TT0R88ZT	BS_FGFXGS44	methylation score
 independent-specimens.methyl.relapse.tsv	PT_DPVW4M1W	NA	BS_V2BZYFY4	BS_8B8KDQJJ	same event as RNA pick
 independent-specimens.methyl.relapse.tsv	PT_PRSP252Y	NA	BS_VNST53WV	BS_DXCHRCF6	same event as RNA pick
-independent-specimens.methyl.relapse.tsv	PT_1N6ATKJS	NA	BS_WDE40ZAY	NA	participant removed
 independent-specimens.methyl.relapse.tsv	PT_DY2GNA83	NA	BS_WJP330JF	BS_A46S5GG6	methylation score
 independent-specimens.methyl.relapse.tsv	PT_G1EVC9DA	NA	BS_WNGTPP3E	BS_X4W7RWVN	same event as RNA pick
-independent-specimens.methyl.relapse.tsv	PT_NS7A3YXQ	NA	BS_WPNFMPYD	NA	participant removed
-independent-specimens.methyl.relapse.tsv	PT_DS0HZCSD	NA	BS_WX2BE8KZ	NA	participant removed
 independent-specimens.methyl.relapse.tsv	PT_1JP2ANQK	NA	BS_XP53Q0KM	BS_B70XXJRP	same event as RNA pick
-independent-specimens.methyl.relapse.tsv	PT_2MVB33S1	NA	BS_YEJ0SYES	NA	participant removed
 independent-specimens.methyl.relapse.tsv	PT_C1RDBCVM	NA	BS_YJZKM7PD	BS_1ZTSEGTW	same event as RNA pick
 independent-specimens.methyl.relapse.tsv	PT_J50NZYZF	NA	BS_YQR6Q53H	BS_ND6FZ65Y	same event as RNA pick
 independent-specimens.methyl.relapse.tsv	PT_19GCSK2S	NA	BS_YVWA1G4P	BS_E9PJZ7VC	methylation score
 independent-specimens.methyl.relapse.tsv	PT_3D74J8RZ	NA	BS_Z8BJAPNR	BS_J68XEJAD	methylation score
 independent-specimens.methyl.relapse.tsv	PT_PKYY553K	NA	BS_ZH2V8YQH	BS_VB39JC7F	methylation score
 independent-specimens.methyl.relapse.tsv	PT_B2KF59PQ	NA	BS_ZNPPWNFE	BS_FR4K7JTC	same event as RNA pick
-independent-specimens.methyl.relapse.tsv	PT_6512WHW7	NA	BS_ZW5K42J8	NA	participant removed
 independent-specimens.rnaseq.primary-plus-pre-release.tsv	PT_YJY2QXDM	NA	BS_1EPBB086	BS_S8J3E922	tie-break
 independent-specimens.rnaseq.primary-plus-pre-release.tsv	PT_VREE80NP	NA	BS_1VVNM00A	BS_ZJZXDPTP	RNA library
 independent-specimens.rnaseq.primary-plus-pre-release.tsv	PT_9DMMZ08D	NA	BS_44A3ES23	BS_3V3KE3VT	tie-break
@@ -1701,7 +1530,9 @@ independent-specimens.rnaseqpanel.relapse.tsv	A7RK	NA	TCGA-TQ-A7RK-02A-11R-A36H-
 independent-specimens.wgs.primary-plus.eachcohort.tsv	PT_C5FKRB1P	PBTA	BS_0AK4F99X	BS_Z64NEPNE	tie-break
 independent-specimens.wgs.primary-plus.eachcohort.tsv	PT_7JQ24F35	PBTA	BS_1135HC0V,BS_895FJ34T	BS_1135HC0V,BS_WD7AQV83	tie-break
 independent-specimens.wgs.primary-plus.eachcohort.tsv	PT_YM51XZH0	PBTA	BS_1RS20EMZ	BS_H04BZP9Q	tie-break
+independent-specimens.wgs.primary-plus.eachcohort.tsv	PT_DPVW4M1W	PBTA	BS_1Y62MR17	BS_SQSH5G7A	event with RNA
 independent-specimens.wgs.primary-plus.eachcohort.tsv	PT_MNZ23MYQ	PBTA	BS_28H882Z1	BS_QGP8K85Y	tie-break
+independent-specimens.wgs.primary-plus.eachcohort.tsv	PT_BTS1T9E8	PBTA	BS_3X3951CM	BS_PPQG9YYR	event with RNA
 independent-specimens.wgs.primary-plus.eachcohort.tsv	PT_M72FHJXN	PBTA	BS_4N387B0K	BS_HNJYWYPY	tie-break
 independent-specimens.wgs.primary-plus.eachcohort.tsv	PT_C52RFPB9	PBTA	BS_4NFFJ9XE	BS_02VZJ0QK	tie-break
 independent-specimens.wgs.primary-plus.eachcohort.tsv	PT_BXXZE0CQ	PBTA	BS_4XMJCADX	BS_ZXP6G6WS	tie-break
@@ -1714,14 +1545,16 @@ independent-specimens.wgs.primary-plus.eachcohort.tsv	PT_6MWPJ96F	PBTA	BS_6GV08H
 independent-specimens.wgs.primary-plus.eachcohort.tsv	PT_NESAQHB1	PBTA	BS_6TMPZKSZ	BS_KJTW1RBN	tie-break
 independent-specimens.wgs.primary-plus.eachcohort.tsv	PT_DY2GNA83	PBTA	BS_7D5JNF95	BS_C08DKZFP	tie-break
 independent-specimens.wgs.primary-plus.eachcohort.tsv	PT_X79W5C99	PBTA	BS_7J01W8XQ	BS_P4N9P7VP	tie-break
-independent-specimens.wgs.primary-plus.eachcohort.tsv	PT_4HPR047B	PBTA	BS_7RZSS2ES	BS_45RN2DEY	tie-break
+independent-specimens.wgs.primary-plus.eachcohort.tsv	PT_4HPR047B	PBTA	BS_7RZSS2ES	BS_45RN2DEY	event with RNA
 independent-specimens.wgs.primary-plus.eachcohort.tsv	PT_9CQA1W10	PBTA	BS_8371H4Y5	BS_V9PD54MA	tie-break
 independent-specimens.wgs.primary-plus.eachcohort.tsv	PT_HP7WQNW4	PBTA	BS_85J1DDJS	BS_SG37096X	tie-break
 independent-specimens.wgs.primary-plus.eachcohort.tsv	PT_FSPYCARW	PBTA	BS_8RY3JEYQ	BS_RJ0YDAGQ	tie-break
 independent-specimens.wgs.primary-plus.eachcohort.tsv	PT_DNAJYFZT	PBTA	BS_8XJJVBQP	BS_EJ1H9PZY	tie-break
+independent-specimens.wgs.primary-plus.eachcohort.tsv	PT_4NVTPQ65	PBTA	BS_923BXNR2	BS_JW4M16YF	event with RNA
 independent-specimens.wgs.primary-plus.eachcohort.tsv	PT_287JKJ5R	PBTA	BS_9ANMMYJS	BS_B9V9296D	tie-break
 independent-specimens.wgs.primary-plus.eachcohort.tsv	PT_QD6KKKJH	PBTA	BS_9BN45DFK	BS_B91XGSA5	tie-break
 independent-specimens.wgs.primary-plus.eachcohort.tsv	PT_95S99RWE	PBTA	BS_9D7YPY72	BS_HYGK88B0	tie-break
+independent-specimens.wgs.primary-plus.eachcohort.tsv	PT_KBFM551M	PBTA	BS_9P4NDTKJ	BS_M0B42FPR	event with RNA
 independent-specimens.wgs.primary-plus.eachcohort.tsv	PT_CWXSP19D	PBTA	BS_9SCKREF1	BS_RA7XE3MS	tie-break
 independent-specimens.wgs.primary-plus.eachcohort.tsv	PT_T0MRCE9A	PBTA	BS_9WNRPT1P	BS_B3JHHP3X	tie-break
 independent-specimens.wgs.primary-plus.eachcohort.tsv	PT_F0CH8F8M	PBTA	BS_AED5JAXC	BS_Z728T3ME	tie-break
@@ -1733,6 +1566,7 @@ independent-specimens.wgs.primary-plus.eachcohort.tsv	PT_DH8A0SNQ	PBTA	BS_BYJDRX
 independent-specimens.wgs.primary-plus.eachcohort.tsv	PT_YJVYZM0H	PBTA	BS_DHVDNH44	BS_DSRV1G64	tie-break
 independent-specimens.wgs.primary-plus.eachcohort.tsv	PT_3D74J8RZ	PBTA	BS_E24CBV73,BS_ZAGSN0JY	BS_HGP0PV0D,BS_ZAGSN0JY	tie-break
 independent-specimens.wgs.primary-plus.eachcohort.tsv	PT_8ED5MJR2	PBTA	BS_E91CY318	BS_Z9DSJRTP	tie-break
+independent-specimens.wgs.primary-plus.eachcohort.tsv	PT_1FP0ZWQB	PBTA	BS_EEH04G1F	BS_P5M7K1JD	event with RNA
 independent-specimens.wgs.primary-plus.eachcohort.tsv	PT_9DMMZ08D	PBTA	BS_FVYBGMG1	BS_H174820R	tie-break
 independent-specimens.wgs.primary-plus.eachcohort.tsv	PT_23JJKZPS	PBTA	BS_GKSRM687	BS_8GW9ZD0F	tie-break
 independent-specimens.wgs.primary-plus.eachcohort.tsv	PT_WYXTEG3E	PBTA	BS_H13TBC1X	BS_G9B420R9	tie-break
@@ -1753,22 +1587,24 @@ independent-specimens.wgs.primary-plus.eachcohort.tsv	PT_X8JQPZMN	PBTA	BS_QWY5EK
 independent-specimens.wgs.primary-plus.eachcohort.tsv	PT_SD4RJ57T	PBTA	BS_QZGK1AFS	BS_0NGRECX0	tie-break
 independent-specimens.wgs.primary-plus.eachcohort.tsv	PT_M9XXJ4GR	PBTA	BS_R6CKWZW6	BS_682Z7WH6	tie-break
 independent-specimens.wgs.primary-plus.eachcohort.tsv	PT_2JGWN6EA	PBTA	BS_STETBQHK	BS_X6NW8R6K	tie-break
-independent-specimens.wgs.primary-plus.eachcohort.tsv	PT_R24KKSND	PBTA	BS_T2NDC3EY	BS_2R26GDT2	tie-break
 independent-specimens.wgs.primary-plus.eachcohort.tsv	PT_XRQHMBHB	PBTA	BS_T3AXBKKY	BS_R5G3QP11	tie-break
 independent-specimens.wgs.primary-plus.eachcohort.tsv	PT_062ZW10V	PBTA	BS_V9CJXVFQ	BS_1XSM0T7R	tie-break
 independent-specimens.wgs.primary-plus.eachcohort.tsv	PT_8FBR94AD	PBTA	BS_VGQXHHWP	BS_1K6WJ1D3	tie-break
 independent-specimens.wgs.primary-plus.eachcohort.tsv	PT_D6AJHDST	PBTA	BS_WCEE5B97	BS_SQMBER92	tie-break
-independent-specimens.wgs.primary-plus.eachcohort.tsv	PT_PRSP252Y	PBTA	BS_X4W33YT2	BS_2N53HYFM	tie-break
+independent-specimens.wgs.primary-plus.eachcohort.tsv	PT_PRSP252Y	PBTA	BS_X4W33YT2	BS_2N53HYFM	event with RNA
 independent-specimens.wgs.primary-plus.eachcohort.tsv	PT_C5EZXTB6	PBTA	BS_X5TZF3YJ	BS_KR9ADY5S	tie-break
 independent-specimens.wgs.primary-plus.eachcohort.tsv	PT_CSKHQB16	PBTA	BS_X6H86RTA	BS_KQRAHH6Y	tie-break
 independent-specimens.wgs.primary-plus.eachcohort.tsv	PT_NYXTSK8K	PBTA	BS_XFEENE1Q	BS_4T3J92HK	tie-break
 independent-specimens.wgs.primary-plus.eachcohort.tsv	PT_ESWK06KQ	PBTA	BS_Z02ENZZ1	BS_2D0J8W64	tie-break
 independent-specimens.wgs.primary-plus.eachcohort.tsv	PT_3AR6AW9N	PBTA	BS_Z36ZZZ9N	BS_GM6P267S	tie-break
+independent-specimens.wgs.primary-plus.eachcohort.tsv	PT_J6CREPMB	PBTA	BS_ZM9SHRR0	BS_FVX5BSXD	event with RNA
 independent-specimens.wgs.primary-plus.eachcohort.tsv	PT_ME64S267	PBTA	BS_ZSY7YJP8	BS_T5XJE9H7	tie-break
 independent-specimens.wgs.primary-plus.tsv	PT_C5FKRB1P	NA	BS_0AK4F99X	BS_Z64NEPNE	tie-break
 independent-specimens.wgs.primary-plus.tsv	PT_48WWMAAG	NA	BS_12BB065J	BS_0QESMKKG	tie-break
 independent-specimens.wgs.primary-plus.tsv	PT_YM51XZH0	NA	BS_1RS20EMZ	BS_H04BZP9Q	tie-break
+independent-specimens.wgs.primary-plus.tsv	PT_DPVW4M1W	NA	BS_1Y62MR17	BS_SQSH5G7A	event with RNA
 independent-specimens.wgs.primary-plus.tsv	PT_MNZ23MYQ	NA	BS_28H882Z1	BS_QGP8K85Y	tie-break
+independent-specimens.wgs.primary-plus.tsv	PT_BTS1T9E8	NA	BS_3X3951CM	BS_PPQG9YYR	event with RNA
 independent-specimens.wgs.primary-plus.tsv	PT_M72FHJXN	NA	BS_4N387B0K	BS_HNJYWYPY	tie-break
 independent-specimens.wgs.primary-plus.tsv	PT_C52RFPB9	NA	BS_4NFFJ9XE	BS_02VZJ0QK	tie-break
 independent-specimens.wgs.primary-plus.tsv	PT_BXXZE0CQ	NA	BS_4XMJCADX	BS_ZXP6G6WS	tie-break
@@ -1781,32 +1617,35 @@ independent-specimens.wgs.primary-plus.tsv	PT_6MWPJ96F	NA	BS_6GV08HTE	BS_M8EBKZD
 independent-specimens.wgs.primary-plus.tsv	PT_NESAQHB1	NA	BS_6TMPZKSZ	BS_KJTW1RBN	tie-break
 independent-specimens.wgs.primary-plus.tsv	PT_DY2GNA83	NA	BS_7D5JNF95	BS_C08DKZFP	tie-break
 independent-specimens.wgs.primary-plus.tsv	PT_X79W5C99	NA	BS_7J01W8XQ	BS_P4N9P7VP	tie-break
-independent-specimens.wgs.primary-plus.tsv	PT_4HPR047B	NA	BS_7RZSS2ES	BS_45RN2DEY	tie-break
+independent-specimens.wgs.primary-plus.tsv	PT_4HPR047B	NA	BS_7RZSS2ES	BS_45RN2DEY	event with RNA
 independent-specimens.wgs.primary-plus.tsv	PT_9CQA1W10	NA	BS_8371H4Y5	BS_V9PD54MA	tie-break
 independent-specimens.wgs.primary-plus.tsv	PT_HP7WQNW4	NA	BS_85J1DDJS	BS_SG37096X	tie-break
 independent-specimens.wgs.primary-plus.tsv	PT_FSPYCARW	NA	BS_8RY3JEYQ	BS_RJ0YDAGQ	tie-break
 independent-specimens.wgs.primary-plus.tsv	PT_DNAJYFZT	NA	BS_8XJJVBQP	BS_EJ1H9PZY	tie-break
+independent-specimens.wgs.primary-plus.tsv	PT_4NVTPQ65	NA	BS_923BXNR2	BS_JW4M16YF	event with RNA
 independent-specimens.wgs.primary-plus.tsv	PT_S4YNE17X	NA	BS_93BV8AY9	BS_CRKBDAYZ	tie-break
 independent-specimens.wgs.primary-plus.tsv	PT_287JKJ5R	NA	BS_9ANMMYJS	BS_B9V9296D	tie-break
 independent-specimens.wgs.primary-plus.tsv	PT_QD6KKKJH	NA	BS_9BN45DFK	BS_B91XGSA5	tie-break
 independent-specimens.wgs.primary-plus.tsv	PT_95S99RWE	NA	BS_9D7YPY72	BS_HYGK88B0	tie-break
+independent-specimens.wgs.primary-plus.tsv	PT_KBFM551M	NA	BS_9P4NDTKJ	BS_M0B42FPR	event with RNA
 independent-specimens.wgs.primary-plus.tsv	PT_CWXSP19D	NA	BS_9SCKREF1	BS_RA7XE3MS	tie-break
 independent-specimens.wgs.primary-plus.tsv	PT_T0MRCE9A	NA	BS_9WNRPT1P	BS_B3JHHP3X	tie-break
 independent-specimens.wgs.primary-plus.tsv	PT_9PJR0ZK7	NA	BS_A1DV9T7G	BS_WH8KWW5J	tie-break
 independent-specimens.wgs.primary-plus.tsv	PT_F0CH8F8M	NA	BS_AED5JAXC	BS_Z728T3ME	tie-break
 independent-specimens.wgs.primary-plus.tsv	PT_B2KF59PQ	NA	BS_AHKEJ0E3	BS_NZ5TFBFX	tie-break
 independent-specimens.wgs.primary-plus.tsv	PT_MYNKT1TK	NA	BS_ATN1ZVEX	BS_HT74FBJ2	tie-break
-independent-specimens.wgs.primary-plus.tsv	PT_K18Z7QK3	NA	BS_AW1G0X6Y	BS_A6P809SK	tie-break
 independent-specimens.wgs.primary-plus.tsv	PT_JBYZJRNM	NA	BS_BP8A42GM	BS_VYDJK425	tie-break
 independent-specimens.wgs.primary-plus.tsv	PT_KTRJ8TFY	NA	BS_BQ81D2BP	BS_3VKW5988	tie-break
 independent-specimens.wgs.primary-plus.tsv	PT_DH8A0SNQ	NA	BS_BYJDRXMK	BS_B5Z2XV03	tie-break
 independent-specimens.wgs.primary-plus.tsv	PT_YJVYZM0H	NA	BS_DHVDNH44	BS_DSRV1G64	tie-break
 independent-specimens.wgs.primary-plus.tsv	PT_3D74J8RZ	NA	BS_E24CBV73	BS_ZAGSN0JY	tie-break
 independent-specimens.wgs.primary-plus.tsv	PT_8ED5MJR2	NA	BS_E91CY318	BS_Z9DSJRTP	tie-break
+independent-specimens.wgs.primary-plus.tsv	PT_1FP0ZWQB	NA	BS_EEH04G1F	BS_P5M7K1JD	event with RNA
 independent-specimens.wgs.primary-plus.tsv	PT_R635HCWF	NA	BS_F26AAE9K	BS_A56NFNSJ	tie-break
 independent-specimens.wgs.primary-plus.tsv	PT_9DMMZ08D	NA	BS_FVYBGMG1	BS_H174820R	tie-break
 independent-specimens.wgs.primary-plus.tsv	PT_23JJKZPS	NA	BS_GKSRM687	BS_8GW9ZD0F	tie-break
-independent-specimens.wgs.primary-plus.tsv	PT_B7BBE5DV	NA	BS_GWFCD8MA	BS_F0HZ7VMV	tie-break
+independent-specimens.wgs.primary-plus.tsv	PT_7HGY5W67	NA	BS_GPPREVAD	BS_5NK9RCM7	event with RNA
+independent-specimens.wgs.primary-plus.tsv	PT_B7BBE5DV	NA	BS_GWFCD8MA	BS_F0HZ7VMV	event with RNA
 independent-specimens.wgs.primary-plus.tsv	PT_WYXTEG3E	NA	BS_H13TBC1X	BS_G9B420R9	tie-break
 independent-specimens.wgs.primary-plus.tsv	PT_Y572BRC1	NA	BS_JA3XXP1Y	BS_J037K4BM	tie-break
 independent-specimens.wgs.primary-plus.tsv	PT_9GKVQ9QS	NA	BS_JRFVST47	BS_3Z40EZHD	tie-break
@@ -1822,21 +1661,20 @@ independent-specimens.wgs.primary-plus.tsv	PT_E7A9ABJT	NA	BS_P4F7BTR8	BS_77YYHA0
 independent-specimens.wgs.primary-plus.tsv	PT_ZFKQKGME	NA	BS_PTW3FZXK	BS_BDHJ5CXX	tie-break
 independent-specimens.wgs.primary-plus.tsv	PT_X8SK8120	NA	BS_Q1NTEF8V	BS_SNC5WMVN	tie-break
 independent-specimens.wgs.primary-plus.tsv	PT_X8JQPZMN	NA	BS_QWY5EKXD	BS_XMDPQQ4M	tie-break
-independent-specimens.wgs.primary-plus.tsv	PT_1VQWQ0TC	NA	BS_QXZTRMWM	BS_D94ZCKWJ	tie-break
 independent-specimens.wgs.primary-plus.tsv	PT_SD4RJ57T	NA	BS_QZGK1AFS	BS_0NGRECX0	tie-break
 independent-specimens.wgs.primary-plus.tsv	PT_M9XXJ4GR	NA	BS_R6CKWZW6	BS_682Z7WH6	tie-break
 independent-specimens.wgs.primary-plus.tsv	PT_2JGWN6EA	NA	BS_STETBQHK	BS_X6NW8R6K	tie-break
-independent-specimens.wgs.primary-plus.tsv	PT_R24KKSND	NA	BS_T2NDC3EY	BS_2R26GDT2	tie-break
 independent-specimens.wgs.primary-plus.tsv	PT_XRQHMBHB	NA	BS_T3AXBKKY	BS_R5G3QP11	tie-break
 independent-specimens.wgs.primary-plus.tsv	PT_062ZW10V	NA	BS_V9CJXVFQ	BS_1XSM0T7R	tie-break
 independent-specimens.wgs.primary-plus.tsv	PT_8FBR94AD	NA	BS_VGQXHHWP	BS_1K6WJ1D3	tie-break
 independent-specimens.wgs.primary-plus.tsv	PT_D6AJHDST	NA	BS_WCEE5B97	BS_SQMBER92	tie-break
-independent-specimens.wgs.primary-plus.tsv	PT_PRSP252Y	NA	BS_X4W33YT2	BS_2N53HYFM	tie-break
+independent-specimens.wgs.primary-plus.tsv	PT_PRSP252Y	NA	BS_X4W33YT2	BS_2N53HYFM	event with RNA
 independent-specimens.wgs.primary-plus.tsv	PT_C5EZXTB6	NA	BS_X5TZF3YJ	BS_KR9ADY5S	tie-break
 independent-specimens.wgs.primary-plus.tsv	PT_CSKHQB16	NA	BS_X6H86RTA	BS_KQRAHH6Y	tie-break
 independent-specimens.wgs.primary-plus.tsv	PT_NYXTSK8K	NA	BS_XFEENE1Q	BS_4T3J92HK	tie-break
 independent-specimens.wgs.primary-plus.tsv	PT_ESWK06KQ	NA	BS_Z02ENZZ1	BS_2D0J8W64	tie-break
 independent-specimens.wgs.primary-plus.tsv	PT_3AR6AW9N	NA	BS_Z36ZZZ9N	BS_GM6P267S	tie-break
+independent-specimens.wgs.primary-plus.tsv	PT_J6CREPMB	NA	BS_ZM9SHRR0	BS_FVX5BSXD	event with RNA
 independent-specimens.wgs.primary-plus.tsv	PT_ME64S267	NA	BS_ZSY7YJP8	BS_T5XJE9H7	tie-break
 independent-specimens.wgs.primary.eachcohort.tsv	PT_C5FKRB1P	PBTA	BS_0AK4F99X	BS_Z64NEPNE	tie-break
 independent-specimens.wgs.primary.eachcohort.tsv	PT_7JQ24F35	PBTA	BS_1135HC0V,BS_895FJ34T	BS_1135HC0V,BS_WD7AQV83	tie-break
@@ -1845,17 +1683,20 @@ independent-specimens.wgs.primary.eachcohort.tsv	PT_EYWDFKA7	PBTA	BS_5S8VXASX	BS
 independent-specimens.wgs.primary.eachcohort.tsv	PT_TXFYRDP4	PBTA	BS_5Z4XQC9X	BS_QTEWYN0M	tie-break
 independent-specimens.wgs.primary.eachcohort.tsv	PT_6MWPJ96F	PBTA	BS_6GV08HTE	BS_M8EBKZDG	tie-break
 independent-specimens.wgs.primary.eachcohort.tsv	PT_NESAQHB1	PBTA	BS_6TMPZKSZ	BS_KJTW1RBN	tie-break
-independent-specimens.wgs.primary.eachcohort.tsv	PT_4HPR047B	PBTA	BS_7RZSS2ES	BS_45RN2DEY	tie-break
+independent-specimens.wgs.primary.eachcohort.tsv	PT_4HPR047B	PBTA	BS_7RZSS2ES	BS_45RN2DEY	event with RNA
+independent-specimens.wgs.primary.eachcohort.tsv	PT_4NVTPQ65	PBTA	BS_923BXNR2	BS_JW4M16YF	event with RNA
 independent-specimens.wgs.primary.eachcohort.tsv	PT_QD6KKKJH	PBTA	BS_9BN45DFK	BS_B91XGSA5	tie-break
+independent-specimens.wgs.primary.eachcohort.tsv	PT_KBFM551M	PBTA	BS_9P4NDTKJ	BS_M0B42FPR	event with RNA
 independent-specimens.wgs.primary.eachcohort.tsv	PT_CWXSP19D	PBTA	BS_9SCKREF1	BS_RA7XE3MS	tie-break
 independent-specimens.wgs.primary.eachcohort.tsv	PT_KTRJ8TFY	PBTA	BS_BQ81D2BP	BS_3VKW5988	tie-break
+independent-specimens.wgs.primary.eachcohort.tsv	PT_1FP0ZWQB	PBTA	BS_EEH04G1F	BS_P5M7K1JD	event with RNA
 independent-specimens.wgs.primary.eachcohort.tsv	PT_9DMMZ08D	PBTA	BS_FVYBGMG1	BS_H174820R	tie-break
 independent-specimens.wgs.primary.eachcohort.tsv	PT_9GKVQ9QS	PBTA	BS_JRFVST47	BS_3Z40EZHD	tie-break
 independent-specimens.wgs.primary.eachcohort.tsv	PT_6MB6RED3	PBTA	BS_K14VJ1E3	BS_GJFBA5W4	tie-break
 independent-specimens.wgs.primary.eachcohort.tsv	PT_M9XXJ4GR	PBTA	BS_R6CKWZW6	BS_682Z7WH6	tie-break
-independent-specimens.wgs.primary.eachcohort.tsv	PT_R24KKSND	PBTA	BS_T2NDC3EY	BS_2R26GDT2	tie-break
 independent-specimens.wgs.primary.eachcohort.tsv	PT_XRQHMBHB	PBTA	BS_T3AXBKKY	BS_R5G3QP11	tie-break
 independent-specimens.wgs.primary.eachcohort.tsv	PT_CSKHQB16	PBTA	BS_X6H86RTA	BS_KQRAHH6Y	tie-break
+independent-specimens.wgs.primary.eachcohort.tsv	PT_J6CREPMB	PBTA	BS_ZM9SHRR0	BS_FVX5BSXD	event with RNA
 independent-specimens.wgs.primary.tsv	PT_C5FKRB1P	NA	BS_0AK4F99X	BS_Z64NEPNE	tie-break
 independent-specimens.wgs.primary.tsv	PT_48WWMAAG	NA	BS_12BB065J	BS_0QESMKKG	tie-break
 independent-specimens.wgs.primary.tsv	PT_BXXZE0CQ	NA	BS_4XMJCADX	BS_ZXP6G6WS	tie-break
@@ -1863,23 +1704,29 @@ independent-specimens.wgs.primary.tsv	PT_EYWDFKA7	NA	BS_5S8VXASX	BS_DAEM3WRX	tie
 independent-specimens.wgs.primary.tsv	PT_TXFYRDP4	NA	BS_5Z4XQC9X	BS_QTEWYN0M	tie-break
 independent-specimens.wgs.primary.tsv	PT_6MWPJ96F	NA	BS_6GV08HTE	BS_M8EBKZDG	tie-break
 independent-specimens.wgs.primary.tsv	PT_NESAQHB1	NA	BS_6TMPZKSZ	BS_KJTW1RBN	tie-break
-independent-specimens.wgs.primary.tsv	PT_4HPR047B	NA	BS_7RZSS2ES	BS_45RN2DEY	tie-break
+independent-specimens.wgs.primary.tsv	PT_4HPR047B	NA	BS_7RZSS2ES	BS_45RN2DEY	event with RNA
+independent-specimens.wgs.primary.tsv	PT_4NVTPQ65	NA	BS_923BXNR2	BS_JW4M16YF	event with RNA
 independent-specimens.wgs.primary.tsv	PT_S4YNE17X	NA	BS_93BV8AY9	BS_CRKBDAYZ	tie-break
 independent-specimens.wgs.primary.tsv	PT_QD6KKKJH	NA	BS_9BN45DFK	BS_B91XGSA5	tie-break
+independent-specimens.wgs.primary.tsv	PT_KBFM551M	NA	BS_9P4NDTKJ	BS_M0B42FPR	event with RNA
 independent-specimens.wgs.primary.tsv	PT_CWXSP19D	NA	BS_9SCKREF1	BS_RA7XE3MS	tie-break
 independent-specimens.wgs.primary.tsv	PT_KTRJ8TFY	NA	BS_BQ81D2BP	BS_3VKW5988	tie-break
+independent-specimens.wgs.primary.tsv	PT_1FP0ZWQB	NA	BS_EEH04G1F	BS_P5M7K1JD	event with RNA
 independent-specimens.wgs.primary.tsv	PT_9DMMZ08D	NA	BS_FVYBGMG1	BS_H174820R	tie-break
 independent-specimens.wgs.primary.tsv	PT_9GKVQ9QS	NA	BS_JRFVST47	BS_3Z40EZHD	tie-break
 independent-specimens.wgs.primary.tsv	PT_6MB6RED3	NA	BS_K14VJ1E3	BS_GJFBA5W4	tie-break
 independent-specimens.wgs.primary.tsv	PT_M9XXJ4GR	NA	BS_R6CKWZW6	BS_682Z7WH6	tie-break
-independent-specimens.wgs.primary.tsv	PT_R24KKSND	NA	BS_T2NDC3EY	BS_2R26GDT2	tie-break
 independent-specimens.wgs.primary.tsv	PT_XRQHMBHB	NA	BS_T3AXBKKY	BS_R5G3QP11	tie-break
 independent-specimens.wgs.primary.tsv	PT_CSKHQB16	NA	BS_X6H86RTA	BS_KQRAHH6Y	tie-break
+independent-specimens.wgs.primary.tsv	PT_J6CREPMB	NA	BS_ZM9SHRR0	BS_FVX5BSXD	event with RNA
+independent-specimens.wgs.relapse.eachcohort.tsv	PT_GHTSGFCT	PBTA	BS_04WYH6JX	BS_KYVZWYMS	event with RNA
 independent-specimens.wgs.relapse.eachcohort.tsv	PT_KZ56XHJT	PBTA	BS_0ATJ22QA	BS_X5VN0FW0	tie-break
 independent-specimens.wgs.relapse.eachcohort.tsv	PT_9S6WMQ92	PBTA	BS_1CZPVCXR	BS_ZR75EKKX	tie-break
 independent-specimens.wgs.relapse.eachcohort.tsv	PT_YM51XZH0	PBTA	BS_1RS20EMZ	BS_H04BZP9Q	tie-break
+independent-specimens.wgs.relapse.eachcohort.tsv	PT_DPVW4M1W	PBTA	BS_1Y62MR17	BS_SQSH5G7A	event with RNA
 independent-specimens.wgs.relapse.eachcohort.tsv	PT_23NZGSRJ	PBTA	BS_209RV8H2	BS_CCHHH752	tie-break
 independent-specimens.wgs.relapse.eachcohort.tsv	PT_MNZ23MYQ	PBTA	BS_28H882Z1	BS_QGP8K85Y	tie-break
+independent-specimens.wgs.relapse.eachcohort.tsv	PT_BTS1T9E8	PBTA	BS_3X3951CM	BS_PPQG9YYR	event with RNA
 independent-specimens.wgs.relapse.eachcohort.tsv	PT_M72FHJXN	PBTA	BS_4N387B0K	BS_HNJYWYPY	tie-break
 independent-specimens.wgs.relapse.eachcohort.tsv	PT_C52RFPB9	PBTA	BS_4NFFJ9XE	BS_02VZJ0QK	tie-break
 independent-specimens.wgs.relapse.eachcohort.tsv	PT_VREE80NP	PBTA	BS_4XS444TD	BS_QSVRZDQM	tie-break
@@ -1899,19 +1746,20 @@ independent-specimens.wgs.relapse.eachcohort.tsv	PT_F0CH8F8M	PBTA	BS_AED5JAXC	BS
 independent-specimens.wgs.relapse.eachcohort.tsv	PT_19GCSK2S	PBTA	BS_AH252MTC	BS_NXT37ZPA	tie-break
 independent-specimens.wgs.relapse.eachcohort.tsv	PT_NK8A49X5	PBTA	BS_AHAXPFG3	BS_HEJ72V3F	tie-break
 independent-specimens.wgs.relapse.eachcohort.tsv	PT_B2KF59PQ	PBTA	BS_AHKEJ0E3	BS_NZ5TFBFX	tie-break
-independent-specimens.wgs.relapse.eachcohort.tsv	PT_N8W26H19	PBTA	BS_AJAH8KG5	BS_MBYEK6HV	tie-break
+independent-specimens.wgs.relapse.eachcohort.tsv	PT_N8W26H19	PBTA	BS_AJAH8KG5	BS_MBYEK6HV	event with RNA
 independent-specimens.wgs.relapse.eachcohort.tsv	PT_MYNKT1TK	PBTA	BS_ATN1ZVEX	BS_HT74FBJ2	tie-break
+independent-specimens.wgs.relapse.eachcohort.tsv	PT_NJQ26FHN	PBTA	BS_AYR6PJN0	BS_JZ61AA7Z	event with RNA
 independent-specimens.wgs.relapse.eachcohort.tsv	PT_0DWRY9ZX	PBTA	BS_B94PF9E1	BS_ZGSTZCYN	tie-break
 independent-specimens.wgs.relapse.eachcohort.tsv	PT_JBYZJRNM	PBTA	BS_BP8A42GM	BS_VYDJK425	tie-break
-independent-specimens.wgs.relapse.eachcohort.tsv	PT_04V47WFC	PBTA	BS_BY9RMEKY	BS_BHWE8S84	tie-break
+independent-specimens.wgs.relapse.eachcohort.tsv	PT_04V47WFC	PBTA	BS_BY9RMEKY	BS_3E1HC152	tie-break
 independent-specimens.wgs.relapse.eachcohort.tsv	PT_DH8A0SNQ	PBTA	BS_BYJDRXMK	BS_B5Z2XV03	tie-break
 independent-specimens.wgs.relapse.eachcohort.tsv	PT_YJVYZM0H	PBTA	BS_DHVDNH44	BS_DSRV1G64	tie-break
 independent-specimens.wgs.relapse.eachcohort.tsv	PT_3D74J8RZ	PBTA	BS_E24CBV73,BS_ZAGSN0JY	BS_HGP0PV0D,BS_ZAGSN0JY	tie-break
 independent-specimens.wgs.relapse.eachcohort.tsv	PT_8ED5MJR2	PBTA	BS_E91CY318	BS_Z9DSJRTP	tie-break
-independent-specimens.wgs.relapse.eachcohort.tsv	PT_WP871F5S	PBTA	BS_E971M51Z	BS_0S7SKQCR	tie-break
-independent-specimens.wgs.relapse.eachcohort.tsv	PT_DVXE38EX	PBTA	BS_ERRA7V0W	BS_Y386XSV3	tie-break
+independent-specimens.wgs.relapse.eachcohort.tsv	PT_DVXE38EX	PBTA	BS_ERRA7V0W	BS_Y386XSV3	event with RNA
 independent-specimens.wgs.relapse.eachcohort.tsv	PT_HJMP6PH2	PBTA	BS_FHPWYH3X	BS_GXFX6VW1	tie-break
-independent-specimens.wgs.relapse.eachcohort.tsv	PT_S0Q27J13	PBTA	BS_G6KYSGQF	BS_ZXT2J35E	tie-break
+independent-specimens.wgs.relapse.eachcohort.tsv	PT_HHG37M6W	PBTA	BS_FXWGAQQ1	BS_B5T9CFX0	event with RNA
+independent-specimens.wgs.relapse.eachcohort.tsv	PT_S0Q27J13	PBTA	BS_G6KYSGQF	BS_ZXT2J35E	event with RNA
 independent-specimens.wgs.relapse.eachcohort.tsv	PT_23JJKZPS	PBTA	BS_GKSRM687	BS_8GW9ZD0F	tie-break
 independent-specimens.wgs.relapse.eachcohort.tsv	PT_WYXTEG3E	PBTA	BS_H13TBC1X	BS_G9B420R9	tie-break
 independent-specimens.wgs.relapse.eachcohort.tsv	PT_FWWRWTV2	PBTA	BS_HTQ9CT6Q	BS_JHWHDEBK	tie-break
@@ -1926,7 +1774,7 @@ independent-specimens.wgs.relapse.eachcohort.tsv	PT_GQHNA6RE	PBTA	BS_NMZ0DR80	BS
 independent-specimens.wgs.relapse.eachcohort.tsv	PT_ZZRBX5JT	PBTA	BS_NW43TQEW	BS_9N3B3HZB	tie-break
 independent-specimens.wgs.relapse.eachcohort.tsv	PT_T4VN7ZRB	PBTA	BS_P2GA1245	BS_MS63PBQZ	tie-break
 independent-specimens.wgs.relapse.eachcohort.tsv	PT_E7A9ABJT	PBTA	BS_P4F7BTR8	BS_77YYHA02	tie-break
-independent-specimens.wgs.relapse.eachcohort.tsv	PT_C1RDBCVM	PBTA	BS_PT2NF9BZ	BS_1GFA9NF0	tie-break
+independent-specimens.wgs.relapse.eachcohort.tsv	PT_C1RDBCVM	PBTA	BS_PT2NF9BZ	BS_1GFA9NF0	event with RNA
 independent-specimens.wgs.relapse.eachcohort.tsv	PT_ZFKQKGME	PBTA	BS_PTW3FZXK	BS_BDHJ5CXX	tie-break
 independent-specimens.wgs.relapse.eachcohort.tsv	PT_X8SK8120	PBTA	BS_Q1NTEF8V	BS_SNC5WMVN	tie-break
 independent-specimens.wgs.relapse.eachcohort.tsv	PT_962TCBVR	PBTA	BS_Q3ANJDVG	BS_ME97J1GA	tie-break
@@ -1935,22 +1783,25 @@ independent-specimens.wgs.relapse.eachcohort.tsv	PT_X8JQPZMN	PBTA	BS_QWY5EKXD	BS
 independent-specimens.wgs.relapse.eachcohort.tsv	PT_SD4RJ57T	PBTA	BS_QZGK1AFS	BS_0NGRECX0	tie-break
 independent-specimens.wgs.relapse.eachcohort.tsv	PT_2JGWN6EA	PBTA	BS_STETBQHK	BS_X6NW8R6K	tie-break
 independent-specimens.wgs.relapse.eachcohort.tsv	PT_GTHZF21E	PBTA	BS_T3WNX1E2	BS_Z7806Z75	tie-break
-independent-specimens.wgs.relapse.eachcohort.tsv	PT_3A2Q62RD	PBTA	BS_T8BPW0XD	BS_GG98K7W0	tie-break
+independent-specimens.wgs.relapse.eachcohort.tsv	PT_3A2Q62RD	PBTA	BS_T8BPW0XD	BS_GG98K7W0	event with RNA
 independent-specimens.wgs.relapse.eachcohort.tsv	PT_062ZW10V	PBTA	BS_V9CJXVFQ	BS_1XSM0T7R	tie-break
 independent-specimens.wgs.relapse.eachcohort.tsv	PT_8FBR94AD	PBTA	BS_VGQXHHWP	BS_1K6WJ1D3	tie-break
 independent-specimens.wgs.relapse.eachcohort.tsv	PT_D6AJHDST	PBTA	BS_WCEE5B97	BS_SQMBER92	tie-break
-independent-specimens.wgs.relapse.eachcohort.tsv	PT_PRSP252Y	PBTA	BS_X4W33YT2	BS_2N53HYFM	tie-break
+independent-specimens.wgs.relapse.eachcohort.tsv	PT_PRSP252Y	PBTA	BS_X4W33YT2	BS_2N53HYFM	event with RNA
 independent-specimens.wgs.relapse.eachcohort.tsv	PT_C5EZXTB6	PBTA	BS_X5TZF3YJ	BS_KR9ADY5S	tie-break
 independent-specimens.wgs.relapse.eachcohort.tsv	PT_3WA7SBQ6	PBTA	BS_XB34VS6P	BS_2F8PFTW5	tie-break
 independent-specimens.wgs.relapse.eachcohort.tsv	PT_NYXTSK8K	PBTA	BS_XFEENE1Q	BS_4T3J92HK	tie-break
 independent-specimens.wgs.relapse.eachcohort.tsv	PT_ESWK06KQ	PBTA	BS_Z02ENZZ1	BS_2D0J8W64	tie-break
 independent-specimens.wgs.relapse.eachcohort.tsv	PT_3AR6AW9N	PBTA	BS_Z36ZZZ9N	BS_GM6P267S	tie-break
 independent-specimens.wgs.relapse.eachcohort.tsv	PT_ME64S267	PBTA	BS_ZSY7YJP8	BS_T5XJE9H7	tie-break
+independent-specimens.wgs.relapse.tsv	PT_GHTSGFCT	NA	BS_04WYH6JX	BS_KYVZWYMS	event with RNA
 independent-specimens.wgs.relapse.tsv	PT_KZ56XHJT	NA	BS_0ATJ22QA	BS_X5VN0FW0	tie-break
 independent-specimens.wgs.relapse.tsv	PT_9S6WMQ92	NA	BS_1CZPVCXR	BS_ZR75EKKX	tie-break
 independent-specimens.wgs.relapse.tsv	PT_YM51XZH0	NA	BS_1RS20EMZ	BS_H04BZP9Q	tie-break
+independent-specimens.wgs.relapse.tsv	PT_DPVW4M1W	NA	BS_1Y62MR17	BS_SQSH5G7A	event with RNA
 independent-specimens.wgs.relapse.tsv	PT_23NZGSRJ	NA	BS_209RV8H2	BS_CCHHH752	tie-break
 independent-specimens.wgs.relapse.tsv	PT_MNZ23MYQ	NA	BS_28H882Z1	BS_QGP8K85Y	tie-break
+independent-specimens.wgs.relapse.tsv	PT_BTS1T9E8	NA	BS_3X3951CM	BS_PPQG9YYR	event with RNA
 independent-specimens.wgs.relapse.tsv	PT_M72FHJXN	NA	BS_4N387B0K	BS_HNJYWYPY	tie-break
 independent-specimens.wgs.relapse.tsv	PT_C52RFPB9	NA	BS_4NFFJ9XE	BS_02VZJ0QK	tie-break
 independent-specimens.wgs.relapse.tsv	PT_VREE80NP	NA	BS_4XS444TD	BS_QSVRZDQM	tie-break
@@ -1969,22 +1820,24 @@ independent-specimens.wgs.relapse.tsv	PT_F0CH8F8M	NA	BS_AED5JAXC	BS_Z728T3ME	tie
 independent-specimens.wgs.relapse.tsv	PT_19GCSK2S	NA	BS_AH252MTC	BS_NXT37ZPA	tie-break
 independent-specimens.wgs.relapse.tsv	PT_NK8A49X5	NA	BS_AHAXPFG3	BS_HEJ72V3F	tie-break
 independent-specimens.wgs.relapse.tsv	PT_B2KF59PQ	NA	BS_AHKEJ0E3	BS_NZ5TFBFX	tie-break
-independent-specimens.wgs.relapse.tsv	PT_N8W26H19	NA	BS_AJAH8KG5	BS_MBYEK6HV	tie-break
+independent-specimens.wgs.relapse.tsv	PT_N8W26H19	NA	BS_AJAH8KG5	BS_MBYEK6HV	event with RNA
 independent-specimens.wgs.relapse.tsv	PT_MYNKT1TK	NA	BS_ATN1ZVEX	BS_HT74FBJ2	tie-break
-independent-specimens.wgs.relapse.tsv	PT_K18Z7QK3	NA	BS_AW1G0X6Y	BS_A6P809SK	tie-break
+independent-specimens.wgs.relapse.tsv	PT_NJQ26FHN	NA	BS_AYR6PJN0	BS_JZ61AA7Z	event with RNA
+independent-specimens.wgs.relapse.tsv	PT_S4YNE17X	NA	BS_B4Z69W5J	BS_D3XVXF05	event with RNA
 independent-specimens.wgs.relapse.tsv	PT_0DWRY9ZX	NA	BS_B94PF9E1	BS_ZGSTZCYN	tie-break
 independent-specimens.wgs.relapse.tsv	PT_JBYZJRNM	NA	BS_BP8A42GM	BS_VYDJK425	tie-break
-independent-specimens.wgs.relapse.tsv	PT_04V47WFC	NA	BS_BY9RMEKY	BS_BHWE8S84	tie-break
+independent-specimens.wgs.relapse.tsv	PT_04V47WFC	NA	BS_BY9RMEKY	BS_3E1HC152	tie-break
 independent-specimens.wgs.relapse.tsv	PT_DH8A0SNQ	NA	BS_BYJDRXMK	BS_B5Z2XV03	tie-break
 independent-specimens.wgs.relapse.tsv	PT_YJVYZM0H	NA	BS_DHVDNH44	BS_DSRV1G64	tie-break
 independent-specimens.wgs.relapse.tsv	PT_3D74J8RZ	NA	BS_E24CBV73	BS_ZAGSN0JY	tie-break
 independent-specimens.wgs.relapse.tsv	PT_8ED5MJR2	NA	BS_E91CY318	BS_Z9DSJRTP	tie-break
-independent-specimens.wgs.relapse.tsv	PT_WP871F5S	NA	BS_E971M51Z	BS_0S7SKQCR	tie-break
-independent-specimens.wgs.relapse.tsv	PT_DVXE38EX	NA	BS_ERRA7V0W	BS_Y386XSV3	tie-break
+independent-specimens.wgs.relapse.tsv	PT_DVXE38EX	NA	BS_ERRA7V0W	BS_Y386XSV3	event with RNA
 independent-specimens.wgs.relapse.tsv	PT_HJMP6PH2	NA	BS_FHPWYH3X	BS_GXFX6VW1	tie-break
-independent-specimens.wgs.relapse.tsv	PT_S0Q27J13	NA	BS_G6KYSGQF	BS_ZXT2J35E	tie-break
+independent-specimens.wgs.relapse.tsv	PT_HHG37M6W	NA	BS_FXWGAQQ1	BS_B5T9CFX0	event with RNA
+independent-specimens.wgs.relapse.tsv	PT_S0Q27J13	NA	BS_G6KYSGQF	BS_ZXT2J35E	event with RNA
 independent-specimens.wgs.relapse.tsv	PT_23JJKZPS	NA	BS_GKSRM687	BS_8GW9ZD0F	tie-break
-independent-specimens.wgs.relapse.tsv	PT_B7BBE5DV	NA	BS_GWFCD8MA	BS_F0HZ7VMV	tie-break
+independent-specimens.wgs.relapse.tsv	PT_7HGY5W67	NA	BS_GPPREVAD	BS_5NK9RCM7	event with RNA
+independent-specimens.wgs.relapse.tsv	PT_B7BBE5DV	NA	BS_GWFCD8MA	BS_F0HZ7VMV	event with RNA
 independent-specimens.wgs.relapse.tsv	PT_WYXTEG3E	NA	BS_H13TBC1X	BS_G9B420R9	tie-break
 independent-specimens.wgs.relapse.tsv	PT_FWWRWTV2	NA	BS_HTQ9CT6Q	BS_JHWHDEBK	tie-break
 independent-specimens.wgs.relapse.tsv	PT_KTRJ8TFY	NA	BS_HYKV2TH9	BS_EE73VE7V	tie-break
@@ -1998,21 +1851,20 @@ independent-specimens.wgs.relapse.tsv	PT_GQHNA6RE	NA	BS_NMZ0DR80	BS_REZP5W7E	tie
 independent-specimens.wgs.relapse.tsv	PT_ZZRBX5JT	NA	BS_NW43TQEW	BS_9N3B3HZB	tie-break
 independent-specimens.wgs.relapse.tsv	PT_T4VN7ZRB	NA	BS_P2GA1245	BS_MS63PBQZ	tie-break
 independent-specimens.wgs.relapse.tsv	PT_E7A9ABJT	NA	BS_P4F7BTR8	BS_77YYHA02	tie-break
-independent-specimens.wgs.relapse.tsv	PT_C1RDBCVM	NA	BS_PT2NF9BZ	BS_1GFA9NF0	tie-break
+independent-specimens.wgs.relapse.tsv	PT_C1RDBCVM	NA	BS_PT2NF9BZ	BS_1GFA9NF0	event with RNA
 independent-specimens.wgs.relapse.tsv	PT_ZFKQKGME	NA	BS_PTW3FZXK	BS_BDHJ5CXX	tie-break
 independent-specimens.wgs.relapse.tsv	PT_X8SK8120	NA	BS_Q1NTEF8V	BS_SNC5WMVN	tie-break
 independent-specimens.wgs.relapse.tsv	PT_962TCBVR	NA	BS_Q3ANJDVG	BS_ME97J1GA	tie-break
 independent-specimens.wgs.relapse.tsv	PT_3KM9W8S8	NA	BS_QR84QJN4	BS_P8FXRTZ2	tie-break
 independent-specimens.wgs.relapse.tsv	PT_X8JQPZMN	NA	BS_QWY5EKXD	BS_XMDPQQ4M	tie-break
-independent-specimens.wgs.relapse.tsv	PT_1VQWQ0TC	NA	BS_QXZTRMWM	BS_D94ZCKWJ	tie-break
 independent-specimens.wgs.relapse.tsv	PT_SD4RJ57T	NA	BS_QZGK1AFS	BS_0NGRECX0	tie-break
 independent-specimens.wgs.relapse.tsv	PT_2JGWN6EA	NA	BS_STETBQHK	BS_X6NW8R6K	tie-break
 independent-specimens.wgs.relapse.tsv	PT_GTHZF21E	NA	BS_T3WNX1E2	BS_Z7806Z75	tie-break
-independent-specimens.wgs.relapse.tsv	PT_3A2Q62RD	NA	BS_T8BPW0XD	BS_GG98K7W0	tie-break
+independent-specimens.wgs.relapse.tsv	PT_3A2Q62RD	NA	BS_T8BPW0XD	BS_GG98K7W0	event with RNA
 independent-specimens.wgs.relapse.tsv	PT_062ZW10V	NA	BS_V9CJXVFQ	BS_1XSM0T7R	tie-break
 independent-specimens.wgs.relapse.tsv	PT_8FBR94AD	NA	BS_VGQXHHWP	BS_1K6WJ1D3	tie-break
 independent-specimens.wgs.relapse.tsv	PT_D6AJHDST	NA	BS_WCEE5B97	BS_SQMBER92	tie-break
-independent-specimens.wgs.relapse.tsv	PT_PRSP252Y	NA	BS_X4W33YT2	BS_2N53HYFM	tie-break
+independent-specimens.wgs.relapse.tsv	PT_PRSP252Y	NA	BS_X4W33YT2	BS_2N53HYFM	event with RNA
 independent-specimens.wgs.relapse.tsv	PT_C5EZXTB6	NA	BS_X5TZF3YJ	BS_KR9ADY5S	tie-break
 independent-specimens.wgs.relapse.tsv	PT_3WA7SBQ6	NA	BS_XB34VS6P	BS_2F8PFTW5	tie-break
 independent-specimens.wgs.relapse.tsv	PT_NYXTSK8K	NA	BS_XFEENE1Q	BS_4T3J92HK	tie-break
@@ -2021,14 +1873,15 @@ independent-specimens.wgs.relapse.tsv	PT_3AR6AW9N	NA	BS_Z36ZZZ9N	BS_GM6P267S	tie
 independent-specimens.wgs.relapse.tsv	PT_ME64S267	NA	BS_ZSY7YJP8	BS_T5XJE9H7	tie-break
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wgs.tsv	PT_C5FKRB1P	PBTA	BS_0AK4F99X	BS_Z64NEPNE	tie-break
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wgs.tsv	PT_YM51XZH0	PBTA	BS_1RS20EMZ	BS_H04BZP9Q	tie-break
+independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wgs.tsv	PT_DPVW4M1W	PBTA	BS_1Y62MR17	BS_SQSH5G7A	event with RNA
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wgs.tsv	PT_MNZ23MYQ	PBTA	BS_28H882Z1	BS_QGP8K85Y	tie-break
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wgs.tsv	PT_S4YNE17X	PBTA	BS_3MYQP7P5	BS_CRKBDAYZ	tie-break
+independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wgs.tsv	PT_BTS1T9E8	PBTA	BS_3X3951CM	BS_PPQG9YYR	event with RNA
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wgs.tsv	PT_M72FHJXN	PBTA	BS_4N387B0K	BS_HNJYWYPY	tie-break
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wgs.tsv	PT_C52RFPB9	PBTA	BS_4NFFJ9XE	BS_02VZJ0QK	tie-break
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wgs.tsv	PT_FKCPVY7V	PBTA	BS_4SCDT7M9	BS_KHJMCFQR	tie-break
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wgs.tsv	PT_BXXZE0CQ	PBTA	BS_4XMJCADX	BS_ZXP6G6WS	tie-break
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wgs.tsv	PT_VREE80NP	PBTA	BS_4XS444TD	BS_QSVRZDQM	tie-break
-independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wgs.tsv	PT_7HGY5W67	PBTA	BS_5NK9RCM7	BS_GPPREVAD	tie-break
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wgs.tsv	PT_EYWDFKA7	PBTA	BS_5S8VXASX	BS_DAEM3WRX	tie-break
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wgs.tsv	PT_TXFYRDP4	PBTA	BS_5Z4XQC9X	BS_QTEWYN0M	tie-break
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wgs.tsv	PT_MGJJBG0T	PBTA	BS_65Q0974Q	BS_H4CR04QB	tie-break
@@ -2038,32 +1891,34 @@ independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wgs.tsv	PT_NESA
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wgs.tsv	PT_DY2GNA83	PBTA	BS_7D5JNF95	BS_C08DKZFP	tie-break
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wgs.tsv	PT_X79W5C99	PBTA	BS_7J01W8XQ	BS_P4N9P7VP	tie-break
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wgs.tsv	PT_1H2REHT2	PBTA	BS_7M7JNG00	BS_96S0VQBN	tie-break
-independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wgs.tsv	PT_4HPR047B	PBTA	BS_7RZSS2ES	BS_45RN2DEY	tie-break
+independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wgs.tsv	PT_4HPR047B	PBTA	BS_7RZSS2ES	BS_45RN2DEY	event with RNA
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wgs.tsv	PT_9CQA1W10	PBTA	BS_8371H4Y5	BS_V9PD54MA	tie-break
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wgs.tsv	PT_HP7WQNW4	PBTA	BS_85J1DDJS	BS_SG37096X	tie-break
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wgs.tsv	PT_7JQ24F35	PBTA	BS_895FJ34T	BS_1135HC0V	tie-break
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wgs.tsv	PT_FSPYCARW	PBTA	BS_8RY3JEYQ	BS_RJ0YDAGQ	tie-break
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wgs.tsv	PT_DNAJYFZT	PBTA	BS_8XJJVBQP	BS_EJ1H9PZY	tie-break
+independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wgs.tsv	PT_4NVTPQ65	PBTA	BS_923BXNR2	BS_JW4M16YF	event with RNA
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wgs.tsv	PT_287JKJ5R	PBTA	BS_9ANMMYJS	BS_B9V9296D	tie-break
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wgs.tsv	PT_QD6KKKJH	PBTA	BS_9BN45DFK	BS_B91XGSA5	tie-break
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wgs.tsv	PT_95S99RWE	PBTA	BS_9D7YPY72	BS_HYGK88B0	tie-break
+independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wgs.tsv	PT_KBFM551M	PBTA	BS_9P4NDTKJ	BS_M0B42FPR	event with RNA
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wgs.tsv	PT_CWXSP19D	PBTA	BS_9SCKREF1	BS_RA7XE3MS	tie-break
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wgs.tsv	PT_T0MRCE9A	PBTA	BS_9WNRPT1P	BS_B3JHHP3X	tie-break
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wgs.tsv	PT_9PJR0ZK7	PBTA	BS_A1DV9T7G	BS_WH8KWW5J	tie-break
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wgs.tsv	PT_F0CH8F8M	PBTA	BS_AED5JAXC	BS_Z728T3ME	tie-break
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wgs.tsv	PT_HA0E85NR	PBTA	BS_AG4BP2PM	BS_AN55105E	tie-break
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wgs.tsv	PT_B2KF59PQ	PBTA	BS_AHKEJ0E3	BS_NZ5TFBFX	tie-break
-independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wgs.tsv	PT_6PJ126FF	PBTA	BS_AMKQKHJ6	BS_05CHNS17	tie-break
+independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wgs.tsv	PT_6PJ126FF	PBTA	BS_AMKQKHJ6	BS_05CHNS17	event with RNA
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wgs.tsv	PT_MYNKT1TK	PBTA	BS_ATN1ZVEX	BS_HT74FBJ2	tie-break
-independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wgs.tsv	PT_K18Z7QK3	PBTA	BS_AW1G0X6Y	BS_A6P809SK	tie-break
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wgs.tsv	PT_JBYZJRNM	PBTA	BS_BP8A42GM	BS_VYDJK425	tie-break
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wgs.tsv	PT_KTRJ8TFY	PBTA	BS_BQ81D2BP	BS_3VKW5988	tie-break
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wgs.tsv	PT_DH8A0SNQ	PBTA	BS_BYJDRXMK	BS_B5Z2XV03	tie-break
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wgs.tsv	PT_YJVYZM0H	PBTA	BS_DHVDNH44	BS_DSRV1G64	tie-break
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wgs.tsv	PT_8ED5MJR2	PBTA	BS_E91CY318	BS_Z9DSJRTP	tie-break
+independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wgs.tsv	PT_1FP0ZWQB	PBTA	BS_EEH04G1F	BS_P5M7K1JD	event with RNA
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wgs.tsv	PT_9DMMZ08D	PBTA	BS_FVYBGMG1	BS_H174820R	tie-break
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wgs.tsv	PT_23JJKZPS	PBTA	BS_GKSRM687	BS_8GW9ZD0F	tie-break
-independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wgs.tsv	PT_B7BBE5DV	PBTA	BS_GWFCD8MA	BS_F0HZ7VMV	tie-break
+independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wgs.tsv	PT_B7BBE5DV	PBTA	BS_GWFCD8MA	BS_F0HZ7VMV	event with RNA
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wgs.tsv	PT_WYXTEG3E	PBTA	BS_H13TBC1X	BS_G9B420R9	tie-break
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wgs.tsv	PT_Y572BRC1	PBTA	BS_JA3XXP1Y	BS_J037K4BM	tie-break
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wgs.tsv	PT_9GKVQ9QS	PBTA	BS_JRFVST47	BS_3Z40EZHD	tie-break
@@ -2080,32 +1935,32 @@ independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wgs.tsv	PT_E7A9
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wgs.tsv	PT_ZFKQKGME	PBTA	BS_PTW3FZXK	BS_BDHJ5CXX	tie-break
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wgs.tsv	PT_X8SK8120	PBTA	BS_Q1NTEF8V	BS_SNC5WMVN	tie-break
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wgs.tsv	PT_X8JQPZMN	PBTA	BS_QWY5EKXD	BS_XMDPQQ4M	tie-break
-independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wgs.tsv	PT_1VQWQ0TC	PBTA	BS_QXZTRMWM	BS_D94ZCKWJ	tie-break
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wgs.tsv	PT_SD4RJ57T	PBTA	BS_QZGK1AFS	BS_0NGRECX0	tie-break
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wgs.tsv	PT_M9XXJ4GR	PBTA	BS_R6CKWZW6	BS_682Z7WH6	tie-break
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wgs.tsv	PT_2JGWN6EA	PBTA	BS_STETBQHK	BS_X6NW8R6K	tie-break
-independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wgs.tsv	PT_R24KKSND	PBTA	BS_T2NDC3EY	BS_2R26GDT2	tie-break
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wgs.tsv	PT_XRQHMBHB	PBTA	BS_T3AXBKKY	BS_R5G3QP11	tie-break
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wgs.tsv	PT_062ZW10V	PBTA	BS_V9CJXVFQ	BS_1XSM0T7R	tie-break
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wgs.tsv	PT_8FBR94AD	PBTA	BS_VGQXHHWP	BS_1K6WJ1D3	tie-break
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wgs.tsv	PT_89HXDTTW	PBTA	BS_VQEKRQ7C	BS_WFPXQ57P	tie-break
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wgs.tsv	PT_D6AJHDST	PBTA	BS_WCEE5B97	BS_SQMBER92	tie-break
-independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wgs.tsv	PT_PRSP252Y	PBTA	BS_X4W33YT2	BS_2N53HYFM	tie-break
+independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wgs.tsv	PT_PRSP252Y	PBTA	BS_X4W33YT2	BS_2N53HYFM	event with RNA
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wgs.tsv	PT_C5EZXTB6	PBTA	BS_X5TZF3YJ	BS_KR9ADY5S	tie-break
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wgs.tsv	PT_CSKHQB16	PBTA	BS_X6H86RTA	BS_KQRAHH6Y	tie-break
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wgs.tsv	PT_NYXTSK8K	PBTA	BS_XFEENE1Q	BS_4T3J92HK	tie-break
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wgs.tsv	PT_ESWK06KQ	PBTA	BS_Z02ENZZ1	BS_2D0J8W64	tie-break
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wgs.tsv	PT_3AR6AW9N	PBTA	BS_Z36ZZZ9N	BS_GM6P267S	tie-break
+independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wgs.tsv	PT_J6CREPMB	PBTA	BS_ZM9SHRR0	BS_FVX5BSXD	event with RNA
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wgs.tsv	PT_ME64S267	PBTA	BS_ZSY7YJP8	BS_T5XJE9H7	tie-break
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wxs.tsv	PT_YM51XZH0	PBTA	BS_1RS20EMZ	BS_H04BZP9Q	tie-break
+independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wxs.tsv	PT_DPVW4M1W	PBTA	BS_1Y62MR17	BS_SQSH5G7A	event with RNA
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wxs.tsv	PT_MNZ23MYQ	PBTA	BS_28H882Z1	BS_QGP8K85Y	tie-break
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wxs.tsv	PT_S4YNE17X	PBTA	BS_3MYQP7P5	BS_CRKBDAYZ	tie-break
+independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wxs.tsv	PT_BTS1T9E8	PBTA	BS_3X3951CM	BS_PPQG9YYR	event with RNA
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wxs.tsv	PT_M72FHJXN	PBTA	BS_4N387B0K	BS_HNJYWYPY	tie-break
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wxs.tsv	PT_C52RFPB9	PBTA	BS_4NFFJ9XE	BS_02VZJ0QK	tie-break
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wxs.tsv	PT_FKCPVY7V	PBTA	BS_4SCDT7M9	BS_KHJMCFQR	tie-break
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wxs.tsv	PT_BXXZE0CQ	PBTA	BS_4XMJCADX	BS_ZXP6G6WS	tie-break
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wxs.tsv	PT_VREE80NP	PBTA	BS_4XS444TD	BS_QSVRZDQM	tie-break
-independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wxs.tsv	PT_7HGY5W67	PBTA	BS_5NK9RCM7	BS_GPPREVAD	tie-break
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wxs.tsv	PT_EYWDFKA7	PBTA	BS_5S8VXASX	BS_DAEM3WRX	tie-break
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wxs.tsv	PT_TXFYRDP4	PBTA	BS_5Z4XQC9X	BS_QTEWYN0M	tie-break
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wxs.tsv	PT_MGJJBG0T	PBTA	BS_65Q0974Q	BS_H4CR04QB	tie-break
@@ -2115,12 +1970,13 @@ independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wxs.tsv	PT_NESA
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wxs.tsv	PT_DY2GNA83	PBTA	BS_7D5JNF95	BS_C08DKZFP	tie-break
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wxs.tsv	PT_X79W5C99	PBTA	BS_7J01W8XQ	BS_P4N9P7VP	tie-break
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wxs.tsv	PT_1H2REHT2	PBTA	BS_7M7JNG00	BS_96S0VQBN	tie-break
-independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wxs.tsv	PT_4HPR047B	PBTA	BS_7RZSS2ES	BS_45RN2DEY	tie-break
+independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wxs.tsv	PT_4HPR047B	PBTA	BS_7RZSS2ES	BS_45RN2DEY	event with RNA
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wxs.tsv	PT_9CQA1W10	PBTA	BS_8371H4Y5	BS_V9PD54MA	tie-break
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wxs.tsv	PT_HP7WQNW4	PBTA	BS_85J1DDJS	BS_SG37096X	tie-break
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wxs.tsv	PT_7JQ24F35	PBTA	BS_895FJ34T	BS_1135HC0V	tie-break
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wxs.tsv	PT_FSPYCARW	PBTA	BS_8RY3JEYQ	BS_RJ0YDAGQ	tie-break
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wxs.tsv	PT_DNAJYFZT	PBTA	BS_8XJJVBQP	BS_EJ1H9PZY	tie-break
+independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wxs.tsv	PT_4NVTPQ65	PBTA	BS_923BXNR2	BS_JW4M16YF	event with RNA
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wxs.tsv	PT_287JKJ5R	PBTA	BS_9ANMMYJS	BS_B9V9296D	tie-break
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wxs.tsv	PT_QD6KKKJH	PBTA	BS_9BN45DFK	BS_B91XGSA5	tie-break
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wxs.tsv	PT_95S99RWE	PBTA	BS_9D7YPY72	BS_HYGK88B0	tie-break
@@ -2130,16 +1986,16 @@ independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wxs.tsv	PT_9PJR
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wxs.tsv	PT_F0CH8F8M	PBTA	BS_AED5JAXC	BS_Z728T3ME	tie-break
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wxs.tsv	PT_HA0E85NR	PBTA	BS_AG4BP2PM	BS_AN55105E	tie-break
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wxs.tsv	PT_B2KF59PQ	PBTA	BS_AHKEJ0E3	BS_NZ5TFBFX	tie-break
-independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wxs.tsv	PT_6PJ126FF	PBTA	BS_AMKQKHJ6	BS_05CHNS17	tie-break
+independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wxs.tsv	PT_6PJ126FF	PBTA	BS_AMKQKHJ6	BS_05CHNS17	event with RNA
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wxs.tsv	PT_MYNKT1TK	PBTA	BS_ATN1ZVEX	BS_HT74FBJ2	tie-break
-independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wxs.tsv	PT_K18Z7QK3	PBTA	BS_AW1G0X6Y	BS_A6P809SK	tie-break
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wxs.tsv	PT_JBYZJRNM	PBTA	BS_BP8A42GM	BS_VYDJK425	tie-break
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wxs.tsv	PT_DH8A0SNQ	PBTA	BS_BYJDRXMK	BS_B5Z2XV03	tie-break
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wxs.tsv	PT_YJVYZM0H	PBTA	BS_DHVDNH44	BS_DSRV1G64	tie-break
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wxs.tsv	PT_8ED5MJR2	PBTA	BS_E91CY318	BS_Z9DSJRTP	tie-break
+independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wxs.tsv	PT_1FP0ZWQB	PBTA	BS_EEH04G1F	BS_P5M7K1JD	event with RNA
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wxs.tsv	PT_9DMMZ08D	PBTA	BS_FVYBGMG1	BS_H174820R	tie-break
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wxs.tsv	PT_23JJKZPS	PBTA	BS_GKSRM687	BS_8GW9ZD0F	tie-break
-independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wxs.tsv	PT_B7BBE5DV	PBTA	BS_GWFCD8MA	BS_F0HZ7VMV	tie-break
+independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wxs.tsv	PT_B7BBE5DV	PBTA	BS_GWFCD8MA	BS_F0HZ7VMV	event with RNA
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wxs.tsv	PT_WYXTEG3E	PBTA	BS_H13TBC1X	BS_G9B420R9	tie-break
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wxs.tsv	PT_Y572BRC1	PBTA	BS_JA3XXP1Y	BS_J037K4BM	tie-break
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wxs.tsv	PT_6MB6RED3	PBTA	BS_K14VJ1E3	BS_GJFBA5W4	tie-break
@@ -2152,28 +2008,28 @@ independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wxs.tsv	PT_GQHN
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wxs.tsv	PT_T4VN7ZRB	PBTA	BS_P2GA1245	BS_MS63PBQZ	tie-break
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wxs.tsv	PT_GKPGR452	PBTA	BS_P2TV4ZF8	BS_3CW6E0W8	tie-break
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wxs.tsv	PT_E7A9ABJT	PBTA	BS_P4F7BTR8	BS_77YYHA02	tie-break
-independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wxs.tsv	PT_5SKQHRC5	PBTA	BS_PCVV9GJG	BS_HSXARQ1K	tie-break
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wxs.tsv	PT_ZFKQKGME	PBTA	BS_PTW3FZXK	BS_BDHJ5CXX	tie-break
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wxs.tsv	PT_X8SK8120	PBTA	BS_Q1NTEF8V	BS_SNC5WMVN	tie-break
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wxs.tsv	PT_X8JQPZMN	PBTA	BS_QWY5EKXD	BS_XMDPQQ4M	tie-break
-independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wxs.tsv	PT_1VQWQ0TC	PBTA	BS_QXZTRMWM	BS_D94ZCKWJ	tie-break
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wxs.tsv	PT_GBCZ0RW3	PBTA	BS_S3DSBR9Y	BS_PZ5WX9TX	tie-break
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wxs.tsv	PT_2JGWN6EA	PBTA	BS_STETBQHK	BS_X6NW8R6K	tie-break
-independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wxs.tsv	PT_R24KKSND	PBTA	BS_T2NDC3EY	BS_2R26GDT2	tie-break
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wxs.tsv	PT_XRQHMBHB	PBTA	BS_T3AXBKKY	BS_R5G3QP11	tie-break
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wxs.tsv	PT_062ZW10V	PBTA	BS_V9CJXVFQ	BS_1XSM0T7R	tie-break
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wxs.tsv	PT_8FBR94AD	PBTA	BS_VGQXHHWP	BS_1K6WJ1D3	tie-break
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wxs.tsv	PT_89HXDTTW	PBTA	BS_VQEKRQ7C	BS_WFPXQ57P	tie-break
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wxs.tsv	PT_D6AJHDST	PBTA	BS_WCEE5B97	BS_SQMBER92	tie-break
-independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wxs.tsv	PT_PRSP252Y	PBTA	BS_X4W33YT2	BS_2N53HYFM	tie-break
+independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wxs.tsv	PT_PRSP252Y	PBTA	BS_X4W33YT2	BS_2N53HYFM	event with RNA
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wxs.tsv	PT_C5EZXTB6	PBTA	BS_X5TZF3YJ	BS_KR9ADY5S	tie-break
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wxs.tsv	PT_NYXTSK8K	PBTA	BS_XFEENE1Q	BS_4T3J92HK	tie-break
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wxs.tsv	PT_ESWK06KQ	PBTA	BS_Z02ENZZ1	BS_2D0J8W64	tie-break
+independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wxs.tsv	PT_J6CREPMB	PBTA	BS_ZM9SHRR0	BS_FVX5BSXD	event with RNA
 independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wxs.tsv	PT_ME64S267	PBTA	BS_ZSY7YJP8	BS_T5XJE9H7	tie-break
 independent-specimens.wgswxspanel.primary-plus.prefer.wgs.tsv	PT_C5FKRB1P	NA	BS_0AK4F99X	BS_Z64NEPNE	tie-break
 independent-specimens.wgswxspanel.primary-plus.prefer.wgs.tsv	PT_48WWMAAG	NA	BS_12BB065J	BS_0QESMKKG	tie-break
 independent-specimens.wgswxspanel.primary-plus.prefer.wgs.tsv	PT_YM51XZH0	NA	BS_1RS20EMZ	BS_H04BZP9Q	tie-break
+independent-specimens.wgswxspanel.primary-plus.prefer.wgs.tsv	PT_DPVW4M1W	NA	BS_1Y62MR17	BS_SQSH5G7A	event with RNA
 independent-specimens.wgswxspanel.primary-plus.prefer.wgs.tsv	PT_MNZ23MYQ	NA	BS_28H882Z1	BS_QGP8K85Y	tie-break
+independent-specimens.wgswxspanel.primary-plus.prefer.wgs.tsv	PT_BTS1T9E8	NA	BS_3X3951CM	BS_PPQG9YYR	event with RNA
 independent-specimens.wgswxspanel.primary-plus.prefer.wgs.tsv	PT_M72FHJXN	NA	BS_4N387B0K	BS_HNJYWYPY	tie-break
 independent-specimens.wgswxspanel.primary-plus.prefer.wgs.tsv	PT_C52RFPB9	NA	BS_4NFFJ9XE	BS_02VZJ0QK	tie-break
 independent-specimens.wgswxspanel.primary-plus.prefer.wgs.tsv	PT_FKCPVY7V	NA	BS_4SCDT7M9	BS_KHJMCFQR	tie-break
@@ -2187,34 +2043,37 @@ independent-specimens.wgswxspanel.primary-plus.prefer.wgs.tsv	PT_6MWPJ96F	NA	BS_
 independent-specimens.wgswxspanel.primary-plus.prefer.wgs.tsv	PT_NESAQHB1	NA	BS_6TMPZKSZ	BS_KJTW1RBN	tie-break
 independent-specimens.wgswxspanel.primary-plus.prefer.wgs.tsv	PT_DY2GNA83	NA	BS_7D5JNF95	BS_C08DKZFP	tie-break
 independent-specimens.wgswxspanel.primary-plus.prefer.wgs.tsv	PT_X79W5C99	NA	BS_7J01W8XQ	BS_P4N9P7VP	tie-break
-independent-specimens.wgswxspanel.primary-plus.prefer.wgs.tsv	PT_4HPR047B	NA	BS_7RZSS2ES	BS_45RN2DEY	tie-break
+independent-specimens.wgswxspanel.primary-plus.prefer.wgs.tsv	PT_4HPR047B	NA	BS_7RZSS2ES	BS_45RN2DEY	event with RNA
 independent-specimens.wgswxspanel.primary-plus.prefer.wgs.tsv	PT_9CQA1W10	NA	BS_8371H4Y5	BS_V9PD54MA	tie-break
 independent-specimens.wgswxspanel.primary-plus.prefer.wgs.tsv	PT_HP7WQNW4	NA	BS_85J1DDJS	BS_SG37096X	tie-break
 independent-specimens.wgswxspanel.primary-plus.prefer.wgs.tsv	PT_FSPYCARW	NA	BS_8RY3JEYQ	BS_RJ0YDAGQ	tie-break
 independent-specimens.wgswxspanel.primary-plus.prefer.wgs.tsv	PT_DNAJYFZT	NA	BS_8XJJVBQP	BS_EJ1H9PZY	tie-break
+independent-specimens.wgswxspanel.primary-plus.prefer.wgs.tsv	PT_4NVTPQ65	NA	BS_923BXNR2	BS_JW4M16YF	event with RNA
 independent-specimens.wgswxspanel.primary-plus.prefer.wgs.tsv	PT_S4YNE17X	NA	BS_93BV8AY9	BS_CRKBDAYZ	tie-break
 independent-specimens.wgswxspanel.primary-plus.prefer.wgs.tsv	PT_287JKJ5R	NA	BS_9ANMMYJS	BS_B9V9296D	tie-break
 independent-specimens.wgswxspanel.primary-plus.prefer.wgs.tsv	PT_QD6KKKJH	NA	BS_9BN45DFK	BS_B91XGSA5	tie-break
 independent-specimens.wgswxspanel.primary-plus.prefer.wgs.tsv	PT_95S99RWE	NA	BS_9D7YPY72	BS_HYGK88B0	tie-break
+independent-specimens.wgswxspanel.primary-plus.prefer.wgs.tsv	PT_KBFM551M	NA	BS_9P4NDTKJ	BS_M0B42FPR	event with RNA
 independent-specimens.wgswxspanel.primary-plus.prefer.wgs.tsv	PT_CWXSP19D	NA	BS_9SCKREF1	BS_RA7XE3MS	tie-break
 independent-specimens.wgswxspanel.primary-plus.prefer.wgs.tsv	PT_T0MRCE9A	NA	BS_9WNRPT1P	BS_B3JHHP3X	tie-break
 independent-specimens.wgswxspanel.primary-plus.prefer.wgs.tsv	PT_9PJR0ZK7	NA	BS_A1DV9T7G	BS_WH8KWW5J	tie-break
 independent-specimens.wgswxspanel.primary-plus.prefer.wgs.tsv	PT_F0CH8F8M	NA	BS_AED5JAXC	BS_Z728T3ME	tie-break
 independent-specimens.wgswxspanel.primary-plus.prefer.wgs.tsv	PT_HA0E85NR	NA	BS_AG4BP2PM	BS_AN55105E	tie-break
 independent-specimens.wgswxspanel.primary-plus.prefer.wgs.tsv	PT_B2KF59PQ	NA	BS_AHKEJ0E3	BS_NZ5TFBFX	tie-break
-independent-specimens.wgswxspanel.primary-plus.prefer.wgs.tsv	PT_6PJ126FF	NA	BS_AMKQKHJ6	BS_05CHNS17	tie-break
+independent-specimens.wgswxspanel.primary-plus.prefer.wgs.tsv	PT_6PJ126FF	NA	BS_AMKQKHJ6	BS_05CHNS17	event with RNA
 independent-specimens.wgswxspanel.primary-plus.prefer.wgs.tsv	PT_MYNKT1TK	NA	BS_ATN1ZVEX	BS_HT74FBJ2	tie-break
-independent-specimens.wgswxspanel.primary-plus.prefer.wgs.tsv	PT_K18Z7QK3	NA	BS_AW1G0X6Y	BS_A6P809SK	tie-break
 independent-specimens.wgswxspanel.primary-plus.prefer.wgs.tsv	PT_JBYZJRNM	NA	BS_BP8A42GM	BS_VYDJK425	tie-break
 independent-specimens.wgswxspanel.primary-plus.prefer.wgs.tsv	PT_KTRJ8TFY	NA	BS_BQ81D2BP	BS_3VKW5988	tie-break
 independent-specimens.wgswxspanel.primary-plus.prefer.wgs.tsv	PT_DH8A0SNQ	NA	BS_BYJDRXMK	BS_B5Z2XV03	tie-break
 independent-specimens.wgswxspanel.primary-plus.prefer.wgs.tsv	PT_YJVYZM0H	NA	BS_DHVDNH44	BS_DSRV1G64	tie-break
 independent-specimens.wgswxspanel.primary-plus.prefer.wgs.tsv	PT_3D74J8RZ	NA	BS_E24CBV73	BS_ZAGSN0JY	tie-break
 independent-specimens.wgswxspanel.primary-plus.prefer.wgs.tsv	PT_8ED5MJR2	NA	BS_E91CY318	BS_Z9DSJRTP	tie-break
+independent-specimens.wgswxspanel.primary-plus.prefer.wgs.tsv	PT_1FP0ZWQB	NA	BS_EEH04G1F	BS_P5M7K1JD	event with RNA
 independent-specimens.wgswxspanel.primary-plus.prefer.wgs.tsv	PT_R635HCWF	NA	BS_F26AAE9K	BS_A56NFNSJ	tie-break
 independent-specimens.wgswxspanel.primary-plus.prefer.wgs.tsv	PT_9DMMZ08D	NA	BS_FVYBGMG1	BS_H174820R	tie-break
 independent-specimens.wgswxspanel.primary-plus.prefer.wgs.tsv	PT_23JJKZPS	NA	BS_GKSRM687	BS_8GW9ZD0F	tie-break
-independent-specimens.wgswxspanel.primary-plus.prefer.wgs.tsv	PT_B7BBE5DV	NA	BS_GWFCD8MA	BS_F0HZ7VMV	tie-break
+independent-specimens.wgswxspanel.primary-plus.prefer.wgs.tsv	PT_7HGY5W67	NA	BS_GPPREVAD	BS_5NK9RCM7	event with RNA
+independent-specimens.wgswxspanel.primary-plus.prefer.wgs.tsv	PT_B7BBE5DV	NA	BS_GWFCD8MA	BS_F0HZ7VMV	event with RNA
 independent-specimens.wgswxspanel.primary-plus.prefer.wgs.tsv	PT_WYXTEG3E	NA	BS_H13TBC1X	BS_G9B420R9	tie-break
 independent-specimens.wgswxspanel.primary-plus.prefer.wgs.tsv	PT_Y572BRC1	NA	BS_JA3XXP1Y	BS_J037K4BM	tie-break
 independent-specimens.wgswxspanel.primary-plus.prefer.wgs.tsv	PT_9GKVQ9QS	NA	BS_JRFVST47	BS_3Z40EZHD	tie-break
@@ -2231,25 +2090,26 @@ independent-specimens.wgswxspanel.primary-plus.prefer.wgs.tsv	PT_E7A9ABJT	NA	BS_
 independent-specimens.wgswxspanel.primary-plus.prefer.wgs.tsv	PT_ZFKQKGME	NA	BS_PTW3FZXK	BS_BDHJ5CXX	tie-break
 independent-specimens.wgswxspanel.primary-plus.prefer.wgs.tsv	PT_X8SK8120	NA	BS_Q1NTEF8V	BS_SNC5WMVN	tie-break
 independent-specimens.wgswxspanel.primary-plus.prefer.wgs.tsv	PT_X8JQPZMN	NA	BS_QWY5EKXD	BS_XMDPQQ4M	tie-break
-independent-specimens.wgswxspanel.primary-plus.prefer.wgs.tsv	PT_1VQWQ0TC	NA	BS_QXZTRMWM	BS_D94ZCKWJ	tie-break
 independent-specimens.wgswxspanel.primary-plus.prefer.wgs.tsv	PT_SD4RJ57T	NA	BS_QZGK1AFS	BS_0NGRECX0	tie-break
 independent-specimens.wgswxspanel.primary-plus.prefer.wgs.tsv	PT_M9XXJ4GR	NA	BS_R6CKWZW6	BS_682Z7WH6	tie-break
 independent-specimens.wgswxspanel.primary-plus.prefer.wgs.tsv	PT_2JGWN6EA	NA	BS_STETBQHK	BS_X6NW8R6K	tie-break
-independent-specimens.wgswxspanel.primary-plus.prefer.wgs.tsv	PT_R24KKSND	NA	BS_T2NDC3EY	BS_2R26GDT2	tie-break
 independent-specimens.wgswxspanel.primary-plus.prefer.wgs.tsv	PT_XRQHMBHB	NA	BS_T3AXBKKY	BS_R5G3QP11	tie-break
 independent-specimens.wgswxspanel.primary-plus.prefer.wgs.tsv	PT_062ZW10V	NA	BS_V9CJXVFQ	BS_1XSM0T7R	tie-break
 independent-specimens.wgswxspanel.primary-plus.prefer.wgs.tsv	PT_8FBR94AD	NA	BS_VGQXHHWP	BS_1K6WJ1D3	tie-break
 independent-specimens.wgswxspanel.primary-plus.prefer.wgs.tsv	PT_D6AJHDST	NA	BS_WCEE5B97	BS_SQMBER92	tie-break
-independent-specimens.wgswxspanel.primary-plus.prefer.wgs.tsv	PT_PRSP252Y	NA	BS_X4W33YT2	BS_2N53HYFM	tie-break
+independent-specimens.wgswxspanel.primary-plus.prefer.wgs.tsv	PT_PRSP252Y	NA	BS_X4W33YT2	BS_2N53HYFM	event with RNA
 independent-specimens.wgswxspanel.primary-plus.prefer.wgs.tsv	PT_C5EZXTB6	NA	BS_X5TZF3YJ	BS_KR9ADY5S	tie-break
 independent-specimens.wgswxspanel.primary-plus.prefer.wgs.tsv	PT_CSKHQB16	NA	BS_X6H86RTA	BS_KQRAHH6Y	tie-break
 independent-specimens.wgswxspanel.primary-plus.prefer.wgs.tsv	PT_NYXTSK8K	NA	BS_XFEENE1Q	BS_4T3J92HK	tie-break
 independent-specimens.wgswxspanel.primary-plus.prefer.wgs.tsv	PT_ESWK06KQ	NA	BS_Z02ENZZ1	BS_2D0J8W64	tie-break
 independent-specimens.wgswxspanel.primary-plus.prefer.wgs.tsv	PT_3AR6AW9N	NA	BS_Z36ZZZ9N	BS_GM6P267S	tie-break
+independent-specimens.wgswxspanel.primary-plus.prefer.wgs.tsv	PT_J6CREPMB	NA	BS_ZM9SHRR0	BS_FVX5BSXD	event with RNA
 independent-specimens.wgswxspanel.primary-plus.prefer.wgs.tsv	PT_ME64S267	NA	BS_ZSY7YJP8	BS_T5XJE9H7	tie-break
 independent-specimens.wgswxspanel.primary-plus.prefer.wxs.tsv	PT_48WWMAAG	NA	BS_12BB065J	BS_0QESMKKG	tie-break
 independent-specimens.wgswxspanel.primary-plus.prefer.wxs.tsv	PT_YM51XZH0	NA	BS_1RS20EMZ	BS_H04BZP9Q	tie-break
+independent-specimens.wgswxspanel.primary-plus.prefer.wxs.tsv	PT_DPVW4M1W	NA	BS_1Y62MR17	BS_SQSH5G7A	event with RNA
 independent-specimens.wgswxspanel.primary-plus.prefer.wxs.tsv	PT_MNZ23MYQ	NA	BS_28H882Z1	BS_QGP8K85Y	tie-break
+independent-specimens.wgswxspanel.primary-plus.prefer.wxs.tsv	PT_BTS1T9E8	NA	BS_3X3951CM	BS_PPQG9YYR	event with RNA
 independent-specimens.wgswxspanel.primary-plus.prefer.wxs.tsv	PT_M72FHJXN	NA	BS_4N387B0K	BS_HNJYWYPY	tie-break
 independent-specimens.wgswxspanel.primary-plus.prefer.wxs.tsv	PT_C52RFPB9	NA	BS_4NFFJ9XE	BS_02VZJ0QK	tie-break
 independent-specimens.wgswxspanel.primary-plus.prefer.wxs.tsv	PT_FKCPVY7V	NA	BS_4SCDT7M9	BS_KHJMCFQR	tie-break
@@ -2263,11 +2123,12 @@ independent-specimens.wgswxspanel.primary-plus.prefer.wxs.tsv	PT_6MWPJ96F	NA	BS_
 independent-specimens.wgswxspanel.primary-plus.prefer.wxs.tsv	PT_NESAQHB1	NA	BS_6TMPZKSZ	BS_KJTW1RBN	tie-break
 independent-specimens.wgswxspanel.primary-plus.prefer.wxs.tsv	PT_DY2GNA83	NA	BS_7D5JNF95	BS_C08DKZFP	tie-break
 independent-specimens.wgswxspanel.primary-plus.prefer.wxs.tsv	PT_X79W5C99	NA	BS_7J01W8XQ	BS_P4N9P7VP	tie-break
-independent-specimens.wgswxspanel.primary-plus.prefer.wxs.tsv	PT_4HPR047B	NA	BS_7RZSS2ES	BS_45RN2DEY	tie-break
+independent-specimens.wgswxspanel.primary-plus.prefer.wxs.tsv	PT_4HPR047B	NA	BS_7RZSS2ES	BS_45RN2DEY	event with RNA
 independent-specimens.wgswxspanel.primary-plus.prefer.wxs.tsv	PT_9CQA1W10	NA	BS_8371H4Y5	BS_V9PD54MA	tie-break
 independent-specimens.wgswxspanel.primary-plus.prefer.wxs.tsv	PT_HP7WQNW4	NA	BS_85J1DDJS	BS_SG37096X	tie-break
 independent-specimens.wgswxspanel.primary-plus.prefer.wxs.tsv	PT_FSPYCARW	NA	BS_8RY3JEYQ	BS_RJ0YDAGQ	tie-break
 independent-specimens.wgswxspanel.primary-plus.prefer.wxs.tsv	PT_DNAJYFZT	NA	BS_8XJJVBQP	BS_EJ1H9PZY	tie-break
+independent-specimens.wgswxspanel.primary-plus.prefer.wxs.tsv	PT_4NVTPQ65	NA	BS_923BXNR2	BS_JW4M16YF	event with RNA
 independent-specimens.wgswxspanel.primary-plus.prefer.wxs.tsv	PT_S4YNE17X	NA	BS_93BV8AY9	BS_CRKBDAYZ	tie-break
 independent-specimens.wgswxspanel.primary-plus.prefer.wxs.tsv	PT_287JKJ5R	NA	BS_9ANMMYJS	BS_B9V9296D	tie-break
 independent-specimens.wgswxspanel.primary-plus.prefer.wxs.tsv	PT_QD6KKKJH	NA	BS_9BN45DFK	BS_B91XGSA5	tie-break
@@ -2278,18 +2139,19 @@ independent-specimens.wgswxspanel.primary-plus.prefer.wxs.tsv	PT_9PJR0ZK7	NA	BS_
 independent-specimens.wgswxspanel.primary-plus.prefer.wxs.tsv	PT_F0CH8F8M	NA	BS_AED5JAXC	BS_Z728T3ME	tie-break
 independent-specimens.wgswxspanel.primary-plus.prefer.wxs.tsv	PT_HA0E85NR	NA	BS_AG4BP2PM	BS_AN55105E	tie-break
 independent-specimens.wgswxspanel.primary-plus.prefer.wxs.tsv	PT_B2KF59PQ	NA	BS_AHKEJ0E3	BS_NZ5TFBFX	tie-break
-independent-specimens.wgswxspanel.primary-plus.prefer.wxs.tsv	PT_6PJ126FF	NA	BS_AMKQKHJ6	BS_05CHNS17	tie-break
+independent-specimens.wgswxspanel.primary-plus.prefer.wxs.tsv	PT_6PJ126FF	NA	BS_AMKQKHJ6	BS_05CHNS17	event with RNA
 independent-specimens.wgswxspanel.primary-plus.prefer.wxs.tsv	PT_MYNKT1TK	NA	BS_ATN1ZVEX	BS_HT74FBJ2	tie-break
-independent-specimens.wgswxspanel.primary-plus.prefer.wxs.tsv	PT_K18Z7QK3	NA	BS_AW1G0X6Y	BS_A6P809SK	tie-break
 independent-specimens.wgswxspanel.primary-plus.prefer.wxs.tsv	PT_JBYZJRNM	NA	BS_BP8A42GM	BS_VYDJK425	tie-break
 independent-specimens.wgswxspanel.primary-plus.prefer.wxs.tsv	PT_DH8A0SNQ	NA	BS_BYJDRXMK	BS_B5Z2XV03	tie-break
 independent-specimens.wgswxspanel.primary-plus.prefer.wxs.tsv	PT_YJVYZM0H	NA	BS_DHVDNH44	BS_DSRV1G64	tie-break
 independent-specimens.wgswxspanel.primary-plus.prefer.wxs.tsv	PT_3D74J8RZ	NA	BS_E24CBV73	BS_ZAGSN0JY	tie-break
 independent-specimens.wgswxspanel.primary-plus.prefer.wxs.tsv	PT_8ED5MJR2	NA	BS_E91CY318	BS_Z9DSJRTP	tie-break
+independent-specimens.wgswxspanel.primary-plus.prefer.wxs.tsv	PT_1FP0ZWQB	NA	BS_EEH04G1F	BS_P5M7K1JD	event with RNA
 independent-specimens.wgswxspanel.primary-plus.prefer.wxs.tsv	PT_R635HCWF	NA	BS_F26AAE9K	BS_A56NFNSJ	tie-break
 independent-specimens.wgswxspanel.primary-plus.prefer.wxs.tsv	PT_9DMMZ08D	NA	BS_FVYBGMG1	BS_H174820R	tie-break
 independent-specimens.wgswxspanel.primary-plus.prefer.wxs.tsv	PT_23JJKZPS	NA	BS_GKSRM687	BS_8GW9ZD0F	tie-break
-independent-specimens.wgswxspanel.primary-plus.prefer.wxs.tsv	PT_B7BBE5DV	NA	BS_GWFCD8MA	BS_F0HZ7VMV	tie-break
+independent-specimens.wgswxspanel.primary-plus.prefer.wxs.tsv	PT_7HGY5W67	NA	BS_GPPREVAD	BS_5NK9RCM7	event with RNA
+independent-specimens.wgswxspanel.primary-plus.prefer.wxs.tsv	PT_B7BBE5DV	NA	BS_GWFCD8MA	BS_F0HZ7VMV	event with RNA
 independent-specimens.wgswxspanel.primary-plus.prefer.wxs.tsv	PT_WYXTEG3E	NA	BS_H13TBC1X	BS_G9B420R9	tie-break
 independent-specimens.wgswxspanel.primary-plus.prefer.wxs.tsv	PT_Y572BRC1	NA	BS_JA3XXP1Y	BS_J037K4BM	tie-break
 independent-specimens.wgswxspanel.primary-plus.prefer.wxs.tsv	PT_6MB6RED3	NA	BS_K14VJ1E3	BS_GJFBA5W4	tie-break
@@ -2302,22 +2164,20 @@ independent-specimens.wgswxspanel.primary-plus.prefer.wxs.tsv	PT_GQHNA6RE	NA	BS_
 independent-specimens.wgswxspanel.primary-plus.prefer.wxs.tsv	PT_T4VN7ZRB	NA	BS_P2GA1245	BS_MS63PBQZ	tie-break
 independent-specimens.wgswxspanel.primary-plus.prefer.wxs.tsv	PT_GKPGR452	NA	BS_P2TV4ZF8	BS_3CW6E0W8	tie-break
 independent-specimens.wgswxspanel.primary-plus.prefer.wxs.tsv	PT_E7A9ABJT	NA	BS_P4F7BTR8	BS_77YYHA02	tie-break
-independent-specimens.wgswxspanel.primary-plus.prefer.wxs.tsv	PT_5SKQHRC5	NA	BS_PCVV9GJG	BS_HSXARQ1K	tie-break
 independent-specimens.wgswxspanel.primary-plus.prefer.wxs.tsv	PT_ZFKQKGME	NA	BS_PTW3FZXK	BS_BDHJ5CXX	tie-break
 independent-specimens.wgswxspanel.primary-plus.prefer.wxs.tsv	PT_X8SK8120	NA	BS_Q1NTEF8V	BS_SNC5WMVN	tie-break
 independent-specimens.wgswxspanel.primary-plus.prefer.wxs.tsv	PT_X8JQPZMN	NA	BS_QWY5EKXD	BS_XMDPQQ4M	tie-break
-independent-specimens.wgswxspanel.primary-plus.prefer.wxs.tsv	PT_1VQWQ0TC	NA	BS_QXZTRMWM	BS_D94ZCKWJ	tie-break
 independent-specimens.wgswxspanel.primary-plus.prefer.wxs.tsv	PT_GBCZ0RW3	NA	BS_S3DSBR9Y	BS_PZ5WX9TX	tie-break
 independent-specimens.wgswxspanel.primary-plus.prefer.wxs.tsv	PT_2JGWN6EA	NA	BS_STETBQHK	BS_X6NW8R6K	tie-break
-independent-specimens.wgswxspanel.primary-plus.prefer.wxs.tsv	PT_R24KKSND	NA	BS_T2NDC3EY	BS_2R26GDT2	tie-break
 independent-specimens.wgswxspanel.primary-plus.prefer.wxs.tsv	PT_XRQHMBHB	NA	BS_T3AXBKKY	BS_R5G3QP11	tie-break
 independent-specimens.wgswxspanel.primary-plus.prefer.wxs.tsv	PT_062ZW10V	NA	BS_V9CJXVFQ	BS_1XSM0T7R	tie-break
 independent-specimens.wgswxspanel.primary-plus.prefer.wxs.tsv	PT_8FBR94AD	NA	BS_VGQXHHWP	BS_1K6WJ1D3	tie-break
 independent-specimens.wgswxspanel.primary-plus.prefer.wxs.tsv	PT_D6AJHDST	NA	BS_WCEE5B97	BS_SQMBER92	tie-break
-independent-specimens.wgswxspanel.primary-plus.prefer.wxs.tsv	PT_PRSP252Y	NA	BS_X4W33YT2	BS_2N53HYFM	tie-break
+independent-specimens.wgswxspanel.primary-plus.prefer.wxs.tsv	PT_PRSP252Y	NA	BS_X4W33YT2	BS_2N53HYFM	event with RNA
 independent-specimens.wgswxspanel.primary-plus.prefer.wxs.tsv	PT_C5EZXTB6	NA	BS_X5TZF3YJ	BS_KR9ADY5S	tie-break
 independent-specimens.wgswxspanel.primary-plus.prefer.wxs.tsv	PT_NYXTSK8K	NA	BS_XFEENE1Q	BS_4T3J92HK	tie-break
 independent-specimens.wgswxspanel.primary-plus.prefer.wxs.tsv	PT_ESWK06KQ	NA	BS_Z02ENZZ1	BS_2D0J8W64	tie-break
+independent-specimens.wgswxspanel.primary-plus.prefer.wxs.tsv	PT_J6CREPMB	NA	BS_ZM9SHRR0	BS_FVX5BSXD	event with RNA
 independent-specimens.wgswxspanel.primary-plus.prefer.wxs.tsv	PT_ME64S267	NA	BS_ZSY7YJP8	BS_T5XJE9H7	tie-break
 independent-specimens.wgswxspanel.primary.eachcohort.prefer.wgs.tsv	PT_C5FKRB1P	PBTA	BS_0AK4F99X	BS_Z64NEPNE	tie-break
 independent-specimens.wgswxspanel.primary.eachcohort.prefer.wgs.tsv	PT_S4YNE17X	PBTA	BS_3MYQP7P5	BS_CRKBDAYZ	tie-break
@@ -2327,21 +2187,24 @@ independent-specimens.wgswxspanel.primary.eachcohort.prefer.wgs.tsv	PT_EYWDFKA7	
 independent-specimens.wgswxspanel.primary.eachcohort.prefer.wgs.tsv	PT_TXFYRDP4	PBTA	BS_5Z4XQC9X	BS_QTEWYN0M	tie-break
 independent-specimens.wgswxspanel.primary.eachcohort.prefer.wgs.tsv	PT_6MWPJ96F	PBTA	BS_6GV08HTE	BS_M8EBKZDG	tie-break
 independent-specimens.wgswxspanel.primary.eachcohort.prefer.wgs.tsv	PT_NESAQHB1	PBTA	BS_6TMPZKSZ	BS_KJTW1RBN	tie-break
-independent-specimens.wgswxspanel.primary.eachcohort.prefer.wgs.tsv	PT_4HPR047B	PBTA	BS_7RZSS2ES	BS_45RN2DEY	tie-break
+independent-specimens.wgswxspanel.primary.eachcohort.prefer.wgs.tsv	PT_4HPR047B	PBTA	BS_7RZSS2ES	BS_45RN2DEY	event with RNA
 independent-specimens.wgswxspanel.primary.eachcohort.prefer.wgs.tsv	PT_7JQ24F35	PBTA	BS_895FJ34T	BS_1135HC0V	tie-break
+independent-specimens.wgswxspanel.primary.eachcohort.prefer.wgs.tsv	PT_4NVTPQ65	PBTA	BS_923BXNR2	BS_JW4M16YF	event with RNA
 independent-specimens.wgswxspanel.primary.eachcohort.prefer.wgs.tsv	PT_QD6KKKJH	PBTA	BS_9BN45DFK	BS_B91XGSA5	tie-break
+independent-specimens.wgswxspanel.primary.eachcohort.prefer.wgs.tsv	PT_KBFM551M	PBTA	BS_9P4NDTKJ	BS_M0B42FPR	event with RNA
 independent-specimens.wgswxspanel.primary.eachcohort.prefer.wgs.tsv	PT_CWXSP19D	PBTA	BS_9SCKREF1	BS_RA7XE3MS	tie-break
 independent-specimens.wgswxspanel.primary.eachcohort.prefer.wgs.tsv	PT_HA0E85NR	PBTA	BS_AG4BP2PM	BS_AN55105E	tie-break
-independent-specimens.wgswxspanel.primary.eachcohort.prefer.wgs.tsv	PT_6PJ126FF	PBTA	BS_AMKQKHJ6	BS_05CHNS17	tie-break
+independent-specimens.wgswxspanel.primary.eachcohort.prefer.wgs.tsv	PT_6PJ126FF	PBTA	BS_AMKQKHJ6	BS_05CHNS17	event with RNA
 independent-specimens.wgswxspanel.primary.eachcohort.prefer.wgs.tsv	PT_KTRJ8TFY	PBTA	BS_BQ81D2BP	BS_3VKW5988	tie-break
+independent-specimens.wgswxspanel.primary.eachcohort.prefer.wgs.tsv	PT_1FP0ZWQB	PBTA	BS_EEH04G1F	BS_P5M7K1JD	event with RNA
 independent-specimens.wgswxspanel.primary.eachcohort.prefer.wgs.tsv	PT_9DMMZ08D	PBTA	BS_FVYBGMG1	BS_H174820R	tie-break
 independent-specimens.wgswxspanel.primary.eachcohort.prefer.wgs.tsv	PT_9GKVQ9QS	PBTA	BS_JRFVST47	BS_3Z40EZHD	tie-break
 independent-specimens.wgswxspanel.primary.eachcohort.prefer.wgs.tsv	PT_6MB6RED3	PBTA	BS_K14VJ1E3	BS_GJFBA5W4	tie-break
 independent-specimens.wgswxspanel.primary.eachcohort.prefer.wgs.tsv	PT_M9XXJ4GR	PBTA	BS_R6CKWZW6	BS_682Z7WH6	tie-break
-independent-specimens.wgswxspanel.primary.eachcohort.prefer.wgs.tsv	PT_R24KKSND	PBTA	BS_T2NDC3EY	BS_2R26GDT2	tie-break
 independent-specimens.wgswxspanel.primary.eachcohort.prefer.wgs.tsv	PT_XRQHMBHB	PBTA	BS_T3AXBKKY	BS_R5G3QP11	tie-break
 independent-specimens.wgswxspanel.primary.eachcohort.prefer.wgs.tsv	PT_89HXDTTW	PBTA	BS_VQEKRQ7C	BS_WFPXQ57P	tie-break
 independent-specimens.wgswxspanel.primary.eachcohort.prefer.wgs.tsv	PT_CSKHQB16	PBTA	BS_X6H86RTA	BS_KQRAHH6Y	tie-break
+independent-specimens.wgswxspanel.primary.eachcohort.prefer.wgs.tsv	PT_J6CREPMB	PBTA	BS_ZM9SHRR0	BS_FVX5BSXD	event with RNA
 independent-specimens.wgswxspanel.primary.eachcohort.prefer.wxs.tsv	PT_S4YNE17X	PBTA	BS_3MYQP7P5	BS_CRKBDAYZ	tie-break
 independent-specimens.wgswxspanel.primary.eachcohort.prefer.wxs.tsv	PT_FKCPVY7V	PBTA	BS_4SCDT7M9	BS_KHJMCFQR	tie-break
 independent-specimens.wgswxspanel.primary.eachcohort.prefer.wxs.tsv	PT_BXXZE0CQ	PBTA	BS_4XMJCADX	BS_ZXP6G6WS	tie-break
@@ -2349,19 +2212,20 @@ independent-specimens.wgswxspanel.primary.eachcohort.prefer.wxs.tsv	PT_EYWDFKA7	
 independent-specimens.wgswxspanel.primary.eachcohort.prefer.wxs.tsv	PT_TXFYRDP4	PBTA	BS_5Z4XQC9X	BS_QTEWYN0M	tie-break
 independent-specimens.wgswxspanel.primary.eachcohort.prefer.wxs.tsv	PT_6MWPJ96F	PBTA	BS_6GV08HTE	BS_M8EBKZDG	tie-break
 independent-specimens.wgswxspanel.primary.eachcohort.prefer.wxs.tsv	PT_NESAQHB1	PBTA	BS_6TMPZKSZ	BS_KJTW1RBN	tie-break
-independent-specimens.wgswxspanel.primary.eachcohort.prefer.wxs.tsv	PT_4HPR047B	PBTA	BS_7RZSS2ES	BS_45RN2DEY	tie-break
+independent-specimens.wgswxspanel.primary.eachcohort.prefer.wxs.tsv	PT_4HPR047B	PBTA	BS_7RZSS2ES	BS_45RN2DEY	event with RNA
 independent-specimens.wgswxspanel.primary.eachcohort.prefer.wxs.tsv	PT_7JQ24F35	PBTA	BS_895FJ34T	BS_1135HC0V	tie-break
+independent-specimens.wgswxspanel.primary.eachcohort.prefer.wxs.tsv	PT_4NVTPQ65	PBTA	BS_923BXNR2	BS_JW4M16YF	event with RNA
 independent-specimens.wgswxspanel.primary.eachcohort.prefer.wxs.tsv	PT_QD6KKKJH	PBTA	BS_9BN45DFK	BS_B91XGSA5	tie-break
 independent-specimens.wgswxspanel.primary.eachcohort.prefer.wxs.tsv	PT_CWXSP19D	PBTA	BS_9SCKREF1	BS_RA7XE3MS	tie-break
 independent-specimens.wgswxspanel.primary.eachcohort.prefer.wxs.tsv	PT_HA0E85NR	PBTA	BS_AG4BP2PM	BS_AN55105E	tie-break
-independent-specimens.wgswxspanel.primary.eachcohort.prefer.wxs.tsv	PT_6PJ126FF	PBTA	BS_AMKQKHJ6	BS_05CHNS17	tie-break
+independent-specimens.wgswxspanel.primary.eachcohort.prefer.wxs.tsv	PT_6PJ126FF	PBTA	BS_AMKQKHJ6	BS_05CHNS17	event with RNA
+independent-specimens.wgswxspanel.primary.eachcohort.prefer.wxs.tsv	PT_1FP0ZWQB	PBTA	BS_EEH04G1F	BS_P5M7K1JD	event with RNA
 independent-specimens.wgswxspanel.primary.eachcohort.prefer.wxs.tsv	PT_9DMMZ08D	PBTA	BS_FVYBGMG1	BS_H174820R	tie-break
 independent-specimens.wgswxspanel.primary.eachcohort.prefer.wxs.tsv	PT_6MB6RED3	PBTA	BS_K14VJ1E3	BS_GJFBA5W4	tie-break
-independent-specimens.wgswxspanel.primary.eachcohort.prefer.wxs.tsv	PT_5SKQHRC5	PBTA	BS_PCVV9GJG	BS_HSXARQ1K	tie-break
 independent-specimens.wgswxspanel.primary.eachcohort.prefer.wxs.tsv	PT_GBCZ0RW3	PBTA	BS_S3DSBR9Y	BS_PZ5WX9TX	tie-break
-independent-specimens.wgswxspanel.primary.eachcohort.prefer.wxs.tsv	PT_R24KKSND	PBTA	BS_T2NDC3EY	BS_2R26GDT2	tie-break
 independent-specimens.wgswxspanel.primary.eachcohort.prefer.wxs.tsv	PT_XRQHMBHB	PBTA	BS_T3AXBKKY	BS_R5G3QP11	tie-break
 independent-specimens.wgswxspanel.primary.eachcohort.prefer.wxs.tsv	PT_89HXDTTW	PBTA	BS_VQEKRQ7C	BS_WFPXQ57P	tie-break
+independent-specimens.wgswxspanel.primary.eachcohort.prefer.wxs.tsv	PT_J6CREPMB	PBTA	BS_ZM9SHRR0	BS_FVX5BSXD	event with RNA
 independent-specimens.wgswxspanel.primary.prefer.wgs.tsv	PT_C5FKRB1P	NA	BS_0AK4F99X	BS_Z64NEPNE	tie-break
 independent-specimens.wgswxspanel.primary.prefer.wgs.tsv	PT_48WWMAAG	NA	BS_12BB065J	BS_0QESMKKG	tie-break
 independent-specimens.wgswxspanel.primary.prefer.wgs.tsv	PT_FKCPVY7V	NA	BS_4SCDT7M9	BS_KHJMCFQR	tie-break
@@ -2370,20 +2234,23 @@ independent-specimens.wgswxspanel.primary.prefer.wgs.tsv	PT_EYWDFKA7	NA	BS_5S8VX
 independent-specimens.wgswxspanel.primary.prefer.wgs.tsv	PT_TXFYRDP4	NA	BS_5Z4XQC9X	BS_QTEWYN0M	tie-break
 independent-specimens.wgswxspanel.primary.prefer.wgs.tsv	PT_6MWPJ96F	NA	BS_6GV08HTE	BS_M8EBKZDG	tie-break
 independent-specimens.wgswxspanel.primary.prefer.wgs.tsv	PT_NESAQHB1	NA	BS_6TMPZKSZ	BS_KJTW1RBN	tie-break
-independent-specimens.wgswxspanel.primary.prefer.wgs.tsv	PT_4HPR047B	NA	BS_7RZSS2ES	BS_45RN2DEY	tie-break
+independent-specimens.wgswxspanel.primary.prefer.wgs.tsv	PT_4HPR047B	NA	BS_7RZSS2ES	BS_45RN2DEY	event with RNA
+independent-specimens.wgswxspanel.primary.prefer.wgs.tsv	PT_4NVTPQ65	NA	BS_923BXNR2	BS_JW4M16YF	event with RNA
 independent-specimens.wgswxspanel.primary.prefer.wgs.tsv	PT_S4YNE17X	NA	BS_93BV8AY9	BS_CRKBDAYZ	tie-break
 independent-specimens.wgswxspanel.primary.prefer.wgs.tsv	PT_QD6KKKJH	NA	BS_9BN45DFK	BS_B91XGSA5	tie-break
+independent-specimens.wgswxspanel.primary.prefer.wgs.tsv	PT_KBFM551M	NA	BS_9P4NDTKJ	BS_M0B42FPR	event with RNA
 independent-specimens.wgswxspanel.primary.prefer.wgs.tsv	PT_CWXSP19D	NA	BS_9SCKREF1	BS_RA7XE3MS	tie-break
 independent-specimens.wgswxspanel.primary.prefer.wgs.tsv	PT_HA0E85NR	NA	BS_AG4BP2PM	BS_AN55105E	tie-break
-independent-specimens.wgswxspanel.primary.prefer.wgs.tsv	PT_6PJ126FF	NA	BS_AMKQKHJ6	BS_05CHNS17	tie-break
+independent-specimens.wgswxspanel.primary.prefer.wgs.tsv	PT_6PJ126FF	NA	BS_AMKQKHJ6	BS_05CHNS17	event with RNA
 independent-specimens.wgswxspanel.primary.prefer.wgs.tsv	PT_KTRJ8TFY	NA	BS_BQ81D2BP	BS_3VKW5988	tie-break
+independent-specimens.wgswxspanel.primary.prefer.wgs.tsv	PT_1FP0ZWQB	NA	BS_EEH04G1F	BS_P5M7K1JD	event with RNA
 independent-specimens.wgswxspanel.primary.prefer.wgs.tsv	PT_9DMMZ08D	NA	BS_FVYBGMG1	BS_H174820R	tie-break
 independent-specimens.wgswxspanel.primary.prefer.wgs.tsv	PT_9GKVQ9QS	NA	BS_JRFVST47	BS_3Z40EZHD	tie-break
 independent-specimens.wgswxspanel.primary.prefer.wgs.tsv	PT_6MB6RED3	NA	BS_K14VJ1E3	BS_GJFBA5W4	tie-break
 independent-specimens.wgswxspanel.primary.prefer.wgs.tsv	PT_M9XXJ4GR	NA	BS_R6CKWZW6	BS_682Z7WH6	tie-break
-independent-specimens.wgswxspanel.primary.prefer.wgs.tsv	PT_R24KKSND	NA	BS_T2NDC3EY	BS_2R26GDT2	tie-break
 independent-specimens.wgswxspanel.primary.prefer.wgs.tsv	PT_XRQHMBHB	NA	BS_T3AXBKKY	BS_R5G3QP11	tie-break
 independent-specimens.wgswxspanel.primary.prefer.wgs.tsv	PT_CSKHQB16	NA	BS_X6H86RTA	BS_KQRAHH6Y	tie-break
+independent-specimens.wgswxspanel.primary.prefer.wgs.tsv	PT_J6CREPMB	NA	BS_ZM9SHRR0	BS_FVX5BSXD	event with RNA
 independent-specimens.wgswxspanel.primary.prefer.wxs.tsv	PT_48WWMAAG	NA	BS_12BB065J	BS_0QESMKKG	tie-break
 independent-specimens.wgswxspanel.primary.prefer.wxs.tsv	PT_FKCPVY7V	NA	BS_4SCDT7M9	BS_KHJMCFQR	tie-break
 independent-specimens.wgswxspanel.primary.prefer.wxs.tsv	PT_BXXZE0CQ	NA	BS_4XMJCADX	BS_ZXP6G6WS	tie-break
@@ -2391,24 +2258,28 @@ independent-specimens.wgswxspanel.primary.prefer.wxs.tsv	PT_EYWDFKA7	NA	BS_5S8VX
 independent-specimens.wgswxspanel.primary.prefer.wxs.tsv	PT_TXFYRDP4	NA	BS_5Z4XQC9X	BS_QTEWYN0M	tie-break
 independent-specimens.wgswxspanel.primary.prefer.wxs.tsv	PT_6MWPJ96F	NA	BS_6GV08HTE	BS_M8EBKZDG	tie-break
 independent-specimens.wgswxspanel.primary.prefer.wxs.tsv	PT_NESAQHB1	NA	BS_6TMPZKSZ	BS_KJTW1RBN	tie-break
-independent-specimens.wgswxspanel.primary.prefer.wxs.tsv	PT_4HPR047B	NA	BS_7RZSS2ES	BS_45RN2DEY	tie-break
+independent-specimens.wgswxspanel.primary.prefer.wxs.tsv	PT_4HPR047B	NA	BS_7RZSS2ES	BS_45RN2DEY	event with RNA
+independent-specimens.wgswxspanel.primary.prefer.wxs.tsv	PT_4NVTPQ65	NA	BS_923BXNR2	BS_JW4M16YF	event with RNA
 independent-specimens.wgswxspanel.primary.prefer.wxs.tsv	PT_S4YNE17X	NA	BS_93BV8AY9	BS_CRKBDAYZ	tie-break
 independent-specimens.wgswxspanel.primary.prefer.wxs.tsv	PT_QD6KKKJH	NA	BS_9BN45DFK	BS_B91XGSA5	tie-break
 independent-specimens.wgswxspanel.primary.prefer.wxs.tsv	PT_CWXSP19D	NA	BS_9SCKREF1	BS_RA7XE3MS	tie-break
 independent-specimens.wgswxspanel.primary.prefer.wxs.tsv	PT_HA0E85NR	NA	BS_AG4BP2PM	BS_AN55105E	tie-break
-independent-specimens.wgswxspanel.primary.prefer.wxs.tsv	PT_6PJ126FF	NA	BS_AMKQKHJ6	BS_05CHNS17	tie-break
+independent-specimens.wgswxspanel.primary.prefer.wxs.tsv	PT_6PJ126FF	NA	BS_AMKQKHJ6	BS_05CHNS17	event with RNA
+independent-specimens.wgswxspanel.primary.prefer.wxs.tsv	PT_1FP0ZWQB	NA	BS_EEH04G1F	BS_P5M7K1JD	event with RNA
 independent-specimens.wgswxspanel.primary.prefer.wxs.tsv	PT_9DMMZ08D	NA	BS_FVYBGMG1	BS_H174820R	tie-break
 independent-specimens.wgswxspanel.primary.prefer.wxs.tsv	PT_6MB6RED3	NA	BS_K14VJ1E3	BS_GJFBA5W4	tie-break
-independent-specimens.wgswxspanel.primary.prefer.wxs.tsv	PT_5SKQHRC5	NA	BS_PCVV9GJG	BS_HSXARQ1K	tie-break
 independent-specimens.wgswxspanel.primary.prefer.wxs.tsv	PT_GBCZ0RW3	NA	BS_S3DSBR9Y	BS_PZ5WX9TX	tie-break
-independent-specimens.wgswxspanel.primary.prefer.wxs.tsv	PT_R24KKSND	NA	BS_T2NDC3EY	BS_2R26GDT2	tie-break
 independent-specimens.wgswxspanel.primary.prefer.wxs.tsv	PT_XRQHMBHB	NA	BS_T3AXBKKY	BS_R5G3QP11	tie-break
+independent-specimens.wgswxspanel.primary.prefer.wxs.tsv	PT_J6CREPMB	NA	BS_ZM9SHRR0	BS_FVX5BSXD	event with RNA
+independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wgs.tsv	PT_GHTSGFCT	PBTA	BS_04WYH6JX	BS_KYVZWYMS	event with RNA
 independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wgs.tsv	PT_EN4G7A9Z	PBTA	BS_0A5H37YE	BS_CSZQAS8E	tie-break
 independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wgs.tsv	PT_KZ56XHJT	PBTA	BS_0ATJ22QA	BS_X5VN0FW0	tie-break
 independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wgs.tsv	PT_9S6WMQ92	PBTA	BS_1CZPVCXR	BS_ZR75EKKX	tie-break
 independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wgs.tsv	PT_YM51XZH0	PBTA	BS_1RS20EMZ	BS_H04BZP9Q	tie-break
+independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wgs.tsv	PT_DPVW4M1W	PBTA	BS_1Y62MR17	BS_SQSH5G7A	event with RNA
 independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wgs.tsv	PT_23NZGSRJ	PBTA	BS_209RV8H2	BS_CCHHH752	tie-break
 independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wgs.tsv	PT_MNZ23MYQ	PBTA	BS_28H882Z1	BS_QGP8K85Y	tie-break
+independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wgs.tsv	PT_BTS1T9E8	PBTA	BS_3X3951CM	BS_PPQG9YYR	event with RNA
 independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wgs.tsv	PT_M72FHJXN	PBTA	BS_4N387B0K	BS_HNJYWYPY	tie-break
 independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wgs.tsv	PT_C52RFPB9	PBTA	BS_4NFFJ9XE	BS_02VZJ0QK	tie-break
 independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wgs.tsv	PT_VREE80NP	PBTA	BS_4XS444TD	BS_QSVRZDQM	tie-break
@@ -2427,21 +2298,23 @@ independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wgs.tsv	PT_F0CH8F8M	
 independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wgs.tsv	PT_19GCSK2S	PBTA	BS_AH252MTC	BS_NXT37ZPA	tie-break
 independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wgs.tsv	PT_NK8A49X5	PBTA	BS_AHAXPFG3	BS_HEJ72V3F	tie-break
 independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wgs.tsv	PT_B2KF59PQ	PBTA	BS_AHKEJ0E3	BS_NZ5TFBFX	tie-break
-independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wgs.tsv	PT_N8W26H19	PBTA	BS_AJAH8KG5	BS_MBYEK6HV	tie-break
+independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wgs.tsv	PT_N8W26H19	PBTA	BS_AJAH8KG5	BS_MBYEK6HV	event with RNA
 independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wgs.tsv	PT_MYNKT1TK	PBTA	BS_ATN1ZVEX	BS_HT74FBJ2	tie-break
-independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wgs.tsv	PT_K18Z7QK3	PBTA	BS_AW1G0X6Y	BS_A6P809SK	tie-break
+independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wgs.tsv	PT_NJQ26FHN	PBTA	BS_AYR6PJN0	BS_JZ61AA7Z	event with RNA
+independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wgs.tsv	PT_S4YNE17X	PBTA	BS_B4Z69W5J	BS_D3XVXF05	event with RNA
 independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wgs.tsv	PT_0DWRY9ZX	PBTA	BS_B94PF9E1	BS_ZGSTZCYN	tie-break
 independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wgs.tsv	PT_JBYZJRNM	PBTA	BS_BP8A42GM	BS_VYDJK425	tie-break
-independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wgs.tsv	PT_04V47WFC	PBTA	BS_BY9RMEKY	BS_BHWE8S84	tie-break
+independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wgs.tsv	PT_04V47WFC	PBTA	BS_BY9RMEKY	BS_3E1HC152	tie-break
 independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wgs.tsv	PT_DH8A0SNQ	PBTA	BS_BYJDRXMK	BS_B5Z2XV03	tie-break
 independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wgs.tsv	PT_YJVYZM0H	PBTA	BS_DHVDNH44	BS_DSRV1G64	tie-break
 independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wgs.tsv	PT_8ED5MJR2	PBTA	BS_E91CY318	BS_Z9DSJRTP	tie-break
-independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wgs.tsv	PT_WP871F5S	PBTA	BS_E971M51Z	BS_0S7SKQCR	tie-break
-independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wgs.tsv	PT_DVXE38EX	PBTA	BS_ERRA7V0W	BS_Y386XSV3	tie-break
+independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wgs.tsv	PT_DVXE38EX	PBTA	BS_ERRA7V0W	BS_Y386XSV3	event with RNA
 independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wgs.tsv	PT_HJMP6PH2	PBTA	BS_FHPWYH3X	BS_GXFX6VW1	tie-break
-independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wgs.tsv	PT_S0Q27J13	PBTA	BS_G6KYSGQF	BS_ZXT2J35E	tie-break
+independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wgs.tsv	PT_HHG37M6W	PBTA	BS_FXWGAQQ1	BS_B5T9CFX0	event with RNA
+independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wgs.tsv	PT_S0Q27J13	PBTA	BS_G6KYSGQF	BS_ZXT2J35E	event with RNA
 independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wgs.tsv	PT_23JJKZPS	PBTA	BS_GKSRM687	BS_8GW9ZD0F	tie-break
-independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wgs.tsv	PT_B7BBE5DV	PBTA	BS_GWFCD8MA	BS_F0HZ7VMV	tie-break
+independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wgs.tsv	PT_7HGY5W67	PBTA	BS_GPPREVAD	BS_5NK9RCM7	event with RNA
+independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wgs.tsv	PT_B7BBE5DV	PBTA	BS_GWFCD8MA	BS_F0HZ7VMV	event with RNA
 independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wgs.tsv	PT_WYXTEG3E	PBTA	BS_H13TBC1X	BS_G9B420R9	tie-break
 independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wgs.tsv	PT_FWWRWTV2	PBTA	BS_HTQ9CT6Q	BS_JHWHDEBK	tie-break
 independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wgs.tsv	PT_KTRJ8TFY	PBTA	BS_HYKV2TH9	BS_EE73VE7V	tie-break
@@ -2456,32 +2329,34 @@ independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wgs.tsv	PT_ZZRBX5JT	
 independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wgs.tsv	PT_T4VN7ZRB	PBTA	BS_P2GA1245	BS_MS63PBQZ	tie-break
 independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wgs.tsv	PT_GKPGR452	PBTA	BS_P2TV4ZF8	BS_3CW6E0W8	tie-break
 independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wgs.tsv	PT_E7A9ABJT	PBTA	BS_P4F7BTR8	BS_77YYHA02	tie-break
-independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wgs.tsv	PT_C1RDBCVM	PBTA	BS_PT2NF9BZ	BS_1GFA9NF0	tie-break
+independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wgs.tsv	PT_C1RDBCVM	PBTA	BS_PT2NF9BZ	BS_1GFA9NF0	event with RNA
 independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wgs.tsv	PT_ZFKQKGME	PBTA	BS_PTW3FZXK	BS_BDHJ5CXX	tie-break
 independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wgs.tsv	PT_X8SK8120	PBTA	BS_Q1NTEF8V	BS_SNC5WMVN	tie-break
 independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wgs.tsv	PT_962TCBVR	PBTA	BS_Q3ANJDVG	BS_ME97J1GA	tie-break
 independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wgs.tsv	PT_3KM9W8S8	PBTA	BS_QR84QJN4	BS_P8FXRTZ2	tie-break
 independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wgs.tsv	PT_X8JQPZMN	PBTA	BS_QWY5EKXD	BS_XMDPQQ4M	tie-break
-independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wgs.tsv	PT_1VQWQ0TC	PBTA	BS_QXZTRMWM	BS_D94ZCKWJ	tie-break
 independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wgs.tsv	PT_SD4RJ57T	PBTA	BS_QZGK1AFS	BS_0NGRECX0	tie-break
 independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wgs.tsv	PT_2JGWN6EA	PBTA	BS_STETBQHK	BS_X6NW8R6K	tie-break
 independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wgs.tsv	PT_GTHZF21E	PBTA	BS_T3WNX1E2	BS_Z7806Z75	tie-break
-independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wgs.tsv	PT_3A2Q62RD	PBTA	BS_T8BPW0XD	BS_GG98K7W0	tie-break
+independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wgs.tsv	PT_3A2Q62RD	PBTA	BS_T8BPW0XD	BS_GG98K7W0	event with RNA
 independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wgs.tsv	PT_062ZW10V	PBTA	BS_V9CJXVFQ	BS_1XSM0T7R	tie-break
 independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wgs.tsv	PT_8FBR94AD	PBTA	BS_VGQXHHWP	BS_1K6WJ1D3	tie-break
 independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wgs.tsv	PT_D6AJHDST	PBTA	BS_WCEE5B97	BS_SQMBER92	tie-break
-independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wgs.tsv	PT_PRSP252Y	PBTA	BS_X4W33YT2	BS_2N53HYFM	tie-break
+independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wgs.tsv	PT_PRSP252Y	PBTA	BS_X4W33YT2	BS_2N53HYFM	event with RNA
 independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wgs.tsv	PT_C5EZXTB6	PBTA	BS_X5TZF3YJ	BS_KR9ADY5S	tie-break
 independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wgs.tsv	PT_3WA7SBQ6	PBTA	BS_XB34VS6P	BS_2F8PFTW5	tie-break
 independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wgs.tsv	PT_NYXTSK8K	PBTA	BS_XFEENE1Q	BS_4T3J92HK	tie-break
 independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wgs.tsv	PT_ESWK06KQ	PBTA	BS_Z02ENZZ1	BS_2D0J8W64	tie-break
 independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wgs.tsv	PT_3AR6AW9N	PBTA	BS_Z36ZZZ9N	BS_GM6P267S	tie-break
 independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wgs.tsv	PT_ME64S267	PBTA	BS_ZSY7YJP8	BS_T5XJE9H7	tie-break
+independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wxs.tsv	PT_GHTSGFCT	PBTA	BS_04WYH6JX	BS_KYVZWYMS	event with RNA
 independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wxs.tsv	PT_EN4G7A9Z	PBTA	BS_0A5H37YE	BS_CSZQAS8E	tie-break
 independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wxs.tsv	PT_9S6WMQ92	PBTA	BS_1CZPVCXR	BS_ZR75EKKX	tie-break
 independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wxs.tsv	PT_YM51XZH0	PBTA	BS_1RS20EMZ	BS_H04BZP9Q	tie-break
+independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wxs.tsv	PT_DPVW4M1W	PBTA	BS_1Y62MR17	BS_SQSH5G7A	event with RNA
 independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wxs.tsv	PT_23NZGSRJ	PBTA	BS_209RV8H2	BS_CCHHH752	tie-break
 independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wxs.tsv	PT_MNZ23MYQ	PBTA	BS_28H882Z1	BS_QGP8K85Y	tie-break
+independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wxs.tsv	PT_BTS1T9E8	PBTA	BS_3X3951CM	BS_PPQG9YYR	event with RNA
 independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wxs.tsv	PT_M72FHJXN	PBTA	BS_4N387B0K	BS_HNJYWYPY	tie-break
 independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wxs.tsv	PT_C52RFPB9	PBTA	BS_4NFFJ9XE	BS_02VZJ0QK	tie-break
 independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wxs.tsv	PT_VREE80NP	PBTA	BS_4XS444TD	BS_QSVRZDQM	tie-break
@@ -2499,21 +2374,23 @@ independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wxs.tsv	PT_T0MRCE9A	
 independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wxs.tsv	PT_F0CH8F8M	PBTA	BS_AED5JAXC	BS_Z728T3ME	tie-break
 independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wxs.tsv	PT_19GCSK2S	PBTA	BS_AH252MTC	BS_NXT37ZPA	tie-break
 independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wxs.tsv	PT_B2KF59PQ	PBTA	BS_AHKEJ0E3	BS_NZ5TFBFX	tie-break
-independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wxs.tsv	PT_N8W26H19	PBTA	BS_AJAH8KG5	BS_MBYEK6HV	tie-break
+independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wxs.tsv	PT_N8W26H19	PBTA	BS_AJAH8KG5	BS_MBYEK6HV	event with RNA
 independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wxs.tsv	PT_MYNKT1TK	PBTA	BS_ATN1ZVEX	BS_HT74FBJ2	tie-break
-independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wxs.tsv	PT_K18Z7QK3	PBTA	BS_AW1G0X6Y	BS_A6P809SK	tie-break
+independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wxs.tsv	PT_NJQ26FHN	PBTA	BS_AYR6PJN0	BS_JZ61AA7Z	event with RNA
+independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wxs.tsv	PT_S4YNE17X	PBTA	BS_B4Z69W5J	BS_D3XVXF05	event with RNA
 independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wxs.tsv	PT_0DWRY9ZX	PBTA	BS_B94PF9E1	BS_ZGSTZCYN	tie-break
 independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wxs.tsv	PT_JBYZJRNM	PBTA	BS_BP8A42GM	BS_VYDJK425	tie-break
-independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wxs.tsv	PT_04V47WFC	PBTA	BS_BY9RMEKY	BS_BHWE8S84	tie-break
+independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wxs.tsv	PT_04V47WFC	PBTA	BS_BY9RMEKY	BS_3E1HC152	tie-break
 independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wxs.tsv	PT_DH8A0SNQ	PBTA	BS_BYJDRXMK	BS_B5Z2XV03	tie-break
 independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wxs.tsv	PT_YJVYZM0H	PBTA	BS_DHVDNH44	BS_DSRV1G64	tie-break
 independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wxs.tsv	PT_8ED5MJR2	PBTA	BS_E91CY318	BS_Z9DSJRTP	tie-break
-independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wxs.tsv	PT_WP871F5S	PBTA	BS_E971M51Z	BS_0S7SKQCR	tie-break
-independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wxs.tsv	PT_DVXE38EX	PBTA	BS_ERRA7V0W	BS_Y386XSV3	tie-break
+independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wxs.tsv	PT_DVXE38EX	PBTA	BS_ERRA7V0W	BS_Y386XSV3	event with RNA
 independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wxs.tsv	PT_HJMP6PH2	PBTA	BS_FHPWYH3X	BS_GXFX6VW1	tie-break
-independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wxs.tsv	PT_S0Q27J13	PBTA	BS_G6KYSGQF	BS_ZXT2J35E	tie-break
+independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wxs.tsv	PT_HHG37M6W	PBTA	BS_FXWGAQQ1	BS_B5T9CFX0	event with RNA
+independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wxs.tsv	PT_S0Q27J13	PBTA	BS_G6KYSGQF	BS_ZXT2J35E	event with RNA
 independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wxs.tsv	PT_23JJKZPS	PBTA	BS_GKSRM687	BS_8GW9ZD0F	tie-break
-independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wxs.tsv	PT_B7BBE5DV	PBTA	BS_GWFCD8MA	BS_F0HZ7VMV	tie-break
+independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wxs.tsv	PT_7HGY5W67	PBTA	BS_GPPREVAD	BS_5NK9RCM7	event with RNA
+independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wxs.tsv	PT_B7BBE5DV	PBTA	BS_GWFCD8MA	BS_F0HZ7VMV	event with RNA
 independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wxs.tsv	PT_WYXTEG3E	PBTA	BS_H13TBC1X	BS_G9B420R9	tie-break
 independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wxs.tsv	PT_FWWRWTV2	PBTA	BS_HTQ9CT6Q	BS_JHWHDEBK	tie-break
 independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wxs.tsv	PT_KTRJ8TFY	PBTA	BS_HYKV2TH9	BS_EE73VE7V	tie-break
@@ -2528,31 +2405,33 @@ independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wxs.tsv	PT_ZZRBX5JT	
 independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wxs.tsv	PT_T4VN7ZRB	PBTA	BS_P2GA1245	BS_MS63PBQZ	tie-break
 independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wxs.tsv	PT_GKPGR452	PBTA	BS_P2TV4ZF8	BS_3CW6E0W8	tie-break
 independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wxs.tsv	PT_E7A9ABJT	PBTA	BS_P4F7BTR8	BS_77YYHA02	tie-break
-independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wxs.tsv	PT_C1RDBCVM	PBTA	BS_PT2NF9BZ	BS_1GFA9NF0	tie-break
+independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wxs.tsv	PT_C1RDBCVM	PBTA	BS_PT2NF9BZ	BS_1GFA9NF0	event with RNA
 independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wxs.tsv	PT_ZFKQKGME	PBTA	BS_PTW3FZXK	BS_BDHJ5CXX	tie-break
 independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wxs.tsv	PT_X8SK8120	PBTA	BS_Q1NTEF8V	BS_SNC5WMVN	tie-break
 independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wxs.tsv	PT_962TCBVR	PBTA	BS_Q3ANJDVG	BS_ME97J1GA	tie-break
 independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wxs.tsv	PT_3KM9W8S8	PBTA	BS_QR84QJN4	BS_P8FXRTZ2	tie-break
 independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wxs.tsv	PT_X8JQPZMN	PBTA	BS_QWY5EKXD	BS_XMDPQQ4M	tie-break
-independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wxs.tsv	PT_1VQWQ0TC	PBTA	BS_QXZTRMWM	BS_D94ZCKWJ	tie-break
 independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wxs.tsv	PT_SD4RJ57T	PBTA	BS_QZGK1AFS	BS_0NGRECX0	tie-break
 independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wxs.tsv	PT_2JGWN6EA	PBTA	BS_STETBQHK	BS_X6NW8R6K	tie-break
 independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wxs.tsv	PT_GTHZF21E	PBTA	BS_T3WNX1E2	BS_Z7806Z75	tie-break
-independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wxs.tsv	PT_3A2Q62RD	PBTA	BS_T8BPW0XD	BS_GG98K7W0	tie-break
+independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wxs.tsv	PT_3A2Q62RD	PBTA	BS_T8BPW0XD	BS_GG98K7W0	event with RNA
 independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wxs.tsv	PT_062ZW10V	PBTA	BS_V9CJXVFQ	BS_1XSM0T7R	tie-break
 independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wxs.tsv	PT_8FBR94AD	PBTA	BS_VGQXHHWP	BS_1K6WJ1D3	tie-break
 independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wxs.tsv	PT_D6AJHDST	PBTA	BS_WCEE5B97	BS_SQMBER92	tie-break
-independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wxs.tsv	PT_PRSP252Y	PBTA	BS_X4W33YT2	BS_2N53HYFM	tie-break
+independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wxs.tsv	PT_PRSP252Y	PBTA	BS_X4W33YT2	BS_2N53HYFM	event with RNA
 independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wxs.tsv	PT_C5EZXTB6	PBTA	BS_X5TZF3YJ	BS_KR9ADY5S	tie-break
 independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wxs.tsv	PT_3WA7SBQ6	PBTA	BS_XB34VS6P	BS_2F8PFTW5	tie-break
 independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wxs.tsv	PT_NYXTSK8K	PBTA	BS_XFEENE1Q	BS_4T3J92HK	tie-break
 independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wxs.tsv	PT_ESWK06KQ	PBTA	BS_Z02ENZZ1	BS_2D0J8W64	tie-break
 independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wxs.tsv	PT_ME64S267	PBTA	BS_ZSY7YJP8	BS_T5XJE9H7	tie-break
+independent-specimens.wgswxspanel.relapse.prefer.wgs.tsv	PT_GHTSGFCT	NA	BS_04WYH6JX	BS_KYVZWYMS	event with RNA
 independent-specimens.wgswxspanel.relapse.prefer.wgs.tsv	PT_KZ56XHJT	NA	BS_0ATJ22QA	BS_X5VN0FW0	tie-break
 independent-specimens.wgswxspanel.relapse.prefer.wgs.tsv	PT_9S6WMQ92	NA	BS_1CZPVCXR	BS_ZR75EKKX	tie-break
 independent-specimens.wgswxspanel.relapse.prefer.wgs.tsv	PT_YM51XZH0	NA	BS_1RS20EMZ	BS_H04BZP9Q	tie-break
+independent-specimens.wgswxspanel.relapse.prefer.wgs.tsv	PT_DPVW4M1W	NA	BS_1Y62MR17	BS_SQSH5G7A	event with RNA
 independent-specimens.wgswxspanel.relapse.prefer.wgs.tsv	PT_23NZGSRJ	NA	BS_209RV8H2	BS_CCHHH752	tie-break
 independent-specimens.wgswxspanel.relapse.prefer.wgs.tsv	PT_MNZ23MYQ	NA	BS_28H882Z1	BS_QGP8K85Y	tie-break
+independent-specimens.wgswxspanel.relapse.prefer.wgs.tsv	PT_BTS1T9E8	NA	BS_3X3951CM	BS_PPQG9YYR	event with RNA
 independent-specimens.wgswxspanel.relapse.prefer.wgs.tsv	PT_M72FHJXN	NA	BS_4N387B0K	BS_HNJYWYPY	tie-break
 independent-specimens.wgswxspanel.relapse.prefer.wgs.tsv	PT_C52RFPB9	NA	BS_4NFFJ9XE	BS_02VZJ0QK	tie-break
 independent-specimens.wgswxspanel.relapse.prefer.wgs.tsv	PT_VREE80NP	NA	BS_4XS444TD	BS_QSVRZDQM	tie-break
@@ -2571,22 +2450,24 @@ independent-specimens.wgswxspanel.relapse.prefer.wgs.tsv	PT_F0CH8F8M	NA	BS_AED5J
 independent-specimens.wgswxspanel.relapse.prefer.wgs.tsv	PT_19GCSK2S	NA	BS_AH252MTC	BS_NXT37ZPA	tie-break
 independent-specimens.wgswxspanel.relapse.prefer.wgs.tsv	PT_NK8A49X5	NA	BS_AHAXPFG3	BS_HEJ72V3F	tie-break
 independent-specimens.wgswxspanel.relapse.prefer.wgs.tsv	PT_B2KF59PQ	NA	BS_AHKEJ0E3	BS_NZ5TFBFX	tie-break
-independent-specimens.wgswxspanel.relapse.prefer.wgs.tsv	PT_N8W26H19	NA	BS_AJAH8KG5	BS_MBYEK6HV	tie-break
+independent-specimens.wgswxspanel.relapse.prefer.wgs.tsv	PT_N8W26H19	NA	BS_AJAH8KG5	BS_MBYEK6HV	event with RNA
 independent-specimens.wgswxspanel.relapse.prefer.wgs.tsv	PT_MYNKT1TK	NA	BS_ATN1ZVEX	BS_HT74FBJ2	tie-break
-independent-specimens.wgswxspanel.relapse.prefer.wgs.tsv	PT_K18Z7QK3	NA	BS_AW1G0X6Y	BS_A6P809SK	tie-break
+independent-specimens.wgswxspanel.relapse.prefer.wgs.tsv	PT_NJQ26FHN	NA	BS_AYR6PJN0	BS_JZ61AA7Z	event with RNA
+independent-specimens.wgswxspanel.relapse.prefer.wgs.tsv	PT_S4YNE17X	NA	BS_B4Z69W5J	BS_D3XVXF05	event with RNA
 independent-specimens.wgswxspanel.relapse.prefer.wgs.tsv	PT_0DWRY9ZX	NA	BS_B94PF9E1	BS_ZGSTZCYN	tie-break
 independent-specimens.wgswxspanel.relapse.prefer.wgs.tsv	PT_JBYZJRNM	NA	BS_BP8A42GM	BS_VYDJK425	tie-break
-independent-specimens.wgswxspanel.relapse.prefer.wgs.tsv	PT_04V47WFC	NA	BS_BY9RMEKY	BS_BHWE8S84	tie-break
+independent-specimens.wgswxspanel.relapse.prefer.wgs.tsv	PT_04V47WFC	NA	BS_BY9RMEKY	BS_3E1HC152	tie-break
 independent-specimens.wgswxspanel.relapse.prefer.wgs.tsv	PT_DH8A0SNQ	NA	BS_BYJDRXMK	BS_B5Z2XV03	tie-break
 independent-specimens.wgswxspanel.relapse.prefer.wgs.tsv	PT_YJVYZM0H	NA	BS_DHVDNH44	BS_DSRV1G64	tie-break
 independent-specimens.wgswxspanel.relapse.prefer.wgs.tsv	PT_3D74J8RZ	NA	BS_E24CBV73	BS_ZAGSN0JY	tie-break
 independent-specimens.wgswxspanel.relapse.prefer.wgs.tsv	PT_8ED5MJR2	NA	BS_E91CY318	BS_Z9DSJRTP	tie-break
-independent-specimens.wgswxspanel.relapse.prefer.wgs.tsv	PT_WP871F5S	NA	BS_E971M51Z	BS_0S7SKQCR	tie-break
-independent-specimens.wgswxspanel.relapse.prefer.wgs.tsv	PT_DVXE38EX	NA	BS_ERRA7V0W	BS_Y386XSV3	tie-break
+independent-specimens.wgswxspanel.relapse.prefer.wgs.tsv	PT_DVXE38EX	NA	BS_ERRA7V0W	BS_Y386XSV3	event with RNA
 independent-specimens.wgswxspanel.relapse.prefer.wgs.tsv	PT_HJMP6PH2	NA	BS_FHPWYH3X	BS_GXFX6VW1	tie-break
-independent-specimens.wgswxspanel.relapse.prefer.wgs.tsv	PT_S0Q27J13	NA	BS_G6KYSGQF	BS_ZXT2J35E	tie-break
+independent-specimens.wgswxspanel.relapse.prefer.wgs.tsv	PT_HHG37M6W	NA	BS_FXWGAQQ1	BS_B5T9CFX0	event with RNA
+independent-specimens.wgswxspanel.relapse.prefer.wgs.tsv	PT_S0Q27J13	NA	BS_G6KYSGQF	BS_ZXT2J35E	event with RNA
 independent-specimens.wgswxspanel.relapse.prefer.wgs.tsv	PT_23JJKZPS	NA	BS_GKSRM687	BS_8GW9ZD0F	tie-break
-independent-specimens.wgswxspanel.relapse.prefer.wgs.tsv	PT_B7BBE5DV	NA	BS_GWFCD8MA	BS_F0HZ7VMV	tie-break
+independent-specimens.wgswxspanel.relapse.prefer.wgs.tsv	PT_7HGY5W67	NA	BS_GPPREVAD	BS_5NK9RCM7	event with RNA
+independent-specimens.wgswxspanel.relapse.prefer.wgs.tsv	PT_B7BBE5DV	NA	BS_GWFCD8MA	BS_F0HZ7VMV	event with RNA
 independent-specimens.wgswxspanel.relapse.prefer.wgs.tsv	PT_WYXTEG3E	NA	BS_H13TBC1X	BS_G9B420R9	tie-break
 independent-specimens.wgswxspanel.relapse.prefer.wgs.tsv	PT_FWWRWTV2	NA	BS_HTQ9CT6Q	BS_JHWHDEBK	tie-break
 independent-specimens.wgswxspanel.relapse.prefer.wgs.tsv	PT_KTRJ8TFY	NA	BS_HYKV2TH9	BS_EE73VE7V	tie-break
@@ -2601,31 +2482,33 @@ independent-specimens.wgswxspanel.relapse.prefer.wgs.tsv	PT_ZZRBX5JT	NA	BS_NW43T
 independent-specimens.wgswxspanel.relapse.prefer.wgs.tsv	PT_T4VN7ZRB	NA	BS_P2GA1245	BS_MS63PBQZ	tie-break
 independent-specimens.wgswxspanel.relapse.prefer.wgs.tsv	PT_GKPGR452	NA	BS_P2TV4ZF8	BS_3CW6E0W8	tie-break
 independent-specimens.wgswxspanel.relapse.prefer.wgs.tsv	PT_E7A9ABJT	NA	BS_P4F7BTR8	BS_77YYHA02	tie-break
-independent-specimens.wgswxspanel.relapse.prefer.wgs.tsv	PT_C1RDBCVM	NA	BS_PT2NF9BZ	BS_1GFA9NF0	tie-break
+independent-specimens.wgswxspanel.relapse.prefer.wgs.tsv	PT_C1RDBCVM	NA	BS_PT2NF9BZ	BS_1GFA9NF0	event with RNA
 independent-specimens.wgswxspanel.relapse.prefer.wgs.tsv	PT_ZFKQKGME	NA	BS_PTW3FZXK	BS_BDHJ5CXX	tie-break
 independent-specimens.wgswxspanel.relapse.prefer.wgs.tsv	PT_X8SK8120	NA	BS_Q1NTEF8V	BS_SNC5WMVN	tie-break
 independent-specimens.wgswxspanel.relapse.prefer.wgs.tsv	PT_962TCBVR	NA	BS_Q3ANJDVG	BS_ME97J1GA	tie-break
 independent-specimens.wgswxspanel.relapse.prefer.wgs.tsv	PT_3KM9W8S8	NA	BS_QR84QJN4	BS_P8FXRTZ2	tie-break
 independent-specimens.wgswxspanel.relapse.prefer.wgs.tsv	PT_X8JQPZMN	NA	BS_QWY5EKXD	BS_XMDPQQ4M	tie-break
-independent-specimens.wgswxspanel.relapse.prefer.wgs.tsv	PT_1VQWQ0TC	NA	BS_QXZTRMWM	BS_D94ZCKWJ	tie-break
 independent-specimens.wgswxspanel.relapse.prefer.wgs.tsv	PT_SD4RJ57T	NA	BS_QZGK1AFS	BS_0NGRECX0	tie-break
 independent-specimens.wgswxspanel.relapse.prefer.wgs.tsv	PT_2JGWN6EA	NA	BS_STETBQHK	BS_X6NW8R6K	tie-break
 independent-specimens.wgswxspanel.relapse.prefer.wgs.tsv	PT_GTHZF21E	NA	BS_T3WNX1E2	BS_Z7806Z75	tie-break
-independent-specimens.wgswxspanel.relapse.prefer.wgs.tsv	PT_3A2Q62RD	NA	BS_T8BPW0XD	BS_GG98K7W0	tie-break
+independent-specimens.wgswxspanel.relapse.prefer.wgs.tsv	PT_3A2Q62RD	NA	BS_T8BPW0XD	BS_GG98K7W0	event with RNA
 independent-specimens.wgswxspanel.relapse.prefer.wgs.tsv	PT_062ZW10V	NA	BS_V9CJXVFQ	BS_1XSM0T7R	tie-break
 independent-specimens.wgswxspanel.relapse.prefer.wgs.tsv	PT_8FBR94AD	NA	BS_VGQXHHWP	BS_1K6WJ1D3	tie-break
 independent-specimens.wgswxspanel.relapse.prefer.wgs.tsv	PT_D6AJHDST	NA	BS_WCEE5B97	BS_SQMBER92	tie-break
-independent-specimens.wgswxspanel.relapse.prefer.wgs.tsv	PT_PRSP252Y	NA	BS_X4W33YT2	BS_2N53HYFM	tie-break
+independent-specimens.wgswxspanel.relapse.prefer.wgs.tsv	PT_PRSP252Y	NA	BS_X4W33YT2	BS_2N53HYFM	event with RNA
 independent-specimens.wgswxspanel.relapse.prefer.wgs.tsv	PT_C5EZXTB6	NA	BS_X5TZF3YJ	BS_KR9ADY5S	tie-break
 independent-specimens.wgswxspanel.relapse.prefer.wgs.tsv	PT_3WA7SBQ6	NA	BS_XB34VS6P	BS_2F8PFTW5	tie-break
 independent-specimens.wgswxspanel.relapse.prefer.wgs.tsv	PT_NYXTSK8K	NA	BS_XFEENE1Q	BS_4T3J92HK	tie-break
 independent-specimens.wgswxspanel.relapse.prefer.wgs.tsv	PT_ESWK06KQ	NA	BS_Z02ENZZ1	BS_2D0J8W64	tie-break
 independent-specimens.wgswxspanel.relapse.prefer.wgs.tsv	PT_3AR6AW9N	NA	BS_Z36ZZZ9N	BS_GM6P267S	tie-break
 independent-specimens.wgswxspanel.relapse.prefer.wgs.tsv	PT_ME64S267	NA	BS_ZSY7YJP8	BS_T5XJE9H7	tie-break
+independent-specimens.wgswxspanel.relapse.prefer.wxs.tsv	PT_GHTSGFCT	NA	BS_04WYH6JX	BS_KYVZWYMS	event with RNA
 independent-specimens.wgswxspanel.relapse.prefer.wxs.tsv	PT_9S6WMQ92	NA	BS_1CZPVCXR	BS_ZR75EKKX	tie-break
 independent-specimens.wgswxspanel.relapse.prefer.wxs.tsv	PT_YM51XZH0	NA	BS_1RS20EMZ	BS_H04BZP9Q	tie-break
+independent-specimens.wgswxspanel.relapse.prefer.wxs.tsv	PT_DPVW4M1W	NA	BS_1Y62MR17	BS_SQSH5G7A	event with RNA
 independent-specimens.wgswxspanel.relapse.prefer.wxs.tsv	PT_23NZGSRJ	NA	BS_209RV8H2	BS_CCHHH752	tie-break
 independent-specimens.wgswxspanel.relapse.prefer.wxs.tsv	PT_MNZ23MYQ	NA	BS_28H882Z1	BS_QGP8K85Y	tie-break
+independent-specimens.wgswxspanel.relapse.prefer.wxs.tsv	PT_BTS1T9E8	NA	BS_3X3951CM	BS_PPQG9YYR	event with RNA
 independent-specimens.wgswxspanel.relapse.prefer.wxs.tsv	PT_M72FHJXN	NA	BS_4N387B0K	BS_HNJYWYPY	tie-break
 independent-specimens.wgswxspanel.relapse.prefer.wxs.tsv	PT_C52RFPB9	NA	BS_4NFFJ9XE	BS_02VZJ0QK	tie-break
 independent-specimens.wgswxspanel.relapse.prefer.wxs.tsv	PT_VREE80NP	NA	BS_4XS444TD	BS_QSVRZDQM	tie-break
@@ -2643,22 +2526,24 @@ independent-specimens.wgswxspanel.relapse.prefer.wxs.tsv	PT_T0MRCE9A	NA	BS_9WNRP
 independent-specimens.wgswxspanel.relapse.prefer.wxs.tsv	PT_F0CH8F8M	NA	BS_AED5JAXC	BS_Z728T3ME	tie-break
 independent-specimens.wgswxspanel.relapse.prefer.wxs.tsv	PT_19GCSK2S	NA	BS_AH252MTC	BS_NXT37ZPA	tie-break
 independent-specimens.wgswxspanel.relapse.prefer.wxs.tsv	PT_B2KF59PQ	NA	BS_AHKEJ0E3	BS_NZ5TFBFX	tie-break
-independent-specimens.wgswxspanel.relapse.prefer.wxs.tsv	PT_N8W26H19	NA	BS_AJAH8KG5	BS_MBYEK6HV	tie-break
+independent-specimens.wgswxspanel.relapse.prefer.wxs.tsv	PT_N8W26H19	NA	BS_AJAH8KG5	BS_MBYEK6HV	event with RNA
 independent-specimens.wgswxspanel.relapse.prefer.wxs.tsv	PT_MYNKT1TK	NA	BS_ATN1ZVEX	BS_HT74FBJ2	tie-break
-independent-specimens.wgswxspanel.relapse.prefer.wxs.tsv	PT_K18Z7QK3	NA	BS_AW1G0X6Y	BS_A6P809SK	tie-break
+independent-specimens.wgswxspanel.relapse.prefer.wxs.tsv	PT_NJQ26FHN	NA	BS_AYR6PJN0	BS_JZ61AA7Z	event with RNA
+independent-specimens.wgswxspanel.relapse.prefer.wxs.tsv	PT_S4YNE17X	NA	BS_B4Z69W5J	BS_D3XVXF05	event with RNA
 independent-specimens.wgswxspanel.relapse.prefer.wxs.tsv	PT_0DWRY9ZX	NA	BS_B94PF9E1	BS_ZGSTZCYN	tie-break
 independent-specimens.wgswxspanel.relapse.prefer.wxs.tsv	PT_JBYZJRNM	NA	BS_BP8A42GM	BS_VYDJK425	tie-break
-independent-specimens.wgswxspanel.relapse.prefer.wxs.tsv	PT_04V47WFC	NA	BS_BY9RMEKY	BS_BHWE8S84	tie-break
+independent-specimens.wgswxspanel.relapse.prefer.wxs.tsv	PT_04V47WFC	NA	BS_BY9RMEKY	BS_3E1HC152	tie-break
 independent-specimens.wgswxspanel.relapse.prefer.wxs.tsv	PT_DH8A0SNQ	NA	BS_BYJDRXMK	BS_B5Z2XV03	tie-break
 independent-specimens.wgswxspanel.relapse.prefer.wxs.tsv	PT_YJVYZM0H	NA	BS_DHVDNH44	BS_DSRV1G64	tie-break
 independent-specimens.wgswxspanel.relapse.prefer.wxs.tsv	PT_3D74J8RZ	NA	BS_E24CBV73	BS_ZAGSN0JY	tie-break
 independent-specimens.wgswxspanel.relapse.prefer.wxs.tsv	PT_8ED5MJR2	NA	BS_E91CY318	BS_Z9DSJRTP	tie-break
-independent-specimens.wgswxspanel.relapse.prefer.wxs.tsv	PT_WP871F5S	NA	BS_E971M51Z	BS_0S7SKQCR	tie-break
-independent-specimens.wgswxspanel.relapse.prefer.wxs.tsv	PT_DVXE38EX	NA	BS_ERRA7V0W	BS_Y386XSV3	tie-break
+independent-specimens.wgswxspanel.relapse.prefer.wxs.tsv	PT_DVXE38EX	NA	BS_ERRA7V0W	BS_Y386XSV3	event with RNA
 independent-specimens.wgswxspanel.relapse.prefer.wxs.tsv	PT_HJMP6PH2	NA	BS_FHPWYH3X	BS_GXFX6VW1	tie-break
-independent-specimens.wgswxspanel.relapse.prefer.wxs.tsv	PT_S0Q27J13	NA	BS_G6KYSGQF	BS_ZXT2J35E	tie-break
+independent-specimens.wgswxspanel.relapse.prefer.wxs.tsv	PT_HHG37M6W	NA	BS_FXWGAQQ1	BS_B5T9CFX0	event with RNA
+independent-specimens.wgswxspanel.relapse.prefer.wxs.tsv	PT_S0Q27J13	NA	BS_G6KYSGQF	BS_ZXT2J35E	event with RNA
 independent-specimens.wgswxspanel.relapse.prefer.wxs.tsv	PT_23JJKZPS	NA	BS_GKSRM687	BS_8GW9ZD0F	tie-break
-independent-specimens.wgswxspanel.relapse.prefer.wxs.tsv	PT_B7BBE5DV	NA	BS_GWFCD8MA	BS_F0HZ7VMV	tie-break
+independent-specimens.wgswxspanel.relapse.prefer.wxs.tsv	PT_7HGY5W67	NA	BS_GPPREVAD	BS_5NK9RCM7	event with RNA
+independent-specimens.wgswxspanel.relapse.prefer.wxs.tsv	PT_B7BBE5DV	NA	BS_GWFCD8MA	BS_F0HZ7VMV	event with RNA
 independent-specimens.wgswxspanel.relapse.prefer.wxs.tsv	PT_WYXTEG3E	NA	BS_H13TBC1X	BS_G9B420R9	tie-break
 independent-specimens.wgswxspanel.relapse.prefer.wxs.tsv	PT_FWWRWTV2	NA	BS_HTQ9CT6Q	BS_JHWHDEBK	tie-break
 independent-specimens.wgswxspanel.relapse.prefer.wxs.tsv	PT_KTRJ8TFY	NA	BS_HYKV2TH9	BS_EE73VE7V	tie-break
@@ -2673,21 +2558,20 @@ independent-specimens.wgswxspanel.relapse.prefer.wxs.tsv	PT_ZZRBX5JT	NA	BS_NW43T
 independent-specimens.wgswxspanel.relapse.prefer.wxs.tsv	PT_T4VN7ZRB	NA	BS_P2GA1245	BS_MS63PBQZ	tie-break
 independent-specimens.wgswxspanel.relapse.prefer.wxs.tsv	PT_GKPGR452	NA	BS_P2TV4ZF8	BS_3CW6E0W8	tie-break
 independent-specimens.wgswxspanel.relapse.prefer.wxs.tsv	PT_E7A9ABJT	NA	BS_P4F7BTR8	BS_77YYHA02	tie-break
-independent-specimens.wgswxspanel.relapse.prefer.wxs.tsv	PT_C1RDBCVM	NA	BS_PT2NF9BZ	BS_1GFA9NF0	tie-break
+independent-specimens.wgswxspanel.relapse.prefer.wxs.tsv	PT_C1RDBCVM	NA	BS_PT2NF9BZ	BS_1GFA9NF0	event with RNA
 independent-specimens.wgswxspanel.relapse.prefer.wxs.tsv	PT_ZFKQKGME	NA	BS_PTW3FZXK	BS_BDHJ5CXX	tie-break
 independent-specimens.wgswxspanel.relapse.prefer.wxs.tsv	PT_X8SK8120	NA	BS_Q1NTEF8V	BS_SNC5WMVN	tie-break
 independent-specimens.wgswxspanel.relapse.prefer.wxs.tsv	PT_962TCBVR	NA	BS_Q3ANJDVG	BS_ME97J1GA	tie-break
 independent-specimens.wgswxspanel.relapse.prefer.wxs.tsv	PT_3KM9W8S8	NA	BS_QR84QJN4	BS_P8FXRTZ2	tie-break
 independent-specimens.wgswxspanel.relapse.prefer.wxs.tsv	PT_X8JQPZMN	NA	BS_QWY5EKXD	BS_XMDPQQ4M	tie-break
-independent-specimens.wgswxspanel.relapse.prefer.wxs.tsv	PT_1VQWQ0TC	NA	BS_QXZTRMWM	BS_D94ZCKWJ	tie-break
 independent-specimens.wgswxspanel.relapse.prefer.wxs.tsv	PT_SD4RJ57T	NA	BS_QZGK1AFS	BS_0NGRECX0	tie-break
 independent-specimens.wgswxspanel.relapse.prefer.wxs.tsv	PT_2JGWN6EA	NA	BS_STETBQHK	BS_X6NW8R6K	tie-break
 independent-specimens.wgswxspanel.relapse.prefer.wxs.tsv	PT_GTHZF21E	NA	BS_T3WNX1E2	BS_Z7806Z75	tie-break
-independent-specimens.wgswxspanel.relapse.prefer.wxs.tsv	PT_3A2Q62RD	NA	BS_T8BPW0XD	BS_GG98K7W0	tie-break
+independent-specimens.wgswxspanel.relapse.prefer.wxs.tsv	PT_3A2Q62RD	NA	BS_T8BPW0XD	BS_GG98K7W0	event with RNA
 independent-specimens.wgswxspanel.relapse.prefer.wxs.tsv	PT_062ZW10V	NA	BS_V9CJXVFQ	BS_1XSM0T7R	tie-break
 independent-specimens.wgswxspanel.relapse.prefer.wxs.tsv	PT_8FBR94AD	NA	BS_VGQXHHWP	BS_1K6WJ1D3	tie-break
 independent-specimens.wgswxspanel.relapse.prefer.wxs.tsv	PT_D6AJHDST	NA	BS_WCEE5B97	BS_SQMBER92	tie-break
-independent-specimens.wgswxspanel.relapse.prefer.wxs.tsv	PT_PRSP252Y	NA	BS_X4W33YT2	BS_2N53HYFM	tie-break
+independent-specimens.wgswxspanel.relapse.prefer.wxs.tsv	PT_PRSP252Y	NA	BS_X4W33YT2	BS_2N53HYFM	event with RNA
 independent-specimens.wgswxspanel.relapse.prefer.wxs.tsv	PT_C5EZXTB6	NA	BS_X5TZF3YJ	BS_KR9ADY5S	tie-break
 independent-specimens.wgswxspanel.relapse.prefer.wxs.tsv	PT_3WA7SBQ6	NA	BS_XB34VS6P	BS_2F8PFTW5	tie-break
 independent-specimens.wgswxspanel.relapse.prefer.wxs.tsv	PT_NYXTSK8K	NA	BS_XFEENE1Q	BS_4T3J92HK	tie-break
