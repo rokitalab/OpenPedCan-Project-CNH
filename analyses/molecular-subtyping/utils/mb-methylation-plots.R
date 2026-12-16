@@ -77,10 +77,9 @@ run_mb_embedding_plots <- function(embed_fn, prefix, axes) {
   # of each other in the plots. The array of the release list of independent methylation
   # samples when the patient has one among these arrays, otherwise the array with the
   # highest DKFZ score. Only the plots use this choice; the subtypes are not changed.
-  independent_file <- file.path(root_dir, "data", "independent-specimens.methyl.primary-plus.tsv")
-  independent <- if (file.exists(independent_file)) {
-    read_tsv(independent_file, show_col_types = FALSE)$Kids_First_Biospecimen_ID
-  } else character(0)
+  source(file.path(root_dir, "scripts", "utils", "opc-independent.R"))
+  independent <- tryCatch(opc_independent("methyl", "primary-plus")$Kids_First_Biospecimen_ID,
+                          error = function(e) character(0))
   n_before <- nrow(mb_arrays)
   mb_arrays <- mb_arrays %>%
     left_join(dkfz %>% select(Kids_First_Biospecimen_ID, dkfz_score),

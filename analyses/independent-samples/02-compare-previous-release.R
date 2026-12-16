@@ -34,6 +34,7 @@ root_dir <- rprojroot::find_root(rprojroot::has_dir(".git"))
 analysis_dir <- file.path(root_dir, "analyses", "independent-samples")
 out_dir <- file.path(analysis_dir, "results")
 source(file.path(analysis_dir, "util", "independent-specimens.R"))
+source(file.path(root_dir, "scripts", "utils", "opc-independent.R"))
 
 # attributes of every biospecimen, from both histologies (a specimen may be in
 # only one of them)
@@ -50,18 +51,40 @@ rna_events <- readr::read_tsv(file.path(root_dir, "data", "histologies.tsv"),
   dplyr::pull(match_id) %>%
   unique()
 
-table <- readr::read_tsv(file.path(out_dir, "independent-specimens.tsv"),
-                         show_col_types = FALSE)
-files <- list.files(out_dir, pattern = "^independent-specimens\\..*\\.tsv$")
-read_list <- function(dir, file) {
-  path <- file.path(dir, file)
-  if (!file.exists(path)) return(NULL)
-  readr::read_tsv(path, col_types = readr::cols(.default = "c")) %>%
-    dplyr::mutate(cohort = if ("cohort" %in% names(.)) cohort else NA_character_)
+# the lists of a release, named by their file name in releases up to v15 (RNA-first
+# lists: *.prefer.rna.tsv): from the table, or from the per-list files
+release_lists <- function(dir) {
+  table_file <- file.path(dir, "independent-specimens.tsv.gz")
+  if (file.exists(table_file)) {
+    table <- readr::read_tsv(table_file, col_types = readr::cols(.default = "c"))
+    keys <- dplyr::distinct(table, data_type, timepoint, scope, preference, pre_release)
+    out <- lapply(seq_len(nrow(keys)), function(i) {
+      dplyr::semi_join(table, keys[i, ], by = names(keys))
+    })
+    names(out) <- vapply(seq_len(nrow(keys)), function(i) {
+      independent_list_file(keys$data_type[i], keys$timepoint[i], keys$scope[i],
+                            keys$preference[i], as.logical(keys$pre_release[i]))
+    }, character(1))
+    return(out)
+  }
+  files <- list.files(dir, pattern = "^independent-specimens\\..*\\.tsv$")
+  out <- lapply(file.path(dir, files), readr::read_tsv,
+                col_types = readr::cols(.default = "c"))
+  names(out) <- files
+  out
+}
+current <- release_lists(out_dir)
+previous <- release_lists(prev_dir)
+files <- names(current)
+read_list <- function(lists, file) {
+  df <- lists[[file]]
+  if (is.null(df)) return(NULL)
+  dplyr::mutate(df, cohort = if ("cohort" %in% names(df)) cohort else NA_character_)
 }
 
 # the pick each list is matched to, for the "same event" reason
 matched_to <- function(file) {
+  if (grepl("^independent-specimens\\.rnaseqpanel.*prefer\\.rna", file)) return(NA_character_)
   if (grepl("^independent-specimens\\.rnaseqpanel", file))
     return(sub("rnaseqpanel\\.[a-z-]+", "wgswxspanel.primary-plus",
                sub("\\.tsv$", ".prefer.wgs.tsv", file)))
@@ -71,8 +94,8 @@ matched_to <- function(file) {
 }
 
 compare_list <- function(file) {
-  new <- read_list(out_dir, file)
-  old <- read_list(prev_dir, file)
+  new <- read_list(current, file)
+  old <- read_list(previous, file)
   if (is.null(old)) return(NULL)
   # all-cohorts lists: one pick per participant (it may move to another cohort);
   # each-cohort lists: per participant and cohort (they can have one per cancer
@@ -94,7 +117,7 @@ compare_list <- function(file) {
 
   ref_file <- matched_to(file)
   ref <- if (!is.na(ref_file)) {
-    read_list(out_dir, ref_file) %>%
+    read_list(current, ref_file) %>%
       dplyr::left_join(attributes, by = "Kids_First_Biospecimen_ID") %>%
       dplyr::distinct(Kids_First_Participant_ID, ref_match_id = match_id)
   }
@@ -143,7 +166,7 @@ summary <- changes %>%
   dplyr::count(list, reason) %>%
   tidyr::pivot_wider(names_from = reason, values_from = n, values_fill = 0)
 sizes <- tibble::tibble(list = files) %>%
-  dplyr::mutate(rows = vapply(list, function(f) nrow(read_list(out_dir, f)), integer(1)))
+  dplyr::mutate(rows = vapply(list, function(f) nrow(current[[f]]), integer(1)))
 summary <- dplyr::left_join(sizes, summary, by = "list") %>%
   dplyr::mutate(dplyr::across(-c(list, rows), ~ dplyr::coalesce(.x, 0L)))
 readr::write_tsv(summary, file.path(out_dir, "independent-specimens-changes-summary.tsv"))

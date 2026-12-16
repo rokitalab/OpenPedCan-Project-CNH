@@ -1,105 +1,67 @@
 ---
 title: "QC independent samples"
-output: 
+output:
   html_notebook:
     toc: true
     toc_float: true
 ---
 
-## Load libraries
+Checks of `results/independent-specimens.tsv.gz` (one row per biospecimen and list).
 
 ```{r load_libraries}
 suppressPackageStartupMessages({
   library(tidyverse)
-  library(DT)
 })
+root_dir <- rprojroot::find_root(rprojroot::has_dir(".git"))
+table <- read_tsv(file.path("results", "independent-specimens.tsv.gz"),
+                  show_col_types = FALSE)
+list_keys <- c("data_type", "timepoint", "scope", "preference", "pre_release")
 ```
 
-## Output files
+## Specimens and participants per list
 
-```{r wgs_only}
-wgs_only_files <- c("independent-specimens.wgs.primary.eachcohort.tsv",
-                    "independent-specimens.wgs.primary.tsv",
-                    "independent-specimens.wgs.relapse.eachcohort.tsv",
-                    "independent-specimens.wgs.relapse.tsv",
-                    "independent-specimens.wgs.primary-plus.eachcohort.tsv",
-                    "independent-specimens.wgs.primary-plus.tsv")
+```{r per_list}
+table %>%
+  summarise(specimens = n(),
+            participants = n_distinct(Kids_First_Participant_ID),
+            .by = all_of(list_keys)) %>%
+  arrange(data_type, timepoint, scope, preference) %>%
+  knitr::kable()
 ```
 
-```{r wgs_preferred}
-wgs_preferred_files <- c("independent-specimens.wgswxspanel.primary.eachcohort.prefer.wgs.tsv",
-                         "independent-specimens.wgswxspanel.primary.prefer.wgs.tsv",
-                         "independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wgs.tsv",
-                         "independent-specimens.wgswxspanel.relapse.prefer.wgs.tsv",
-                         "independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wgs.tsv",
-                         "independent-specimens.wgswxspanel.primary-plus.prefer.wgs.tsv")
+## Checks
+
+Each list has a biospecimen at most once, and a participant at most once per
+unit (participant for all-cohorts lists; participant and cohort for each-cohort
+`wgswxspanel` lists; participant, cohort and cancer group for the other
+each-cohort lists).
+
+```{r checks}
+stopifnot(!anyDuplicated(table[c(list_keys, "Kids_First_Biospecimen_ID")]))
+units <- table %>%
+  mutate(unit = case_when(
+    scope == "all-cohorts" ~ Kids_First_Participant_ID,
+    data_type == "wgswxspanel" ~ paste(Kids_First_Participant_ID, cohort),
+    .default = paste(Kids_First_Participant_ID, cohort, cancer_group)))
+stopifnot(!anyDuplicated(units[c(list_keys, "unit")]))
+
+histologies <- c("histologies.tsv", "histologies-base.tsv") %>%
+  map(~ read_tsv(file.path(root_dir, "data", .x), guess_max = 100000,
+                 show_col_types = FALSE, col_select = Kids_First_Biospecimen_ID)) %>%
+  bind_rows()
+missing <- setdiff(table$Kids_First_Biospecimen_ID, histologies$Kids_First_Biospecimen_ID)
+stopifnot(length(missing) == 0)
+"All checks passed"
 ```
 
-```{r wxs_preferred}
-wxs_preferred_files <- c("independent-specimens.wgswxspanel.primary.eachcohort.prefer.wxs.tsv",
-                         "independent-specimens.wgswxspanel.primary.prefer.wxs.tsv",
-                         "independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wxs.tsv",
-                         "independent-specimens.wgswxspanel.relapse.prefer.wxs.tsv",
-                         "independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wxs.tsv",
-                         "independent-specimens.wgswxspanel.primary-plus.prefer.wxs.tsv")
+## Methylation subclass conflicts for review (#176)
+
+```{r conflicts}
+read_tsv(file.path("results", "methyl-subclass-conflicts.tsv"), show_col_types = FALSE)
 ```
 
-```{r rnaseq}
-rnaseq_files <- c("independent-specimens.rnaseqpanel.primary.eachcohort.tsv",
-                         "independent-specimens.rnaseqpanel.primary.tsv",
-                         "independent-specimens.rnaseqpanel.relapse.eachcohort.tsv",
-                         "independent-specimens.rnaseqpanel.relapse.tsv",
-                         "independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv",
-                         "independent-specimens.rnaseqpanel.primary-plus.tsv")
-```
+### Session info
 
-```{r methyl}
-methyl_files <- c("independent-specimens.methyl.primary.tsv",
-                         "independent-specimens.methyl.relapse.tsv",
-                         "independent-specimens.methyl.primary-plus.tsv")
-```
-
-## Functions
-
-```{r set_functions}
-# number of total rows + number of total Kids_First_Participant_ID
-count_num <- function(x){
-  df <- read_tsv(x, col_types = cols())
-  data.frame(file = x, n_rows = nrow(df), unique_KF_id = length(unique(df$Kids_First_Participant_ID)))
-}
-```
-
-### WGS File summary
-
-```{r wgs_file_summary}
-DT::datatable(map_df(wgs_only_files, .f = function(x) 
-  count_num(file.path('results', x))))
-```
-
-### WGS-preferred File summary
-
-```{r wgs_pref_file_summary}
-DT::datatable(map_df(wgs_preferred_files, .f = function(x) 
-  count_num(file.path('results', x))))
-```
-
-### WXS-preferred File summary
-
-```{r wxs_pref_file_summary}
-DT::datatable(map_df(wxs_preferred_files, .f = function(x) 
-  count_num(file.path('results', x))))
-```
-
-### RNA-Seq File summary
-
-```{r rnaseq_file_summary}
-DT::datatable(map_df(rnaseq_files, .f = function(x) 
-  count_num(file.path('results', x))))
-```
-
-### Methylation File summary
-
-```{r methyl_file_summary}
-DT::datatable(map_df(methyl_files, .f = function(x) 
-  count_num(file.path('results', x))))
+```{r}
+sessionInfo()
 ```

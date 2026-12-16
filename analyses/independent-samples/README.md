@@ -18,6 +18,17 @@ bash analyses/independent-samples/run-independent-samples.sh
 - `RUN_FOR_SUBTYPING=1` (the release's first run, before `histologies.tsv` exists): only the pre-release RNA-Seq lists, from `histologies-base.tsv`, for `fusion_filtering`. `OPENPBTA_BASE_SUBTYPING` is read too, for older callers.
 - Default: every list, from `histologies.tsv` (the pre-release lists from `histologies-base.tsv`), the repeated-samples notebook and the QC report.
 
+Read a list with `opc_independent()` in [`scripts/utils/opc-independent.R`](../../scripts/utils/opc-independent.R). It reads `data/independent-specimens.tsv.gz`, or, for releases without the table (v15 and earlier), the per-list file:
+
+```r
+source(file.path(root_dir, "scripts", "utils", "opc-independent.R"))
+opc_independent("wgs", "primary-plus")
+opc_independent("wgswxspanel", "primary", scope = "each-cohort", preference = "wxs")
+opc_independent("rnaseqpanel", "primary-plus", preference = "rna")
+```
+
+Scripts that take a file path can write a list first: `Rscript scripts/utils/opc-independent.R wgs primary out.tsv`.
+
 To compare the lists with those of a previous release (per list and participant, with the reason each pick changed):
 
 ```sh
@@ -33,9 +44,9 @@ Rscript analyses/independent-samples/02-compare-previous-release.R data/v15
 ├── 02-compare-previous-release.R      changes against a previous release's lists
 ├── 03-qc-independent-samples.Rmd      rows and participants per list
 ├── run-independent-samples.sh
+├── write-legacy-lists.R               per-list files of earlier releases, for a release folder
 ├── results
-│   ├── independent-specimens.tsv               one row per biospecimen and list
-│   ├── independent-specimens.*.tsv             the 51 lists (filters on the table)
+│   ├── independent-specimens.tsv.gz            one row per biospecimen and list
 │   ├── methyl-subclass-conflicts.tsv           for review (#176)
 │   ├── independent-specimens-changes.tsv       02: changed picks, with the reason
 │   └── independent-specimens-changes-summary.tsv
@@ -54,8 +65,8 @@ Tumors only (`sample_type == "Tumor"`), without derived cell lines, PDX, or meta
 
 The RNA lists, and the DNA and methylation lists matched to them, come in two variants (the `preference` column of the table):
 
-- **DNA first** (`preference` dna for RNA and methylation; the v15 file names): the DNA specimen is picked first, the RNA pick follows its event, and the methylation pick follows the RNA pick.
-- **RNA first** (`preference` rna; files `*.prefer.rna.tsv`): the RNA specimen is picked on its own (a primary tumor, then stranded > poly-A stranded > poly-A > exome capture), and the DNA (`wgswxspanel ... prefer.rna`) and methylation picks follow its event. For expression analyses that want the best RNA rather than the RNA matched to the best DNA.
+- **DNA first** (`preference` dna for RNA and methylation; the lists of v15): the DNA specimen is picked first, the RNA pick follows its event, and the methylation pick follows the RNA pick.
+- **RNA first** (`preference` rna): the RNA specimen is picked on its own (a primary tumor, then stranded > poly-A stranded > poly-A > exome capture), and the DNA (`wgswxspanel ... prefer.rna`) and methylation picks follow its event. For expression analyses that want the best RNA rather than the RNA matched to the best DNA.
 
 In v15 the two differ little: at most 68 of 13,859 RNA picks and 87 of 4,083 DNA picks (all-cohorts `primary-plus`); DNA and RNA picks of different events in that list are 84 DNA first and 66 RNA first.
 
@@ -77,7 +88,7 @@ Methylation arrays of one event with high-confidence (score ≥ 0.8) calls of di
 
 ## Outputs
 
-`results/independent-specimens.tsv` has one row per biospecimen and list: `Kids_First_Participant_ID`, `Kids_First_Biospecimen_ID`, `cohort`, `cancer_group`, `experimental_strategy`, `tumor_descriptor`, and the list:
+`results/independent-specimens.tsv.gz` has one row per biospecimen and list: `Kids_First_Participant_ID`, `Kids_First_Biospecimen_ID`, `cohort`, `cancer_group` (NA in the pre-release lists: `histologies-base.tsv` has none), `experimental_strategy`, `tumor_descriptor`, and the list:
 
 | column | values |
 |---|---|
@@ -87,14 +98,7 @@ Methylation arrays of one event with high-confidence (score ≥ 0.8) calls of di
 | `preference` | wgs, wxs (DNA-first `wgswxspanel`); dna, rna (the two variants); none (`wgs`, pre-release) |
 | `pre_release` | TRUE for the pre-release RNA-Seq lists |
 
-The 33 list files of earlier releases are written from the table, with the same names and columns (the pre-release lists have no `cancer_group`), and 18 RNA-first files:
-
-- `independent-specimens.wgs.<timepoint>[.eachcohort].tsv`
-- `independent-specimens.wgswxspanel.<timepoint>[.eachcohort].prefer.<wgs|wxs>.tsv`
-- `independent-specimens.rnaseqpanel.<timepoint>[.eachcohort].tsv`
-- `independent-specimens.methyl.<timepoint>[.eachcohort].tsv`
-- `independent-specimens.rnaseq.<timepoint>-pre-release.tsv`
-- RNA first: `independent-specimens.<rnaseqpanel|wgswxspanel|methyl>.<timepoint>[.eachcohort].prefer.rna.tsv`
+The module writes no per-list files. For releases that ship them (v15a, for outside code that reads them by name), `write-legacy-lists.R <release folder>` writes the 33 files of v15 from the table, with the v15 names and columns; `scripts/run-for-subtyping.sh` and `scripts/generate-analysis-files.sh` call it. The RNA-first lists are in the table only.
 
 ## Changes from v15
 

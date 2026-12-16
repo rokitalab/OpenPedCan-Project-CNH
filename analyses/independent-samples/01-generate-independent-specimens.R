@@ -1,9 +1,9 @@
 # 01-generate-independent-specimens.R
 #
-# Writes the independent specimen lists: one long table,
-# results/independent-specimens.tsv (one row per biospecimen and list), and the
-# 33 list files of earlier releases, each a filter on that table, with the same
-# names and columns, so modules that read them keep working.
+# Writes the independent specimen lists as one long table,
+# results/independent-specimens.tsv.gz: one row per biospecimen and list, the
+# list given by data_type, timepoint, scope, preference and pre_release. Read a
+# list with opc_independent() (scripts/utils/opc-independent.R).
 #
 # Picks (opc-histologies-qc#72):
 # - no dependence on row order (#202): candidates are sorted by the preferences
@@ -12,8 +12,8 @@
 #   panel (prefer.wgs) or WXS > WGS > panel (prefer.wxs). Then a tumor event
 #   (match_id) that has RNA, so that the RNA pick can be of the same event
 # Two variants of the RNA, matched DNA and methylation lists (preference column):
-#   dna (DNA first; the v15 file names): DNA is picked first, RNA follows it
-#   rna (RNA first; files *.prefer.rna.tsv): RNA is picked on its own (primary,
+#   dna (DNA first; the lists of v15): DNA is picked first, RNA follows it
+#   rna (RNA first): RNA is picked on its own (primary,
 #     then stranded > poly-A stranded > poly-A > exome capture), and DNA
 #     (wgswxspanel ... prefer.rna) follows it: the same event as the RNA pick >
 #     primary > WGS > WXS > panel > an event with RNA
@@ -205,27 +205,15 @@ if (!pre_release_only) {
           " (results/methyl-subclass-conflicts.tsv)")
 }
 
-#### Write the table and the list files -----------------------------------------
+#### Write the table --------------------------------------------------------------
+# One file, results/independent-specimens.tsv.gz. With --pre-release-only it
+# has only the pre-release lists (the full run writes them again, the same).
+# Read a list with opc_independent() (scripts/utils/opc-independent.R);
+# write-legacy-lists.R writes the per-list files of earlier releases.
 table <- dplyr::bind_rows(lists) %>%
   dplyr::arrange(data_type, timepoint, scope, preference, Kids_First_Biospecimen_ID)
-readr::write_tsv(table, file.path(
-  out_dir,
-  if (pre_release_only) "independent-specimens-pre-release.tsv" else "independent-specimens.tsv"))
-
-list_file <- function(data_type, timepoint, scope, preference, pre_release) {
-  if (pre_release) return(paste0("independent-specimens.rnaseq.", timepoint, "-pre-release.tsv"))
-  paste0("independent-specimens.", data_type, ".", timepoint,
-         if (scope == "each-cohort") ".eachcohort",
-         # DNA-first RNA and methylation lists keep their v15 names
-         if (!preference %in% c("none", "dna")) paste0(".prefer.", preference), ".tsv")
-}
+readr::write_tsv(table, file.path(out_dir, "independent-specimens.tsv.gz"))
 table %>%
-  dplyr::group_by(data_type, timepoint, scope, preference, pre_release) %>%
-  dplyr::group_walk(function(df, key) {
-    file <- do.call(list_file, as.list(key))
-    out <- dplyr::select(df, dplyr::all_of(list_columns))
-    # the pre-release lists have no cancer_group column, as before
-    if (key$pre_release) out <- dplyr::select(out, -cancer_group)
-    readr::write_tsv(out, file.path(out_dir, file))
-    message(sprintf("%6d  %s", nrow(out), file))
-  })
+  dplyr::count(data_type, timepoint, scope, preference, pre_release, name = "specimens") %>%
+  as.data.frame() %>%
+  print(row.names = FALSE)
