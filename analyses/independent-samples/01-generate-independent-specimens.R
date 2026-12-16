@@ -11,7 +11,14 @@
 # - DNA: wgs lists take WGS only; wgswxspanel lists take WGS > WXS > targeted
 #   panel (prefer.wgs) or WXS > WGS > panel (prefer.wxs). Then a tumor event
 #   (match_id) that has RNA, so that the RNA pick can be of the same event
-# - RNA (rnaseqpanel): matched to the wgswxspanel primary-plus prefer.wgs picks.
+# Two variants of the RNA, matched DNA and methylation lists (preference column):
+#   dna (DNA first; the v15 file names): DNA is picked first, RNA follows it
+#   rna (RNA first; files *.prefer.rna.tsv): RNA is picked on its own (primary,
+#     then stranded > poly-A stranded > poly-A > exome capture), and DNA
+#     (wgswxspanel ... prefer.rna) follows it: the same event as the RNA pick >
+#     primary > WGS > WXS > panel > an event with RNA
+#   methylation follows the RNA picks of each variant
+# - RNA (rnaseqpanel, DNA first): matched to the wgswxspanel primary-plus prefer.wgs picks.
 #   A specimen of the same event (match_id) as the DNA pick first, then a primary
 #   tumor, then stranded > poly-A stranded > poly-A > exome capture (#171)
 # - methylation: matched to the rnaseqpanel primary-plus picks. The same event as
@@ -118,35 +125,64 @@ if (!pre_release_only) {
     dplyr::left_join(dplyr::select(tumors, Kids_First_Biospecimen_ID, match_id),
                      by = "Kids_First_Biospecimen_ID")
 
-  #### RNA, matched to the DNA picks --------------------------------------------
+  with_match_id <- function(picks) {
+    dplyr::left_join(picks, dplyr::select(tumors, Kids_First_Biospecimen_ID, match_id),
+                     by = "Kids_First_Biospecimen_ID")
+  }
+  picks_of <- function(type, pref) {
+    dplyr::bind_rows(lists) %>%
+      dplyr::filter(data_type == type, timepoint == "primary-plus", preference == pref) %>%
+      with_match_id()
+  }
+
+  #### DNA first: RNA matched to the DNA picks ----------------------------------
   for (sc in scopes) {
     for (tp in timepoints) {
       rna %>%
         matched_candidates(dplyr::filter(dna_picks, scope == sc), tp) %>%
         pick_one(unit_of(sc, "rnaseqpanel"),
                  !same_event, !is_primary, rna_library_rank[RNA_library]) %>%
-        add_list("rnaseqpanel", tp, sc)
+        add_list("rnaseqpanel", tp, sc, preference = "dna")
     }
   }
-  rna_picks <- dplyr::bind_rows(lists) %>%
-    dplyr::filter(data_type == "rnaseqpanel", timepoint == "primary-plus") %>%
-    dplyr::left_join(dplyr::select(tumors, Kids_First_Biospecimen_ID, match_id),
-                     by = "Kids_First_Biospecimen_ID")
 
-  #### Methylation, matched to the RNA picks ------------------------------------
+  #### RNA first: RNA on its own, DNA matched to the RNA picks --------------------
+  for (tp in timepoints) {
+    rna_tp <- timepoint_candidates(rna, tp)
+    for (sc in scopes) {
+      rna_tp %>%
+        pick_one(unit_of(sc, "rnaseqpanel"), !is_primary, rna_library_rank[RNA_library]) %>%
+        add_list("rnaseqpanel", tp, sc, preference = "rna")
+    }
+  }
+  rna_first <- picks_of("rnaseqpanel", "rna")
+  for (sc in scopes) {
+    for (tp in timepoints) {
+      dna %>%
+        matched_candidates(dplyr::filter(rna_first, scope == sc), tp) %>%
+        pick_one(unit_of(sc, "wgswxspanel"), !same_event, !is_primary,
+                 strategy_rank$wgs[experimental_strategy], !event_has_rna) %>%
+        add_list("wgswxspanel", tp, sc, preference = "rna")
+    }
+  }
+
+  #### Methylation, matched to the RNA picks of either variant --------------------
   methyl <- tumors %>%
     dplyr::filter(experimental_strategy == "Methylation") %>%
     dplyr::mutate(
       control = is_control_class(dkfz_v12_methylation_subclass),
       high_confidence = dplyr::coalesce(
         dkfz_v12_methylation_subclass_score >= methyl_high_confidence, FALSE))
-  for (sc in scopes) {
-    for (tp in timepoints) {
-      methyl %>%
-        matched_candidates(dplyr::filter(rna_picks, scope == sc), tp) %>%
-        pick_one(unit_of(sc, "methyl"), !same_event, !is_primary, control,
-                 dplyr::desc(dplyr::coalesce(dkfz_v12_methylation_subclass_score, -1))) %>%
-        add_list("methyl", tp, sc)
+  for (pref in c("dna", "rna")) {
+    rna_picks <- picks_of("rnaseqpanel", pref)
+    for (sc in scopes) {
+      for (tp in timepoints) {
+        methyl %>%
+          matched_candidates(dplyr::filter(rna_picks, scope == sc), tp) %>%
+          pick_one(unit_of(sc, "methyl"), !same_event, !is_primary, control,
+                   dplyr::desc(dplyr::coalesce(dkfz_v12_methylation_subclass_score, -1))) %>%
+          add_list("methyl", tp, sc, preference = pref)
+      }
     }
   }
 
@@ -180,7 +216,8 @@ list_file <- function(data_type, timepoint, scope, preference, pre_release) {
   if (pre_release) return(paste0("independent-specimens.rnaseq.", timepoint, "-pre-release.tsv"))
   paste0("independent-specimens.", data_type, ".", timepoint,
          if (scope == "each-cohort") ".eachcohort",
-         if (preference != "none") paste0(".prefer.", preference), ".tsv")
+         # DNA-first RNA and methylation lists keep their v15 names
+         if (!preference %in% c("none", "dna")) paste0(".prefer.", preference), ".tsv")
 }
 table %>%
   dplyr::group_by(data_type, timepoint, scope, preference, pre_release) %>%

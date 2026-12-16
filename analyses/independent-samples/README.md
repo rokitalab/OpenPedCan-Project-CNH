@@ -35,7 +35,7 @@ Rscript analyses/independent-samples/02-compare-previous-release.R data/v15
 ├── run-independent-samples.sh
 ├── results
 │   ├── independent-specimens.tsv               one row per biospecimen and list
-│   ├── independent-specimens.*.tsv             the 33 lists (filters on the table)
+│   ├── independent-specimens.*.tsv             the 51 lists (filters on the table)
 │   ├── methyl-subclass-conflicts.tsv           for review (#176)
 │   ├── independent-specimens-changes.tsv       02: changed picks, with the reason
 │   └── independent-specimens-changes-summary.tsv
@@ -52,13 +52,23 @@ Tumors only (`sample_type == "Tumor"`), without derived cell lines, PDX, or meta
 
 ## Preferences, in order
 
+The RNA lists, and the DNA and methylation lists matched to them, come in two variants (the `preference` column of the table):
+
+- **DNA first** (`preference` dna for RNA and methylation; the v15 file names): the DNA specimen is picked first, the RNA pick follows its event, and the methylation pick follows the RNA pick.
+- **RNA first** (`preference` rna; files `*.prefer.rna.tsv`): the RNA specimen is picked on its own (a primary tumor, then stranded > poly-A stranded > poly-A > exome capture), and the DNA (`wgswxspanel ... prefer.rna`) and methylation picks follow its event. For expression analyses that want the best RNA rather than the RNA matched to the best DNA.
+
+In v15 the two differ little: at most 68 of 13,859 RNA picks and 87 of 4,083 DNA picks (all-cohorts `primary-plus`); DNA and RNA picks of different events in that list are 84 DNA first and 66 RNA first.
+
+
 | Lists | Candidates | Preferences |
 |---|---|---|
 | `wgs` | WGS | a tumor event (`match_id`) with RNA |
 | `wgswxspanel ... prefer.wgs` | WGS, WXS, Targeted Sequencing (DNA, no `RNA_library`) | WGS > WXS > panel > a tumor event with RNA |
 | `wgswxspanel ... prefer.wxs` | the same | WXS > WGS > panel > a tumor event with RNA |
-| `rnaseqpanel` | RNA-Seq and Targeted Sequencing with `RNA_library` stranded, poly-A stranded, poly-A or exome_capture. Participants in the `wgswxspanel primary-plus prefer.wgs` list (all-cohorts or each-cohort, as the RNA list): any of their RNA (primary or relapse only for those lists); other participants: the timepoint's candidates | the same event (`match_id`) as the DNA pick > a primary tumor > stranded > poly-A stranded > poly-A > exome capture ([#171](https://github.com/rokitalab/OpenPedCan-Project-CNH/issues/171)) |
-| `methyl` | Methylation arrays, matched to the `rnaseqpanel primary-plus` picks as RNA is to DNA | the same event as the RNA pick > a primary tumor > a tumor class over a control or inflammatory class (`CTRL_*`, `INFLAM_*`: normal tissue, often in multi-region autopsy cases; picked only when the participant has no other candidate array) > the higher `dkfz_v12_methylation_subclass_score` ([#176](https://github.com/rokitalab/OpenPedCan-Project-CNH/issues/176)) |
+| `rnaseqpanel` (DNA first) | RNA-Seq and Targeted Sequencing with `RNA_library` stranded, poly-A stranded, poly-A or exome_capture. Participants in the `wgswxspanel primary-plus prefer.wgs` list (all-cohorts or each-cohort, as the RNA list): any of their RNA (primary or relapse only for those lists); other participants: the timepoint's candidates | the same event (`match_id`) as the DNA pick > a primary tumor > stranded > poly-A stranded > poly-A > exome capture ([#171](https://github.com/rokitalab/OpenPedCan-Project-CNH/issues/171)) |
+| `rnaseqpanel ... prefer.rna` | the same RNA specimens, not matched; the timepoint's candidates | a primary tumor > stranded > poly-A stranded > poly-A > exome capture |
+| `wgswxspanel ... prefer.rna` | the DNA candidates, matched to the `rnaseqpanel primary-plus prefer.rna` picks as RNA is to DNA above | the same event as the RNA pick > a primary tumor > WGS > WXS > panel > an event with RNA |
+| `methyl` (both variants) | Methylation arrays, matched to the `rnaseqpanel primary-plus` picks of the same variant, as RNA is to DNA | the same event as the RNA pick > a primary tumor > a tumor class over a control or inflammatory class (`CTRL_*`, `INFLAM_*`: normal tissue, often in multi-region autopsy cases; picked only when the participant has no other candidate array) > the higher `dkfz_v12_methylation_subclass_score` ([#176](https://github.com/rokitalab/OpenPedCan-Project-CNH/issues/176)) |
 | `rnaseq ... pre-release` | RNA-Seq, from `histologies-base.tsv`, not matched | stranded > poly-A stranded > poly-A > exome capture |
 
 The DNA pick prefers an event with RNA so that DNA and RNA come from one event where possible. They still differ when no DNA specimen shares an event with the participant's RNA, or when that DNA is of a less preferred data type or timepoint (in v15, 84 participants in the all-cohorts `primary-plus` lists: 31, 35 and 18).
@@ -74,16 +84,17 @@ Methylation arrays of one event with high-confidence (score ≥ 0.8) calls of di
 | `data_type` | wgs, wgswxspanel, rnaseqpanel, methyl, rnaseq (pre-release) |
 | `timepoint` | primary, relapse, primary-plus |
 | `scope` | all-cohorts, each-cohort |
-| `preference` | wgs, wxs, none |
+| `preference` | wgs, wxs (DNA-first `wgswxspanel`); dna, rna (the two variants); none (`wgs`, pre-release) |
 | `pre_release` | TRUE for the pre-release RNA-Seq lists |
 
-The 33 list files of earlier releases are written from the table, with the same names and columns (the pre-release lists have no `cancer_group`):
+The 33 list files of earlier releases are written from the table, with the same names and columns (the pre-release lists have no `cancer_group`), and 18 RNA-first files:
 
 - `independent-specimens.wgs.<timepoint>[.eachcohort].tsv`
 - `independent-specimens.wgswxspanel.<timepoint>[.eachcohort].prefer.<wgs|wxs>.tsv`
 - `independent-specimens.rnaseqpanel.<timepoint>[.eachcohort].tsv`
 - `independent-specimens.methyl.<timepoint>[.eachcohort].tsv`
 - `independent-specimens.rnaseq.<timepoint>-pre-release.tsv`
+- RNA first: `independent-specimens.<rnaseqpanel|wgswxspanel|methyl>.<timepoint>[.eachcohort].prefer.rna.tsv`
 
 ## Changes from v15
 
