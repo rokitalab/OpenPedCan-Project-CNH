@@ -2,15 +2,16 @@ Kids_First_Participant_ID	Kids_First_Biospecimen_ID	cohort	cancer_group	experime
 PT_SW4Q1HZP	BS_00FD2KMP	PBTA	High-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_K84J9401	BS_00W5QB9S	PBTA	Ependymoma	RNA-Seq	Progressive
 PT_S21ZTKPS	BS_014EVM2D	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
-PT_394ZA6P7	BS_028YFYJ6	PBTA	High-grade glioma	RNA-Seq	Deceased
 PT_2BJF83GQ	BS_02NZT8CE	PBTA	Low-grade glioma	RNA-Seq	Recurrence
 PT_CSXXV81T	BS_02R0RSH8	DGD	Acute Myeloid Leukemia	Targeted Sequencing	Recurrence
 PT_18RFW909	BS_02WHCCXX	DGD	B Acute Lymphoblastic Leukemia/Lymphoma	Targeted Sequencing	Primary Tumor
 PAUIRD	BS_02X4QTNE	GMKF	Neuroblastoma	RNA-Seq	Primary Tumor
+PT_GKFQN9WV	BS_03D8KK86	PBTA	Low-grade glioma	Targeted Sequencing	Initial CNS Tumor
 PT_5KRVE8E4	BS_03FT4S8B	PBTA	Adamantinomatous Craniopharyngioma	RNA-Seq	Initial CNS Tumor
 PT_AQ0RFSVQ	BS_03XEXKME	PBTA	Sarcoma	Targeted Sequencing	Initial CNS Tumor
 PT_VHS5RM2K	BS_0448A413	PBTA	Ewing sarcoma	RNA-Seq	Initial CNS Tumor
 PT_QAX38GM7	BS_044XZ8ST	PBTA	Low-grade glioma	RNA-Seq	Progressive
+PT_AQ40XY04	BS_04T3953H	PBTA	Other tumor	Targeted Sequencing	Primary Tumor
 PT_N3205P0D	BS_052PZFMK	PBTA	Diffuse hemispheric glioma	RNA-Seq	Initial CNS Tumor
 PT_PSJV28KG	BS_056Q8577	PBTA	Diffuse hemispheric glioma	RNA-Seq	Initial CNS Tumor
 PT_7K25M5TQ	BS_061395E1	PBTA	Ependymoma	Targeted Sequencing	Recurrence
@@ -46,7 +47,6 @@ PT_32CD03EE	BS_0EB67GB4	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
 PT_C7SX8FRX	BS_0FRQNAGA	PBTA	Diffuse leptomeningeal glioneuronal tumor	Targeted Sequencing	Initial CNS Tumor
 PT_H7KCKZRE	BS_0G34BJX2	DGD	T Acute Lymphoblastic Leukemia/Lymphoma	Targeted Sequencing	Primary Tumor
 PT_ABV3RS3T	BS_0GDJQANN	PBTA	Choroid plexus tumor	RNA-Seq	Initial CNS Tumor
-PT_14Z5353Q	BS_0GPKZTHH	PBTA	Ependymoma	Targeted Sequencing	Primary Tumor
 PT_NZ85YSJ1	BS_0HKNEFQC	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
 PT_C73C5BBZ	BS_0HW7W7SD	PBTA	Embryonal tumor with multilayer rosettes	RNA-Seq	Initial CNS Tumor
 PT_SR3Q7A58	BS_0J0SEM7G	DGD	Thyroid Gland Papillary Carcinoma	Targeted Sequencing	Primary Tumor
@@ -60,7 +60,6 @@ PT_GK4GVW7A	BS_0NAF95HM	PBTA	Medulloblastoma	Targeted Sequencing	Initial CNS Tum
 PT_7KWJZ0DV	BS_0P6SEVSD	PBTA	Choroid plexus tumor	Targeted Sequencing	Initial CNS Tumor
 PT_CQ3AXEKK	BS_0Q47HY02	DGD	Neuroblastoma	Targeted Sequencing	Progressive
 PT_S0GT3XD3	BS_0Q71ZPDX	PBTA	Atypical Teratoid Rhabdoid Tumor	RNA-Seq	Recurrence
-PT_CWXSP19D	BS_0QNRXSFG	PBTA	Schwannoma	RNA-Seq	Initial CNS Tumor
 PT_V3Q78E6F	BS_0QYS36NR	PBTA	Ependymoma	RNA-Seq	Initial CNS Tumor
 PT_Q50V3ACJ	BS_0R12SD1M	PBTA	High-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_MW0QVGW2	BS_0RF0EZTV	PBTA	Neurofibroma/Plexiform	RNA-Seq	Initial CNS Tumor
@@ -71,9 +70,8 @@ PT_SMDEQVHJ	BS_0SCXXM6N	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_PKHG2YFW	BS_0SPCTBZY	PBTA	Langerhans Cell histiocytosis	RNA-Seq	Initial CNS Tumor
 PT_BQ8BQ01J	BS_0T17SY47	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_K2PD4VT2	BS_0TDWG2CV	PBTA	Glial-neuronal tumor NOS	RNA-Seq	Initial CNS Tumor
-PT_C6NDFST5	BS_0TN4ABA8	PBTA	Low-grade glioma	Targeted Sequencing	Initial CNS Tumor
-PT_GTQN90DF	BS_0VE38HQN	PBTA	Choroid plexus tumor	Targeted Sequencing	Primary Tumor
 PT_QPS5REHS	BS_0VEP88M5	DGD	B Acute Lymphoblastic Leukemia/Lymphoma	Targeted Sequencing	Primary Tumor
+PT_3WA7SBQ6	BS_0VRSD9V3	PBTA	Choroid plexus tumor	RNA-Seq	Initial CNS Tumor
 PT_40HTPY49	BS_0VXZCRJS	PBTA	Diffuse midline glioma	RNA-Seq	Initial CNS Tumor
 PT_DZ0X4KM1	BS_0VZDNWC9	PBTA	Diffuse midline glioma	Targeted Sequencing	Initial CNS Tumor
 PT_YDFPMXAR	BS_0W40Y3HT	DGD	Other tumor	Targeted Sequencing	NA
@@ -94,8 +92,8 @@ PT_PY5CGXPY	BS_0YBAGHZ1	DGD	B Acute Lymphoblastic Leukemia/Lymphoma	Targeted Seq
 PT_YSWDNCVX	BS_0YEAAP2M	PBTA	Low-grade glioma	Targeted Sequencing	Initial CNS Tumor
 PT_C64DR9GP	BS_0YR7PBS3	DGD	NA	Targeted Sequencing	Primary Tumor
 PT_VPEMAQBN	BS_0ZA67BBC	PBTA	Diffuse midline glioma	RNA-Seq	Initial CNS Tumor
+PT_3D74J8RZ	BS_10APZRVT	PBTA	Meningioma	RNA-Seq	Progressive
 PATUPN	BS_10MQQC5C	GMKF	Ganglioneuroblastoma	RNA-Seq	Primary Tumor
-PT_9CCEQ57K	BS_10Z4QJA8	PBTA	Dysembryoplastic neuroepithelial tumor	Targeted Sequencing	Progressive
 PT_9MT2G8NE	BS_10Z9BMZ7	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
 PT_JGDY0YAC	BS_11R35BE1	PBTA	Low-grade glioma	Targeted Sequencing	Primary Tumor
 PT_7A1PYTP9	BS_11WY983P	PBTA	Sarcoma	RNA-Seq	Second Malignancy
@@ -113,7 +111,7 @@ PT_CW0BJE0Y	BS_15ETQ0E4	PBTA	Atypical Teratoid Rhabdoid Tumor	RNA-Seq	Initial CN
 PT_90KQ434Y	BS_15V8WPXB	PBTA	Pleomorphic xanthoastrocytoma	Targeted Sequencing	Initial CNS Tumor
 PT_7VSY72EK	BS_1607397Q	PBTA	CNS Burkitt's lymphoma	RNA-Seq	Initial CNS Tumor
 PT_GNW76F1X	BS_166N7SZQ	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
-PT_062ZW10V	BS_1719EQ53	PBTA	Glial-neuronal tumor NOS	RNA-Seq	Deceased
+PT_84211MPY	BS_173WDBFT	DGD	Acute Myeloid Leukemia	Targeted Sequencing	Progressive
 PT_TF84B5J9	BS_17SAB1QN	PBTA	Oligodendroglioma	RNA-Seq	Initial CNS Tumor
 PT_FKWCVXNC	BS_17WYVEEC	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_33DV5RT4	BS_17ZSMXFH	PBTA	High-grade glioma	RNA-Seq	Initial CNS Tumor
@@ -122,13 +120,14 @@ PT_CPYZVCN8	BS_18M3RHYN	PBTA	Ependymoma	RNA-Seq	Initial CNS Tumor
 PT_BNARR0N6	BS_196BBNEJ	PBTA	Ependymoma	RNA-Seq	Initial CNS Tumor
 PT_YSEPNM92	BS_19H5QP18	PBTA	Low-grade glioma	Targeted Sequencing	Initial CNS Tumor
 PASIUJ	BS_19PXZ71B	GMKF	Neuroblastoma	RNA-Seq	Primary Tumor
+PT_VAHFRMG5	BS_19XE7ZV0	PBTA	Ganglioglioma	Targeted Sequencing	Primary Tumor
 PT_M39RC0Y1	BS_19Z0ERYF	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
-PT_JSFBMK5V	BS_1A6MQ9ZA	PBTA	Diffuse midline glioma	RNA-Seq	Progressive
 PT_P1F0AHMT	BS_1APK09C2	PBTA	High-grade glioma	Targeted Sequencing	Progressive
 PT_BPKVVWVB	BS_1AYRM596	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
 PT_FCX193D1	BS_1B40H9VS	DGD	Wilms tumor	Targeted Sequencing	Primary Tumor
 PT_D5KKHPAE	BS_1BJNPHMD	PBTA	Pleomorphic xanthoastrocytoma	RNA-Seq	Initial CNS Tumor
 PASXRJ	BS_1BKHK7AY	GMKF	Neuroblastoma	RNA-Seq	Primary Tumor
+PT_23NZGSRJ	BS_1BWP5MCT	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
 PT_3Z8ABX6B	BS_1C2KSWN1	PBTA	Ependymoma	Targeted Sequencing	Initial CNS Tumor
 PT_RGD1YNMS	BS_1CJZTVWX	PBTA	NA	Targeted Sequencing	Initial CNS Tumor
 PT_PQ6C5RYR	BS_1CZPR6EJ	PBTA	Low-grade glioma	Targeted Sequencing	Progressive
@@ -145,6 +144,7 @@ PT_MGJJBG0T	BS_1H716C7D	PBTA	Glial-neuronal tumor NOS	RNA-Seq	Deceased
 PT_2GPH62JS	BS_1HFK0SXV	PBTA	Adamantinomatous Craniopharyngioma	RNA-Seq	Initial CNS Tumor
 PT_4ZWS0R9N	BS_1HHS9AFK	PBTA	Oligodendroglioma	RNA-Seq	Recurrence
 PT_WZM9N3Y6	BS_1HKMKV48	DGD	Wilms tumor	Targeted Sequencing	Primary Tumor
+PT_WE1CHTWK	BS_1HQ76V6D	PBTA	CNS Embryonal tumor	RNA-Seq	Initial CNS Tumor
 PT_XBSCF601	BS_1HYS8CSC	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_7C6AYX5C	BS_1J0ZG6S9	DGD	Acute Myeloid Leukemia	Targeted Sequencing	Primary Tumor
 PT_MKDQZ17N	BS_1J2WQ08M	PBTA	Ependymoma	RNA-Seq	Initial CNS Tumor
@@ -161,24 +161,20 @@ PT_NK9MYJT8	BS_1NRD589W	DGD	Osteosarcoma	Targeted Sequencing	Primary Tumor
 PT_VVSQTQXK	BS_1P6QS20K	DGD	Sarcoma	Targeted Sequencing	Primary Tumor
 PT_5EDSAGSV	BS_1PC3BXCP	DGD	Wilms tumor	Targeted Sequencing	Primary Tumor
 PT_AQECAW5W	BS_1PJNHRVK	DGD	T Acute Lymphoblastic Leukemia/Lymphoma	Targeted Sequencing	Primary Tumor
-PT_AQ0RFSVQ	BS_1QC2BZQT	DGD	Sarcoma	Targeted Sequencing	Progressive
 PT_5CKDR2SF	BS_1QNTEZPS	PBTA	Atypical Teratoid Rhabdoid Tumor	RNA-Seq	Initial CNS Tumor
 PT_9MCA9HKD	BS_1QPHKED1	PBTA	Low-grade glioma	Targeted Sequencing	Primary Tumor
-PT_FN4GEEFR	BS_1QXEC43H	PBTA	Medulloblastoma	RNA-Seq	Progressive
 PT_CM53QDW8	BS_1R4PH8G5	DGD	T Acute Lymphoblastic Leukemia/Lymphoma	Targeted Sequencing	Primary Tumor
 PT_5SX0GRW1	BS_1RT76ANT	PBTA	Neuroblastoma	RNA-Seq	Deceased
 PT_KBBR6MNP	BS_1S76GY4Z	PBTA	Other tumor	Targeted Sequencing	Primary Tumor
 PT_RM9AZ7A8	BS_1SVVER1H	PBTA	Schwannoma	RNA-Seq	Initial CNS Tumor
 PT_QEMT1845	BS_1T19NFJ8	PBTA	NA	RNA-Seq	Initial CNS Tumor
-PT_0VS7CBZ1	BS_1TQFKXNB	PBTA	Chordoma	RNA-Seq	Primary Tumor
 PT_85RSG67R	BS_1TWCV047	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
-PT_VREE80NP	BS_1VVNM00A	PBTA	Neurofibroma/Plexiform	RNA-Seq	Deceased
+PT_773ZPTEB	BS_1VNMJHMN	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_FW7B47ST	BS_1VXK5X8Q	DGD	Other tumor	Targeted Sequencing	NA
 PT_QVWCRKZM	BS_1XFFNFY0	PBTA	Ependymoma	RNA-Seq	Initial CNS Tumor
 PT_AXVH36AM	BS_1XJ73KBQ	PBTA	Sarcoma	RNA-Seq	Initial CNS Tumor
 PT_AAA7EET4	BS_1Z2CNQEC	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
 PT_SKXEJZ6T	BS_1Z3KSZQZ	PBTA	Atypical Teratoid Rhabdoid Tumor	RNA-Seq	Initial CNS Tumor
-PT_62G82T6Q	BS_1Z9AX9JS	PBTA	Low-grade glioma	RNA-Seq	Progressive
 PT_TS0FW57Z	BS_1ZVXF5FE	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_CMPNS3BQ	BS_1ZWSD3YQ	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
 PT_QCR80TMD	BS_1ZZW5HMJ	PBTA	High-grade glioma	RNA-Seq	Initial CNS Tumor
@@ -192,13 +188,16 @@ PT_6PNAYE00	BS_22B80N9T	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
 PT_47N3CT78	BS_22DX6MBY	DGD	Burkitt Leukemia/Lymphoma	Targeted Sequencing	Primary Tumor
 PT_FRZQJNW9	BS_22QMSCFR	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
 PT_94BFYTVZ	BS_238MGRTM	PBTA	Ependymoma	RNA-Seq	Initial CNS Tumor
+PT_AQWDQW27	BS_23M72ABG	PBTA	Meningioma	RNA-Seq	Initial CNS Tumor
 PT_3X3MF8ZD	BS_23QW0BBA	PBTA	High-grade glioma	RNA-Seq	Second Malignancy
+PT_1ZAWNGWT	BS_23W9EPFE	PBTA	Ganglioglioma	RNA-Seq	Initial CNS Tumor
 PT_MTF6CC3F	BS_247AX2Z7	PBTA	Low-grade glioma	Targeted Sequencing	Initial CNS Tumor
 PATIIT	BS_2480EHNY	GMKF	Neuroblastoma	RNA-Seq	Primary Tumor
 PT_SRWZDG3N	BS_24AHZ9ZW	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_XEBJ890W	BS_24AK5EEP	PBTA	High-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_DQ3ZCHB6	BS_258RRGDM	PBTA	Ganglioglioma	RNA-Seq	Initial CNS Tumor
-PT_PMEXVDFJ	BS_25HNKZ79	PBTA	Infant-type hemispheric glioma	RNA-Seq	Deceased
+PT_19GCSK2S	BS_25KYGJ71	PBTA	Diffuse midline glioma	RNA-Seq	Initial CNS Tumor
+PT_TH8M3W34	BS_25T139TX	PBTA	Low-grade glioma	RNA-Seq	Progressive
 PT_K0NHTG93	BS_2604H901	DGD	Germ Cell Tumor	Targeted Sequencing	Primary Tumor
 PT_3A0B29QT	BS_264RCK7G	PBTA	Dysembryoplastic neuroepithelial tumor	RNA-Seq	Initial CNS Tumor
 PT_C41JYFF4	BS_269X6Y6G	PBTA	Pineoblastoma	RNA-Seq	Initial CNS Tumor
@@ -206,11 +205,12 @@ PT_H0Y8DJA8	BS_26H7DZD4	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
 PT_XPGJ239Y	BS_2720P44V	PBTA	Low-grade glioma	RNA-Seq	Recurrence
 PT_8CZ6ANE0	BS_273HKCT4	PBTA	Dysembryoplastic neuroepithelial tumor	RNA-Seq	Initial CNS Tumor
 PT_JQX1NM90	BS_27FYYPJG	PBTA	Ganglioglioma	RNA-Seq	Initial CNS Tumor
+PT_MYNKT1TK	BS_27GVG2B7	PBTA	Medulloblastoma	RNA-Seq	Deceased
 PT_WZ9BGJ4X	BS_27Q04NAT	PBTA	NA	RNA-Seq	Initial CNS Tumor
 PT_Z9QE51C3	BS_27QE6BV7	PBTA	Ganglioglioma	RNA-Seq	Initial CNS Tumor
 PT_2CA7Z445	BS_280J0NJT	PBTA	Dysembryoplastic neuroepithelial tumor	Targeted Sequencing	Initial CNS Tumor
 PT_0EBP2PBD	BS_2853394H	PBTA	Diffuse midline glioma	RNA-Seq	Initial CNS Tumor
-PT_S4YNE17X	BS_28CDASF7	PBTA	Schwannoma	RNA-Seq	Progressive
+PT_CGVPMMD8	BS_289A7KD6	PBTA	Chordoma	RNA-Seq	Recurrence
 PT_TC4ZC42Z	BS_28CTRAS5	PBTA	Oligodendroglioma	RNA-Seq	Primary Tumor
 PT_FK7ZXG3E	BS_28GPVQAA	PBTA	Chordoma	RNA-Seq	Primary Tumor
 PASAVJ	BS_28ZRHXX8	GMKF	Neuroblastoma	RNA-Seq	Primary Tumor
@@ -230,6 +230,7 @@ PT_2ZTSD2GF	BS_2ARXK0TD	PBTA	Diffuse midline glioma	RNA-Seq	Initial CNS Tumor
 PT_9CQA1W10	BS_2AV1H5TV	PBTA	Diffuse midline glioma	RNA-Seq	Deceased
 PT_EJTH6NCE	BS_2BCD26BN	DGD	Papillary Carcinoma	Targeted Sequencing	Primary Tumor
 PT_7NKAYQTF	BS_2BYTF70Y	DGD	Melanoma	Targeted Sequencing	Primary Tumor
+PT_0VS7CBZ1	BS_2CT08QJ7	PBTA	Chordoma	RNA-Seq	Primary Tumor
 PT_FDQHEKJB	BS_2CW8AGZ2	PBTA	Adamantinomatous Craniopharyngioma	RNA-Seq	Progressive
 PT_PF04R0BH	BS_2D1R9SBY	PBTA	Ganglioglioma	RNA-Seq	Recurrence
 PT_8V1YD45K	BS_2DMBCHNF	PBTA	High-grade glioma	RNA-Seq	Recurrence
@@ -246,6 +247,7 @@ PT_SAKTG21V	BS_2G4JSPR5	PBTA	High-grade glioma	Targeted Sequencing	Second Malign
 PT_SXBC3298	BS_2GM2G2JS	PBTA	High-grade glioma	RNA-Seq	Unknown
 PT_89HXDTTW	BS_2GSAPE1R	PBTA	High-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_MKWZC1QY	BS_2GZP21DB	DGD	Thyroid Gland Papillary Carcinoma	Targeted Sequencing	Primary Tumor
+PT_DTP4MMRA	BS_2HN96129	PBTA	Schwannoma	RNA-Seq	Initial CNS Tumor
 PT_R5T773FS	BS_2HNXVFAS	PBTA	Diffuse midline glioma	RNA-Seq	Initial CNS Tumor
 PT_KHCZB6GZ	BS_2JH1QMT1	PBTA	High-grade glioma	RNA-Seq	Progressive
 PT_Y74CVASJ	BS_2JP7RBMB	PBTA	Diffuse midline glioma	RNA-Seq	Initial CNS Tumor
@@ -259,6 +261,7 @@ PT_K7SK9ZKK	BS_2PDS3MSS	PBTA	Diffuse midline glioma	RNA-Seq	Deceased
 PT_ER1C7KPB	BS_2QCQYY6M	PBTA	Ganglioglioma	RNA-Seq	Progressive
 PT_3NQ55S57	BS_2QGRF15R	PBTA	Oligodendroglioma	RNA-Seq	Primary Tumor
 PT_2RHSYJ07	BS_2R9HK6YY	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
+PT_ZMKMKCFQ	BS_2R9TCR03	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PAUWBU	BS_2RFA5NWH	GMKF	Neuroblastoma	RNA-Seq	Primary Tumor
 PT_XBCBJBTN	BS_2RGFY8JF	PBTA	Ewing sarcoma	Targeted Sequencing	Primary Tumor
 PT_P127TWRS	BS_2RSG4S3T	DGD	Non-Hodgkin Lymphoma	Targeted Sequencing	Primary Tumor
@@ -266,7 +269,6 @@ PT_N5J8REP8	BS_2S4M5VH9	PBTA	NA	RNA-Seq	Progressive
 PT_BG7GAFK6	BS_2SFTWNVE	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
 PT_S2M5KJTJ	BS_2T5PJAW8	PBTA	High-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_MD79JY4Z	BS_2TNHM62P	PBTA	Glial-neuronal tumor NOS	Targeted Sequencing	Initial CNS Tumor
-PT_2E552BAR	BS_2W3NC4K1	PBTA	Neurofibroma/Plexiform	RNA-Seq	Initial CNS Tumor
 PT_WN5P2GCY	BS_2WANPFBJ	PBTA	Diffuse midline glioma	RNA-Seq	Deceased
 PT_4XE4WDAH	BS_2WD073MX	DGD	Acute Myeloid Leukemia	Targeted Sequencing	Recurrence
 PT_5EF4CRC3	BS_2WJX410W	DGD	EBV-Positive Diffuse Large B-Cell Lymphoma	Targeted Sequencing	Primary Tumor
@@ -297,7 +299,6 @@ PT_SKXVTDKK	BS_33AQSPRP	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_V0X73HEQ	BS_34201DKZ	PBTA	Ependymoma	RNA-Seq	Initial CNS Tumor
 PT_BTYG7JR9	BS_34CAMM62	PBTA	Medulloblastoma	RNA-Seq	Progressive
 PT_TBSP0A0Z	BS_34M1NKA2	DGD	B Acute Lymphoblastic Leukemia/Lymphoma	Targeted Sequencing	Primary Tumor
-PT_9BZETM0M	BS_34VJXXC2	PBTA	Other tumor	Targeted Sequencing	Primary Tumor
 PT_BS8CFW7C	BS_3604G452	DGD	Other tumor	Targeted Sequencing	Primary Tumor
 PT_R24KKSND	BS_36T79XQZ	PBTA	Sarcoma	RNA-Seq	Initial CNS Tumor
 PT_40KF771K	BS_37AZY1SH	PBTA	High-grade glioma	RNA-Seq	Unknown
@@ -323,7 +324,6 @@ PATSTU	BS_3D1XTG0K	GMKF	Ganglioneuroblastoma	RNA-Seq	Primary Tumor
 PT_AKQZZPH8	BS_3DCBDJAT	PBTA	Meningioma	RNA-Seq	Initial CNS Tumor
 PATBMM	BS_3DJBSNGE	GMKF	Ganglioneuroblastoma	RNA-Seq	Primary Tumor
 PT_HXDCHQ9Y	BS_3EVSN5QD	PBTA	Subependymal Giant Cell Astrocytoma	RNA-Seq	Initial CNS Tumor
-PT_8RB7TPS2	BS_3F4FQJMR	PBTA	Ependymoma	RNA-Seq	Initial CNS Tumor
 PT_HM2GMT2H	BS_3F5PR9GS	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
 PT_TECKH3V0	BS_3G1N74DK	DGD	Angiosarcoma	Targeted Sequencing	Primary Tumor
 PT_48N4Y6YP	BS_3G3KWY18	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
@@ -347,6 +347,7 @@ PT_1WNWDG3M	BS_3N1MCMCB	DGD	Teratoma	Targeted Sequencing	Primary Tumor
 PT_SZHQTDKK	BS_3N2YFZFB	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
 PT_GNKRMTQY	BS_3NNQ6PSB	PBTA	Pineoblastoma	RNA-Seq	Initial CNS Tumor
 PT_J8C3VPNF	BS_3NQB12XN	PBTA	Ependymoma	RNA-Seq	Initial CNS Tumor
+PT_0DWRY9ZX	BS_3NWQXPQV	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
 PT_3B27053H	BS_3NZ43CKW	DGD	Thyroid Gland Papillary Carcinoma	Targeted Sequencing	Primary Tumor
 PT_HYXSSCJ5	BS_3P20Q2C3	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_A594A46X	BS_3PYESPHA	PBTA	Ganglioglioma	RNA-Seq	Initial CNS Tumor
@@ -359,7 +360,6 @@ PT_P8PQXSQ7	BS_3RT4ZFT0	DGD	Acute Lymphoblastic Leukemia	Targeted Sequencing	Pri
 PT_8QT39SNX	BS_3S713Z0Q	DGD	B Acute Lymphoblastic Leukemia/Lymphoma	Targeted Sequencing	Recurrence
 PT_1K7R8GB1	BS_3SS0GYDQ	PBTA	NA	Targeted Sequencing	Initial CNS Tumor
 PT_HFPCMNKX	BS_3SZZ50WB	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
-PT_YJVYZM0H	BS_3T0G8136	PBTA	NA	RNA-Seq	Progressive
 PT_BBHAD51D	BS_3T6X4BPC	PBTA	Dysembryoplastic neuroepithelial tumor	RNA-Seq	Initial CNS Tumor
 PT_WXTDDRD9	BS_3TJHY996	PBTA	Ganglioglioma	RNA-Seq	Initial CNS Tumor
 PT_BYJ428GA	BS_3TQSE8HF	PBTA	Subependymal Giant Cell Astrocytoma	RNA-Seq	Initial CNS Tumor
@@ -367,6 +367,7 @@ PASKWI	BS_3V34S6KM	GMKF	Neuroblastoma	RNA-Seq	Primary Tumor
 PT_BPV7SF10	BS_3VCMT5YH	PBTA	Dysembryoplastic neuroepithelial tumor	Targeted Sequencing	Initial CNS Tumor
 PT_2VYJXHHQ	BS_3VJ0CA6A	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_HMY997GX	BS_3W07B2TG	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
+PT_3VCS1PPF	BS_3X9WMZGJ	PBTA	Ependymoma	RNA-Seq	Initial CNS Tumor
 PT_JVZ4T317	BS_3XVSTN5S	PBTA	Oligodendroglioma	RNA-Seq	Recurrence
 PT_GDDWPDMC	BS_3XY76V8T	PBTA	Ganglioglioma	RNA-Seq	Initial CNS Tumor
 PT_JC3FDHBS	BS_3XYJBBHQ	PBTA	Pleomorphic xanthoastrocytoma	RNA-Seq	Deceased
@@ -380,7 +381,6 @@ PT_DJ39ZXZX	BS_3ZGAK2TC	PBTA	Dysembryoplastic neuroepithelial tumor	Targeted Seq
 PT_SY6W6B0Z	BS_3ZGXMCJS	PBTA	Malignant peripheral nerve sheath tumor	RNA-Seq	Initial CNS Tumor
 PT_3QFBAXAN	BS_3ZPJAK9A	PBTA	Diffuse midline glioma	RNA-Seq	Initial CNS Tumor
 PT_MBAXTJET	BS_401R3KV0	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
-PT_2JGWN6EA	BS_40HCP3HB	PBTA	Low-grade glioma	RNA-Seq	Deceased
 PT_HV6XEG0K	BS_418N847Z	PBTA	Ependymoma	RNA-Seq	Initial CNS Tumor
 PT_NFCRT9D3	BS_41C7HP6N	PBTA	Dysembryoplastic neuroepithelial tumor	Targeted Sequencing	Initial CNS Tumor
 PT_CDC4A70C	BS_41YS708B	PBTA	Adamantinomatous Craniopharyngioma	RNA-Seq	Initial CNS Tumor
@@ -396,6 +396,7 @@ PT_6GDPNFA6	BS_45J79YTF	PBTA	High-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_41RR5FQD	BS_46BZ2NNN	PBTA	Teratoma	RNA-Seq	Initial CNS Tumor
 PT_9Y9S32VY	BS_46MF83WA	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
 PT_0EWY6S6S	BS_470DYRJQ	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
+PT_W6AWJJK7	BS_478TN841	PBTA	Ganglioglioma	RNA-Seq	Initial CNS Tumor
 PT_8V3360DR	BS_479S95Q6	PBTA	Schwannoma	RNA-Seq	Initial CNS Tumor
 PT_1VQWQ0TC	BS_47SJZ3PH	PBTA	Low-grade glioma	RNA-Seq	Recurrence
 PAUYJS	BS_48YZKWC2	GMKF	Neuroblastoma	RNA-Seq	Primary Tumor
@@ -413,16 +414,18 @@ PT_7FZ8SE69	BS_4B0BAVTX	PBTA	Diffuse midline glioma	RNA-Seq	Initial CNS Tumor
 PT_PNSS3V4S	BS_4BGSTBN0	PBTA	Pineoblastoma	RNA-Seq	Initial CNS Tumor
 PT_0FNG5FK3	BS_4BM3F6XJ	PBTA	High-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_EXYXBDGP	BS_4BWB0FA0	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
+PT_9BZETM0M	BS_4C0GGV4E	PBTA	Other tumor	Targeted Sequencing	Primary Tumor
 PT_A9F8Y6MA	BS_4C4MZ4NT	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_6PJ126FF	BS_4C6B11E4	PBTA	Diffuse midline glioma	RNA-Seq	Initial CNS Tumor
 PT_9HMVHQEH	BS_4CP4T22V	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
 PT_AYV78KT9	BS_4CXE5XEP	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_9A6RPJ97	BS_4D9DD103	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
+PT_RJ1TJ2KH	BS_4E1G7E3G	PBTA	Atypical Teratoid Rhabdoid Tumor	RNA-Seq	Initial CNS Tumor
 PT_ZRQQC2S9	BS_4EN8D8Y4	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_GKKZRZN0	BS_4EYEGTSX	DGD	Thyroid Gland Papillary Carcinoma	Targeted Sequencing	Progressive
 PT_64JHC2BH	BS_4FW94SKB	PBTA	Low-grade glioma	Targeted Sequencing	Initial CNS Tumor
+PT_NPETR8RY	BS_4FZS7TX4	PBTA	Ependymoma	RNA-Seq	Initial CNS Tumor
 PT_CJ3ECVWX	BS_4GNN7J8E	PBTA	High-grade glioma	RNA-Seq	Initial CNS Tumor
-PT_1ZAWNGWT	BS_4GTESTSE	PBTA	Ganglioglioma	RNA-Seq	Progressive
 PT_6N1QWCXE	BS_4HQ3T2NC	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_XT0RH9SF	BS_4JAWZJWK	DGD	Other tumor	Targeted Sequencing	Primary Tumor
 PT_0D0YGGBW	BS_4JN5WWX9	PBTA	Low-grade glioma	Targeted Sequencing	Initial CNS Tumor
@@ -430,7 +433,6 @@ PASUCU	BS_4JVC08W2	GMKF	Neuroblastoma	RNA-Seq	Primary Tumor
 PT_69C7CBFW	BS_4JWBB28H	PBTA	Rhabdomyosarcoma	RNA-Seq	Initial CNS Tumor
 PT_8SF8D0M9	BS_4KNBXM3C	PBTA	Diffuse midline glioma	RNA-Seq	Initial CNS Tumor
 PT_JYZQ2J21	BS_4M36DXCV	PBTA	High-grade glioma	Targeted Sequencing	Initial CNS Tumor
-PT_ZT8CPFGE	BS_4M3GVE64	PBTA	Ependymoma	Targeted Sequencing	Initial CNS Tumor
 PT_JNF0XNAP	BS_4MPS6S7Z	DGD	B Acute Lymphoblastic Leukemia/Lymphoma	Targeted Sequencing	Recurrence
 PT_548918FZ	BS_4N1GNHX4	PBTA	Low-grade glioma	RNA-Seq	Progressive
 PT_EX0TMC5Z	BS_4N5RESN6	DGD	B Acute Lymphoblastic Leukemia/Lymphoma	Targeted Sequencing	Primary Tumor
@@ -442,6 +444,7 @@ PT_P5HHJJPH	BS_4PPHAQXF	PBTA	Pleomorphic xanthoastrocytoma	RNA-Seq	Progressive
 PT_FF0NV7ZM	BS_4PWDGEB0	PBTA	High-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_5C71QJWS	BS_4Q3KRCZT	PBTA	High-grade glioma	RNA-Seq	Recurrence
 PT_8YS7JD5V	BS_4Q3NRFBD	PBTA	Oligodendroglioma	RNA-Seq	Primary Tumor
+PT_WJY6K9H9	BS_4QABSGSJ	PBTA	Low-grade glioma	Targeted Sequencing	Progressive
 PT_Y5KY6KN9	BS_4QW2S1Q8	PBTA	Diffuse midline glioma	RNA-Seq	Initial CNS Tumor
 PT_FB6F5QQD	BS_4R7B6EPY	DGD	B Acute Lymphoblastic Leukemia/Lymphoma	Targeted Sequencing	Primary Tumor
 PT_GFERC3PT	BS_4RAHHT12	PBTA	Langerhans Cell histiocytosis	RNA-Seq	Initial CNS Tumor
@@ -459,15 +462,19 @@ PT_Q8QBKBTX	BS_4W1PKKYD	PBTA	Low-grade glioma	RNA-Seq	Progressive
 PT_D215EQAP	BS_4W68NV3M	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
 PT_1FP0ZWQB	BS_4WW9KMJ2	PBTA	Chordoma	Targeted Sequencing	Initial CNS Tumor
 PT_CNCJZ4JD	BS_4X5GB9K0	PBTA	NA	RNA-Seq	Initial CNS Tumor
+PT_KJWMG0E0	BS_4X77CD43	DGD	B Acute Lymphoblastic Leukemia/Lymphoma	Targeted Sequencing	Recurrence
+PT_TRZ1N1HQ	BS_4XH092HE	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_SK5CQRYP	BS_4XX0MZZ7	DGD	B Acute Lymphoblastic Leukemia/Lymphoma	Targeted Sequencing	Primary Tumor
 PT_J4BNR6FN	BS_4XZH52X8	PBTA	Germinoma	RNA-Seq	Initial CNS Tumor
 PT_01SH4F1X	BS_4Y2JAQTS	PBTA	Ganglioglioma	RNA-Seq	Initial CNS Tumor
 PT_N9SG16EC	BS_4Y6BCYK5	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
+PT_WFQNVJ4Z	BS_4Y93HVP4	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_BWGZBVD1	BS_4Z2F4P9N	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_9V6T26DH	BS_4ZNEDJF1	DGD	Hepatoblastoma	Targeted Sequencing	Primary Tumor
 PT_3FWKC70D	BS_503DZ8BN	PBTA	Low-grade glioma	RNA-Seq	Recurrence
 PT_GMFX689Z	BS_50S6TFFE	PBTA	Ependymoma	RNA-Seq	Initial CNS Tumor
 PT_KMXP184J	BS_516X056B	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
+PT_062ZW10V	BS_51FQXETB	PBTA	Glial-neuronal tumor NOS	RNA-Seq	Deceased
 PT_HMF8J4EG	BS_51RA1PGE	PBTA	Diffuse midline glioma	RNA-Seq	Initial CNS Tumor
 PT_3HRS5CWF	BS_52426AMF	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_D7GN92VR	BS_526PT1PD	DGD	Other tumor	Targeted Sequencing	Unknown
@@ -476,16 +483,15 @@ PT_WYF217NZ	BS_52DAPP1Y	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_KX84KH6K	BS_52MPKTJH	PBTA	High-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_DQE0STN1	BS_52TQWRJN	PBTA	Glial-neuronal tumor NOS	RNA-Seq	Initial CNS Tumor
 PT_6VKN63HK	BS_534XRSNB	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
-PT_3D74J8RZ	BS_53CTGDQG	PBTA	Meningioma	RNA-Seq	Progressive
 PT_GQZ84ACS	BS_53GQKVEX	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_DKRVS07M	BS_53KFK3G0	PBTA	Atypical Teratoid Rhabdoid Tumor	RNA-Seq	Initial CNS Tumor
-PT_NPETR8RY	BS_53M8PP88	PBTA	Ependymoma	RNA-Seq	Recurrence
 PT_FVBANNK9	BS_54H90JW2	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_B694AQYE	BS_54V6TSW9	DGD	Rhabdomyosarcoma	Targeted Sequencing	Primary Tumor
 PT_TZKM2RGD	BS_5519HCE8	DGD	Acute Lymphoblastic Leukemia	Targeted Sequencing	Primary Tumor
 PT_R10BSB9F	BS_55JW3HFM	PBTA	Ganglioglioma	RNA-Seq	Initial CNS Tumor
 PT_Q25V9Y6M	BS_55P8HPYD	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_QNMBRAKM	BS_55X1W2MR	PBTA	Ganglioglioma	RNA-Seq	Initial CNS Tumor
+PT_N4563ERM	BS_565NXM7G	PBTA	Low-grade glioma	Targeted Sequencing	Initial CNS Tumor
 PT_JQ8ZRKBH	BS_57NMZPS0	PBTA	Low-grade glioma	RNA-Seq	Recurrence
 PT_5ZMC0VG2	BS_58AJ8F56	PBTA	Diffuse intrinsic pontine glioma	RNA-Seq	Deceased
 PT_TW4K6D3E	BS_58GEPMA1	DGD	B Acute Lymphoblastic Leukemia/Lymphoma	Targeted Sequencing	Recurrence
@@ -500,7 +506,6 @@ PT_M1X9HETP	BS_5A08A2MS	DGD	Other tumor	Targeted Sequencing	NA
 PT_02MVZZSW	BS_5AF6ZNJF	PBTA	Meningioma	RNA-Seq	Initial CNS Tumor
 PT_EPR6F96B	BS_5ANHPRMQ	DGD	Other tumor	Targeted Sequencing	Primary Tumor
 PT_4ZSR5DY8	BS_5CMGN56B	PBTA	Low-grade glioma	RNA-Seq	Progressive
-PT_DW2XRPC9	BS_5CTVXVRX	PBTA	High-grade glioma	RNA-Seq	Recurrence
 PT_VH3F6AZ0	BS_5CZCGMA9	DGD	Rhabdomyosarcoma	Targeted Sequencing	Progressive
 PT_Y7HKMCN0	BS_5DMGK9N3	PBTA	Diffuse midline glioma	Targeted Sequencing	Initial CNS Tumor
 PT_HX3JEBYR	BS_5EFYPZT0	PBTA	Diffuse hemispheric glioma	RNA-Seq	Deceased
@@ -510,13 +515,11 @@ PT_SBE1B4CV	BS_5G5BD2MD	PBTA	High-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_EHXD392P	BS_5G9R3W7D	PBTA	Low-grade glioma	Targeted Sequencing	Recurrence
 PT_PZCPVKDX	BS_5GMSWGF9	DGD	Other tumor	Targeted Sequencing	NA
 PT_DDQCAZJG	BS_5J5D3QTD	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
-PT_44FPNNS3	BS_5JA6Z5PJ	PBTA	Dysembryoplastic neuroepithelial tumor	Targeted Sequencing	Initial CNS Tumor
+PT_6Q0NPVP3	BS_5JM573JC	PBTA	Ganglioglioma	RNA-Seq	Initial CNS Tumor
 PT_A0F23R7E	BS_5K3R0F5D	PBTA	Ganglioglioma	RNA-Seq	Progressive
 PT_8AA50C9Y	BS_5K95FX4C	PBTA	High-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_8FBR94AD	BS_5KBXD2GQ	PBTA	Diffuse midline glioma	RNA-Seq	Deceased
 PT_VW2PNHFD	BS_5KZVQFJ7	PBTA	Glial-neuronal tumor	Targeted Sequencing	Initial CNS Tumor
-PT_V0Q3SPHV	BS_5MA18ZPM	DGD	B Acute Lymphoblastic Leukemia/Lymphoma	Targeted Sequencing	Recurrence
-PT_6Q7DD6RZ	BS_5MGAKGJA	DGD	B Acute Lymphoblastic Leukemia/Lymphoma	Targeted Sequencing	Recurrence
 PT_82MX6J77	BS_5MVW2ZCC	PBTA	Osteosarcoma	Targeted Sequencing	Recurrence
 PT_EEKE0V9T	BS_5NWDARXG	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_SQ90PCPS	BS_5P0X5WKQ	DGD	B Acute Lymphoblastic Leukemia/Lymphoma	Targeted Sequencing	Primary Tumor
@@ -534,6 +537,7 @@ PT_5QEKPBGS	BS_5TKDAEGA	PBTA	Dysembryoplastic neuroepithelial tumor	RNA-Seq	Init
 PT_ZR8MQRVG	BS_5TZ77K7G	PBTA	Pilocytic astrocytoma	Targeted Sequencing	Progressive
 PT_0NF0FA68	BS_5VHHVY4J	PBTA	Neurofibroma/Plexiform	Targeted Sequencing	Progressive
 PT_HGM20MW7	BS_5VPM0F36	PBTA	Diffuse midline glioma	RNA-Seq	Initial CNS Tumor
+PT_S1CYDVZW	BS_5VQGQDD8	PBTA	Low-grade glioma	Targeted Sequencing	Initial CNS Tumor
 PT_H6E09982	BS_5VQP0E6K	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
 PT_67HW00BS	BS_5VZZE003	PBTA	Sarcoma	Targeted Sequencing	Progressive
 PATMDE	BS_5W25GMQ1	GMKF	Ganglioneuroblastoma	RNA-Seq	Primary Tumor
@@ -559,6 +563,7 @@ PT_T6VPPYVY	BS_62SW4CC5	PBTA	High-grade glioma	RNA-Seq	Recurrence
 PAUKYI	BS_63ACHY8K	GMKF	Ganglioneuroblastoma	RNA-Seq	Primary Tumor
 PT_5087VK5P	BS_63JT39PX	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_XY9HE8Q5	BS_643G4VR8	DGD	Acute Myeloid Leukemia	Targeted Sequencing	Primary Tumor
+PT_Y2XW17WA	BS_645851Z6	DGD	Rhabdomyosarcoma	Targeted Sequencing	Primary Tumor
 PT_41BCPB7R	BS_64HCD9K3	PBTA	Choroid plexus tumor	RNA-Seq	Initial CNS Tumor
 PT_594GWYY6	BS_64N8DEHG	DGD	B Acute Lymphoblastic Leukemia/Lymphoma	Targeted Sequencing	Primary Tumor
 PT_DZ0EF6T4	BS_65A41ZQJ	PBTA	Atypical Teratoid Rhabdoid Tumor	RNA-Seq	Initial CNS Tumor
@@ -573,13 +578,11 @@ PT_Q178AQJD	BS_680AYYPW	DGD	Other tumor	Targeted Sequencing	Primary Tumor
 PT_44HPG5YT	BS_680K119G	PBTA	Ganglioglioma	RNA-Seq	Initial CNS Tumor
 PT_7PXN3B4J	BS_685DACMS	PBTA	Embryonal tumor with multilayer rosettes	RNA-Seq	Initial CNS Tumor
 PT_YZME6QCY	BS_68BW2163	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
-PT_RYMG3M91	BS_68KX6A42	PBTA	Diffuse midline glioma	RNA-Seq	Initial CNS Tumor
 PT_T4VN7ZRB	BS_68X75R4G	PBTA	Ependymoma	RNA-Seq	Progressive
 PT_JWW33RTB	BS_699TN5RN	PBTA	Ganglioglioma	RNA-Seq	Initial CNS Tumor
 PT_GBDYKSPY	BS_69V8P8A0	PBTA	Neurofibroma/Plexiform	RNA-Seq	Progressive
 PT_MQWJ7FHV	BS_6AB299R2	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
 PT_8D8V9PBH	BS_6AFD49QR	PBTA	Ependymoma	RNA-Seq	Initial CNS Tumor
-PT_PAPEQ0T0	BS_6AQ5RR83	PBTA	Ependymoma	RNA-Seq	Initial CNS Tumor
 PT_3PVE9CBR	BS_6BGES4ZG	PBTA	High-grade glioma	RNA-Seq	Primary Tumor
 PT_K71TQSF4	BS_6BQ2Q78K	PBTA	Medulloblastoma	RNA-Seq	Deceased
 PT_4YWZ538V	BS_6DCSD5Y6	PBTA	Diffuse midline glioma	RNA-Seq	Deceased
@@ -604,7 +607,6 @@ PT_7BVC1F8N	BS_6KBHF52X	PBTA	Atypical Teratoid Rhabdoid Tumor	RNA-Seq	Initial CN
 PT_RE6AXQM1	BS_6M2053M0	PBTA	Diffuse midline glioma	RNA-Seq	Initial CNS Tumor
 PT_PY4QFHHV	BS_6MY8W3H0	PBTA	Dysembryoplastic neuroepithelial tumor	RNA-Seq	Initial CNS Tumor
 PT_6BX46NVR	BS_6MZ7FRZH	PBTA	Ependymoma	RNA-Seq	Progressive
-PT_R3MXG7SY	BS_6N1WX5S7	PBTA	Low-grade glioma	Targeted Sequencing	Initial CNS Tumor
 PT_SBHN5F68	BS_6N3AFF66	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PASFKX	BS_6N7RPHX9	GMKF	Neuroblastoma	RNA-Seq	Primary Tumor
 PT_YM51XZH0	BS_6N7YE1A4	PBTA	Ependymoma	RNA-Seq	Deceased
@@ -613,6 +615,7 @@ PT_KSP2DSPE	BS_6NBTFA33	PBTA	Adamantinomatous Craniopharyngioma	RNA-Seq	Initial 
 PT_20JVK3TZ	BS_6NJRE82B	PBTA	Oligodendroglioma	RNA-Seq	Recurrence
 PT_98QMQZY7	BS_6NRTJSYK	PBTA	Pineoblastoma	RNA-Seq	Initial CNS Tumor
 PT_9AHA6KW3	BS_6NTXGQAC	PBTA	Ganglioglioma	RNA-Seq	Initial CNS Tumor
+PT_2ECVKTTQ	BS_6P50QTPP	PBTA	Low-grade glioma	RNA-Seq	Recurrence
 PT_M4T6FSB7	BS_6PM2B26T	DGD	B Acute Lymphoblastic Leukemia/Lymphoma	Targeted Sequencing	Primary Tumor
 PT_MCC2RZ5H	BS_6PWHC64Y	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
 PT_56PHC587	BS_6R40JV08	DGD	Ovarian Serous Cystadenocarcinoma	Targeted Sequencing	Primary Tumor
@@ -626,6 +629,7 @@ PT_H7XAC1YF	BS_6TB7MG0W	PBTA	Mixed germ cell tumor	RNA-Seq	Recurrence
 PT_HBNYKPM1	BS_6TSAVMT9	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_3MNY9BRY	BS_6VF6VPCG	PBTA	Low-grade glioma	RNA-Seq	Progressive
 PT_QRWAYJBN	BS_6VG0F0XE	PBTA	Low-grade glioma	Targeted Sequencing	Progressive
+PT_6PP78VNE	BS_6VPKXXMR	PBTA	Diffuse hemispheric glioma	RNA-Seq	Recurrence
 PT_A64KYWHR	BS_6VRG1XFB	PBTA	High-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_BGHP70ZG	BS_6VW8FC7Z	PBTA	Pilocytic astrocytoma	RNA-Seq	Initial CNS Tumor
 PT_6BWQNKWR	BS_6VYSQ8T6	PBTA	NA	RNA-Seq	Progressive
@@ -645,13 +649,13 @@ PT_DBNM3KCE	BS_6YVNM107	DGD	B Acute Lymphoblastic Leukemia/Lymphoma	Targeted Seq
 PAUEXM	BS_6YYC47K2	GMKF	Neuroblastoma	RNA-Seq	Primary Tumor
 PT_4GNVNR8Q	BS_6Z90D13T	DGD	B Acute Lymphoblastic Leukemia/Lymphoma	Targeted Sequencing	Primary Tumor
 PT_RK9KYP2A	BS_70648QQR	DGD	Wilms tumor	Targeted Sequencing	Recurrence
+PT_BCWGRGDB	BS_70FFPA51	PBTA	Meningioma	RNA-Seq	Initial CNS Tumor
 PAVJEG	BS_70H191SN	GMKF	Neuroblastoma	RNA-Seq	Primary Tumor
 PT_NYXTSK8K	BS_71GFQYV5	PBTA	Low-grade glioma	RNA-Seq	Deceased
 PT_M5ZPSRM5	BS_730EYWFA	PBTA	NA	RNA-Seq	Initial CNS Tumor
 PT_7WT6P5M8	BS_7327SDAQ	PBTA	High-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_2SHG28W2	BS_73AZT1Q3	PBTA	High-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_9BJWHYZP	BS_73GEX9CY	PBTA	Oligodendroglioma	RNA-Seq	Recurrence
-PT_WJY6K9H9	BS_73MG25Q3	PBTA	Low-grade glioma	Targeted Sequencing	Progressive
 PT_1TB2V1PH	BS_742RHK1M	PBTA	Germinoma	RNA-Seq	Initial CNS Tumor
 PT_8PV84CNE	BS_74G5K7JF	PBTA	Ependymoma	RNA-Seq	Initial CNS Tumor
 PT_FFSCZ7CA	BS_74GHJS7N	PBTA	Oligodendroglioma	RNA-Seq	Primary Tumor
@@ -659,17 +663,15 @@ PT_795FBY3V	BS_74W57EPM	DGD	Other tumor	Targeted Sequencing	Primary Tumor
 PT_TATAHET9	BS_75YRDXET	PBTA	Diffuse midline glioma	RNA-Seq	Initial CNS Tumor
 PT_80E0K6DE	BS_760ZRKBB	DGD	Acute Lymphoblastic Leukemia	Targeted Sequencing	Primary Tumor
 PT_61QJYZC7	BS_763YR4JW	DGD	T Acute Lymphoblastic Leukemia/Lymphoma	Targeted Sequencing	Primary Tumor
-PT_2FVTD0WR	BS_769BDPDB	PBTA	Low-grade glioma	RNA-Seq	Progressive
 PT_FYA3HV03	BS_76DRXZRJ	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_D7KMPYTZ	BS_77317DY4	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
 PT_GCKT4FJX	BS_775HDFNY	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_HKWE1GCK	BS_77CDMEY4	PBTA	Ganglioglioma	RNA-Seq	Initial CNS Tumor
 PT_767ZWQ30	BS_77FWJDJY	DGD	B Acute Lymphoblastic Leukemia/Lymphoma	Targeted Sequencing	Recurrence
 PT_HHG37M6W	BS_77SBTNPN	PBTA	High-grade glioma	RNA-Seq	Recurrence
+PT_S00ZN7V3	BS_78NX7K5D	PBTA	Other tumor	Targeted Sequencing	Primary Tumor
 PT_Q38AT6JY	BS_78QX3XDF	PBTA	Adamantinomatous Craniopharyngioma	RNA-Seq	Initial CNS Tumor
 PT_288PVQGZ	BS_78SCX2N9	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
-PT_E3WNEDD4	BS_7AEF4D4G	PBTA	Diffuse midline glioma	RNA-Seq	Deceased
-PT_GTHZF21E	BS_7APCGCVF	PBTA	Diffuse midline glioma	RNA-Seq	Deceased
 PT_35HYES2B	BS_7ARDVFCP	PBTA	Subependymal Giant Cell Astrocytoma	RNA-Seq	Initial CNS Tumor
 PT_ZZWYKZZ8	BS_7B89YR6K	PBTA	Ependymoma	RNA-Seq	Deceased
 PT_JJZ1MD8Z	BS_7B9FZM3M	PBTA	Sarcoma	RNA-Seq	Initial CNS Tumor
@@ -681,6 +683,7 @@ PT_NQT3G1QZ	BS_7CPZ4D6Y	DGD	B Acute Lymphoblastic Leukemia/Lymphoma	Targeted Seq
 PT_PE8M2298	BS_7DQNG6EM	DGD	Neuroblastoma	Targeted Sequencing	Primary Tumor
 PT_KZ6ATQV2	BS_7E1MJHK8	PBTA	Ganglioglioma	Targeted Sequencing	Progressive
 PT_0ER3Y4Z3	BS_7E791WM8	PBTA	Pilocytic astrocytoma	Targeted Sequencing	Progressive
+PT_BX4BBRRM	BS_7E838QJP	PBTA	Pineoblastoma	Targeted Sequencing	Initial CNS Tumor
 PT_7JZ1W69S	BS_7EH7GF6S	PBTA	Low-grade glioma	Targeted Sequencing	Recurrence
 PT_085CJBDZ	BS_7FGKFB0M	DGD	NA	Targeted Sequencing	Primary Tumor
 PT_AY2BVCYP	BS_7FKE2YPB	PBTA	Ependymoma	RNA-Seq	Initial CNS Tumor
@@ -688,7 +691,7 @@ PT_5DWPXQ3F	BS_7FTE5B5N	PBTA	Glial-neuronal tumor NOS	Targeted Sequencing	Initia
 PT_SBP79T7F	BS_7FWZ518S	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
 PT_BWN251DF	BS_7G42J2SK	PBTA	Ependymoma	RNA-Seq	Initial CNS Tumor
 PT_9JT1441X	BS_7GJT4A6A	PBTA	Diffuse midline glioma	RNA-Seq	Deceased
-PT_GBCZ0RW3	BS_7GKWKGPH	PBTA	High-grade glioma	RNA-Seq	Initial CNS Tumor
+PT_44FPNNS3	BS_7GRF8GMW	PBTA	Dysembryoplastic neuroepithelial tumor	Targeted Sequencing	Primary Tumor
 PT_6DW5NFKX	BS_7H4RFCW9	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_EK4VZ6AY	BS_7JTW85T5	PBTA	Dysembryoplastic neuroepithelial tumor	RNA-Seq	Initial CNS Tumor
 PT_2GTHCPXB	BS_7M3FNSYK	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
@@ -703,7 +706,6 @@ PT_R4T1V1K4	BS_7PVJ6Q3D	PBTA	Diffuse midline glioma	RNA-Seq	Initial CNS Tumor
 PT_C9647EKZ	BS_7PXAWDC9	PBTA	Oligodendroglioma	RNA-Seq	Recurrence
 PT_TYJZQ86J	BS_7QRMX9ZA	DGD	Other tumor	Targeted Sequencing	NA
 PT_D5C09HMR	BS_7QRNCF3M	PBTA	Choroid plexus tumor	Targeted Sequencing	Initial CNS Tumor
-PT_QH9H491G	BS_7S6GNG04	PBTA	Meningioma	RNA-Seq	Recurrence
 PT_H9QTP1JF	BS_7SMY657N	PBTA	Medulloblastoma	RNA-Seq	Progressive
 PT_EC8R84NM	BS_7T1J3KET	PBTA	Adamantinomatous Craniopharyngioma	RNA-Seq	Initial CNS Tumor
 PT_5W9NYEN4	BS_7TWH3XMA	PBTA	NA	Targeted Sequencing	Initial CNS Tumor
@@ -711,12 +713,11 @@ PT_GKN1EAW9	BS_7VN1N26Y	PBTA	Low-grade glioma	Targeted Sequencing	Initial CNS Tu
 PT_7ECBYH4W	BS_7WKNNRHK	PBTA	Diffuse hemispheric glioma	RNA-Seq	Deceased
 PT_Z4GS3ZQQ	BS_7WNSZNE3	PBTA	Dysembryoplastic neuroepithelial tumor	RNA-Seq	Recurrence
 PT_HEVH2ZQ1	BS_7WTRP8V3	PBTA	High-grade glioma	Targeted Sequencing	Initial CNS Tumor
-PT_AQ40XY04	BS_7WYZKSAS	PBTA	Other tumor	Targeted Sequencing	Primary Tumor
 PT_34ZN2JQF	BS_7XHPDTRE	DGD	Wilms tumor	Targeted Sequencing	Primary Tumor
 PT_YANM4078	BS_7XKVHKMR	PBTA	Meningioma	RNA-Seq	Initial CNS Tumor
 PT_CQ7EGCMB	BS_7XQRH69M	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
+PT_3T3VGWC6	BS_7XRN3CFX	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_M0RNDETE	BS_7YEJ2B1T	DGD	Histiocytic tumor	Targeted Sequencing	Primary Tumor
-PT_X2N2MNX9	BS_7Z53SPYF	DGD	Other tumor	Targeted Sequencing	Unknown
 PT_3J0ASVHN	BS_7Z93ZYMS	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_KE1YJ2EC	BS_7ZFVVZ2G	PBTA	Juvenile xanthogranuloma	RNA-Seq	Initial CNS Tumor
 PT_QD6KKKJH	BS_7ZV3DPGT	PBTA	Pineoblastoma	RNA-Seq	Initial CNS Tumor
@@ -727,7 +728,6 @@ PT_XA98HG1C	BS_81SP2HX4	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
 PT_YQJN9T4G	BS_82E3E49E	PBTA	Schwannoma	Targeted Sequencing	Primary Tumor
 PAVGYW	BS_82Q78622	GMKF	Neuroblastoma	RNA-Seq	Primary Tumor
 PT_NRGT5NKY	BS_83FDRPN3	DGD	Acute Myeloid Leukemia	Targeted Sequencing	Primary Tumor
-PT_MYNKT1TK	BS_83HGE3WV	PBTA	Medulloblastoma	RNA-Seq	Deceased
 PATVRG	BS_83RF7CY6	GMKF	Neuroblastoma	RNA-Seq	Primary Tumor
 PT_P571HTNK	BS_83WQK53W	PBTA	Diffuse midline glioma	Targeted Sequencing	Initial CNS Tumor
 PT_Z6NN0436	BS_84B0965E	DGD	B Acute Lymphoblastic Leukemia/Lymphoma	Targeted Sequencing	Recurrence
@@ -736,10 +736,10 @@ PT_2NH8AXVB	BS_84PYF22K	PBTA	Adamantinomatous Craniopharyngioma	RNA-Seq	Progress
 PT_23JJKZPS	BS_84VZX732	PBTA	Diffuse midline glioma	RNA-Seq	Deceased
 PT_CB1DN0V8	BS_84XCR9GG	PBTA	High-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_HVZTF42R	BS_850BAHH9	PBTA	Atypical Teratoid Rhabdoid Tumor	RNA-Seq	Initial CNS Tumor
+PT_FKCPVY7V	BS_862NMAR7	PBTA	Diffuse midline glioma	RNA-Seq	Initial CNS Tumor
 PT_2WA5PM32	BS_86Q14TZG	PBTA	Adamantinomatous Craniopharyngioma	RNA-Seq	Recurrence
 PT_87QS6VVQ	BS_87DD9ZCD	DGD	T Acute Lymphoblastic Leukemia/Lymphoma	Targeted Sequencing	Primary Tumor
 PT_S4J0JZAA	BS_880ESDFZ	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
-PT_3WA7SBQ6	BS_886BCX47	PBTA	Choroid plexus tumor	RNA-Seq	Recurrence
 PT_X79W5C99	BS_891HPNKY	PBTA	High-grade glioma	RNA-Seq	Initial CNS Tumor
 PAUTFT	BS_896YFFGE	GMKF	Neuroblastoma	RNA-Seq	Primary Tumor
 PT_27YHK492	BS_89C07SJ2	PBTA	Ganglioglioma	Targeted Sequencing	Initial CNS Tumor
@@ -760,7 +760,6 @@ PT_XY404K0D	BS_8F9BDWY4	PBTA	Extraventricular neurocytoma	RNA-Seq	Initial CNS Tu
 PT_EV33K8AN	BS_8FHRXF5Z	PBTA	Schwannoma	Targeted Sequencing	Progressive
 PT_4M81AYHH	BS_8FVF27TH	PBTA	Embryonal tumor with multilayer rosettes	RNA-Seq	Initial CNS Tumor
 PATVHJ	BS_8GD69HHF	GMKF	Neuroblastoma	RNA-Seq	Primary Tumor
-PT_GR8P8NY5	BS_8GW1TMV2	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
 PT_67R1AF5R	BS_8HHP57Q0	PBTA	Other tumor	Targeted Sequencing	Second Malignancy
 PT_D8D108NY	BS_8J09S6MZ	PBTA	Schwannoma	RNA-Seq	Initial CNS Tumor
 PT_EF398HVC	BS_8J3B6ZB6	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
@@ -776,12 +775,13 @@ PT_DRZHXMRB	BS_8MN11EC7	PBTA	Pineoblastoma	RNA-Seq	Initial CNS Tumor
 PAUGJI	BS_8MYS5HP4	GMKF	Neuroblastoma	RNA-Seq	Primary Tumor
 PT_M3KVTTX2	BS_8MZVD1AG	PBTA	Dysembryoplastic neuroepithelial tumor	Targeted Sequencing	Initial CNS Tumor
 PATPPY	BS_8NQWYZHR	GMKF	Neuroblastoma	RNA-Seq	Primary Tumor
-PT_JEW5HG4W	BS_8NY9J9NQ	PBTA	Meningioma	RNA-Seq	Second Malignancy
 PT_TC6A6TX7	BS_8P02DSEP	DGD	Neuroblastoma	Targeted Sequencing	Primary Tumor
 PT_BHJT2M99	BS_8PE0ZBXN	PBTA	Low-grade glioma	RNA-Seq	Progressive
 PT_QQZXYR4M	BS_8PNA0V6R	PBTA	High-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_7V6SF11S	BS_8Q4JWFKK	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_YBJYA2CD	BS_8Q77HZ4R	PBTA	Choroid plexus tumor	RNA-Seq	Initial CNS Tumor
+PT_TP6GS00H	BS_8Q7W9NSR	PBTA	Ependymoma	RNA-Seq	Initial CNS Tumor
+PT_8VRZRZ7R	BS_8QB4S4VA	PBTA	CNS Embryonal tumor	RNA-Seq	Initial CNS Tumor
 PT_WTTBPHD2	BS_8QBD2W7S	DGD	Thyroid Gland Papillary Carcinoma	Targeted Sequencing	Primary Tumor
 PT_JGHYFZ35	BS_8QJ43WKW	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_GAEP6C9D	BS_8QVFVG0A	PBTA	CNS Embryonal tumor	RNA-Seq	Recurrence
@@ -795,7 +795,6 @@ PT_KCDPF85V	BS_8SQARNQW	PBTA	Oligodendroglioma	RNA-Seq	Primary Tumor
 PASVXS	BS_8T0AKNMJ	GMKF	Neuroblastoma	RNA-Seq	Primary Tumor
 PT_ZQE1ZSB9	BS_8T33CVMZ	PBTA	Low-grade glioma	Targeted Sequencing	Initial CNS Tumor
 PT_62VNQ8C4	BS_8T7DZV2F	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
-PT_TH8M3W34	BS_8TR7980G	PBTA	Low-grade glioma	RNA-Seq	Progressive
 PT_99R55MP0	BS_8TRY74ED	PBTA	Meningioma	Targeted Sequencing	Initial CNS Tumor
 PT_0HCQEFYE	BS_8TTMM7FE	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
 PATWPC	BS_8V59CEJJ	GMKF	Neuroblastoma	RNA-Seq	Primary Tumor
@@ -803,7 +802,6 @@ PT_2MVB33S1	BS_8V9FTEGM	PBTA	Diffuse intrinsic pontine glioma	RNA-Seq	Deceased
 PT_6R95FQT2	BS_8VAZSJEN	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_8B4ZJDFH	BS_8VD670NP	PBTA	Diffuse midline glioma	RNA-Seq	Initial CNS Tumor
 PASEWZ	BS_8VPBB5C2	GMKF	Neuroblastoma	RNA-Seq	Primary Tumor
-PT_BCWGRGDB	BS_8VQQ4E9M	PBTA	Meningioma	RNA-Seq	Progressive
 PT_AJXE05XM	BS_8VYC685V	PBTA	Extraventricular neurocytoma	RNA-Seq	Initial CNS Tumor
 PT_93X64HCA	BS_8WKDAXEF	PBTA	Ewing sarcoma	Targeted Sequencing	Primary Tumor
 PT_CAYBADQC	BS_8WPNFT03	PBTA	Juvenile xanthogranuloma	RNA-Seq	Initial CNS Tumor
@@ -818,6 +816,7 @@ PT_D5W98C9T	BS_8Z7MRJAW	PBTA	Pineoblastoma	Targeted Sequencing	Initial CNS Tumor
 PT_C86SGM7B	BS_8ZE4Z9G5	PBTA	Diffuse hemispheric glioma	RNA-Seq	Initial CNS Tumor
 PT_T4VKB29K	BS_8ZP3CBQA	PBTA	Ependymoma	RNA-Seq	Initial CNS Tumor
 PT_FWP0SNEH	BS_8ZQV7HNA	DGD	Rhabdomyosarcoma	Targeted Sequencing	Primary Tumor
+PT_DW2XRPC9	BS_8ZS9F31R	PBTA	High-grade glioma	RNA-Seq	Progressive
 PT_DXET8FM2	BS_8ZTEXH90	PBTA	Oligodendroglioma	RNA-Seq	Initial CNS Tumor
 PT_A3N82JTH	BS_8ZVNFTXD	PBTA	Embryonal tumor with multilayer rosettes	Targeted Sequencing	Initial CNS Tumor
 PT_V1HNAC2Q	BS_8ZY4GST0	PBTA	Diffuse midline glioma	RNA-Seq	Initial CNS Tumor
@@ -825,7 +824,6 @@ PT_JCECCFPB	BS_90B22NGP	PBTA	Atypical Teratoid Rhabdoid Tumor	RNA-Seq	Initial CN
 PT_1P436YMM	BS_912NX4Y0	PBTA	Ganglioglioma	RNA-Seq	Progressive
 PT_6H0WGQ6E	BS_91NSXESW	PBTA	Medulloblastoma	Targeted Sequencing	Initial CNS Tumor
 PT_T2QGGYXC	BS_91V7FC29	PBTA	Ganglioglioma	Targeted Sequencing	Initial CNS Tumor
-PT_MDWPRDBT	BS_91VYM11A	PBTA	High-grade glioma	RNA-Seq	Recurrence
 PT_CGAQ7KKY	BS_9294WMET	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
 PT_VY5A2ECP	BS_92HCM7BN	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_98QMQZY7	BS_92MT680S	PBTA	Fibromyxoid lesion	RNA-Seq	Second Malignancy
@@ -843,24 +841,20 @@ PT_74Y53WN8	BS_95SYFDT7	DGD	B Acute Lymphoblastic Leukemia/Lymphoma	Targeted Seq
 PT_BMK69WFB	BS_96BNRT9G	PBTA	High-grade glioma	RNA-Seq	Progressive
 PT_KBA2VNA2	BS_9755PSCS	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_T16E2TWZ	BS_975AWWJE	PBTA	Ependymoma	RNA-Seq	Initial CNS Tumor
-PT_0WQFCZ6S	BS_9782FVF5	PBTA	Atypical Teratoid Rhabdoid Tumor	RNA-Seq	Recurrence
 PT_J8H4A62A	BS_97GBG8T6	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_B38P3Y5T	BS_97M1E2DW	PBTA	Diffuse midline glioma	RNA-Seq	Deceased
 PASCDX	BS_97SKFHM4	GMKF	Neuroblastoma	RNA-Seq	Primary Tumor
-PT_3KM9W8S8	BS_983Z6CA6	PBTA	Atypical Teratoid Rhabdoid Tumor	RNA-Seq	Deceased
+PT_QX3ZH4NZ	BS_98FZC5X9	DGD	Acute Myeloid Leukemia	Targeted Sequencing	Recurrence
 PT_XCJ6XVEN	BS_98Q8HGSA	DGD	Langerhans Cell histiocytosis	Targeted Sequencing	Recurrence
-PT_AVDTVBRK	BS_98YNA0J0	DGD	B Acute Lymphoblastic Leukemia/Lymphoma	Targeted Sequencing	Progressive
 PT_RX1EWBP9	BS_996ZS2A4	PBTA	Atypical Teratoid Rhabdoid Tumor	RNA-Seq	Progressive
-PT_3VCS1PPF	BS_99B1XRZQ	PBTA	Ependymoma	RNA-Seq	Progressive
-PT_DNAJYFZT	BS_99BJN8NC	PBTA	Ependymoma	RNA-Seq	Deceased
 PT_JBCAXNK2	BS_99CQWD5N	DGD	Chronic Myelogenous Leukemia	Targeted Sequencing	Primary Tumor
 PT_FV2TNKY5	BS_99SZG5H0	PBTA	Diffuse midline glioma	Targeted Sequencing	Initial CNS Tumor
 PT_PWP5M0KA	BS_99Y5ZWHS	DGD	Sarcoma	Targeted Sequencing	Primary Tumor
 PT_XXGDDTZ4	BS_9A1YTHFF	PBTA	Diffuse midline glioma	RNA-Seq	Initial CNS Tumor
 PT_T0MRCE9A	BS_9ABXKE6Y	PBTA	Medulloblastoma	RNA-Seq	Deceased
+PT_ZT8CPFGE	BS_9AS384N9	PBTA	Ependymoma	Targeted Sequencing	Primary Tumor
 PT_PQNX91R7	BS_9B0A62MT	PBTA	Diffuse midline glioma	RNA-Seq	Recurrence
 PT_41QYPSGV	BS_9BJARSX3	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
-PT_9BZETM0M	BS_9BS7N3YD	PBTA	High-grade glioma	Targeted Sequencing	Recurrence
 PATKGB	BS_9BYP1GZS	GMKF	Neuroblastoma	RNA-Seq	Primary Tumor
 PASLPG	BS_9C595Y9M	GMKF	Neuroblastoma	RNA-Seq	Primary Tumor
 PT_HSHPZAEZ	BS_9CA93S6D	PBTA	Diffuse midline glioma	RNA-Seq	Deceased
@@ -871,7 +865,8 @@ PT_G6GK0ACE	BS_9EPP1GCY	DGD	NA	Targeted Sequencing	Primary Tumor
 PT_3ASSFBQX	BS_9ERP08J1	DGD	Hepatocellular Carcinoma	Targeted Sequencing	Primary Tumor
 PT_C2VY5NM6	BS_9F09XV62	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_ZRZRHGQJ	BS_9FHEFJNP	PBTA	Diffuse hemispheric glioma	RNA-Seq	Initial CNS Tumor
-PT_FKCPVY7V	BS_9FX3YREK	PBTA	Diffuse midline glioma	RNA-Seq	Initial CNS Tumor
+PT_JV9G8MFD	BS_9FHSNVS0	PBTA	Atypical Teratoid Rhabdoid Tumor	RNA-Seq	Initial CNS Tumor
+PT_25Z2NX27	BS_9G69F50J	PBTA	NA	RNA-Seq	Initial CNS Tumor
 PT_WPHH3RYW	BS_9G6YR7PN	DGD	Spindle cell neoplasm	Targeted Sequencing	Primary Tumor
 PT_M2J30CF7	BS_9GJ23RHH	PBTA	Sarcoma	RNA-Seq	Initial CNS Tumor
 PT_HCD9DP9H	BS_9GJ3DB1H	PBTA	Diffuse midline glioma	RNA-Seq	Initial CNS Tumor
@@ -879,6 +874,7 @@ PT_W95TYXPM	BS_9H1684FJ	PBTA	Adamantinomatous Craniopharyngioma	RNA-Seq	Initial 
 PT_70613JKE	BS_9H7A00PV	PBTA	Ganglioglioma	RNA-Seq	Initial CNS Tumor
 PT_X84SD608	BS_9HA238XS	PBTA	Neurofibroma/Plexiform	RNA-Seq	Second Malignancy
 PT_FH0TJ5P2	BS_9HEF3KE9	PBTA	High-grade glioma	Targeted Sequencing	Recurrence
+PT_Y9MZ7486	BS_9HFTNQXX	DGD	Non-Hodgkin Lymphoma	Targeted Sequencing	Primary Tumor
 PT_P75ZXB1S	BS_9HSGV9TJ	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_CR3TWR1C	BS_9JBX2E8G	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PASXRG	BS_9JBYGRQW	GMKF	Ganglioneuroblastoma	RNA-Seq	Primary Tumor
@@ -889,6 +885,7 @@ PT_KKE7HAEH	BS_9K8PGQET	PBTA	Adamantinomatous Craniopharyngioma	Targeted Sequenc
 PT_VH6S71AC	BS_9M5XJ10G	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
 PT_AF1BQHA5	BS_9M84M36J	PBTA	Oligodendroglioma	RNA-Seq	Initial CNS Tumor
 PT_VJXDBEKN	BS_9NETJ5FK	PBTA	Low-grade glioma	Targeted Sequencing	Initial CNS Tumor
+PT_VJZN69T9	BS_9NJHQE9F	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
 PT_JQA14J4Z	BS_9NME41F4	DGD	Neuroblastoma	Targeted Sequencing	Primary Tumor
 PT_9YMRNZHH	BS_9NZ2D6AD	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
 PT_EN67STXE	BS_9P08S0VV	PBTA	Inflammatory Myofibroblastic Tumor	Targeted Sequencing	Initial CNS Tumor
@@ -933,13 +930,11 @@ PT_JGCYHNGJ	BS_A4H0XQCR	PBTA	NA	RNA-Seq	Recurrence
 PT_R5QC2QW7	BS_A4PF49V0	PBTA	Diffuse midline glioma	RNA-Seq	Deceased
 PT_3X871YSB	BS_A4Z0ADK2	PBTA	Chordoma	Targeted Sequencing	Progressive
 PT_9FHMK1ZR	BS_A52V3XJM	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
-PT_X8SK8120	BS_A5FF7189	PBTA	Central neurocytoma	RNA-Seq	Progressive
 PT_MP85FHCR	BS_A6NXR7RC	PBTA	High-grade glioma	RNA-Seq	Initial CNS Tumor
 PASWEE	BS_A70FPYSH	GMKF	Neuroblastoma	RNA-Seq	Primary Tumor
 PT_MYX67TFW	BS_A74DD3P5	DGD	B Acute Lymphoblastic Leukemia/Lymphoma	Targeted Sequencing	Primary Tumor
 PT_86YTXPJ9	BS_A76PNWQS	PBTA	Low-grade glioma	RNA-Seq	Recurrence
 PT_S2ASFBP7	BS_A7MC2KR2	PBTA	Adamantinomatous Craniopharyngioma	RNA-Seq	Initial CNS Tumor
-PT_PR4YBBH3	BS_A7Q8G0Y1	PBTA	Diffuse midline glioma	RNA-Seq	Deceased
 PT_X1XVE1XX	BS_A87NPZAP	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
 PT_A4KA01ZH	BS_A89VAPVV	PBTA	Teratoma	RNA-Seq	Initial CNS Tumor
 PT_7YM9EBCK	BS_A8V685RR	PBTA	Oligodendroglioma	RNA-Seq	Initial CNS Tumor
@@ -956,6 +951,7 @@ PT_E072V1PC	BS_ADPEV0Y0	DGD	Chronic Myelogenous Leukemia	Targeted Sequencing	Pri
 PT_GA9ZKYA4	BS_ADYNV43R	DGD	Other tumor	Targeted Sequencing	Primary Tumor
 PT_RRAXRH8B	BS_AE3P2DP2	PBTA	High-grade glioma	RNA-Seq	Unknown
 PT_XZGWKXC5	BS_AEPFMP61	PBTA	Low-grade glioma	Targeted Sequencing	Initial CNS Tumor
+PT_4DZ9B62P	BS_AEQWS56Y	PBTA	Medulloblastoma	Targeted Sequencing	Initial CNS Tumor
 PT_W6BNECSP	BS_AFG2EN7D	PBTA	High-grade glioma	Targeted Sequencing	Initial CNS Tumor
 PASAHC	BS_AFRGW493	GMKF	Neuroblastoma	RNA-Seq	Primary Tumor
 PT_F91JTSZC	BS_AFRSJN0R	DGD	Rhabdomyosarcoma	Targeted Sequencing	Primary Tumor
@@ -971,6 +967,7 @@ PT_VY45XTT7	BS_AHEFXG7W	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
 PT_YFTHYYNS	BS_AHJ276QN	DGD	B Acute Lymphoblastic Leukemia/Lymphoma	Targeted Sequencing	Primary Tumor
 PT_TRXF649Z	BS_AJ6X83G5	PBTA	Dysembryoplastic neuroepithelial tumor	RNA-Seq	Initial CNS Tumor
 PT_V4NJP4PW	BS_AK9X52AY	PBTA	Low-grade glioma	Targeted Sequencing	Primary Tumor
+PT_YJVYZM0H	BS_AKCQJ6XW	PBTA	NA	RNA-Seq	Progressive
 PT_78BDCX2C	BS_AKM1XC5Q	PBTA	NA	RNA-Seq	Initial CNS Tumor
 PT_30EX0QAT	BS_AKNF1CJX	PBTA	Atypical Teratoid Rhabdoid Tumor	RNA-Seq	Initial CNS Tumor
 PT_EWAYPB7J	BS_AKPB1RZ3	PBTA	Atypical Teratoid Rhabdoid Tumor	RNA-Seq	Initial CNS Tumor
@@ -984,9 +981,11 @@ PT_3VQEVNDD	BS_AMZ70B6F	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
 PT_T74901Z0	BS_AN166FY9	DGD	B Acute Lymphoblastic Leukemia/Lymphoma	Targeted Sequencing	Primary Tumor
 PT_ACARTC7B	BS_ANFSJE8Y	PBTA	High-grade glioma	RNA-Seq	Deceased
 PT_7GK1X6WR	BS_ANQ1PQF8	DGD	Thyroid Gland Papillary Carcinoma	Targeted Sequencing	Progressive
+PT_EQX0VT4F	BS_ANSVC5T8	PBTA	Ependymoma	Targeted Sequencing	Initial CNS Tumor
 PT_PGVQ4XRZ	BS_AP0SZ364	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_AXQ4EN1Z	BS_AP6MTYBF	PBTA	High-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_1PZC01QF	BS_AP814Q8D	PBTA	Ependymoma	RNA-Seq	Progressive
+PT_GS68Z9B6	BS_APKVNXJC	PBTA	Hemangioblastoma	Targeted Sequencing	Initial CNS Tumor
 PT_G0ZJH0S1	BS_AQ1C7Y86	DGD	Rhabdomyosarcoma	Targeted Sequencing	Recurrence
 PT_A63KF14B	BS_AQJKXQ69	PBTA	Glial-neuronal tumor NOS	RNA-Seq	Recurrence
 PT_C9AY9KQF	BS_AQJY11H2	PBTA	Other tumor	Targeted Sequencing	Recurrence
@@ -1002,7 +1001,6 @@ PT_X4PV4FBS	BS_AW7J9F9R	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_2KBBSP56	BS_AWH4X3Q3	PBTA	Choroid plexus tumor	RNA-Seq	Initial CNS Tumor
 PT_59FJRPVX	BS_AWH9757B	PBTA	High-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_K6S2YJ8Y	BS_AWJFW3W5	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
-PT_6ZENTV3N	BS_AWKTZKGF	PBTA	Chordoma	RNA-Seq	Primary Tumor
 PT_GGR8NGD0	BS_AWXQNYJ4	DGD	B Acute Lymphoblastic Leukemia/Lymphoma	Targeted Sequencing	Primary Tumor
 PT_39V0DG4H	BS_AWYGHXYR	PBTA	Choroid plexus tumor	Targeted Sequencing	Initial CNS Tumor
 PT_3KRH9THJ	BS_AX5HFN8M	DGD	Sarcoma	Targeted Sequencing	Primary Tumor
@@ -1016,6 +1014,7 @@ PT_RRT2E7HK	BS_B0SVFK4P	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_2QZJ4T95	BS_B1C6GZ84	PBTA	Diffuse midline glioma	RNA-Seq	Initial CNS Tumor
 PT_FYECBRPP	BS_B1HVNV0T	PBTA	Atypical Teratoid Rhabdoid Tumor	RNA-Seq	Initial CNS Tumor
 PT_2X2Z1MYD	BS_B1SF3H8Z	PBTA	Glial-neuronal tumor NOS	RNA-Seq	Recurrence
+PT_PZAXT2BJ	BS_B1Y3T2TS	PBTA	Low-grade glioma	Targeted Sequencing	Initial CNS Tumor
 PT_596H0BQF	BS_B24PKKQB	PBTA	NA	RNA-Seq	Progressive
 PAVDFW	BS_B2BWSTJV	GMKF	Neuroblastoma	RNA-Seq	Primary Tumor
 PT_PWPB3BKK	BS_B2QMR6Z9	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
@@ -1036,8 +1035,10 @@ PT_1NN9AW39	BS_B61168DE	PBTA	Melanocytic tumor	RNA-Seq	Initial CNS Tumor
 PT_YCZRZ2ZX	BS_B6CAQ72T	DGD	NA	Targeted Sequencing	Primary Tumor
 PT_9XXGZHJV	BS_B6JKQFKA	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_QT3MK7BZ	BS_B6M763JS	PBTA	Subependymal Giant Cell Astrocytoma	RNA-Seq	Initial CNS Tumor
+PT_GTQN90DF	BS_B6ZYES58	PBTA	Choroid plexus tumor	Targeted Sequencing	Initial CNS Tumor
 PT_ZS2YDFBE	BS_B741RZY9	PBTA	Choroid plexus tumor	RNA-Seq	Initial CNS Tumor
 PT_H57TEQDT	BS_B7GEH89C	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
+PT_S4YNE17X	BS_B7QS4DHK	PBTA	Schwannoma	RNA-Seq	Initial CNS Tumor
 PT_10NVJP9G	BS_B7X6CHSD	DGD	Thyroid Gland Papillary Carcinoma	Targeted Sequencing	Primary Tumor
 PT_FAD8FQ6S	BS_B7X8VXQ3	PBTA	Ganglioglioma	RNA-Seq	Initial CNS Tumor
 PT_R1N5M7NH	BS_B8T7M0WV	PBTA	NA	RNA-Seq	Recurrence
@@ -1056,14 +1057,12 @@ PT_7KS8C9Y6	BS_BBQ6BHGN	PBTA	Diffuse midline glioma	RNA-Seq	Initial CNS Tumor
 PT_KHX1WQ4H	BS_BC936YNZ	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_98W7YNZ7	BS_BE1WV2B2	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
 PT_BA38VR93	BS_BE6EZQHP	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
-PT_XX33CWA3	BS_BE7KBY3Q	PBTA	Chordoma	RNA-Seq	Metastatic
 PT_4A2H0KNR	BS_BEDVWFPR	PBTA	High-grade glioma	RNA-Seq	Progressive
 PT_BK06Z2Q1	BS_BEKKNDWB	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
 PT_P8SRH6R7	BS_BFXA99CS	PBTA	Low-grade glioma	Targeted Sequencing	Progressive
 PARZBH	BS_BG0ZDND2	GMKF	Neuroblastoma	RNA-Seq	Primary Tumor
 PT_4CEFHN7Y	BS_BG9KCZ2P	DGD	Thyroid gland neoplasm	Targeted Sequencing	Primary Tumor
 PT_D4JJMH7V	BS_BGFDW0VM	PBTA	Atypical Teratoid Rhabdoid Tumor	RNA-Seq	Initial CNS Tumor
-PT_JXGMAHHN	BS_BGRPWBNG	PBTA	Low-grade glioma	RNA-Seq	Progressive
 PT_8P98N5FS	BS_BGTPAACY	PBTA	Oligodendroglioma	RNA-Seq	Recurrence
 PT_BMDYFRJD	BS_BGXX01ZJ	DGD	Teratoma	Targeted Sequencing	Primary Tumor
 PT_6TZR2DH1	BS_BHR08WGW	PBTA	Adamantinomatous Craniopharyngioma	RNA-Seq	Initial CNS Tumor
@@ -1083,6 +1082,7 @@ PT_67YK2KYD	BS_BNECCX4D	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_7TD59X9Q	BS_BNK71154	PBTA	Low-grade glioma	Targeted Sequencing	Initial CNS Tumor
 PT_CTC9ZDNY	BS_BPM1MRGT	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_ATE3YRH5	BS_BPSTSCBJ	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
+PT_FN4GEEFR	BS_BPWEFR89	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
 PT_7F4TBYYQ	BS_BQP85RPA	PBTA	Choroid plexus tumor	Targeted Sequencing	Initial CNS Tumor
 PT_CBTW4E3X	BS_BSMKSA87	PBTA	Adamantinomatous Craniopharyngioma	RNA-Seq	Initial CNS Tumor
 PT_D75EGJWB	BS_BSNW9PTR	PBTA	Oligodendroglioma	RNA-Seq	Recurrence
@@ -1097,6 +1097,7 @@ PT_YHYP7ZKK	BS_BW1Z7QQY	PBTA	Ependymoma	RNA-Seq	Initial CNS Tumor
 PT_13EKJZTH	BS_BW79W2PD	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PATXTF	BS_BW9QBKEQ	GMKF	Neuroblastoma	RNA-Seq	Primary Tumor
 PT_AB2XP3Z8	BS_BWQDXTYM	PBTA	High-grade glioma	RNA-Seq	Deceased
+PT_JEW5HG4W	BS_BX7K8WF8	PBTA	Meningioma	RNA-Seq	Recurrence
 PT_G16J1RA8	BS_BXMNQQF7	PBTA	Choroid plexus tumor	Targeted Sequencing	Initial CNS Tumor
 PT_S0MNB0AD	BS_BXVK2QW0	PBTA	Adamantinomatous Craniopharyngioma	Targeted Sequencing	Initial CNS Tumor
 PT_Y97DX151	BS_BXXJ9P8C	PBTA	Schwannoma	RNA-Seq	Initial CNS Tumor
@@ -1119,13 +1120,12 @@ PT_T2M1338J	BS_C3P5BC92	PBTA	Adamantinomatous Craniopharyngioma	RNA-Seq	Initial 
 PT_30H1KV15	BS_C41DJZ1F	PBTA	High-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_2189ZWKX	BS_C472KBRC	PBTA	Choroid plexus tumor	Targeted Sequencing	Initial CNS Tumor
 PT_1Q4SSDFK	BS_C47G17RB	DGD	B Acute Lymphoblastic Leukemia/Lymphoma	Targeted Sequencing	Primary Tumor
-PT_H6MHKR2J	BS_C4MPKK2H	PBTA	Ewing sarcoma	Targeted Sequencing	Initial CNS Tumor
 PT_DMMKT7X1	BS_C51RB0YR	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
-PT_HAK6TYRC	BS_C522GDY0	DGD	Other tumor	Targeted Sequencing	Unknown
 PT_0XTTT2KJ	BS_C5DZGW0S	DGD	B Acute Lymphoblastic Leukemia/Lymphoma	Targeted Sequencing	Primary Tumor
 PT_2Z17BT6Z	BS_C5ZMREAZ	DGD	Rhabdomyosarcoma	Targeted Sequencing	Primary Tumor
 PT_XDV8W16W	BS_C6SKJG3N	PBTA	Low-grade glioma	RNA-Seq	Progressive
 PT_X71D7G5S	BS_C6ZZ3FY5	PBTA	Diffuse hemispheric glioma	RNA-Seq	Recurrence
+PT_JXGMAHHN	BS_C7A2TYAC	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_P2MFTDX2	BS_C7FRTK6P	DGD	B Acute Lymphoblastic Leukemia/Lymphoma	Targeted Sequencing	Recurrence
 PT_KDW5HHWQ	BS_C7N3J4NW	PBTA	Oligodendroglioma	RNA-Seq	Recurrence
 PT_JJKK6YFQ	BS_C7NABWVW	PBTA	Ependymoma	Targeted Sequencing	Initial CNS Tumor
@@ -1178,7 +1178,6 @@ PT_6Q2KVATC	BS_CJTW4TTJ	PBTA	Low-grade glioma	Targeted Sequencing	Initial CNS Tu
 PT_QN2XN0H6	BS_CK7YAZC0	PBTA	Glial-neuronal tumor NOS	Targeted Sequencing	Initial CNS Tumor
 PT_JGTXEKNV	BS_CKKY5S4M	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
 PT_TVTG8E8N	BS_CKM16AHA	PBTA	Glial-neuronal tumor NOS	RNA-Seq	Initial CNS Tumor
-PT_WFQNVJ4Z	BS_CKX8RW1J	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_NZNS6DFG	BS_CM14SRVX	PBTA	Ganglioglioma	RNA-Seq	Initial CNS Tumor
 PT_CXHQV5YC	BS_CM2MDESG	PBTA	Low-grade glioma	Targeted Sequencing	Initial CNS Tumor
 PT_8SRYHAAW	BS_CMDJJQ7K	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
@@ -1196,12 +1195,12 @@ PT_A8YXZ42Q	BS_CSXE7SXN	PBTA	Oligodendroglioma	RNA-Seq	Residual
 PT_B5HCHR89	BS_CT19FBNY	DGD	Acute Lymphoblastic Leukemia	Targeted Sequencing	Recurrence
 PT_MFRBR09K	BS_CTJFHT0J	PBTA	Ganglioglioma	Targeted Sequencing	Initial CNS Tumor
 PT_XNMKQ4MR	BS_CTR5X93B	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
-PT_MKR211TP	BS_CV823DNJ	DGD	Rhabdomyosarcoma	Targeted Sequencing	Primary Tumor
 PT_95S99RWE	BS_CV8J6WK8	PBTA	Adamantinomatous Craniopharyngioma	RNA-Seq	Recurrence
 PT_FAZEJ3VR	BS_CV9QNWN7	PBTA	Oligodendroglioma	RNA-Seq	Primary Tumor
 PT_GX2EXVPV	BS_CVEDJGHZ	PBTA	Diffuse midline glioma	RNA-Seq	Initial CNS Tumor
 PT_CB9PD1YP	BS_CVGFNCBJ	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_ZZ8SBJJ5	BS_CW9QV8AG	PBTA	Choroid plexus tumor	RNA-Seq	Progressive
+PT_W3FSA7NH	BS_CX7NH77G	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_ZBHAAB3G	BS_CXAQDK7S	PBTA	High-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_XCA58RC8	BS_CXCCGW8E	DGD	T Acute Lymphoblastic Leukemia/Lymphoma	Targeted Sequencing	Primary Tumor
 PASZJB	BS_CXGWN1W5	GMKF	Neuroblastoma	RNA-Seq	Primary Tumor
@@ -1220,7 +1219,6 @@ PT_FF0MSK4D	BS_D0RDN4K5	PBTA	CNS Embryonal tumor	RNA-Seq	Initial CNS Tumor
 PT_VG09QDTE	BS_D0VSMFQH	DGD	Thyroid Gland Papillary Carcinoma	Targeted Sequencing	Progressive
 PT_V8714N9H	BS_D144EJRQ	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
 PT_GJGB2TCX	BS_D1SEBRD9	PBTA	Langerhans Cell histiocytosis	Targeted Sequencing	Initial CNS Tumor
-PT_JNEV57VK	BS_D29RPBSZ	PBTA	Diffuse midline glioma	RNA-Seq	Progressive
 PT_N673SYWW	BS_D2K9C7XR	PBTA	Craniopharyngioma	RNA-Seq	Progressive
 PT_P9GVEXFE	BS_D3F1RCAR	PBTA	Pineoblastoma	RNA-Seq	Progressive
 PT_NPPBNRVV	BS_D3YBV7KB	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
@@ -1228,7 +1226,6 @@ PT_TYWS8PXY	BS_D432YMV4	PBTA	Oligodendroglioma	RNA-Seq	Primary Tumor
 PT_7WYPEC3Q	BS_D46WVFCP	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
 PT_32H0CD1P	BS_D48301X5	PBTA	Ependymoma	RNA-Seq	Initial CNS Tumor
 PT_9ZY739FB	BS_D4PJYHZ2	PBTA	Neurofibroma/Plexiform	RNA-Seq	Recurrence
-PT_S0Q27J13	BS_D4VNDNQA	PBTA	High-grade glioma	RNA-Seq	Deceased
 PT_RN8WYW7K	BS_D5G5D9ZM	PBTA	Neurofibroma/Plexiform	RNA-Seq	Initial CNS Tumor
 PT_V9ACEWSK	BS_D5MT05YK	PBTA	Oligodendroglioma	RNA-Seq	Initial CNS Tumor
 PT_VT6PJVQN	BS_D5NQV7N5	PBTA	Adamantinomatous Craniopharyngioma	RNA-Seq	Initial CNS Tumor
@@ -1237,11 +1234,13 @@ PT_CJ1M7YTY	BS_D60KFHX4	PBTA	Pineoblastoma	RNA-Seq	Progressive
 PT_0FGS6YME	BS_D6J2BGDJ	PBTA	High-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_DNKYB4BX	BS_D6SFFS4N	DGD	Primary mediastinal large B cell lymphoma	Targeted Sequencing	Primary Tumor
 PT_EH3PVS4D	BS_D7AW2K6T	DGD	Rhabdomyosarcoma	Targeted Sequencing	Primary Tumor
+PT_RYMG3M91	BS_D7XRFE0R	PBTA	Diffuse midline glioma	RNA-Seq	Initial CNS Tumor
 PT_HY4QQHN4	BS_D8AE7DC2	PBTA	Ewing sarcoma	Targeted Sequencing	Primary Tumor
 PT_PW40917E	BS_D8JK70E6	DGD	Other tumor	Targeted Sequencing	NA
 PT_D3KVBV7D	BS_D9JNS2E3	PBTA	Neurofibroma/Plexiform	Targeted Sequencing	Primary Tumor
 PT_SS62DEH5	BS_DB658ARW	PBTA	Ganglioglioma	Targeted Sequencing	Initial CNS Tumor
 PT_VZEREHVW	BS_DB75RPCD	PBTA	Astroblastoma	RNA-Seq	Initial CNS Tumor
+PT_HFQNKP5X	BS_DBDXCXT5	PBTA	Chordoma	RNA-Seq	Deceased
 PT_38FS37DP	BS_DBEX7AG2	PBTA	Ewing sarcoma	RNA-Seq	Initial CNS Tumor
 PARWEV	BS_DBXCETW2	GMKF	Neuroblastoma	RNA-Seq	Primary Tumor
 PT_GJSVZ7TK	BS_DC3FKHB3	DGD	B Acute Lymphoblastic Leukemia/Lymphoma	Targeted Sequencing	Recurrence
@@ -1254,11 +1253,13 @@ PATSIJ	BS_DERH44Z2	GMKF	Ganglioneuroblastoma	RNA-Seq	Primary Tumor
 PT_JJ8QNAM8	BS_DFGS950G	PBTA	High-grade glioma	RNA-Seq	Deceased
 PT_RJ98S3KZ	BS_DFWFBYSN	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
 PT_SA4RZST0	BS_DG0N7EEY	PBTA	NA	Targeted Sequencing	Initial CNS Tumor
+PT_X8SK8120	BS_DGTPWJ59	PBTA	Central neurocytoma	RNA-Seq	Progressive
 PT_7DVYFX8F	BS_DGWXNSPK	PBTA	Ganglioglioma	RNA-Seq	Initial CNS Tumor
 PT_ND34A6PR	BS_DHA5FMVW	PBTA	Atypical Teratoid Rhabdoid Tumor	RNA-Seq	Initial CNS Tumor
 PT_7SDSZHAB	BS_DHN6WDKG	PBTA	Sarcoma	RNA-Seq	Progressive
 PATTNX	BS_DHXNWXP6	GMKF	Neuroblastoma	RNA-Seq	Primary Tumor
 PT_GRQ6CHFK	BS_DHYTGNET	PBTA	Germinoma	Targeted Sequencing	Initial CNS Tumor
+PT_AZQ230WT	BS_DHYXD9KN	PBTA	Ependymoma	RNA-Seq	Progressive
 PT_G1EVC9DA	BS_DK2TDJYC	PBTA	Choroid plexus tumor	Targeted Sequencing	Progressive
 PT_TY4G3HAC	BS_DK87G2MP	PBTA	Diffuse intrinsic pontine glioma	RNA-Seq	Initial CNS Tumor
 PT_4JRBFE1N	BS_DKA0JVE5	PBTA	Hemangioblastoma	Targeted Sequencing	Initial CNS Tumor
@@ -1289,39 +1290,41 @@ PT_DFCZAG9T	BS_DY88N5ZT	PBTA	Neuroblastoma	RNA-Seq	Initial CNS Tumor
 PT_XP8AM1CH	BS_DY9NTFQR	PBTA	NA	RNA-Seq	Initial CNS Tumor
 PT_D4PT2V4V	BS_DYGKM8DY	PBTA	Schwannoma	Targeted Sequencing	Initial CNS Tumor
 PASFIC	BS_DYHEFXJC	GMKF	Neuroblastoma	RNA-Seq	Primary Tumor
+PT_R3MXG7SY	BS_DYJ15YDP	PBTA	Low-grade glioma	Targeted Sequencing	Primary Tumor
 PT_6KX1MXER	BS_DZ4B5A40	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_A124AB49	BS_DZBVFTQF	PBTA	Dysembryoplastic neuroepithelial tumor	RNA-Seq	Initial CNS Tumor
 PT_9KK0BAGK	BS_DZNXFPH1	PBTA	Diffuse midline glioma	RNA-Seq	Initial CNS Tumor
 PT_7T13FDWK	BS_E054DFJN	PBTA	Craniopharyngioma	RNA-Seq	Initial CNS Tumor
 PT_1H2REHT2	BS_E0N3PTPN	PBTA	Low-grade glioma	RNA-Seq	Progressive
 PT_0V88WASE	BS_E0XXZRKS	PBTA	Low-grade glioma	RNA-Seq	Recurrence
+PT_0WQFCZ6S	BS_E0ZEECZ6	PBTA	Atypical Teratoid Rhabdoid Tumor	RNA-Seq	Initial CNS Tumor
 PT_VK94C42M	BS_E10P7DM7	DGD	B Acute Lymphoblastic Leukemia/Lymphoma	Targeted Sequencing	Primary Tumor
 PT_333GHVG7	BS_E1B3BKYA	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_2PRV78FX	BS_E1CGF3KV	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
-PT_5R8KC1A1	BS_E2849BJR	PBTA	Choroid plexus tumor	Targeted Sequencing	Primary Tumor
 PT_VD2DHTMY	BS_E2B5BJ7A	PBTA	Ependymoma	RNA-Seq	Recurrence
 PT_NHX9RARA	BS_E2DEWCSK	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
+PT_EN4G7A9Z	BS_E2VFCQF7	PBTA	Low-grade glioma	Targeted Sequencing	Progressive
 PT_T95TBJEW	BS_E2W0TCTA	PBTA	Pineoblastoma	RNA-Seq	Initial CNS Tumor
+PT_QH9H491G	BS_E2Z940S4	PBTA	Meningioma	RNA-Seq	Initial CNS Tumor
 PATUBI	BS_E359X3QV	GMKF	Neuroblastoma	RNA-Seq	Primary Tumor
 PT_F3S9PB94	BS_E3BAT4C1	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
 PT_0CE0HFYB	BS_E3EJHXQV	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_Z5510QJR	BS_E4B9N4K8	PBTA	NA	Targeted Sequencing	Primary Tumor
 PT_1DY2TP9N	BS_E4F1D721	PBTA	Ependymoma	RNA-Seq	Initial CNS Tumor
-PT_W6AWJJK7	BS_E4GC9EXR	PBTA	Ganglioglioma	RNA-Seq	Recurrence
 PT_VZTTTP3Q	BS_E4QK839R	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_M3YRJQP1	BS_E517PYTV	DGD	Germ Cell Tumor	Targeted Sequencing	Primary Tumor
 PT_WE2R6AYQ	BS_E5V5NH90	DGD	B Acute Lymphoblastic Leukemia/Lymphoma	Targeted Sequencing	Primary Tumor
 PT_YJVYZM0H	BS_E63M06WW	DGD	NA	Targeted Sequencing	Progressive
-PT_04V47WFC	BS_E646AM2H	PBTA	Ependymoma	RNA-Seq	Progressive
 PT_M91MGM4K	BS_E67QTP84	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
 PT_HW36D83X	BS_E6FN2ENH	PBTA	High-grade glioma	RNA-Seq	Progressive
 PT_KSEKTZCT	BS_E6XR77FS	PBTA	Low-grade glioma	Targeted Sequencing	Initial CNS Tumor
-PT_17H2AASA	BS_E7K6ZHCY	PBTA	High-grade glioma	Targeted Sequencing	Initial CNS Tumor
+PT_XX33CWA3	BS_E744QAAE	PBTA	Chordoma	RNA-Seq	Metastatic
 PT_C71G98K3	BS_E7NVYA6G	PBTA	Diffuse midline glioma	RNA-Seq	Initial CNS Tumor
 PT_WR96W9Z5	BS_E82RY421	DGD	Other tumor	Targeted Sequencing	Primary Tumor
 PT_JGDY0YAC	BS_E87XNSE5	PBTA	Pilocytic astrocytoma	Targeted Sequencing	Initial CNS Tumor
 PT_20ZM6THA	BS_E94QRJDW	PBTA	Glial-neuronal tumor NOS	RNA-Seq	Recurrence
 PT_Y6ER78WT	BS_E9CYN4NP	PBTA	High-grade glioma	RNA-Seq	Initial CNS Tumor
+PT_PMEXVDFJ	BS_E9G2SWSR	PBTA	Infant-type hemispheric glioma	RNA-Seq	Deceased
 PT_X0GD01P1	BS_EAHR4JSD	PBTA	Meningioma	RNA-Seq	Initial CNS Tumor
 PT_4P5Y70YW	BS_EAP8YZK3	PBTA	Low-grade glioma	Targeted Sequencing	Initial CNS Tumor
 PT_827M0E97	BS_EB0XRBT9	PBTA	High-grade glioma	RNA-Seq	Recurrence
@@ -1332,7 +1335,6 @@ PT_E4TXAYR6	BS_ECNBQ2RA	PBTA	Infant-type hemispheric glioma	RNA-Seq	Initial CNS 
 PT_X4TT75N8	BS_ECP485VV	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
 PT_K28M7003	BS_ECWDN0AS	PBTA	Low-grade glioma	Targeted Sequencing	Initial CNS Tumor
 PT_P1F0AHMT	BS_ED8G98XT	PBTA	Pleomorphic xanthoastrocytoma	RNA-Seq	Progressive
-PT_E99F32RF	BS_EDJ5TV0P	PBTA	High-grade glioma	RNA-Seq	Deceased
 PT_HB0C0FWQ	BS_EDQRDQJT	PBTA	Ependymoma	Targeted Sequencing	Initial CNS Tumor
 PASKFM	BS_EE5Z0Z4J	GMKF	Neuroblastoma	RNA-Seq	Primary Tumor
 PT_XNTFM9XY	BS_EF775B3K	PBTA	NA	RNA-Seq	Initial CNS Tumor
@@ -1353,6 +1355,7 @@ PT_7H67Q7VS	BS_EMYET8F4	PBTA	Ependymoma	RNA-Seq	Initial CNS Tumor
 PT_7FKXCQAX	BS_EN58Q2DK	PBTA	Atypical Teratoid Rhabdoid Tumor	RNA-Seq	Initial CNS Tumor
 PT_M9WFABN6	BS_EN5WR747	PBTA	High-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_FN57KS79	BS_ENEYB4TG	PBTA	Diffuse midline glioma	RNA-Seq	Initial CNS Tumor
+PT_KCTZZA3G	BS_ENKG5GF3	PBTA	Neurofibroma/Plexiform	RNA-Seq	Initial CNS Tumor
 PT_ZKQTJ7F7	BS_ENX83H9Z	PBTA	High-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_Q51CSNSM	BS_ENYRN6DH	DGD	Germ Cell Tumor	Targeted Sequencing	Primary Tumor
 PT_NME1D79F	BS_EPR4SNFH	DGD	Sarcoma	Targeted Sequencing	Second Malignancy
@@ -1367,6 +1370,7 @@ PT_B8J44J08	BS_ES1R3BYE	PBTA	Malignant peripheral nerve sheath tumor	Targeted Se
 PT_VGXHFMND	BS_ET8CJXSF	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PATJDG	BS_ETC8R0TD	GMKF	Neuroblastoma	RNA-Seq	Primary Tumor
 PT_ARBPVCGH	BS_ETDCPRAM	PBTA	Adamantinomatous Craniopharyngioma	RNA-Seq	Initial CNS Tumor
+PT_04V47WFC	BS_ETM3DW4J	PBTA	Ependymoma	RNA-Seq	Initial CNS Tumor
 PT_870BRQ8M	BS_EV9MAQXE	PBTA	Glial-neuronal tumor NOS	RNA-Seq	Recurrence
 PT_Z4GS3ZQQ	BS_EVCAC3NH	PBTA	Ependymoma	RNA-Seq	Initial CNS Tumor
 PT_ZMV2RMK3	BS_EVCEEA3J	PBTA	Low-grade glioma	Targeted Sequencing	Initial CNS Tumor
@@ -1382,6 +1386,7 @@ PT_CM32ZCX6	BS_EYSS0ZDS	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_E79807KT	BS_EYYMKWB7	PBTA	Subependymal Giant Cell Astrocytoma	RNA-Seq	Initial CNS Tumor
 PT_KAQMYFYB	BS_EZ3147MX	PBTA	Diffuse midline glioma	RNA-Seq	Initial CNS Tumor
 PASXHE	BS_EZRVK9ZQ	GMKF	Neuroblastoma	RNA-Seq	Primary Tumor
+PT_MGZXMQD8	BS_F01Y8VYV	PBTA	Low-grade glioma	Targeted Sequencing	Initial CNS Tumor
 PT_KBFM551M	BS_F0JB4EAK	PBTA	High-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_K3BZCT56	BS_F0ZP45KB	PBTA	Ganglioglioma	RNA-Seq	Progressive
 PT_N8VZWF99	BS_F1K9QTBS	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
@@ -1402,6 +1407,7 @@ PT_JN3S17B3	BS_F6Z5HFWH	PBTA	Choroid plexus tumor	RNA-Seq	Initial CNS Tumor
 PT_XVB5Z3FC	BS_F77MGAQT	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_TKWF5MDW	BS_F7HXBZH4	PBTA	NA	RNA-Seq	Recurrence
 PT_EZEMVRVT	BS_F8N6CFQE	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
+PT_75HRTX4S	BS_F92E1CKT	PBTA	Chordoma	Targeted Sequencing	Primary Tumor
 PT_VZ32W7M8	BS_F95H15HC	PBTA	Adamantinomatous Craniopharyngioma	Targeted Sequencing	Initial CNS Tumor
 PT_203ZY782	BS_F9WKPDFG	PBTA	Choroid plexus tumor	RNA-Seq	Initial CNS Tumor
 PT_G9A050X1	BS_F9Y4Z92G	PBTA	High-grade glioma	RNA-Seq	Initial CNS Tumor
@@ -1433,7 +1439,6 @@ PAVFNX	BS_FJAQ3KAX	GMKF	Neuroblastoma	RNA-Seq	Primary Tumor
 PT_6C6GWAVH	BS_FJBP2W2B	DGD	Thyroid Gland Papillary Carcinoma	Targeted Sequencing	Primary Tumor
 PT_81880Z3H	BS_FJSHF4B1	DGD	B Acute Lymphoblastic Leukemia/Lymphoma	Targeted Sequencing	Primary Tumor
 PT_X1PRY0FC	BS_FJWZ3M7V	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
-PT_3T3VGWC6	BS_FJZPQZ2C	PBTA	Low-grade glioma	RNA-Seq	Recurrence
 PT_G395P98S	BS_FKASA3MN	PBTA	Diffuse hemispheric glioma	RNA-Seq	Initial CNS Tumor
 PT_YFS3AWC0	BS_FKDQJJB5	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
 PT_X7HC5YCY	BS_FN07P04C	PBTA	High-grade glioma	RNA-Seq	Initial CNS Tumor
@@ -1442,17 +1447,19 @@ PT_Y0Z9BEV0	BS_FP0RVSDA	DGD	B Acute Lymphoblastic Leukemia/Lymphoma	Targeted Seq
 PT_3FBE56XT	BS_FQ28Q58A	PBTA	Ewing sarcoma	Targeted Sequencing	Primary Tumor
 PT_SCZYPN5C	BS_FQAYSED4	PBTA	Ganglioglioma	Targeted Sequencing	Initial CNS Tumor
 PT_9RACP1ZZ	BS_FQB6HSBQ	PBTA	Ependymoma	Targeted Sequencing	Progressive
-PT_N4563ERM	BS_FR42HY0Z	PBTA	Low-grade glioma	RNA-Seq	Progressive
 PT_ETJK03VA	BS_FR7HPS1H	DGD	Ganglioneuroblastoma	Targeted Sequencing	Primary Tumor
 PT_F2CG3ZZB	BS_FRH3G0MZ	DGD	Sarcoma	Targeted Sequencing	Primary Tumor
 PT_3P3D97AB	BS_FRM9TG02	PBTA	Neurofibroma/Plexiform	RNA-Seq	Initial CNS Tumor
 PT_P4NBN7KG	BS_FRQYQA4Q	PBTA	Pilocytic astrocytoma	Targeted Sequencing	Initial CNS Tumor
+PT_BZCJMEX8	BS_FRWB8E4P	PBTA	Ependymoma	Targeted Sequencing	Recurrence
 PASZRF	BS_FRY5NFRY	GMKF	Neuroblastoma	RNA-Seq	Primary Tumor
 PT_2BTC5TEN	BS_FRZ76GEG	PBTA	Adamantinomatous Craniopharyngioma	RNA-Seq	Initial CNS Tumor
 PT_2F6M5Z1E	BS_FSMKG24M	DGD	Osteosarcoma	Targeted Sequencing	Primary Tumor
 PT_VR8T8JX8	BS_FTKPQ5FZ	PBTA	Ependymoma	RNA-Seq	Recurrence
+PT_AQ0RFSVQ	BS_FTYVE4GG	DGD	Sarcoma	Targeted Sequencing	Primary Tumor
 PT_B4RTR0T5	BS_FV820J38	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
 PT_3C6QA9MA	BS_FW5ECXXK	PBTA	Ependymoma	RNA-Seq	Recurrence
+PT_1JP2ANQK	BS_FWGN79WB	PBTA	Ewing sarcoma	Targeted Sequencing	Progressive
 PT_7VPSS2SN	BS_FWMJPKCV	PBTA	Dysembryoplastic neuroepithelial tumor	RNA-Seq	Initial CNS Tumor
 PT_B8TQ192C	BS_FWPAXPJM	PBTA	High-grade glioma	Targeted Sequencing	Initial CNS Tumor
 PT_0SPKM4S8	BS_FX2P2WEG	PBTA	High-grade glioma	RNA-Seq	Initial CNS Tumor
@@ -1482,7 +1489,6 @@ PT_P0WNG43G	BS_G2W3D5M2	PBTA	High-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_EGW3VRVV	BS_G2ZD7T67	DGD	B Acute Lymphoblastic Leukemia/Lymphoma	Targeted Sequencing	Primary Tumor
 PT_5V2GEART	BS_G3N1PZCT	PBTA	CNS Melanoma	Targeted Sequencing	Initial CNS Tumor
 PT_QA9WJ679	BS_G3NN392N	PBTA	Diffuse midline glioma	RNA-Seq	Initial CNS Tumor
-PT_3CHB9PK5	BS_G3RJTBZD	PBTA	High-grade glioma	RNA-Seq	Deceased
 PT_TVJ5EGMR	BS_G5NHSFD4	PBTA	High-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_27FDWCVZ	BS_G5QBBHDV	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_8QH9FV9J	BS_G5TXDQJ3	PBTA	Atypical Teratoid Rhabdoid Tumor	RNA-Seq	Initial CNS Tumor
@@ -1490,15 +1496,16 @@ PT_PKP1250P	BS_G63HYD6N	PBTA	Ependymoma	RNA-Seq	Recurrence
 PT_FNMF9D6R	BS_G6RKBJEY	PBTA	Atypical Teratoid Rhabdoid Tumor	RNA-Seq	Initial CNS Tumor
 PT_EYHJQQ8E	BS_G7AGNB5G	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_ZEQ3NS7K	BS_G7C88C1T	PBTA	Diffuse hemispheric glioma	Targeted Sequencing	Initial CNS Tumor
-PT_GS68Z9B6	BS_G7MH3910	PBTA	Hemangioblastoma	Targeted Sequencing	Progressive
+PT_17H2AASA	BS_G8SW88C8	PBTA	High-grade glioma	Targeted Sequencing	Primary Tumor
 PT_G8ZTC724	BS_G8TXTX0H	PBTA	Diffuse midline glioma	RNA-Seq	Initial CNS Tumor
 PT_RDV04WME	BS_G9189QJR	PBTA	Atypical Teratoid Rhabdoid Tumor	Targeted Sequencing	Initial CNS Tumor
 PT_Y44DNH44	BS_G91RJ5XW	DGD	Neuroblastoma	Targeted Sequencing	Primary Tumor
-PT_RC1THQGJ	BS_G96H8DZ3	PBTA	Low-grade glioma	Targeted Sequencing	Primary Tumor
+PT_B2KF59PQ	BS_G97WTXW8	PBTA	Diffuse hemispheric glioma	RNA-Seq	Recurrence
 PT_6B194PRW	BS_G9JAJSQG	DGD	B Acute Lymphoblastic Leukemia/Lymphoma	Targeted Sequencing	Primary Tumor
 PT_2VSDT9CK	BS_G9XE3N9T	PBTA	Low-grade glioma	RNA-Seq	Progressive
 PT_4J24F353	BS_GAGRGSSX	PBTA	Atypical Teratoid Rhabdoid Tumor	RNA-Seq	Initial CNS Tumor
 PAUSJB	BS_GB1XPW06	GMKF	Neuroblastoma	RNA-Seq	Primary Tumor
+PT_V5DQJ4D4	BS_GBBKANN2	PBTA	High-grade glioma	Targeted Sequencing	Initial CNS Tumor
 PT_TTKZWQG5	BS_GC2J7SWH	PBTA	High-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_EJ8TKG2Z	BS_GC3CH9TY	PBTA	Craniopharyngioma	RNA-Seq	Progressive
 PT_6TKJRSPW	BS_GCA4GET3	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
@@ -1511,13 +1518,11 @@ PT_4TZ14SZX	BS_GFRGKBK4	DGD	Thyroid Gland Papillary Carcinoma	Targeted Sequencin
 PT_J5NSRW1Y	BS_GG9W3J9Y	PBTA	High-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_YV130SEM	BS_GGJ3SQ51	PBTA	NA	RNA-Seq	Initial CNS Tumor
 PT_8GZB60HQ	BS_GGVB8G4J	DGD	Other tumor	Targeted Sequencing	Primary Tumor
-PT_EQX0VT4F	BS_GH7Z6YTG	PBTA	Ependymoma	RNA-Seq	Recurrence
 PT_1J2DT6MM	BS_GHNJ4CYC	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_5WGFT98H	BS_GJ6Y8055	PBTA	Low-grade glioma	Targeted Sequencing	Progressive
 PT_8127P12D	BS_GJEBYP1N	PBTA	Low-grade glioma	Targeted Sequencing	Initial CNS Tumor
 PT_NCF47KJM	BS_GJGG6T3D	PBTA	Ganglioglioma	Targeted Sequencing	Progressive
 PT_7MZRW1DH	BS_GJNCYABP	PBTA	Atypical Teratoid Rhabdoid Tumor	RNA-Seq	Initial CNS Tumor
-PT_2CA9MM6W	BS_GK6W5K5J	DGD	Thyroid Gland Papillary Carcinoma	Targeted Sequencing	Primary Tumor
 PT_1NBHNPE4	BS_GKDWPV3K	PBTA	Atypical Teratoid Rhabdoid Tumor	RNA-Seq	Initial CNS Tumor
 PT_9CSACR9N	BS_GKWT3J9X	PBTA	Oligodendroglioma	RNA-Seq	Residual
 PT_RY0GF9JR	BS_GKZZJ29B	PBTA	Ependymoma	RNA-Seq	Recurrence
@@ -1544,6 +1549,7 @@ PT_4ADZ9F53	BS_GTZCFGRZ	PBTA	Ganglioglioma	RNA-Seq	Initial CNS Tumor
 PT_N4PR21ME	BS_GV3NZ9QD	PBTA	Ependymoma	RNA-Seq	Initial CNS Tumor
 PT_DVXE38EX	BS_GVPKBXC1	PBTA	Atypical Teratoid Rhabdoid Tumor	RNA-Seq	Recurrence
 PT_P2NGYMG5	BS_GW0GKWMS	PBTA	Diffuse midline glioma	RNA-Seq	Initial CNS Tumor
+PT_5R8KC1A1	BS_GW0J1049	PBTA	Choroid plexus tumor	Targeted Sequencing	Initial CNS Tumor
 PT_D5KHK0SS	BS_GWCRMKE6	PBTA	Low-grade glioma	RNA-Seq	Progressive
 PT_FA2F3HQG	BS_GWHYM3R4	PBTA	Diffuse midline glioma	RNA-Seq	Initial CNS Tumor
 PASRRY	BS_GWN2F333	GMKF	Neuroblastoma	RNA-Seq	Primary Tumor
@@ -1554,11 +1560,13 @@ PT_5J562NEE	BS_GZFRDTV7	PBTA	High-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_HAWZPGFS	BS_GZPCG7NZ	DGD	B Acute Lymphoblastic Leukemia/Lymphoma	Targeted Sequencing	Initial CNS Tumor
 PT_Y2PEKGGY	BS_GZSE3MX7	DGD	Non-Hodgkin Lymphoma	Targeted Sequencing	Primary Tumor
 PT_H7X4M9CC	BS_H08FEN68	PBTA	Low-grade glioma	RNA-Seq	Recurrence
+PT_MDWPRDBT	BS_H0QWRJE2	PBTA	High-grade glioma	RNA-Seq	Progressive
 PT_MXVNR2GC	BS_H0TJS3RZ	PBTA	Ganglioglioma	RNA-Seq	Initial CNS Tumor
 PT_RFJNB0TH	BS_H0WF1WHE	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_17PX8NQ8	BS_H1448C01	PBTA	Teratoma	RNA-Seq	Progressive
 PT_8PVAX1B6	BS_H14MQ92S	DGD	Sarcoma	Targeted Sequencing	Primary Tumor
 PT_1VCHZ5P4	BS_H18EDRJK	PBTA	Adamantinomatous Craniopharyngioma	RNA-Seq	Progressive
+PT_AVDTVBRK	BS_H1JJGQTY	DGD	B Acute Lymphoblastic Leukemia/Lymphoma	Targeted Sequencing	Recurrence
 PT_T8V9ES93	BS_H1XPVS9A	PBTA	Pleomorphic xanthoastrocytoma	RNA-Seq	Initial CNS Tumor
 PT_MXK5R7RJ	BS_H1ZS5FMZ	PBTA	High-grade glioma	RNA-Seq	Second Malignancy
 PT_GMQ1TQAF	BS_H21YQR4B	PBTA	Low-grade glioma	Targeted Sequencing	Initial CNS Tumor
@@ -1576,10 +1584,8 @@ PT_80V1EZWM	BS_H5HSPCW1	DGD	Rhabdomyosarcoma	Targeted Sequencing	Primary Tumor
 PASMUB	BS_H5RWQDCJ	GMKF	Neuroblastoma	RNA-Seq	Primary Tumor
 PT_5Y0CE4WK	BS_H5VQJR7X	PBTA	Diffuse midline glioma	RNA-Seq	Deceased
 PT_0ZTZA3KE	BS_H6EPE2WW	DGD	Acute Lymphoblastic Leukemia	Targeted Sequencing	Recurrence
-PT_1JP2ANQK	BS_H6YSDEDB	PBTA	Ewing sarcoma	RNA-Seq	Progressive
 PT_8ET4G9QN	BS_H7E7G24R	PBTA	Neurofibroma/Plexiform	Targeted Sequencing	Progressive
 PT_G9D39RG0	BS_H7M78DXR	DGD	NA	Targeted Sequencing	Unknown
-PT_6WZ8RVRQ	BS_H7QPBDS9	PBTA	Ependymoma	Targeted Sequencing	Primary Tumor
 PT_M1X9HETP	BS_H80M4MJA	PBTA	Dysembryoplastic neuroepithelial tumor	Targeted Sequencing	Initial CNS Tumor
 PT_XSS1ANXD	BS_H8A9PSYA	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_GWP274NR	BS_H8V199HJ	DGD	Sarcoma	Targeted Sequencing	Primary Tumor
@@ -1594,14 +1600,14 @@ PT_CWA1405H	BS_HB03GSHF	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
 PT_6GGV7Q84	BS_HB3WV8Y5	DGD	Rhabdomyosarcoma	Targeted Sequencing	Primary Tumor
 PT_8WNA6M94	BS_HBJZR69P	PBTA	Schwannoma	RNA-Seq	Initial CNS Tumor
 PAVJEV	BS_HBMHZEGZ	GMKF	Neuroblastoma	RNA-Seq	Primary Tumor
-PT_PZAXT2BJ	BS_HBPS5E2A	PBTA	Low-grade glioma	Targeted Sequencing	Primary Tumor
+PT_8RB7TPS2	BS_HC44ZA0V	PBTA	Ependymoma	RNA-Seq	Initial CNS Tumor
 PT_K39HM2JF	BS_HC5M8JTC	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_WG5PHHSQ	BS_HCP5C912	PBTA	Meningioma	RNA-Seq	Initial CNS Tumor
 PT_GY0MCXR8	BS_HD33RVPJ	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
 PT_EZS4SRH6	BS_HD4EJYE3	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
 PT_E6EV7RBM	BS_HDFE1VX4	DGD	Sarcoma	Targeted Sequencing	Primary Tumor
-PT_19GCSK2S	BS_HDHXX8Q7	PBTA	Diffuse midline glioma	RNA-Seq	Deceased
 PT_G3MPFYCD	BS_HDPCQETG	PBTA	High-grade glioma	RNA-Seq	Initial CNS Tumor
+PT_JT9HH7M6	BS_HE0WJRW6	PBTA	High-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_9DER14KH	BS_HE57E1RP	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
 PT_936J0BZ5	BS_HEDCVFKC	DGD	Neuroblastoma	Targeted Sequencing	Progressive
 PAUCNL	BS_HEJAPS03	GMKF	Neuroblastoma	RNA-Seq	Primary Tumor
@@ -1631,6 +1637,7 @@ PT_V41TGECC	BS_HM0R6SXQ	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_SYSCTVT8	BS_HM997M0B	PBTA	Adamantinomatous Craniopharyngioma	RNA-Seq	Progressive
 PT_JGK9BJYH	BS_HNBH9HW9	DGD	Thyroid Gland Papillary Carcinoma	Targeted Sequencing	Primary Tumor
 PT_X9NNW2E7	BS_HNMQ7488	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
+PT_6Q7DD6RZ	BS_HP1XH3VF	DGD	B Acute Lymphoblastic Leukemia/Lymphoma	Targeted Sequencing	Recurrence
 PT_WBXV5ZTN	BS_HP3E8Q9A	DGD	Neuroblastoma	Targeted Sequencing	Primary Tumor
 PT_19TW4Y3Q	BS_HP58V56W	DGD	Thyroid Gland Papillary Carcinoma	Targeted Sequencing	Primary Tumor
 PT_64CRJ580	BS_HPEYQCY8	PBTA	Low-grade glioma	RNA-Seq	Progressive
@@ -1640,6 +1647,7 @@ PT_KYZB57ED	BS_HQ7C5E3D	PBTA	Ganglioglioma	Targeted Sequencing	Initial CNS Tumor
 PT_0H8VY9HP	BS_HQDXQ5Y4	PBTA	Low-grade glioma	RNA-Seq	Progressive
 PT_C1HRBJJD	BS_HQER7QQD	PBTA	Schwannoma	RNA-Seq	Initial CNS Tumor
 PT_XA8ASFJK	BS_HQNTHFJT	PBTA	Pilocytic astrocytoma	RNA-Seq	Progressive
+PT_62G82T6Q	BS_HQYGYPCV	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_M93EETX4	BS_HR3B7BYN	DGD	Acute Lymphoblastic Leukemia	Targeted Sequencing	Recurrence
 PT_ZTWCA9HX	BS_HRJ9145M	PBTA	High-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_G24FN04H	BS_HS6CS68B	PBTA	NA	Targeted Sequencing	Second Malignancy
@@ -1654,7 +1662,6 @@ PT_FKTKKTMM	BS_HVGKX0WY	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
 PT_AMTFBV3F	BS_HVWFG1SS	DGD	B Acute Lymphoblastic Leukemia/Lymphoma	Targeted Sequencing	Recurrence
 PASLIH	BS_HW9CGZ29	GMKF	Neuroblastoma	RNA-Seq	Primary Tumor
 PT_TN2KF4SA	BS_HWCMYANE	PBTA	Low-grade glioma	Targeted Sequencing	Initial CNS Tumor
-PT_JT9HH7M6	BS_HWGWYCY7	PBTA	High-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_Z52Y8097	BS_HWQSP79N	PBTA	NA	Targeted Sequencing	Initial CNS Tumor
 PT_PJ9E1AYH	BS_HWVD3RH0	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_ZABG0DZ2	BS_HX7P9SJ5	PBTA	Langerhans Cell histiocytosis	Targeted Sequencing	Initial CNS Tumor
@@ -1677,6 +1684,7 @@ PT_V75RVEW4	BS_J2XW52AZ	DGD	NA	Targeted Sequencing	Unknown
 PT_VTFBA8FE	BS_J3A5TY0Q	DGD	CNS Embryonal tumor	Targeted Sequencing	Primary Tumor
 PT_1XPZ5FHH	BS_J3J27QY7	PBTA	High-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_ESHACWF6	BS_J483EMFP	PBTA	Atypical Teratoid Rhabdoid Tumor	RNA-Seq	Initial CNS Tumor
+PT_EYWDFKA7	BS_J4GQPZS0	PBTA	Schwannoma	RNA-Seq	Initial CNS Tumor
 PT_E50ZPGSJ	BS_J4JY2F3H	PBTA	Diffuse midline glioma	RNA-Seq	Progressive
 PT_M9WKP8RF	BS_J4QMPCS6	PBTA	Adamantinomatous Craniopharyngioma	RNA-Seq	Initial CNS Tumor
 PT_WWR7NB5Q	BS_J5H5VXWY	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
@@ -1711,14 +1719,14 @@ PT_V0D5T8CD	BS_JDEWKM2X	DGD	Thyroid Gland Papillary Carcinoma	Targeted Sequencin
 PT_WWRB8KDQ	BS_JDSNFYQ0	PBTA	High-grade glioma	RNA-Seq	Deceased
 PT_6QPECWRY	BS_JDWFEE36	PBTA	Glial-neuronal tumor NOS	RNA-Seq	Initial CNS Tumor
 PT_NWQHHDD0	BS_JE6RR750	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
+PT_RC1THQGJ	BS_JEE020F8	PBTA	Low-grade glioma	Targeted Sequencing	Initial CNS Tumor
 PT_7KBMN6C2	BS_JFB984RG	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
 PT_F822DBA0	BS_JFEZA9KE	PBTA	Ewing sarcoma	RNA-Seq	Initial CNS Tumor
 PATLFF	BS_JFJYEHFM	GMKF	Neuroblastoma	RNA-Seq	Primary Tumor
 PT_67JEDH01	BS_JFKESZ0A	PBTA	Low-grade glioma	Targeted Sequencing	Progressive
+PT_S2SQJVGK	BS_JFR750KD	PBTA	Low-grade glioma	RNA-Seq	Progressive
 PT_E1XB6ZQ8	BS_JFVB9KXB	PBTA	Choroid plexus tumor	RNA-Seq	Initial CNS Tumor
-PT_HJMP6PH2	BS_JG55VBHJ	PBTA	Ewing sarcoma	RNA-Seq	Deceased
 PT_QK4XB83F	BS_JG9JZTA9	PBTA	Subependymal Giant Cell Astrocytoma	RNA-Seq	Initial CNS Tumor
-PT_WE1CHTWK	BS_JGA9BP3A	PBTA	CNS Embryonal tumor	RNA-Seq	Initial CNS Tumor
 PT_2WSNYKAC	BS_JGBJTPDA	PBTA	Medulloblastoma	Targeted Sequencing	Initial CNS Tumor
 PT_S785589E	BS_JGJ77Y61	DGD	Thyroid Gland Papillary Carcinoma	Targeted Sequencing	Primary Tumor
 PT_5XV23PWB	BS_JGKZ54SA	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
@@ -1729,7 +1737,6 @@ PT_0Q496N0Q	BS_JHEHJN1M	DGD	Neuroblastoma	Targeted Sequencing	Primary Tumor
 PT_EB89G70N	BS_JHGW42S6	PBTA	Ependymoma	RNA-Seq	Initial CNS Tumor
 PT_B1J3PZXF	BS_JHTBR7DW	PBTA	Ependymoma	RNA-Seq	Recurrence
 PT_122C6GBA	BS_JJ317NK5	PBTA	High-grade glioma	Targeted Sequencing	Initial CNS Tumor
-PT_7TD59X9Q	BS_JJ79AXWZ	DGD	Other tumor	Targeted Sequencing	NA
 PT_ZMHB5SVQ	BS_JJM4V0C5	PBTA	Atypical Teratoid Rhabdoid Tumor	Targeted Sequencing	Initial CNS Tumor
 PT_1WZ93NAB	BS_JJNRHMKM	PBTA	Adamantinomatous Craniopharyngioma	RNA-Seq	Initial CNS Tumor
 PT_J868HHM9	BS_JJTYVAWR	DGD	B Acute Lymphoblastic Leukemia/Lymphoma	Targeted Sequencing	Primary Tumor
@@ -1739,11 +1746,14 @@ PT_CHHBDNNJ	BS_JJW609CE	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
 PT_ATS9XDJ5	BS_JK0VPG1T	PBTA	Schwannoma	RNA-Seq	Recurrence
 PT_98T18T3B	BS_JK22KD4A	PBTA	Pineoblastoma	RNA-Seq	Recurrence
 PT_NMXP18KZ	BS_JK6Z1VEP	DGD	Rhabdomyosarcoma	Targeted Sequencing	Recurrence
+PT_EPW84DJW	BS_JKCYCHJ8	PBTA	Chordoma	RNA-Seq	Progressive
 PT_20M9P0SD	BS_JKDKZSX8	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
+PT_JDAGM28V	BS_JKGT66BP	PBTA	Low-grade glioma	Targeted Sequencing	Initial CNS Tumor
 PT_4JG5KWE8	BS_JKXA3FQC	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_HA0E85NR	BS_JMD386Z2	PBTA	High-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_5CNZ47XV	BS_JMHG7GCN	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_C9F2B4QF	BS_JMMPW4G3	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
+PT_X2N2MNX9	BS_JMTZZH96	DGD	Other tumor	Targeted Sequencing	Unknown
 PT_DR94DMTG	BS_JP95KMRD	PBTA	Diffuse midline glioma	RNA-Seq	Initial CNS Tumor
 PT_7PWX8MC2	BS_JPCC1B0Q	PBTA	Low-grade glioma	Targeted Sequencing	Initial CNS Tumor
 PT_K8QGCN2F	BS_JPCHZM29	PBTA	NA	RNA-Seq	Initial CNS Tumor
@@ -1756,7 +1766,6 @@ PT_8NRH7W3N	BS_JR0BT8A5	PBTA	Ewing sarcoma	Targeted Sequencing	Initial CNS Tumor
 PT_8M6W215T	BS_JR5ATB7G	PBTA	Medulloblastoma	RNA-Seq	Recurrence
 PT_ME0JMDEB	BS_JRA090H1	PBTA	Low-grade glioma	Targeted Sequencing	Progressive
 PT_KYZB57ED	BS_JRS05CGY	PBTA	Low-grade glioma	Targeted Sequencing	Recurrence
-PT_75HRTX4S	BS_JRVJ99K9	PBTA	Chordoma	Targeted Sequencing	Initial CNS Tumor
 PT_S2BEPYQ0	BS_JRYJGYC4	PBTA	High-grade glioma	RNA-Seq	Deceased
 PT_JPBMNESN	BS_JS7G87QP	DGD	Neuroblastoma	Targeted Sequencing	Primary Tumor
 PT_KZ04SDDS	BS_JS95PE0J	PBTA	High-grade glioma	RNA-Seq	Progressive
@@ -1770,6 +1779,7 @@ PT_4TASAQKA	BS_JVA2NQFF	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_WXP9ZWJ0	BS_JVM99RZA	PBTA	Germinoma	Targeted Sequencing	Progressive
 PT_7570EHD9	BS_JVW2JJ39	PBTA	High-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_C4F1HPH5	BS_JWCX8R17	PBTA	Langerhans Cell histiocytosis	RNA-Seq	Initial CNS Tumor
+PT_88AT07F1	BS_JWQ5R1YF	PBTA	Choroid plexus tumor	Targeted Sequencing	Initial CNS Tumor
 PT_6E8JYRXM	BS_JWSR581E	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PATCVK	BS_JWXQFZY9	GMKF	Ganglioneuroblastoma	RNA-Seq	Primary Tumor
 PT_90W4HCNR	BS_JX449BF5	PBTA	Choroid plexus tumor	RNA-Seq	Initial CNS Tumor
@@ -1795,7 +1805,6 @@ PT_6F0R9T61	BS_K36TV7AZ	PBTA	Langerhans Cell histiocytosis	Targeted Sequencing	I
 PT_GPCYHVMG	BS_K3A257ZF	PBTA	Sarcoma	Targeted Sequencing	Second Malignancy
 PT_QEP13FH4	BS_K3ER45RV	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
 PT_J9B6VRH8	BS_K47QA8XB	PBTA	Adamantinomatous Craniopharyngioma	RNA-Seq	Recurrence
-PT_EN4G7A9Z	BS_K4M88G0Y	PBTA	Low-grade glioma	Targeted Sequencing	Progressive
 PT_ZX2SJMFJ	BS_K57A4A9D	PBTA	Ganglioglioma	RNA-Seq	Initial CNS Tumor
 PT_NZFFMZ0B	BS_K5802F84	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PAULMT	BS_K59AGJKW	GMKF	Neuroblastoma	RNA-Seq	Primary Tumor
@@ -1805,6 +1814,7 @@ PT_XF1BVHZ9	BS_K62F9BCS	PBTA	Glial-neuronal tumor NOS	Targeted Sequencing	Progre
 PT_83WNQR3T	BS_K6KRPCZJ	DGD	Other tumor	Targeted Sequencing	Primary Tumor
 PT_GVJMWXDN	BS_K6R7NZBB	DGD	NA	Targeted Sequencing	Primary Tumor
 PT_T1Q4HQYE	BS_K74N1BXQ	PBTA	Diffuse midline glioma	RNA-Seq	Initial CNS Tumor
+PT_ZG4J0EK0	BS_K74PZET7	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
 PT_11DZQ3HH	BS_K7HBDY7X	PBTA	Low-grade glioma	Targeted Sequencing	Initial CNS Tumor
 PT_ADTP7EHN	BS_K7MVS0Z7	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_017WC8PS	BS_K7S00RTR	PBTA	Embryonal tumor with multilayer rosettes	RNA-Seq	Initial CNS Tumor
@@ -1819,6 +1829,7 @@ PT_XYS9EB2T	BS_K8ZGHV4D	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_EP0SR2YB	BS_K9C434A6	PBTA	High-grade glioma	Targeted Sequencing	Initial CNS Tumor
 PASSWW	BS_K9VNW7JD	GMKF	Neuroblastoma	RNA-Seq	Primary Tumor
 PT_W5GP3F6B	BS_KABQQA0T	PBTA	Diffuse midline glioma	RNA-Seq	Initial CNS Tumor
+PT_9CCEQ57K	BS_KAFZ6X4K	PBTA	Dysembryoplastic neuroepithelial tumor	Targeted Sequencing	Progressive
 PT_T6E6868Z	BS_KAQWXAMA	DGD	B Acute Lymphoblastic Leukemia/Lymphoma	Targeted Sequencing	Primary Tumor
 PT_9BX51ECP	BS_KATEB4XD	PBTA	Ganglioglioma	Targeted Sequencing	Initial CNS Tumor
 PT_28TM5WBD	BS_KB7WDWY8	PBTA	Infant-type hemispheric glioma	RNA-Seq	Deceased
@@ -1827,8 +1838,8 @@ PT_84Q11Z5X	BS_KBEX4RT2	PBTA	Diffuse midline glioma	RNA-Seq	Initial CNS Tumor
 PT_CYBYN18G	BS_KBT7MQ6H	PBTA	Ependymoma	RNA-Seq	Initial CNS Tumor
 PATWIL	BS_KBXSSXWF	GMKF	Neuroblastoma	RNA-Seq	Primary Tumor
 PASMIU	BS_KC02E200	GMKF	Neuroblastoma	RNA-Seq	Primary Tumor
-PT_803AVNGK	BS_KC5J0RSK	DGD	B Acute Lymphoblastic Leukemia/Lymphoma	Targeted Sequencing	Recurrence
 PT_7H4RAM4H	BS_KCQ5PXVB	DGD	Hepatocellular neoplasm NOS	Targeted Sequencing	Primary Tumor
+PT_FWWRWTV2	BS_KD8KG8G4	PBTA	High-grade glioma	RNA-Seq	Second Malignancy
 PT_HRN5SQCK	BS_KDHG76E1	PBTA	High-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_2CJ31SBX	BS_KDSTG5YY	PBTA	Ependymoma	RNA-Seq	Initial CNS Tumor
 PT_9PJR0ZK7	BS_KE56MMY0	PBTA	Neurofibroma/Plexiform	RNA-Seq	Second Malignancy
@@ -1861,36 +1872,39 @@ PT_MSQ6GSVP	BS_KP735TJ6	PBTA	Infant-type hemispheric glioma	RNA-Seq	Initial CNS 
 PT_CR2YBSPT	BS_KPT2WPHW	PBTA	Ganglioglioma	RNA-Seq	Initial CNS Tumor
 PT_SSE4AH59	BS_KQ6ZW085	PBTA	High-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_767CKM83	BS_KQW02E55	PBTA	Glial-neuronal tumor NOS	Targeted Sequencing	Initial CNS Tumor
-PT_AQWDQW27	BS_KR4MP5ET	PBTA	Meningioma	RNA-Seq	Progressive
 PT_4B34NTJB	BS_KRS4EV4X	PBTA	High-grade glioma	RNA-Seq	Initial CNS Tumor
+PT_14Z5353Q	BS_KS2HY842	PBTA	Ependymoma	Targeted Sequencing	Initial CNS Tumor
 PT_HXF3X28C	BS_KS8HMGA6	PBTA	Diffuse midline glioma	RNA-Seq	Initial CNS Tumor
 PT_Y8GBEEJZ	BS_KS8V7N4V	PBTA	Low-grade glioma	Targeted Sequencing	Initial CNS Tumor
 PT_QA00MAJ9	BS_KSC2H2HV	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
+PT_YHJ3TP9X	BS_KSEGGZYR	DGD	Other tumor	Targeted Sequencing	Recurrence
 PT_80NVYCBS	BS_KSKZ9J7J	PBTA	CNS Embryonal tumor	RNA-Seq	Initial CNS Tumor
 PT_6QXP9GQT	BS_KT3C0XCA	PBTA	Ependymoma	RNA-Seq	Initial CNS Tumor
-PT_Q6CGR1G6	BS_KT975AEF	PBTA	Low-grade glioma	RNA-Seq	Progressive
+PT_HAK6TYRC	BS_KTXWFTS3	DGD	Other tumor	Targeted Sequencing	Recurrence
 PAVHEU	BS_KV05J5BX	GMKF	Neuroblastoma	RNA-Seq	Primary Tumor
 PT_JW2FDK4W	BS_KVAJYZ6F	PBTA	Glial-neuronal tumor NOS	RNA-Seq	Initial CNS Tumor
 PT_GGCQAGPS	BS_KVNGNETA	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
 PT_XHV730W9	BS_KVPWHDR4	PBTA	Diffuse midline glioma	RNA-Seq	Initial CNS Tumor
 PT_58RVMM5W	BS_KVTT5GJN	DGD	Spindle cell neoplasm	Targeted Sequencing	Primary Tumor
+PT_E8XM8JFZ	BS_KVV7001W	PBTA	Ganglioglioma	RNA-Seq	Initial CNS Tumor
 PT_GXBA7S2C	BS_KWVZXEDS	PBTA	Ependymoma	RNA-Seq	Initial CNS Tumor
 PT_XA8ASFJK	BS_KX6J8TRK	PBTA	Low-grade glioma	RNA-Seq	Progressive
 PT_9B3YD5DR	BS_KX9ECQZW	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
 PT_GH693TT8	BS_KXCY5BN5	PBTA	Atypical Teratoid Rhabdoid Tumor	RNA-Seq	Initial CNS Tumor
 PT_AP9P5D7N	BS_KXH37MPN	PBTA	Dysembryoplastic neuroepithelial tumor	RNA-Seq	Recurrence
 PT_0WKX8Q5X	BS_KXMYBQ6N	PBTA	Ependymoma	RNA-Seq	Initial CNS Tumor
-PT_YJY2QXDM	BS_KXRRNQ9C	PBTA	Chordoma	RNA-Seq	Metastatic
 PT_R86EY5TZ	BS_KXT2JPE2	PBTA	Low-grade glioma	Targeted Sequencing	Initial CNS Tumor
 PT_5FR2YA6E	BS_KYF0Q0E7	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
 PATNVA	BS_KYGRX01W	GMKF	Neuroblastoma	RNA-Seq	Primary Tumor
 PT_8EX2R1RB	BS_KZ615HBJ	PBTA	Pilocytic astrocytoma	Targeted Sequencing	Progressive
+PT_J5510ETN	BS_KZDSC91R	PBTA	Low-grade glioma	Targeted Sequencing	Primary Tumor
 PT_3873YK5S	BS_KZPR01BD	PBTA	Dysembryoplastic neuroepithelial tumor	RNA-Seq	Initial CNS Tumor
 PT_AXBVXK19	BS_KZSF0NTX	DGD	Rhabdomyosarcoma	Targeted Sequencing	Primary Tumor
 PT_BF3PGTF7	BS_M026T44Q	PBTA	Meningioma	RNA-Seq	Initial CNS Tumor
 PT_FYFSRHH8	BS_M051GD1M	PBTA	High-grade glioma	RNA-Seq	Progressive
 PT_EKHZBAT3	BS_M07VS4K2	DGD	Other tumor	Targeted Sequencing	Primary Tumor
 PT_PE0SAKT4	BS_M0FA190Y	PBTA	Diffuse midline glioma	RNA-Seq	Initial CNS Tumor
+PT_37B5JRP1	BS_M0QYNVK8	PBTA	High-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_5SKQHRC5	BS_M0XGZ53Z	PBTA	High-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_0QQ3S7RJ	BS_M12FJ0QT	PBTA	Meningioma	RNA-Seq	Progressive
 PT_S4A0R1PM	BS_M15PW2N0	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
@@ -1910,11 +1924,9 @@ PT_ACB7ST1F	BS_M6YM1JYX	PBTA	Desmoplastic infantile astrocytoma and gangliogliom
 PT_7RH6AVP6	BS_M7TWXKXB	PBTA	Chordoma	RNA-Seq	Initial CNS Tumor
 PT_ZSHEMD0K	BS_M7XB258E	PBTA	Diffuse midline glioma	RNA-Seq	Initial CNS Tumor
 PT_RFGZ2JGP	BS_M84H3KXA	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
-PT_6PP78VNE	BS_M85CXHDV	PBTA	Diffuse hemispheric glioma	RNA-Seq	Recurrence
 PT_74XM7BV7	BS_M86ECPHK	PBTA	Medulloblastoma	RNA-Seq	Recurrence
 PT_C2MM7ARE	BS_M8A8KHD8	PBTA	Oligodendroglioma	RNA-Seq	Initial CNS Tumor
 PT_K30AWQ8A	BS_M8M56Z4Y	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
-PT_CGVPMMD8	BS_M8VQDP1S	PBTA	Chordoma	RNA-Seq	Recurrence
 PT_02J5CWN5	BS_M8WP5T16	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_C1C1F8RC	BS_M95G5K8A	PBTA	Low-grade glioma	Targeted Sequencing	Recurrence
 PT_NMZBRFYS	BS_M9C4RY4P	PBTA	Schwannoma	RNA-Seq	Initial CNS Tumor
@@ -1931,6 +1943,7 @@ PT_JW8E4PCZ	BS_MC6JB7F8	PBTA	Atypical Teratoid Rhabdoid Tumor	RNA-Seq	Initial CN
 PT_VZ32W7M8	BS_MC8QBK61	PBTA	Craniopharyngioma	Targeted Sequencing	Primary Tumor
 PT_48WWMAAG	BS_MCNKFZDF	PBTA	Desmoplastic infantile astrocytoma and ganglioglioma	RNA-Seq	Initial CNS Tumor
 PT_TWAHK62W	BS_MD0937XT	PBTA	High-grade glioma	RNA-Seq	Initial CNS Tumor
+PT_WP871F5S	BS_MD3DT41J	PBTA	Hemangioblastoma	RNA-Seq	Initial CNS Tumor
 PT_QTDY0Y9A	BS_MDBT7S5Z	PBTA	Diffuse midline glioma	RNA-Seq	Initial CNS Tumor
 PASUEZ	BS_MDEQHB6J	GMKF	Neuroblastoma	RNA-Seq	Primary Tumor
 PT_KW988XQH	BS_ME2Z7BP2	DGD	Other tumor	Targeted Sequencing	Primary Tumor
@@ -1938,11 +1951,9 @@ PT_3WA1XB8G	BS_ME3HKN2C	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_PWVX2F69	BS_ME6VQGG4	PBTA	High-grade glioma	RNA-Seq	Recurrence
 PT_QZWDK114	BS_MEHK6P0P	DGD	Acute Myeloid Leukemia	Targeted Sequencing	Recurrence
 PAVCLX	BS_MEN59ZX5	GMKF	Neuroblastoma	RNA-Seq	Primary Tumor
-PT_VAHFRMG5	BS_MF2NVCZZ	PBTA	Ganglioglioma	Targeted Sequencing	Initial CNS Tumor
 PT_7F485CXV	BS_MF47B9ZW	PBTA	Ganglioglioma	RNA-Seq	Initial CNS Tumor
 PT_B7BBE5DV	BS_MF8YNTC4	PBTA	CNS Embryonal tumor	RNA-Seq	Recurrence
 PT_XXZHRPNM	BS_MF9X3PKH	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
-PT_S1CYDVZW	BS_MFDVC1P5	PBTA	Low-grade glioma	Targeted Sequencing	Primary Tumor
 PT_FMS4AXKD	BS_MFGZH8FK	PBTA	Diffuse midline glioma	RNA-Seq	Initial CNS Tumor
 PATSUL	BS_MG1N76FY	GMKF	Neuroblastoma	RNA-Seq	Primary Tumor
 PT_T9F17G9F	BS_MG78HQDM	PBTA	High-grade glioma	RNA-Seq	Initial CNS Tumor
@@ -1953,13 +1964,13 @@ PT_BABHMV9E	BS_MH8RAG4A	PBTA	Medulloblastoma	RNA-Seq	Recurrence
 PT_5CYJ3NZ9	BS_MJJRE059	PBTA	CNS Embryonal tumor	RNA-Seq	Progressive
 PT_AV05Z9NB	BS_MJKKGY95	PBTA	Adamantinomatous Craniopharyngioma	RNA-Seq	Initial CNS Tumor
 PT_5JCY0JFD	BS_MJMZZ1EY	PBTA	Oligodendroglioma	RNA-Seq	Recurrence
+PT_S93A5H7T	BS_MJS7XYJP	PBTA	High-grade glioma	Targeted Sequencing	Initial CNS Tumor
 PT_714QF82Q	BS_MK7T7TV5	PBTA	Meningioma	Targeted Sequencing	Initial CNS Tumor
 PT_DF9T1B5G	BS_MKGP8P5A	PBTA	Oligodendroglioma	RNA-Seq	Recurrence
 PT_MPESH3X8	BS_MKJWKQB5	DGD	Other tumor	Targeted Sequencing	Progressive
 PT_W4XVT4AJ	BS_MKM0EEN1	PBTA	Diffuse intrinsic pontine glioma	RNA-Seq	Deceased
 PT_F8N9Y4JR	BS_MKV494VY	PBTA	Dysembryoplastic neuroepithelial tumor	RNA-Seq	Initial CNS Tumor
 PT_JXSDFPNM	BS_MM20BVW9	PBTA	Meningioma	RNA-Seq	Second Malignancy
-PT_S93A5H7T	BS_MMD4NTS5	PBTA	High-grade glioma	Targeted Sequencing	Primary Tumor
 PT_NWC0P29C	BS_MMFXD8Y5	PBTA	Medulloblastoma	Targeted Sequencing	Initial CNS Tumor
 PT_WG2Z95B5	BS_MMNRZ1EQ	PBTA	Atypical Teratoid Rhabdoid Tumor	RNA-Seq	Initial CNS Tumor
 PT_RPC00TAJ	BS_MN5XVP5A	PBTA	High-grade glioma	RNA-Seq	Progressive
@@ -1970,11 +1981,13 @@ PT_AJJFDXQS	BS_MPZ6PKW8	PBTA	Ependymoma	RNA-Seq	Initial CNS Tumor
 PT_FCM7XPVR	BS_MQCKXD60	PBTA	Glial-neuronal tumor NOS	RNA-Seq	Recurrence
 PT_FQ17VTQZ	BS_MQTTAPR7	DGD	NA	Targeted Sequencing	Unknown
 PT_DJBQ17XR	BS_MSHJ4ZC3	PBTA	Medulloblastoma	Targeted Sequencing	Primary Tumor
+PT_99S5BPE3	BS_MT15SGJN	PBTA	Ependymoma	RNA-Seq	Initial CNS Tumor
 PT_43RV93NM	BS_MVK3N0KW	DGD	Osteosarcoma	Targeted Sequencing	Primary Tumor
+PT_3KM9W8S8	BS_MVW01FPB	PBTA	Atypical Teratoid Rhabdoid Tumor	RNA-Seq	Initial CNS Tumor
 PT_VCD0W8HG	BS_MWWZBQ60	PBTA	Diffuse midline glioma	RNA-Seq	Initial CNS Tumor
 PT_047YGDRW	BS_MX92FD6D	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
+PT_9BZETM0M	BS_MXW6VAMQ	PBTA	High-grade glioma	Targeted Sequencing	Recurrence
 PT_YPCR2XRS	BS_MY9D8XZ1	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
-PT_4DZ9B62P	BS_MY9S5QET	PBTA	Medulloblastoma	Targeted Sequencing	Primary Tumor
 PATCMD	BS_MYNJDVWV	GMKF	Neuroblastoma	RNA-Seq	Primary Tumor
 PATCFL	BS_N05R3CT2	GMKF	Neuroblastoma	RNA-Seq	Primary Tumor
 PT_RRG1V7EP	BS_N0877CX1	PBTA	Atypical Teratoid Rhabdoid Tumor	RNA-Seq	Initial CNS Tumor
@@ -1982,9 +1995,7 @@ PASDYT	BS_N13KZYRR	GMKF	Neuroblastoma	RNA-Seq	Primary Tumor
 PT_CGPJY881	BS_N1E0H8YQ	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_KNJDVV4K	BS_N1R1VSAG	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
 PT_C95KPXSW	BS_N210XMKR	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
-PT_KJJM3G90	BS_N2Z9GTB3	DGD	B Acute Lymphoblastic Leukemia/Lymphoma	Targeted Sequencing	Recurrence
 PT_FED9T9NH	BS_N3710YR1	PBTA	Pineoblastoma	RNA-Seq	Recurrence
-PT_NGGRVR71	BS_N3MQEWSW	DGD	Other tumor	Targeted Sequencing	Recurrence
 PT_A1J3631D	BS_N46TJ4EW	DGD	B Acute Lymphoblastic Leukemia/Lymphoma	Targeted Sequencing	Recurrence
 PT_KJ8DYES9	BS_N48DTDNC	PBTA	Dysembryoplastic neuroepithelial tumor	RNA-Seq	Initial CNS Tumor
 PT_K94ZVZMX	BS_N4B1SZZH	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
@@ -2004,7 +2015,7 @@ PT_VT6QDTP4	BS_N87X1T8T	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_BTFF7B7Q	BS_N89KGK2K	DGD	T Acute Lymphoblastic Leukemia/Lymphoma	Targeted Sequencing	Primary Tumor
 PT_VE0Q731Y	BS_N8J1DP02	PBTA	Ependymoma	RNA-Seq	Initial CNS Tumor
 PT_MBM8765W	BS_N8K234V2	PBTA	Hemangioblastoma	RNA-Seq	Initial CNS Tumor
-PT_QX3ZH4NZ	BS_N95CZEYW	DGD	Acute Myeloid Leukemia	Targeted Sequencing	Recurrence
+PT_9JA20YPN	BS_N9AJXBDQ	PBTA	Low-grade glioma	Targeted Sequencing	Recurrence
 PT_FX2D5BTD	BS_N9C2500H	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
 PT_4TFTQXJ8	BS_NA6SPY6X	PBTA	Diffuse leptomeningeal glioneuronal tumor	Targeted Sequencing	Progressive
 PT_ZR8MQRVG	BS_NB5XWMJT	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
@@ -2026,7 +2037,6 @@ PT_RNVACT1Q	BS_NFJPYMET	PBTA	Ependymoma	RNA-Seq	Initial CNS Tumor
 PT_9RTMDPES	BS_NFKKDYSV	PBTA	High-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_WEY5N1C5	BS_NG9X6SJA	PBTA	Low-grade glioma	RNA-Seq	Progressive
 PT_RXT6KRR6	BS_NGAWSN7T	PBTA	Ganglioneuroblastoma	RNA-Seq	Recurrence
-PT_JDAGM28V	BS_NGD6D403	PBTA	Low-grade glioma	Targeted Sequencing	Primary Tumor
 PT_R2Y3K3FB	BS_NGGNCJ7F	DGD	Thyroid Gland Papillary Carcinoma	Targeted Sequencing	Primary Tumor
 PT_2SCVQ2N6	BS_NGHK9RZP	PBTA	Ependymoma	RNA-Seq	Initial CNS Tumor
 PT_SJ0VD2C8	BS_NGMQF1B5	PBTA	Oligodendroglioma	RNA-Seq	Initial CNS Tumor
@@ -2046,7 +2056,6 @@ PT_FXHEP8CH	BS_NNS5GZ7J	DGD	Neuroblastoma	Targeted Sequencing	Primary Tumor
 PT_2SFE7WGQ	BS_NNYXMSTX	PBTA	High-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_RSDTCFDA	BS_NPA6CZQF	PBTA	High-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_7M2ENG6P	BS_NPMEGFW8	PBTA	High-grade glioma	RNA-Seq	Initial CNS Tumor
-PT_6MWPJ96F	BS_NPQJ20KX	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PARVPD	BS_NPVE58AT	GMKF	Neuroblastoma	RNA-Seq	Primary Tumor
 PT_7HGY5W67	BS_NPWT4SXA	PBTA	Glial-neuronal tumor NOS	RNA-Seq	Recurrence
 PT_H9QTD79G	BS_NQ54ST98	PBTA	Diffuse midline glioma	RNA-Seq	Initial CNS Tumor
@@ -2059,13 +2068,13 @@ PATIRK	BS_NR090DDV	GMKF	Ganglioneuroblastoma	RNA-Seq	Primary Tumor
 PT_DJ106XYS	BS_NR3P3GN2	PBTA	Diffuse midline glioma	RNA-Seq	Initial CNS Tumor
 PT_YDWBWTVN	BS_NR9FRY5T	PBTA	Schwannoma	RNA-Seq	Initial CNS Tumor
 PT_3RN24N9X	BS_NRFQEQKP	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
-PT_962TCBVR	BS_NRPG5K4K	PBTA	Low-grade glioma	RNA-Seq	Progressive
 PT_F3B9V4QY	BS_NS1SD7XM	PBTA	Meningioma	RNA-Seq	Initial CNS Tumor
 PT_RMK36R2E	BS_NS7GSHB9	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_FC0EF5ZT	BS_NT9NZYFD	PBTA	Ganglioglioma	RNA-Seq	Initial CNS Tumor
 PT_S8NYAGCA	BS_NTG278B6	PBTA	Atypical Teratoid Rhabdoid Tumor	RNA-Seq	Initial CNS Tumor
 PT_EN4YDKPS	BS_NVDRTFNN	DGD	Acute Myeloid Leukemia	Targeted Sequencing	Primary Tumor
 PT_DA4WFQ96	BS_NVKGSMXS	PBTA	NA	RNA-Seq	Initial CNS Tumor
+PT_E3Y5BBSF	BS_NVYZW8RR	PBTA	Adamantinomatous Craniopharyngioma	RNA-Seq	Initial CNS Tumor
 PT_6QCSWBBQ	BS_NW3NGVR8	PBTA	Oligodendroglioma	RNA-Seq	Primary Tumor
 PT_SY2VBA5C	BS_NWNB68G0	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_QVQC3KY1	BS_NWNTY3FZ	PBTA	Ependymoma	RNA-Seq	Initial CNS Tumor
@@ -2081,6 +2090,7 @@ PAVALS	BS_NZDEF29S	GMKF	Neuroblastoma	RNA-Seq	Primary Tumor
 PT_82KZB1MR	BS_NZRB2V32	PBTA	High-grade glioma	Targeted Sequencing	Primary Tumor
 PT_8GN3TQRM	BS_P0QF87WC	PBTA	High-grade glioma	RNA-Seq	Deceased
 PT_1F67VQ9M	BS_P0R0AKHF	PBTA	High-grade glioma	Targeted Sequencing	Initial CNS Tumor
+PT_DH8A0SNQ	BS_P0W5VJH4	PBTA	Teratoma	RNA-Seq	Progressive
 PAUIJR	BS_P10Y42BX	GMKF	Neuroblastoma	RNA-Seq	Primary Tumor
 PT_W6H1Q54P	BS_P133Z0C2	PBTA	Diffuse midline glioma	Targeted Sequencing	Initial CNS Tumor
 PT_88F5PD21	BS_P1AZ9H9A	PBTA	Oligodendroglioma	RNA-Seq	Initial CNS Tumor
@@ -2089,12 +2099,14 @@ PT_C1XZKXCN	BS_P1YT6MG7	PBTA	Meningioma	RNA-Seq	Recurrence
 PT_Y7F2JZMQ	BS_P277RYX5	PBTA	Ganglioglioma	RNA-Seq	Recurrence
 PT_4PXM48H1	BS_P2SMPY8N	DGD	Papillary Carcinoma	Targeted Sequencing	Primary Tumor
 PT_Z9BN2V4W	BS_P2Y2NANM	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
+PT_GQHNA6RE	BS_P30AAN97	PBTA	Mixed germ cell tumor	RNA-Seq	Deceased
 PT_01MZ62KG	BS_P39SQPTS	PBTA	Embryonal tumor with multilayer rosettes	RNA-Seq	Progressive
 PT_APPA7SFD	BS_P44PE00R	PBTA	NA	RNA-Seq	Initial CNS Tumor
 PT_RE5FZQTP	BS_P46TYM27	DGD	B Acute Lymphoblastic Leukemia/Lymphoma	Targeted Sequencing	Primary Tumor
 PT_F1086Z0A	BS_P4D8Y3S8	PBTA	Chordoma	RNA-Seq	Initial CNS Tumor
 PT_DFQAH7RS	BS_P4NX9MPA	PBTA	Dysembryoplastic neuroepithelial tumor	RNA-Seq	Progressive
 PT_BQJK7KPK	BS_P4PMWFMV	PBTA	Diffuse midline glioma	RNA-Seq	Initial CNS Tumor
+PT_803AVNGK	BS_P4QZXRC6	DGD	B Acute Lymphoblastic Leukemia/Lymphoma	Targeted Sequencing	Recurrence
 PT_T80DHEVF	BS_P54F85E9	PBTA	High-grade glioma	Targeted Sequencing	Primary Tumor
 PT_3TYNHF3F	BS_P5KE73DA	PBTA	Atypical Teratoid Rhabdoid Tumor	RNA-Seq	Initial CNS Tumor
 PT_NG0AT7VG	BS_P6WVTBVM	PBTA	Mixed germ cell tumor	Targeted Sequencing	Initial CNS Tumor
@@ -2115,10 +2127,9 @@ PT_101VYN5T	BS_PF5JDJJV	PBTA	Ependymoma	Targeted Sequencing	Initial CNS Tumor
 PT_TV5DYHNC	BS_PGHK1JRW	PBTA	Atypical Teratoid Rhabdoid Tumor	RNA-Seq	Initial CNS Tumor
 PT_5GC9NAM1	BS_PGN81H2P	DGD	B Acute Lymphoblastic Leukemia/Lymphoma	Targeted Sequencing	Recurrence
 PT_3DFXPPV0	BS_PGY6FCRA	DGD	Rhabdoid tumor of the kidney	Targeted Sequencing	Primary Tumor
-PT_KJWMG0E0	BS_PHAV6TRP	DGD	B Acute Lymphoblastic Leukemia/Lymphoma	Targeted Sequencing	Recurrence
 PT_ZH3SBJPZ	BS_PJ1T8CQR	PBTA	High-grade glioma	RNA-Seq	Initial CNS Tumor
-PT_ZZRBX5JT	BS_PJ2S96H1	PBTA	Ependymoma	RNA-Seq	Progressive
 PT_S7JCQ3TH	BS_PJC6FH4Y	PBTA	Diffuse midline glioma	RNA-Seq	Initial CNS Tumor
+PT_ZZRBX5JT	BS_PJPGVD62	PBTA	Ependymoma	RNA-Seq	Initial CNS Tumor
 PT_C4P0F36E	BS_PJTQHTRA	PBTA	Ependymoma	RNA-Seq	Initial CNS Tumor
 PT_ZBFGMNXT	BS_PK682VBW	PBTA	High-grade glioma	Targeted Sequencing	Progressive
 PT_PHKSYE6Q	BS_PKK3BZRG	PBTA	Choroid plexus tumor	RNA-Seq	Initial CNS Tumor
@@ -2129,6 +2140,7 @@ PT_34MDR40C	BS_PPGGE3AN	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
 PT_7MJ7DK20	BS_PPHFYVTQ	DGD	B Acute Lymphoblastic Leukemia/Lymphoma	Targeted Sequencing	Recurrence
 PT_EK3N3FMR	BS_PPV5073N	PBTA	Atypical Teratoid Rhabdoid Tumor	RNA-Seq	Initial CNS Tumor
 PT_P5N77DTV	BS_PPVW1VVG	PBTA	Ewing sarcoma	Targeted Sequencing	Primary Tumor
+PT_RGX23JFP	BS_PQ6QEVE8	PBTA	Ganglioglioma	RNA-Seq	Progressive
 PT_R0M1QBY4	BS_PQ7CQFYR	PBTA	Ganglioglioma	RNA-Seq	Initial CNS Tumor
 PT_9W4WTVFZ	BS_PQVTB6BB	PBTA	High-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_FCYM09DV	BS_PQY28YXA	PBTA	Oligodendroglioma	RNA-Seq	Initial CNS Tumor
@@ -2150,7 +2162,6 @@ PT_X82W2SGQ	BS_PWG8GF2F	PBTA	Low-grade glioma	Targeted Sequencing	Initial CNS Tu
 PT_1B1Z7BRQ	BS_PXCPK5XS	PBTA	High-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_0QABV2YR	BS_PXCVAA4S	PBTA	Low-grade glioma	Targeted Sequencing	Primary Tumor
 PT_91PDAFH0	BS_PXES4SXS	PBTA	High-grade glioma	Targeted Sequencing	Primary Tumor
-PT_YHJ3TP9X	BS_PZAZJ0BZ	DGD	Other tumor	Targeted Sequencing	Progressive
 PT_NYX525AA	BS_PZHAT1FM	DGD	T Acute Lymphoblastic Leukemia/Lymphoma	Targeted Sequencing	Primary Tumor
 PT_0MJEAART	BS_PZVHMSYN	PBTA	Diffuse midline glioma	RNA-Seq	Deceased
 PT_BNME8PG4	BS_Q06J3RYW	PBTA	High-grade glioma	RNA-Seq	Initial CNS Tumor
@@ -2192,59 +2203,58 @@ PT_VKRWCBA2	BS_QGKEP3KB	PBTA	Diffuse midline glioma	RNA-Seq	Initial CNS Tumor
 PT_DPZ9A6FP	BS_QGPZ6RJ2	DGD	B Acute Lymphoblastic Leukemia/Lymphoma	Targeted Sequencing	Primary Tumor
 PT_713K0PC1	BS_QH0VYVJK	PBTA	Diffuse hemispheric glioma	RNA-Seq	Initial CNS Tumor
 PT_JQ45JK94	BS_QH82PBMB	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
-PT_23NZGSRJ	BS_QHESEF9K	PBTA	Medulloblastoma	RNA-Seq	Deceased
 PT_GV80KRK3	BS_QHRJ66M0	PBTA	Schwannoma	RNA-Seq	Initial CNS Tumor
+PT_NESAQHB1	BS_QHS3V0GP	PBTA	CNS neuroblastoma	RNA-Seq	Initial CNS Tumor
 PT_GP0TDJHW	BS_QHY302E8	PBTA	High-grade glioma	RNA-Seq	Initial CNS Tumor
 PATLKI	BS_QJ3XB7XZ	GMKF	Ganglioneuroblastoma	RNA-Seq	Primary Tumor
 PT_GSS468PJ	BS_QK85RWGK	PBTA	Low-grade glioma	Targeted Sequencing	Initial CNS Tumor
-PT_8VRZRZ7R	BS_QKT3TJVK	PBTA	CNS Embryonal tumor	RNA-Seq	Initial CNS Tumor
 PT_8MWV088Q	BS_QM7PZJFZ	PBTA	Atypical Teratoid Rhabdoid Tumor	RNA-Seq	Deceased
 PAVIAZ	BS_QM9CBE54	GMKF	Ganglioneuroblastoma	RNA-Seq	Primary Tumor
 PT_GR02DP0Q	BS_QMBS32Y2	PBTA	High-grade glioma	RNA-Seq	Progressive
-PT_773ZPTEB	BS_QMNH45Q2	PBTA	Low-grade glioma	RNA-Seq	Progressive
 PT_17WDKFB3	BS_QN5YPCRG	DGD	B Acute Lymphoblastic Leukemia/Lymphoma	Targeted Sequencing	Recurrence
 PT_DRVY2FQQ	BS_QNE4NG2X	PBTA	Oligodendroglioma	RNA-Seq	Recurrence
 PT_RQ58PVSA	BS_QNN4GD08	DGD	B Acute Lymphoblastic Leukemia/Lymphoma	Targeted Sequencing	Recurrence
 PT_CSKHQB16	BS_QNNX91SM	PBTA	Diffuse midline glioma	RNA-Seq	Initial CNS Tumor
 PT_CZRDBM1Q	BS_QPPPGYP4	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
 PT_JAS80YH7	BS_QQ18PB43	DGD	Non-Hodgkin Lymphoma	Targeted Sequencing	Primary Tumor
+PT_GWD2Z5AM	BS_QQ19J2T7	PBTA	Medulloblastoma	Targeted Sequencing	Initial CNS Tumor
 PT_T06GNH71	BS_QQE8MWWV	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
+PT_GTHZF21E	BS_QQEAVBCP	PBTA	Diffuse midline glioma	RNA-Seq	Deceased
 PT_24DDXEB5	BS_QRDT19KS	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
 PT_DV8XECKA	BS_QRJX9QWS	PBTA	Teratoma	RNA-Seq	Initial CNS Tumor
 PT_B5VQ16GW	BS_QRNSKFMS	PBTA	Low-grade glioma	RNA-Seq	Progressive
 PASKRS	BS_QS2NKZW3	GMKF	Neuroblastoma	RNA-Seq	Primary Tumor
+PT_E99F32RF	BS_QS5BGW2P	PBTA	High-grade glioma	RNA-Seq	Deceased
 PT_PTDWX0NK	BS_QSHWHAKA	DGD	Acute Lymphoblastic Leukemia	Targeted Sequencing	Primary Tumor
 PT_G8NZAPDQ	BS_QSTKDM1Q	DGD	Acute Lymphoblastic Leukemia	Targeted Sequencing	Primary Tumor
-PT_NESAQHB1	BS_QT3NZ2YZ	PBTA	CNS neuroblastoma	RNA-Seq	Initial CNS Tumor
 PT_JTWBNX91	BS_QTMN8HYC	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_ZD9AYB6F	BS_QTSXW7DA	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_T6H5RWH5	BS_QV09SGSJ	PBTA	Oligodendroglioma	RNA-Seq	Recurrence
 PT_CWD717Q0	BS_QV51J756	PBTA	Ganglioglioma	RNA-Seq	Initial CNS Tumor
 PT_KBTB43XV	BS_QVY9F9DF	DGD	Pancreatoblastoma	Targeted Sequencing	Primary Tumor
+PT_7M2PGCBV	BS_QW60M0FE	PBTA	Meningioma	RNA-Seq	Initial CNS Tumor
 PT_00G007DM	BS_QWNBZ9RJ	PBTA	Embryonal tumor with multilayer rosettes	RNA-Seq	Initial CNS Tumor
 PT_GD2XQW0A	BS_QWNNFXHA	PBTA	NA	RNA-Seq	Initial CNS Tumor
-PT_1H2REHT2	BS_QWTE1CWR	PBTA	High-grade glioma	RNA-Seq	Progressive
 PT_XRQHMBHB	BS_QX12J6W1	PBTA	Atypical Teratoid Rhabdoid Tumor	RNA-Seq	Initial CNS Tumor
+PT_7HEDWKTM	BS_QX5KC0SM	PBTA	Chordoma	RNA-Seq	Recurrence
 PT_K1DYBZWT	BS_QXANSKGH	DGD	NA	Targeted Sequencing	Unknown
 PT_RM5S859Q	BS_QXKRN6CR	PBTA	Ependymoma	RNA-Seq	Initial CNS Tumor
 PT_CRTJW8WQ	BS_QY2G1JZJ	PBTA	Diffuse midline glioma	RNA-Seq	Initial CNS Tumor
-PT_B2KF59PQ	BS_QYA4TQXX	PBTA	Diffuse hemispheric glioma	RNA-Seq	Deceased
 PT_Z98NR1YQ	BS_QYP4GD7N	PBTA	Atypical Teratoid Rhabdoid Tumor	RNA-Seq	Initial CNS Tumor
 PT_HAE2QEEJ	BS_QYP560VG	DGD	Acute Myeloid Leukemia	Targeted Sequencing	Primary Tumor
 PT_QBAA2E23	BS_QZAR0AB5	PBTA	Ependymoma	RNA-Seq	Recurrence
-PT_25Z2NX27	BS_QZFEB94Q	PBTA	NA	RNA-Seq	Progressive
 PT_9GPYYYB2	BS_R03J6WRV	PBTA	Hemangioblastoma	RNA-Seq	Initial CNS Tumor
 PT_VA5BWB5M	BS_R0CP86BW	DGD	B Acute Lymphoblastic Leukemia/Lymphoma	Targeted Sequencing	Recurrence
 PT_J0SZ1SX5	BS_R13X6TMW	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_1C778V42	BS_R1ESEEXA	DGD	Acute Lymphoblastic Leukemia	Targeted Sequencing	Recurrence
 PT_1R17GM0X	BS_R1GPXN7C	DGD	Sarcoma	Targeted Sequencing	Primary Tumor
-PT_S00ZN7V3	BS_R1YSS0S2	PBTA	Other tumor	Targeted Sequencing	Primary Tumor
 PAVLFB	BS_R232Y3SW	GMKF	Neuroblastoma	RNA-Seq	Primary Tumor
 PT_JPWVCTAJ	BS_R244Z0WX	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_2V5GJG0F	BS_R3AJB6VS	PBTA	Low-grade glioma	RNA-Seq	Progressive
 PT_JVCZXNA8	BS_R3NQ3P9S	PBTA	Low-grade glioma	Targeted Sequencing	Initial CNS Tumor
 PT_26V72ZXB	BS_R439VVPK	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
 PT_NBSRQAMS	BS_R4Y180DM	PBTA	Ewing sarcoma	RNA-Seq	Initial CNS Tumor
+PT_KJJM3G90	BS_R5BC671C	DGD	B Acute Lymphoblastic Leukemia/Lymphoma	Targeted Sequencing	Recurrence
 PT_HERXR7FX	BS_R5JQE0VJ	PBTA	High-grade glioma	RNA-Seq	Recurrence
 PT_C2D4JXS1	BS_R5SNFB5B	PBTA	High-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_7JQ24F35	BS_R634WKN7	PBTA	Subependymal Giant Cell Astrocytoma	RNA-Seq	Initial CNS Tumor
@@ -2259,7 +2269,7 @@ PT_HVCRDJ95	BS_R91DDK9A	DGD	Neuroblastoma	Targeted Sequencing	Progressive
 PT_Q9VRRAR8	BS_R98ZGVVW	PBTA	Oligodendroglioma	RNA-Seq	Primary Tumor
 PT_1YQH5NSH	BS_R9B92M75	PBTA	Diffuse midline glioma	RNA-Seq	Initial CNS Tumor
 PT_WW0M48CT	BS_R9CKW9DY	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
-PT_HXV713W6	BS_RAQFEB0S	PBTA	Low-grade glioma	RNA-Seq	Recurrence
+PT_7TD59X9Q	BS_RA21M31T	DGD	Other tumor	Targeted Sequencing	NA
 PT_56SWR1FM	BS_RARBBY7C	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_A9YAZJNN	BS_RB2S0KDF	PBTA	Meningioma	RNA-Seq	Recurrence
 PT_XB59JD00	BS_RB6E2DP5	PBTA	Low-grade glioma	Targeted Sequencing	Initial CNS Tumor
@@ -2276,13 +2286,11 @@ PT_TJ74G94K	BS_RDBNX7YJ	PBTA	Oligodendroglioma	RNA-Seq	Recurrence
 PT_C0ME1J0G	BS_REF8ARH1	PBTA	Schwannoma	RNA-Seq	Initial CNS Tumor
 PASCGM	BS_REGK1PS6	GMKF	Neuroblastoma	RNA-Seq	Primary Tumor
 PT_RWF4AB4X	BS_REVS37G8	PBTA	Atypical Teratoid Rhabdoid Tumor	RNA-Seq	Initial CNS Tumor
-PT_E3Y5BBSF	BS_RFMQ7T0T	PBTA	Adamantinomatous Craniopharyngioma	RNA-Seq	Recurrence
 PT_3A2Q62RD	BS_RGPSEMHC	PBTA	Ependymoma	RNA-Seq	Initial CNS Tumor
 PT_WH5PD8ZK	BS_RGQH7K0C	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
 PT_4EDBZRM2	BS_RGSMX7QD	PBTA	Ganglioglioma	RNA-Seq	Initial CNS Tumor
 PT_HV10JGD2	BS_RHAWQJ48	PBTA	Diffuse midline glioma	RNA-Seq	Initial CNS Tumor
 PT_JN3EN2HR	BS_RHD7XPNP	PBTA	Ependymoma	RNA-Seq	Initial CNS Tumor
-PT_GWD2Z5AM	BS_RHGGT9GR	PBTA	Medulloblastoma	Targeted Sequencing	Primary Tumor
 PT_2KN2TFJP	BS_RHM60031	PBTA	High-grade glioma	RNA-Seq	Deceased
 PT_G5MWV2WW	BS_RHP4DGQH	PBTA	Meningioma	Targeted Sequencing	Second Malignancy
 PT_6VD8J6FB	BS_RJC3WDD6	PBTA	Diffuse hemispheric glioma	RNA-Seq	Initial CNS Tumor
@@ -2303,15 +2311,15 @@ PT_WS6JY9KY	BS_RPJ1EPHA	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_DDMD7JFV	BS_RPKA4GF9	PBTA	Ganglioglioma	RNA-Seq	Initial CNS Tumor
 PT_8S943DXT	BS_RPMPW9QA	PBTA	Choroid plexus tumor	RNA-Seq	Initial CNS Tumor
 PT_FH7XEKS2	BS_RPZQQM2D	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
-PT_7HEDWKTM	BS_RQ1G6WAK	PBTA	Chordoma	RNA-Seq	Recurrence
 PT_N17MK63X	BS_RQ4TNF1G	PBTA	Ewing sarcoma	Targeted Sequencing	Primary Tumor
 PT_0BR64M1A	BS_RQ632JMP	DGD	T Acute Lymphoblastic Leukemia/Lymphoma	Targeted Sequencing	Recurrence
 PT_MMT47BS8	BS_RQDR76G2	DGD	B Acute Lymphoblastic Leukemia/Lymphoma	Targeted Sequencing	Primary Tumor
+PT_2E552BAR	BS_RQSKD7PN	PBTA	Neurofibroma/Plexiform	RNA-Seq	Initial CNS Tumor
 PT_EWNAWYKB	BS_RQTTCJ29	PBTA	High-grade glioma	RNA-Seq	Recurrence
 PT_TVB2PAPK	BS_RQV24SXY	PBTA	Ewing sarcoma	Targeted Sequencing	Recurrence
-PT_DTP4MMRA	BS_RR12T74P	PBTA	Schwannoma	RNA-Seq	Initial CNS Tumor
 PT_FXPJM0MW	BS_RRAEQZ97	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_MZPW2BAD	BS_RSQJANXC	PBTA	Ewing sarcoma	Targeted Sequencing	Primary Tumor
+PT_GR8P8NY5	BS_RSRPX3S8	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
 PT_0Q0CX0GS	BS_RSTH763S	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
 PT_4W0BP7F3	BS_RTCK8BGN	PBTA	Atypical Teratoid Rhabdoid Tumor	Targeted Sequencing	Initial CNS Tumor
 PT_HGHV85PZ	BS_RVSEDNJ4	PBTA	Ganglioglioma	RNA-Seq	Initial CNS Tumor
@@ -2321,7 +2329,9 @@ PT_D19XT3GV	BS_RWZRY9CF	DGD	Neuroblastoma	Targeted Sequencing	Primary Tumor
 PT_4XB3YTJM	BS_RX1YTZ7F	PBTA	Diffuse midline glioma	RNA-Seq	Initial CNS Tumor
 PT_NBY8PZR9	BS_RX4JBBA3	PBTA	CNS Embryonal tumor	Targeted Sequencing	Initial CNS Tumor
 PT_VPAXYBS7	BS_RX8WXX35	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
+PT_PR4YBBH3	BS_RXN5T5YT	PBTA	Diffuse midline glioma	RNA-Seq	Initial CNS Tumor
 PT_G9XKWA3N	BS_RYRWBV7K	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
+PT_E3WNEDD4	BS_RYW3WZJP	PBTA	Diffuse midline glioma	RNA-Seq	Deceased
 PT_DH968NQY	BS_RYZG8SPC	PBTA	Pilocytic astrocytoma	RNA-Seq	Initial CNS Tumor
 PT_K1YK24PP	BS_RZBFH1QF	PBTA	Diffuse midline glioma	RNA-Seq	Deceased
 PASZTC	BS_RZEEJETF	GMKF	Neuroblastoma	RNA-Seq	Primary Tumor
@@ -2337,11 +2347,11 @@ PT_BRTVGGRK	BS_S1M423AB	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
 PT_VC7WZMC4	BS_S1W53RNW	PBTA	Adamantinomatous Craniopharyngioma	RNA-Seq	Initial CNS Tumor
 PT_DJG9RV4E	BS_S20SP0WW	PBTA	Pleomorphic xanthoastrocytoma	RNA-Seq	Initial CNS Tumor
 PT_4A2H0KNR	BS_S2TA8R29	PBTA	Infant-type hemispheric glioma	RNA-Seq	Recurrence
+PT_PAPEQ0T0	BS_S2XGY5RN	PBTA	Ependymoma	Targeted Sequencing	Initial CNS Tumor
 PT_FVSWA46N	BS_S2Z0KJSX	PBTA	Choroid plexus tumor	RNA-Seq	Initial CNS Tumor
 PATTHB	BS_S32M2YTY	GMKF	Neuroblastoma	RNA-Seq	Primary Tumor
 PT_QWN0G1GH	BS_S3C2PZAH	PBTA	High-grade glioma	RNA-Seq	Deceased
 PT_R0R6VWX9	BS_S3MET0JZ	PBTA	Diffuse midline glioma	RNA-Seq	Initial CNS Tumor
-PT_S2SQJVGK	BS_S458NMKH	PBTA	Low-grade glioma	RNA-Seq	Recurrence
 PT_Y572BRC1	BS_S4V9E1XJ	PBTA	Low-grade glioma	RNA-Seq	Progressive
 PATZRF	BS_S4WH99C9	GMKF	Neuroblastoma	RNA-Seq	Primary Tumor
 PT_SR10X0ZS	BS_S4XFX5PP	DGD	Other tumor	Targeted Sequencing	Primary Tumor
@@ -2352,10 +2362,10 @@ PT_858H7ABM	BS_S5P8VTN5	PBTA	Diffuse midline glioma	RNA-Seq	Recurrence
 PT_5JA1N2H4	BS_S69QZAJR	PBTA	Medulloblastoma	RNA-Seq	Deceased
 PT_2A5QN7QS	BS_S6B9DVNS	PBTA	Diffuse hemispheric glioma	RNA-Seq	Initial CNS Tumor
 PT_VTF65Y63	BS_S6NJRR5W	PBTA	Craniopharyngioma	RNA-Seq	Initial CNS Tumor
-PT_37B5JRP1	BS_S6S7SK3P	PBTA	High-grade glioma	RNA-Seq	Deceased
 PT_E6FTW238	BS_S71RJ8DH	PBTA	Atypical Teratoid Rhabdoid Tumor	RNA-Seq	Initial CNS Tumor
 PT_BXXZE0CQ	BS_S7CZY2CH	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_PQZ6YE0F	BS_S8DHNDQ3	DGD	T Acute Lymphoblastic Leukemia/Lymphoma	Targeted Sequencing	Primary Tumor
+PT_YJY2QXDM	BS_S8J3E922	PBTA	Chordoma	RNA-Seq	Metastatic
 PT_M2408655	BS_S8K878T3	PBTA	High-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_2AR4JX4X	BS_S8Q50YS3	PBTA	Low-grade glioma	Targeted Sequencing	Progressive
 PT_B2YR3TEH	BS_S8ZE9VMN	PBTA	High-grade glioma	RNA-Seq	Initial CNS Tumor
@@ -2369,9 +2379,7 @@ PT_FF6DKXY8	BS_SBJW9VJQ	DGD	Other tumor	Targeted Sequencing	Progressive
 PT_1608FN5A	BS_SBMAM00V	PBTA	High-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_C9AY9KQF	BS_SBMCD7XZ	PBTA	High-grade glioma	RNA-Seq	Progressive
 PT_CMWKP37V	BS_SBXT7XCB	DGD	Acute Myeloid Leukemia	Targeted Sequencing	Primary Tumor
-PT_HFQNKP5X	BS_SC3JDTD9	PBTA	Chordoma	RNA-Seq	Deceased
 PT_9WSN93D0	BS_SD0EMK7Y	PBTA	Diffuse midline glioma	RNA-Seq	Recurrence
-PT_0DWRY9ZX	BS_SD4SNCCX	PBTA	Medulloblastoma	RNA-Seq	Recurrence
 PT_TPDB1WC8	BS_SD8YBRBR	PBTA	High-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_EW604JB3	BS_SDA4RMMG	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_3KWSRWZN	BS_SDCNP7MW	PBTA	Ependymoma	RNA-Seq	Initial CNS Tumor
@@ -2382,16 +2390,17 @@ PT_YDX86YCT	BS_SFA8WXGH	PBTA	Low-grade glioma	Targeted Sequencing	Initial CNS Tu
 PT_409Y4N1N	BS_SFKZSJN1	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_DPVW4M1W	BS_SFRQXM76	PBTA	Sarcoma	RNA-Seq	Recurrence
 PT_M1PAR2KC	BS_SH2S6SFN	PBTA	Low-grade glioma	RNA-Seq	Recurrence
+PT_Z4BF2NSB	BS_SHJA4MR0	PBTA	High-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_TPSMT960	BS_SHMC4902	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_KPRN3JFV	BS_SJ0HXCD0	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_SX0ARY23	BS_SJ1KMHXH	DGD	Thyroid Gland Papillary Carcinoma	Targeted Sequencing	Primary Tumor
 PT_E1PVSFZR	BS_SJVTZ5TH	PBTA	Diffuse midline glioma	RNA-Seq	Initial CNS Tumor
 PT_D1WJ3BJX	BS_SKGJ5SY9	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
+PT_MKR211TP	BS_SKT393YF	DGD	Rhabdomyosarcoma	Targeted Sequencing	Progressive
 PAUCRL	BS_SM1QE9FJ	GMKF	Ganglioneuroblastoma	RNA-Seq	Primary Tumor
 PT_5KP2E0DS	BS_SM8VQFPD	PBTA	Dysembryoplastic neuroepithelial tumor	RNA-Seq	Initial CNS Tumor
 PT_DA92GG3W	BS_SMWQR2F1	PBTA	Diffuse midline glioma	RNA-Seq	Deceased
 PT_7JVFXTXN	BS_SN2V78VG	PBTA	Choroid plexus tumor	Targeted Sequencing	Initial CNS Tumor
-PT_Y2XW17WA	BS_SN335SXN	DGD	Rhabdomyosarcoma	Targeted Sequencing	Recurrence
 PT_D7FS86D8	BS_SN3HBR1A	PBTA	NA	RNA-Seq	Initial CNS Tumor
 PT_QMR7WBJY	BS_SNPDF68H	PBTA	Ewing sarcoma	Targeted Sequencing	Initial CNS Tumor
 PT_3E11RE96	BS_SNQ9QFPA	PBTA	Atypical Teratoid Rhabdoid Tumor	RNA-Seq	Recurrence
@@ -2412,11 +2421,10 @@ PT_FH0TD11J	BS_SSDK1WW1	PBTA	Adamantinomatous Craniopharyngioma	RNA-Seq	Recurren
 PT_ZF7HAG26	BS_SSQ9XHFM	DGD	T Acute Lymphoblastic Leukemia/Lymphoma	Targeted Sequencing	Primary Tumor
 PT_504RJTMZ	BS_ST8N3JBX	PBTA	NA	RNA-Seq	Initial CNS Tumor
 PATWPL	BS_STTGK8V4	GMKF	Neuroblastoma	RNA-Seq	Primary Tumor
+PT_2CA9MM6W	BS_STX3V5MF	DGD	Thyroid Gland Papillary Carcinoma	Targeted Sequencing	Primary Tumor
 PT_765TC2XG	BS_SV3YAAC1	PBTA	Ependymoma	RNA-Seq	Initial CNS Tumor
-PT_DY2GNA83	BS_SVAPR74G	PBTA	Medulloblastoma	RNA-Seq	Deceased
 PT_D6AJHDST	BS_SVBQN72V	PBTA	Ependymoma	RNA-Seq	Progressive
 PT_47P00K19	BS_SVJ44SYP	DGD	B Acute Lymphoblastic Leukemia/Lymphoma	Targeted Sequencing	Primary Tumor
-PT_Y9MZ7486	BS_SVMQ9B7G	DGD	Non-Hodgkin Lymphoma	Targeted Sequencing	Primary Tumor
 PT_70PYRWHD	BS_SVZAHSTS	DGD	Non-Hodgkin Lymphoma	Targeted Sequencing	Recurrence
 PT_8THZRP0B	BS_SW8C9Y5Y	PBTA	Ganglioglioma	RNA-Seq	Initial CNS Tumor
 PT_9Z1FS69W	BS_SW9Z10F9	PBTA	Diffuse midline glioma	RNA-Seq	Initial CNS Tumor
@@ -2447,12 +2455,14 @@ PT_G6ZR8BCV	BS_T2DG8VFJ	PBTA	Low-grade glioma	Targeted Sequencing	Primary Tumor
 PT_1FQFJ0V1	BS_T2F48Z4E	PBTA	High-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_6VJ5PNKS	BS_T2QPMZCM	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_48WWMAAG	BS_T2X8ZD79	PBTA	Glial-neuronal tumor NOS	RNA-Seq	Initial CNS Tumor
+PT_JSFBMK5V	BS_T3DGY9J9	PBTA	Diffuse midline glioma	RNA-Seq	Initial CNS Tumor
 PT_KMHGNCNR	BS_T3H5AY8A	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_4MQT24P4	BS_T3ZJ9R2G	PBTA	Pineoblastoma	RNA-Seq	Initial CNS Tumor
 PT_8XZY6MM1	BS_T4JFN54G	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PASVYV	BS_T4KS08ND	GMKF	Neuroblastoma	RNA-Seq	Primary Tumor
 PT_N9KYV4WB	BS_T4P3J13C	PBTA	Ependymoma	RNA-Seq	Initial CNS Tumor
 PT_VBNP6JFB	BS_T55Y4Z0Y	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
+PT_CWXSP19D	BS_T5AP9EEQ	PBTA	Schwannoma	RNA-Seq	Initial CNS Tumor
 PT_YDFPMXAR	BS_T5P5ME9M	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_7B12XVM8	BS_T79MD3XT	DGD	Other tumor	Targeted Sequencing	NA
 PT_1GPWWDY5	BS_T7A0SJ3C	PBTA	Medulloblastoma	Targeted Sequencing	Initial CNS Tumor
@@ -2464,7 +2474,6 @@ PT_PZCA1VVR	BS_TA4657N3	PBTA	Craniopharyngioma	RNA-Seq	Initial CNS Tumor
 PT_WWZWD4KC	BS_TA4JQD4N	PBTA	Adamantinomatous Craniopharyngioma	RNA-Seq	Progressive
 PT_B7QRTN72	BS_TA9WP4TH	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
 PT_ZQ8P8ZW6	BS_TAFN4EGV	DGD	NA	Targeted Sequencing	Initial CNS Tumor
-PT_KCTZZA3G	BS_TAHV8N04	PBTA	Neurofibroma/Plexiform	RNA-Seq	Initial CNS Tumor
 PT_4HXYZQRX	BS_TAPTEH4M	DGD	Other tumor	Targeted Sequencing	Primary Tumor
 PT_7Z0FF6A2	BS_TAQ6HBJH	PBTA	Medulloblastoma	Targeted Sequencing	Initial CNS Tumor
 PT_FBP5QAT5	BS_TASG32Z2	PBTA	Diffuse midline glioma	RNA-Seq	Deceased
@@ -2473,7 +2482,6 @@ PT_335D5F73	BS_TBBZ93A5	PBTA	Atypical Teratoid Rhabdoid Tumor	RNA-Seq	Initial CN
 PT_625X34JX	BS_TBWYAFSM	PBTA	Ependymoma	RNA-Seq	Initial CNS Tumor
 PT_W17NV5YG	BS_TCGEZJ5F	PBTA	Ependymoma	RNA-Seq	Initial CNS Tumor
 PT_5JGZ9DZK	BS_TCKB3MAA	PBTA	Pilocytic astrocytoma	Targeted Sequencing	Initial CNS Tumor
-PT_TP6GS00H	BS_TCWW2GSK	PBTA	Ependymoma	RNA-Seq	Progressive
 PT_MRTHX2AQ	BS_TD1ZEQ7R	PBTA	Neuroblastoma	RNA-Seq	Recurrence
 PT_GYJ97915	BS_TDEFAPNH	PBTA	Dysembryoplastic neuroepithelial tumor	RNA-Seq	Initial CNS Tumor
 PT_D9HXS4CK	BS_TDJXQBVY	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
@@ -2492,12 +2500,11 @@ PT_M0FVZ88D	BS_THSPSG2Z	PBTA	Meningioma	RNA-Seq	Initial CNS Tumor
 PT_NV0P0JJQ	BS_TJE4C6TD	DGD	Germ Cell Tumor	Targeted Sequencing	Primary Tumor
 PT_TG2YJS5J	BS_TK4YJ5AM	DGD	Other tumor	Targeted Sequencing	Primary Tumor
 PT_VXPY9VFS	BS_TKRBY7W3	DGD	Hodgkin's lymphoma	Targeted Sequencing	Primary Tumor
-PT_59D00MBQ	BS_TM9MH0RP	PBTA	Diffuse midline glioma	RNA-Seq	Initial CNS Tumor
-PT_EF5W4PS6	BS_TMPT731C	DGD	Other tumor	Targeted Sequencing	Unknown
 PT_8FWP7BR3	BS_TMTV769C	PBTA	Low-grade glioma	RNA-Seq	Progressive
 PT_4N0FTRQS	BS_TNDYEP8Z	PBTA	Adamantinomatous Craniopharyngioma	RNA-Seq	Initial CNS Tumor
 PT_6EE8PH5C	BS_TNFDFFR2	DGD	B Acute Lymphoblastic Leukemia/Lymphoma	Targeted Sequencing	Primary Tumor
 PT_S8E3281G	BS_TNRHHYNC	PBTA	Ependymoma	RNA-Seq	Initial CNS Tumor
+PT_GBCZ0RW3	BS_TPB6WVF4	PBTA	High-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_0Q2T0YRJ	BS_TPEY8YYD	PBTA	Diffuse intrinsic pontine glioma	Targeted Sequencing	Initial CNS Tumor
 PT_9T0WBKS6	BS_TPFF7BZ1	DGD	B Acute Lymphoblastic Leukemia/Lymphoma	Targeted Sequencing	Recurrence
 PT_M7NFAC5G	BS_TQ5QHR17	PBTA	Neurofibroma/Plexiform	RNA-Seq	Initial CNS Tumor
@@ -2508,7 +2515,6 @@ PT_RA6AGBA7	BS_TRKH2SPE	PBTA	Diffuse midline glioma	RNA-Seq	Progressive
 PT_9PDE9KSB	BS_TRPXB3AV	PBTA	Diffuse hemispheric glioma	RNA-Seq	Initial CNS Tumor
 PT_5HNCDHCC	BS_TRRKCR9K	PBTA	Medulloblastoma	Targeted Sequencing	Initial CNS Tumor
 PT_8EX2R1RB	BS_TRZZRYKF	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
-PT_J5510ETN	BS_TSCFX6JB	PBTA	Low-grade glioma	Targeted Sequencing	Initial CNS Tumor
 PT_DF18YV38	BS_TSNBH5A6	DGD	Neuroblastoma	Targeted Sequencing	Primary Tumor
 PT_DYHXJR7B	BS_TSNQ2YJM	DGD	T Acute Lymphoblastic Leukemia/Lymphoma	Targeted Sequencing	Primary Tumor
 PT_HF7GAGP1	BS_TSZAGM8S	DGD	Thyroid Gland Papillary Carcinoma	Targeted Sequencing	Primary Tumor
@@ -2529,18 +2535,15 @@ PT_H876VB6R	BS_TXY8QYWA	PBTA	Ependymoma	RNA-Seq	Initial CNS Tumor
 PT_VWZZTK38	BS_TXZ7KHTQ	PBTA	Diffuse midline glioma	RNA-Seq	Initial CNS Tumor
 PT_NV584F7Q	BS_TYAYZ9ZW	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
 PT_VAW7C1MR	BS_TYJ3YME9	PBTA	Choroid plexus tumor	Targeted Sequencing	Initial CNS Tumor
-PT_EYWDFKA7	BS_TYKJ8G2G	PBTA	Schwannoma	RNA-Seq	Initial CNS Tumor
 PT_7Y81E8DQ	BS_TYQ0N4YP	PBTA	Oligodendroglioma	RNA-Seq	Primary Tumor
 PT_81D172ZP	BS_TYT9RGC3	PBTA	Low-grade glioma	Targeted Sequencing	Initial CNS Tumor
 PT_8SDJXNFR	BS_TZ5D0A7R	PBTA	Ependymoma	RNA-Seq	Recurrence
 PT_RFB07MZS	BS_TZVFR600	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
 PT_SD4RJ57T	BS_V0DQFC75	PBTA	Diffuse midline glioma	RNA-Seq	Deceased
 PT_8KSGR8MY	BS_V0JFAS12	PBTA	Oligodendroglioma	RNA-Seq	Initial CNS Tumor
-PT_MGZXMQD8	BS_V0JZNNJK	PBTA	Low-grade glioma	Targeted Sequencing	Primary Tumor
 PT_X8VK65XW	BS_V0KZGRAF	DGD	B Acute Lymphoblastic Leukemia/Lymphoma	Targeted Sequencing	Primary Tumor
 PT_1HSDA31B	BS_V11VZZH8	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_9TPW6850	BS_V17TP9SY	PBTA	Low-grade glioma	Targeted Sequencing	Initial CNS Tumor
-PT_BX4BBRRM	BS_V1B42JPX	PBTA	Pineoblastoma	Targeted Sequencing	Primary Tumor
 PT_KZG2CZ95	BS_V1J03963	PBTA	Ganglioglioma	RNA-Seq	Recurrence
 PT_5ZPPR06P	BS_V1Q5A9B1	PBTA	Neuroblastoma	Targeted Sequencing	Initial CNS Tumor
 PT_6DZB4WYH	BS_V1WWA3S9	PBTA	Low-grade glioma	Targeted Sequencing	Initial CNS Tumor
@@ -2549,6 +2552,7 @@ PT_CRWTNE04	BS_V33RCK1Y	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_AYSD9P2X	BS_V36N1NAN	DGD	B Acute Lymphoblastic Leukemia/Lymphoma	Targeted Sequencing	Primary Tumor
 PT_P9RT6693	BS_V3REENH9	PBTA	Low-grade glioma	RNA-Seq	Recurrence
 PT_PF9EC93Q	BS_V3Z3DB4N	PBTA	High-grade glioma	RNA-Seq	Initial CNS Tumor
+PT_H6MHKR2J	BS_V42WKCSW	PBTA	Ewing sarcoma	Targeted Sequencing	Primary Tumor
 PT_ME32NQFX	BS_V4XCTG09	PBTA	Ganglioglioma	RNA-Seq	Initial CNS Tumor
 PT_VKWM4K0H	BS_V553RK0Y	DGD	Thyroid Gland Papillary Carcinoma	Targeted Sequencing	Progressive
 PT_PPPQFTDV	BS_V558NW3Q	PBTA	Diffuse midline glioma	RNA-Seq	Initial CNS Tumor
@@ -2569,19 +2573,19 @@ PT_N9CGVG02	BS_V89HGTET	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_Y5YHX20Q	BS_V8AE965P	DGD	Neuroblastoma	Targeted Sequencing	Primary Tumor
 PT_M72FHJXN	BS_V8QWBVS3	PBTA	Diffuse midline glioma	RNA-Seq	Deceased
 PT_CKQZT20G	BS_V92ZMBXX	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
+PT_6ZENTV3N	BS_V943K59V	PBTA	Chordoma	RNA-Seq	Primary Tumor
 PT_CTSQ5FHH	BS_V9HVBBDW	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
 PT_2ZTXV44P	BS_VA5T4KAA	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
 PT_GH27VJBD	BS_VAAHBH60	PBTA	Ependymoma	RNA-Seq	Progressive
 PT_6FYZ0GSV	BS_VAGFAS9X	PBTA	Diffuse midline glioma	Targeted Sequencing	Progressive
-PT_W3FSA7NH	BS_VARR255N	PBTA	Low-grade glioma	RNA-Seq	Progressive
 PT_W5T878YK	BS_VBEY9DVY	PBTA	Low-grade glioma	RNA-Seq	Progressive
 PT_G2CH3Z17	BS_VBFKFYAP	PBTA	Craniopharyngioma	RNA-Seq	Initial CNS Tumor
-PT_84211MPY	BS_VBHXJ9M6	DGD	Acute Myeloid Leukemia	Targeted Sequencing	Recurrence
 PT_EA50EF17	BS_VBMRQK4F	PBTA	Diffuse midline glioma	RNA-Seq	Initial CNS Tumor
 PT_CCZRN7A3	BS_VCKWSMTA	PBTA	Low-grade glioma	Targeted Sequencing	Initial CNS Tumor
 PT_XA8R9716	BS_VDFXXMEX	PBTA	Diffuse midline glioma	RNA-Seq	Deceased
 PT_6QPZ4NP2	BS_VF3NVT4G	PBTA	Diffuse midline glioma	RNA-Seq	Initial CNS Tumor
 PT_RGWRMYQ8	BS_VF45KTZ6	PBTA	Dysembryoplastic neuroepithelial tumor	Targeted Sequencing	Primary Tumor
+PT_JNEV57VK	BS_VF5XWFXD	PBTA	Diffuse midline glioma	RNA-Seq	Initial CNS Tumor
 PT_YJSMJHWR	BS_VFDXFG3N	PBTA	NA	RNA-Seq	Initial CNS Tumor
 PT_WHDR984G	BS_VGMFAP0G	DGD	Acute Myeloid Leukemia	Targeted Sequencing	Primary Tumor
 PT_V3NX1DWV	BS_VGQVV0M9	DGD	Acute Myeloid Leukemia	Targeted Sequencing	Primary Tumor
@@ -2598,6 +2602,7 @@ PT_ZM1JVWAZ	BS_VKH87DD2	PBTA	Diffuse midline glioma	RNA-Seq	Deceased
 PT_CCG84G7M	BS_VKHJG2B8	PBTA	High-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_Q7VXYJQ4	BS_VKPV2XKV	DGD	B Acute Lymphoblastic Leukemia/Lymphoma	Targeted Sequencing	Primary Tumor
 PT_V482NWB8	BS_VKYEM67A	PBTA	Diffuse midline glioma	RNA-Seq	Initial CNS Tumor
+PT_C6NDFST5	BS_VM548G8F	PBTA	Low-grade glioma	Targeted Sequencing	Initial CNS Tumor
 PT_5AF1501D	BS_VMEX27TN	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
 PT_WY8REZ3P	BS_VMMJYN8Z	PBTA	Ganglioglioma	RNA-Seq	Initial CNS Tumor
 PT_63F63QY0	BS_VMQMGSJY	PBTA	Diffuse midline glioma	RNA-Seq	Progressive
@@ -2605,18 +2610,19 @@ PT_F9F3E8YR	BS_VNE0ZPBS	PBTA	NA	RNA-Seq	Initial CNS Tumor
 PT_WYR1DVHX	BS_VNK9XYV9	PBTA	Adamantinomatous Craniopharyngioma	RNA-Seq	Initial CNS Tumor
 PAUNTY	BS_VNKT3ZZS	GMKF	Neuroblastoma	RNA-Seq	Primary Tumor
 PT_EB0D3BXG	BS_VNWKNRY4	PBTA	Neuroblastoma	RNA-Seq	Progressive
+PT_962TCBVR	BS_VP3C8WZT	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_YMN5GV47	BS_VP5Y45Z7	PBTA	Low-grade glioma	RNA-Seq	Progressive
 PT_STRDJQ01	BS_VPBMDMQX	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
 PT_WPYCXMDA	BS_VPMKHW9X	PBTA	Adamantinomatous Craniopharyngioma	RNA-Seq	Progressive
 PT_V5ASTHRH	BS_VPNXJE2S	PBTA	Mixed germ cell tumor	RNA-Seq	Progressive
 PT_H0PXZWJ6	BS_VQCCYTM5	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
+PT_6MWPJ96F	BS_VR7FR1NE	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PAUNZM	BS_VR7XMQZ3	GMKF	Neuroblastoma	RNA-Seq	Primary Tumor
+PT_HXV713W6	BS_VSSBS981	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_1NZGDP3P	BS_VT6C6N6K	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
 PT_MA0J8DSN	BS_VTJ9ESSV	PBTA	Dysembryoplastic neuroepithelial tumor	RNA-Seq	Initial CNS Tumor
-PT_TRZ1N1HQ	BS_VTYNWK05	PBTA	Low-grade glioma	RNA-Seq	Progressive
 PAUHXD	BS_VV8GRGZ6	GMKF	Neuroblastoma	RNA-Seq	Primary Tumor
 PT_7QKGGMKV	BS_VVFBW0YH	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
-PT_JV9G8MFD	BS_VVP8QQX8	PBTA	Atypical Teratoid Rhabdoid Tumor	RNA-Seq	Recurrence
 PT_Y76A7PBA	BS_VVTHDRBD	PBTA	High-grade glioma	RNA-Seq	Recurrence
 PT_3RTY57SF	BS_VW095SRR	PBTA	Low-grade glioma	Targeted Sequencing	Initial CNS Tumor
 PT_2YT37G8P	BS_VW85Q4XJ	PBTA	Low-grade glioma	RNA-Seq	Recurrence
@@ -2637,11 +2643,9 @@ PT_X9HAT268	BS_W1CJDP52	PBTA	Choroid plexus tumor	Targeted Sequencing	Initial CN
 PT_PMFS3A49	BS_W1EMBRBQ	DGD	Acute Lymphoblastic Leukemia	Targeted Sequencing	Primary Tumor
 PT_JEA0AEMZ	BS_W311713R	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
 PT_7TRGHZBK	BS_W36RZSFA	PBTA	Choroid plexus tumor	RNA-Seq	Initial CNS Tumor
-PT_2ECVKTTQ	BS_W3R88RFP	PBTA	Low-grade glioma	RNA-Seq	Second Malignancy
 PASFEU	BS_W3ZSVEVP	GMKF	Ganglioneuroblastoma	RNA-Seq	Primary Tumor
 PT_NGDW8WVP	BS_W41S7B55	PBTA	Hemangioblastoma	RNA-Seq	Initial CNS Tumor
 PT_XKVFVBY4	BS_W4DB5RP1	PBTA	Diffuse midline glioma	RNA-Seq	Deceased
-PT_EPW84DJW	BS_W4FR71ZE	PBTA	Chordoma	RNA-Seq	Progressive
 PT_2C63FJAM	BS_W4HGV6E7	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_H0Q5FCYW	BS_W4K462V7	PBTA	Ganglioneuroma	Targeted Sequencing	Initial CNS Tumor
 PT_YDGG20RS	BS_W568T9CS	PBTA	Ependymoma	RNA-Seq	Initial CNS Tumor
@@ -2656,10 +2660,12 @@ PT_C5FKRB1P	BS_W7MFJZ5A	PBTA	High-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_R6WWH1QX	BS_W80TJC27	PBTA	Ependymoma	RNA-Seq	Initial CNS Tumor
 PT_GKWWWJ0X	BS_W97QQYKQ	PBTA	Ganglioglioma	RNA-Seq	Recurrence
 PT_8RB3EKNP	BS_W9AT0MR7	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
+PT_3CHB9PK5	BS_W9N9844Q	PBTA	High-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_A7A7675G	BS_W9T00PGD	DGD	Acute Myeloid Leukemia	Targeted Sequencing	Primary Tumor
 PT_HGWCJDHV	BS_WAH4KKQ5	DGD	Neuroblastoma	Targeted Sequencing	Progressive
 PT_401GQ0VV	BS_WB015379	DGD	B Acute Lymphoblastic Leukemia/Lymphoma	Targeted Sequencing	Primary Tumor
 PT_QRCCWCJ1	BS_WB8RDACP	DGD	Other tumor	Targeted Sequencing	NA
+PT_394ZA6P7	BS_WBPTY8NH	PBTA	High-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_CQS4V67V	BS_WBVSK3MP	PBTA	Diffuse hemispheric glioma	RNA-Seq	Initial CNS Tumor
 PT_GVDMG7KC	BS_WCRKYV0T	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_FH9B37E1	BS_WCVVAHS9	PBTA	Meningioma	RNA-Seq	Initial CNS Tumor
@@ -2677,6 +2683,7 @@ PT_WKNKNYHH	BS_WFD0GE5X	PBTA	Ependymoma	RNA-Seq	Initial CNS Tumor
 PT_PB4Q0ZX1	BS_WFQT9J8Q	PBTA	Ependymoma	RNA-Seq	Initial CNS Tumor
 PT_7R1W805F	BS_WG66S0BM	DGD	B Acute Lymphoblastic Leukemia/Lymphoma	Targeted Sequencing	Recurrence
 PT_517M9521	BS_WGC1DZYK	DGD	B Acute Lymphoblastic Leukemia/Lymphoma	Targeted Sequencing	Primary Tumor
+PT_DNAJYFZT	BS_WGK8ZMVA	PBTA	Ependymoma	RNA-Seq	Recurrence
 PT_H3WWDMW9	BS_WH5HDE0A	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
 PT_Z35DMGNV	BS_WHAAS7Z9	PBTA	Ganglioglioma	Targeted Sequencing	Initial CNS Tumor
 PT_F8MJBBJJ	BS_WHAW7FQM	PBTA	Meningioma	RNA-Seq	Initial CNS Tumor
@@ -2688,6 +2695,8 @@ PT_V4F0AG88	BS_WHXZ5W7Y	DGD	NA	Targeted Sequencing	Unknown
 PT_PJFTMJ6H	BS_WJGFDRWK	PBTA	Ewing sarcoma	RNA-Seq	Initial CNS Tumor
 PATSNC	BS_WKC3GR0D	GMKF	Neuroblastoma	RNA-Seq	Primary Tumor
 PT_HAK6TYRC	BS_WKD7S669	DGD	Acute Myeloid Leukemia	Targeted Sequencing	Recurrence
+PT_1H2REHT2	BS_WKESC3XN	PBTA	High-grade glioma	RNA-Seq	Deceased
+PT_DY2GNA83	BS_WKJZJYBG	PBTA	Medulloblastoma	RNA-Seq	Deceased
 PASNHY	BS_WKPG4MH1	GMKF	Neuroblastoma	RNA-Seq	Primary Tumor
 PAUMFN	BS_WKVJJF3F	GMKF	Neuroblastoma	RNA-Seq	Primary Tumor
 PT_B54PH840	BS_WMEHNDSK	PBTA	Pineoblastoma	RNA-Seq	Initial CNS Tumor
@@ -2706,7 +2715,6 @@ PT_GRNZAWM0	BS_WR416T9M	PBTA	Atypical Teratoid Rhabdoid Tumor	Targeted Sequencin
 PASFCG	BS_WR5VE59B	GMKF	Neuroblastoma	RNA-Seq	Primary Tumor
 PT_FHDZNN40	BS_WRHDP7WF	PBTA	Ependymoma	RNA-Seq	Initial CNS Tumor
 PT_4159VCJY	BS_WRQHPSXQ	PBTA	Ganglioglioma	RNA-Seq	Initial CNS Tumor
-PT_R604JG6B	BS_WRQM11XH	PBTA	Medulloblastoma	RNA-Seq	Deceased
 PT_92YX7KK9	BS_WSQMAA33	PBTA	Germinoma	RNA-Seq	Initial CNS Tumor
 PT_45T6E38N	BS_WTJEDTZC	PBTA	High-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_6FARAVJJ	BS_WTVQNPE4	PBTA	Oligodendroglioma	RNA-Seq	Recurrence
@@ -2716,19 +2724,15 @@ PT_8J4EYY40	BS_WV83SRMD	PBTA	Low-grade glioma	Targeted Sequencing	Primary Tumor
 PT_BT43XECV	BS_WVRX4C9Z	PBTA	High-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_NNZQ09SH	BS_WVS02TZK	PBTA	Rosette-forming glioneuronal tumor	RNA-Seq	Recurrence
 PT_M1RYN7B0	BS_WVW3W6ZB	PBTA	Atypical Teratoid Rhabdoid Tumor	RNA-Seq	Initial CNS Tumor
-PT_RJ1TJ2KH	BS_WWKNJSJ5	PBTA	Atypical Teratoid Rhabdoid Tumor	RNA-Seq	Deceased
 PT_FMDSEFXH	BS_WX4SB77F	PBTA	Langerhans Cell histiocytosis	Targeted Sequencing	Initial CNS Tumor
 PT_DYVAW1K2	BS_WXT1VK25	PBTA	Glial-neuronal tumor NOS	RNA-Seq	Initial CNS Tumor
 PT_ZR8MQRVG	BS_WYD4VZJP	DGD	Other tumor	Targeted Sequencing	NA
 PT_46F28BFH	BS_WYERXS4G	PBTA	Ependymoma	RNA-Seq	Initial CNS Tumor
-PT_DH8A0SNQ	BS_WYG77VVP	PBTA	Teratoma	RNA-Seq	Progressive
 PT_VBJ02EY1	BS_WYMX429C	PBTA	Low-grade glioma	RNA-Seq	Progressive
 PT_R4YXMY0S	BS_WYQWMQJ1	PBTA	Schwannoma	Targeted Sequencing	Initial CNS Tumor
-PT_B880VBNQ	BS_WZG6Y476	PBTA	High-grade glioma	Targeted Sequencing	Initial CNS Tumor
 PT_A93QFD2B	BS_WZKAFZ1T	DGD	Acute Myeloid Leukemia	Targeted Sequencing	Second Malignancy
 PT_N1HWK3YS	BS_WZZN982T	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
 PT_Y8HSH496	BS_X0F9AYEC	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
-PT_Z4BF2NSB	BS_X0XXN9BK	PBTA	High-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_G0X1JBBP	BS_X0Z9XZKJ	DGD	Other tumor	Targeted Sequencing	Recurrence
 PT_50ZFWMZE	BS_X16PENSA	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_BVYRTW4M	BS_X1G0TKP4	PBTA	High-grade glioma	RNA-Seq	Initial CNS Tumor
@@ -2763,13 +2767,13 @@ PT_P24ZCVEF	BS_XA93XF2C	DGD	T Acute Lymphoblastic Leukemia/Lymphoma	Targeted Seq
 PT_A8YMD5T6	BS_XAG04XJ6	PBTA	Adamantinomatous Craniopharyngioma	Targeted Sequencing	Initial CNS Tumor
 PT_QHJSYTWJ	BS_XBQDMMB3	PBTA	Neuroblastoma	Targeted Sequencing	Initial CNS Tumor
 PT_W7FK539G	BS_XBQZYS8G	PBTA	Neuroblastoma	RNA-Seq	Progressive
-PT_BZCJMEX8	BS_XBSV4AX4	PBTA	Ependymoma	Targeted Sequencing	Recurrence
 PT_3GP5H8Z0	BS_XC0PNBG2	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
-PT_9JA20YPN	BS_XD20PN3M	PBTA	Low-grade glioma	Targeted Sequencing	Progressive
+PT_EF5W4PS6	BS_XCG02VCE	DGD	Other tumor	Targeted Sequencing	Recurrence
 PT_36RMVR05	BS_XEZZ3H8M	PBTA	Glial-neuronal tumor NOS	Targeted Sequencing	Initial CNS Tumor
 PT_GAM3E6M3	BS_XF0ZX2B3	PBTA	Ependymoma	RNA-Seq	Initial CNS Tumor
 PT_2Z4RZEGJ	BS_XFFBRB3D	PBTA	Chordoma	Targeted Sequencing	Initial CNS Tumor
 PATEEE	BS_XFFQR05Z	GMKF	Neuroblastoma	RNA-Seq	Primary Tumor
+PT_B880VBNQ	BS_XFH8MPJ0	PBTA	High-grade glioma	Targeted Sequencing	Initial CNS Tumor
 PT_PMYS7KRE	BS_XFWH05PB	PBTA	Oligodendroglioma	RNA-Seq	Initial CNS Tumor
 PT_Y660CKCB	BS_XG0DBWVT	PBTA	Diffuse midline glioma	RNA-Seq	Initial CNS Tumor
 PT_G16VK7FR	BS_XGDPK33A	PBTA	Diffuse midline glioma	RNA-Seq	Initial CNS Tumor
@@ -2792,7 +2796,6 @@ PT_5VQE208D	BS_XQ5KEXAH	PBTA	Germ Cell Tumor	Targeted Sequencing	Primary Tumor
 PT_N32BYY8A	BS_XQ5SFW35	PBTA	High-grade glioma	RNA-Seq	Progressive
 PT_HMK5D470	BS_XQASH9X8	DGD	B Acute Lymphoblastic Leukemia/Lymphoma	Targeted Sequencing	Recurrence
 PT_P71D2V8S	BS_XQXXBWPD	PBTA	Diffuse midline glioma	RNA-Seq	Initial CNS Tumor
-PT_AZQ230WT	BS_XQYHPBFS	PBTA	Ependymoma	RNA-Seq	Initial CNS Tumor
 PT_NY5TVQT9	BS_XR6727XA	DGD	B Acute Lymphoblastic Leukemia/Lymphoma	Targeted Sequencing	Primary Tumor
 PT_PZDDBHHP	BS_XRG02YK8	PBTA	Ependymoma	Targeted Sequencing	Initial CNS Tumor
 PT_BRVGRXQY	BS_XRQXGEXB	PBTA	CNS Embryonal tumor	RNA-Seq	Recurrence
@@ -2806,11 +2809,10 @@ PT_TETJ9DDR	BS_XX39AH8F	PBTA	Low-grade glioma	RNA-Seq	Recurrence
 PT_B8TQ192C	BS_XX9T3T3A	PBTA	Sarcoma	Targeted Sequencing	Recurrence
 PT_XJSZWCQG	BS_XXQASRDZ	DGD	Rhabdomyosarcoma	Targeted Sequencing	Primary Tumor
 PT_BM2HARTG	BS_XXRDAN4R	PBTA	Schwannoma	Targeted Sequencing	Initial CNS Tumor
-PT_FWWRWTV2	BS_XYVCMF4A	PBTA	High-grade glioma	RNA-Seq	Deceased
 PT_2JDDX6TJ	BS_XZM79E42	PBTA	Diffuse midline glioma	RNA-Seq	Initial CNS Tumor
 PASXSJ	BS_XZQE9FBM	GMKF	Neuroblastoma	RNA-Seq	Primary Tumor
 PT_QX3ZH4NZ	BS_XZTEQZSS	DGD	Myeloid Sarcoma	Targeted Sequencing	Primary Tumor
-PT_GQHNA6RE	BS_Y01A6PQC	PBTA	Mixed germ cell tumor	RNA-Seq	Deceased
+PT_HJMP6PH2	BS_XZTV0J8W	PBTA	Ewing sarcoma	RNA-Seq	Initial CNS Tumor
 PT_H024RK87	BS_Y08D5P8N	PBTA	NA	RNA-Seq	Recurrence
 PT_3TN9R00B	BS_Y08D8NDH	PBTA	Low-grade glioma	Targeted Sequencing	Initial CNS Tumor
 PT_77QDW95T	BS_Y0DRFXMP	DGD	B Acute Lymphoblastic Leukemia/Lymphoma	Targeted Sequencing	Primary Tumor
@@ -2825,10 +2827,7 @@ PT_XQ001FC5	BS_Y2F7EE4K	DGD	Other tumor	Targeted Sequencing	Primary Tumor
 PT_CPZ0A4WC	BS_Y2KBZN1Q	PBTA	Low-grade glioma	Targeted Sequencing	Initial CNS Tumor
 PT_4Y6DS6E7	BS_Y2NE0C59	PBTA	Medulloblastoma	Targeted Sequencing	Initial CNS Tumor
 PT_KW94B4BJ	BS_Y35M458E	PBTA	NA	RNA-Seq	Initial CNS Tumor
-PT_7M2PGCBV	BS_Y3G1X98S	PBTA	Meningioma	RNA-Seq	Recurrence
-PT_ZG4J0EK0	BS_Y3GY1GSH	PBTA	Medulloblastoma	RNA-Seq	Recurrence
 PT_PFFQ4M1W	BS_Y3W5D0GK	PBTA	Sarcoma	Targeted Sequencing	Progressive
-PT_6Q0NPVP3	BS_Y4ZQEPPD	PBTA	Ganglioglioma	RNA-Seq	Recurrence
 PT_JSB21KPJ	BS_Y51PG31P	PBTA	Choroid plexus tumor	RNA-Seq	Initial CNS Tumor
 PT_M9KRWVTD	BS_Y5F08V7Z	PBTA	Low-grade glioma	Targeted Sequencing	Progressive
 PT_40CNEWYP	BS_Y5HKG3YZ	DGD	Acute Myeloid Leukemia	Targeted Sequencing	Primary Tumor
@@ -2839,7 +2838,6 @@ PT_ZZTQQVCT	BS_Y7F9E2E9	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_EX8W833S	BS_Y7H24JZG	PBTA	Ganglioglioma	RNA-Seq	Initial CNS Tumor
 PT_MFNW2QEB	BS_Y7W8BR6B	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_B5HCHR89	BS_Y847Q9KB	DGD	B Acute Lymphoblastic Leukemia/Lymphoma	Targeted Sequencing	Recurrence
-PT_VJZN69T9	BS_Y89WNXXD	PBTA	Medulloblastoma	RNA-Seq	Progressive
 PT_ABMAQYY2	BS_Y8D1F5WW	PBTA	Medulloblastoma	RNA-Seq	Recurrence
 PT_FXPXV0CZ	BS_Y8SJAKNH	PBTA	Medulloblastoma	Targeted Sequencing	Initial CNS Tumor
 PT_MV5WXTQV	BS_YA0KMBRT	PBTA	High-grade glioma	RNA-Seq	Initial CNS Tumor
@@ -2870,18 +2868,18 @@ PT_J1S28HCE	BS_YFC95H8P	PBTA	Low-grade glioma	Targeted Sequencing	Initial CNS Tu
 PT_82Y8F33E	BS_YFJ8Z38V	DGD	B Acute Lymphoblastic Leukemia/Lymphoma	Targeted Sequencing	Primary Tumor
 PT_6RRWZ8CK	BS_YFKQYA50	PBTA	Atypical Teratoid Rhabdoid Tumor	RNA-Seq	Recurrence
 PT_V3QTEKTM	BS_YFRB2HJJ	PBTA	High-grade glioma	RNA-Seq	Initial CNS Tumor
+PT_2FVTD0WR	BS_YG0A13JH	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PAVMHB	BS_YG0W2BBN	GMKF	Neuroblastoma	RNA-Seq	Primary Tumor
 PT_KM0RP0DF	BS_YGWTGBWR	PBTA	Medulloblastoma	RNA-Seq	Recurrence
 PT_YVG4H0F1	BS_YH05F9DB	PBTA	Adamantinomatous Craniopharyngioma	RNA-Seq	Initial CNS Tumor
-PT_GKFQN9WV	BS_YH69GFS2	PBTA	Low-grade glioma	Targeted Sequencing	Primary Tumor
 PT_PXQN10A8	BS_YH817HDT	PBTA	Subependymal Giant Cell Astrocytoma	RNA-Seq	Second Malignancy
 PT_ASMC0TC2	BS_YJAHXKNH	DGD	Thyroid Gland Papillary Carcinoma	Targeted Sequencing	Primary Tumor
+PT_V0Q3SPHV	BS_YJBXT09T	DGD	B Acute Lymphoblastic Leukemia/Lymphoma	Targeted Sequencing	Recurrence
 PT_MQJJV7NZ	BS_YJXZJ328	DGD	Rhabdomyosarcoma	Targeted Sequencing	Primary Tumor
 PT_W3Z7GYTA	BS_YJYDPT1D	DGD	Hepatoblastoma	Targeted Sequencing	Primary Tumor
 PT_57YP9ABV	BS_YK6VQ9SJ	PBTA	Dysembryoplastic neuroepithelial tumor	RNA-Seq	Progressive
 PT_8EX2R1RB	BS_YKQ7WCXX	DGD	Other tumor	Targeted Sequencing	NA
 PT_RDV2AKG2	BS_YM2P6JCX	PBTA	Schwannoma	Targeted Sequencing	Progressive
-PT_ZMKMKCFQ	BS_YMAJC22S	PBTA	Low-grade glioma	RNA-Seq	Progressive
 PT_SABX4PZ2	BS_YMKQT5V0	PBTA	Diffuse midline glioma	RNA-Seq	Recurrence
 PT_9SWHWA5Q	BS_YMKX1VP4	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
 PT_M9KXGNY9	BS_YMN2NJ0Y	PBTA	Schwannoma	RNA-Seq	Initial CNS Tumor
@@ -2892,6 +2890,7 @@ PT_8CHBTY1V	BS_YNQ1KW43	DGD	B Acute Lymphoblastic Leukemia/Lymphoma	Targeted Seq
 PT_23G70TEN	BS_YP080MN8	DGD	Neuroblastoma	Targeted Sequencing	Primary Tumor
 PT_DBWWKJ86	BS_YQ2455PK	DGD	Acute Myeloid Leukemia	Targeted Sequencing	Primary Tumor
 PT_TY3W122M	BS_YQFX2Y00	PBTA	Ependymoma	RNA-Seq	Initial CNS Tumor
+PT_NGGRVR71	BS_YQG40Y6D	DGD	Other tumor	Targeted Sequencing	Primary Tumor
 PT_97DBD8YS	BS_YR12D1ZY	PBTA	Diffuse midline glioma	RNA-Seq	Initial CNS Tumor
 PT_0324HWD5	BS_YR1XY6SF	PBTA	Pleomorphic xanthoastrocytoma	RNA-Seq	Initial CNS Tumor
 PT_7H8X9M9E	BS_YRP28J6X	PBTA	Glial-neuronal tumor NOS	Targeted Sequencing	Initial CNS Tumor
@@ -2903,6 +2902,7 @@ PT_0NMQYN1W	BS_YTMHB7J1	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
 PT_YDQMJZJB	BS_YTTMKCBX	PBTA	Ependymoma	RNA-Seq	Initial CNS Tumor
 PT_4W8H3VB0	BS_YTWEM5SG	PBTA	Diffuse midline glioma	RNA-Seq	Initial CNS Tumor
 PT_TSZV8DK6	BS_YTYSPH4Q	DGD	Neuroblastoma	Targeted Sequencing	Primary Tumor
+PT_2JGWN6EA	BS_YV1E1G58	PBTA	Low-grade glioma	RNA-Seq	Deceased
 PT_YD68JETJ	BS_YV74V5MA	PBTA	Low-grade glioma	Targeted Sequencing	Initial CNS Tumor
 PT_7QY1838T	BS_YVCWQA1W	DGD	Thyroid Gland Papillary Carcinoma	Targeted Sequencing	Primary Tumor
 PT_EQ0BRG88	BS_YVEEXAAT	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
@@ -2915,7 +2915,6 @@ PT_E8M3XZB7	BS_YXH409R5	DGD	Follicular Variant Thyroid Gland Papillary Carcinoma
 PT_EYQS4J99	BS_YXP55JEG	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
 PT_HYBNXPN8	BS_YXXVKQEK	PBTA	Medulloblastoma	Targeted Sequencing	Initial CNS Tumor
 PT_1KEER2Q1	BS_YY5B2XDD	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
-PT_88AT07F1	BS_YYBFBNKM	PBTA	Choroid plexus tumor	Targeted Sequencing	Primary Tumor
 PT_BB6587KA	BS_YYE74XA4	DGD	B Acute Lymphoblastic Leukemia/Lymphoma	Targeted Sequencing	Primary Tumor
 PT_NTYAXPY3	BS_YYKX8NJR	PBTA	High-grade glioma	Targeted Sequencing	Initial CNS Tumor
 PT_2RKP2PQH	BS_YZ2QFDAN	PBTA	High-grade glioma	RNA-Seq	Initial CNS Tumor
@@ -2924,6 +2923,7 @@ PT_2H3ZMQKY	BS_YZHNMD7J	PBTA	Medulloblastoma	Targeted Sequencing	Recurrence
 PARYAG	BS_YZJ5YQ12	GMKF	Neuroblastoma	RNA-Seq	Primary Tumor
 PT_6B7ZN2M9	BS_YZM9RFVD	PBTA	Ependymoma	RNA-Seq	Recurrence
 PT_SJEG0MKD	BS_Z0AVVB1V	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
+PT_Q6CGR1G6	BS_Z0E26P1R	PBTA	Low-grade glioma	RNA-Seq	Progressive
 PASFEV	BS_Z0MTZA9K	GMKF	Neuroblastoma	RNA-Seq	Primary Tumor
 PT_5BFEWBGY	BS_Z0ZPD9S9	PBTA	Diffuse midline glioma	RNA-Seq	Initial CNS Tumor
 PT_D9NTSYSC	BS_Z1A875MW	PBTA	Glial-neuronal tumor NOS	RNA-Seq	Initial CNS Tumor
@@ -2940,18 +2940,17 @@ PT_CV8DVTFT	BS_Z5ATH1YR	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_YJGTKDV0	BS_Z6BWR941	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_3PSG2DQT	BS_Z6MC4N8D	PBTA	NA	RNA-Seq	Initial CNS Tumor
 PT_HJA1ZYS1	BS_Z72QAZC7	PBTA	NA	RNA-Seq	Initial CNS Tumor
-PT_99S5BPE3	BS_Z7890YNR	PBTA	Ependymoma	RNA-Seq	Recurrence
 PT_5SNX4PMK	BS_Z7G68ZS2	PBTA	NA	RNA-Seq	Initial CNS Tumor
 PT_M0AP3Z15	BS_Z7PKVY9J	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
+PT_6WZ8RVRQ	BS_Z7Y12BZC	PBTA	Ependymoma	Targeted Sequencing	Initial CNS Tumor
 PT_9B6KWJT2	BS_Z7Y2466H	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
-PT_V5DQJ4D4	BS_Z7YJ0XTZ	PBTA	High-grade glioma	Targeted Sequencing	Primary Tumor
 PT_3MNY9BRY	BS_Z810J1CB	PBTA	Pilocytic astrocytoma	Targeted Sequencing	Recurrence
 PT_QJ3144WH	BS_Z85M2R3N	PBTA	Choroid plexus tumor	RNA-Seq	Initial CNS Tumor
 PT_FZP24XYK	BS_Z8F3GM85	PBTA	Diffuse hemispheric glioma	RNA-Seq	Initial CNS Tumor
 PT_865QGR0X	BS_Z8NSK04Z	PBTA	Pineoblastoma	Targeted Sequencing	Initial CNS Tumor
+PT_S0Q27J13	BS_Z8YZ6QGS	PBTA	High-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_A4Q2TSC5	BS_Z9BBQBA7	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
 PT_QQ9JGEY9	BS_Z9ZS6ZS2	PBTA	Malignant peripheral nerve sheath tumor	RNA-Seq	Initial CNS Tumor
-PT_WP871F5S	BS_ZA9XT151	PBTA	Hemangioblastoma	RNA-Seq	Progressive
 PT_X7GTQR9N	BS_ZC1194Z8	PBTA	Ependymoma	RNA-Seq	Initial CNS Tumor
 PT_1QAYWPWR	BS_ZCAPYD4G	DGD	NA	Targeted Sequencing	Unknown
 PT_B324WRQ8	BS_ZCJSJGSZ	DGD	Burkitt Leukemia/Lymphoma	Targeted Sequencing	Primary Tumor
@@ -2972,7 +2971,9 @@ PT_J06X17XH	BS_ZHHAM3AN	PBTA	Sarcoma	RNA-Seq	Recurrence
 PT_3A4ZR5FY	BS_ZHRGDRBW	PBTA	Ganglioglioma	RNA-Seq	Initial CNS Tumor
 PT_6N4TJ9G3	BS_ZJC7VQNA	PBTA	Ependymoma	RNA-Seq	Initial CNS Tumor
 PT_9F58PWB3	BS_ZJGXGR1V	PBTA	Neuroblastoma	RNA-Seq	Progressive
+PT_R604JG6B	BS_ZJXEZ4R6	PBTA	Medulloblastoma	RNA-Seq	Deceased
 PT_ER9J5A9E	BS_ZJY7Y34M	PBTA	Ganglioglioma	RNA-Seq	Initial CNS Tumor
+PT_VREE80NP	BS_ZJZXDPTP	PBTA	Neurofibroma/Plexiform	RNA-Seq	Deceased
 PT_JRA29R0N	BS_ZK6WE17T	PBTA	Ganglioglioma	RNA-Seq	Initial CNS Tumor
 PT_8RYR478R	BS_ZKCGX84F	PBTA	Atypical Teratoid Rhabdoid Tumor	RNA-Seq	Initial CNS Tumor
 PT_PYEA9WXV	BS_ZKNNDZAC	PBTA	High-grade glioma	Targeted Sequencing	Progressive
@@ -2982,7 +2983,6 @@ PT_TWF36J8K	BS_ZM97KKXE	PBTA	Diffuse midline glioma	RNA-Seq	Initial CNS Tumor
 PT_JE9RX5DR	BS_ZMA11A2B	PBTA	Oligodendroglioma	RNA-Seq	Recurrence
 PT_77B59P1R	BS_ZMVS724C	DGD	Myeloid Leukemia Associated with Down Syndrome	Targeted Sequencing	Primary Tumor
 PT_PTTBTPS6	BS_ZMZTCQRM	PBTA	Medulloblastoma	RNA-Seq	Recurrence
-PT_E8XM8JFZ	BS_ZN2P8BKH	PBTA	Ganglioglioma	RNA-Seq	Progressive
 PT_9DN8FH3M	BS_ZN5A4MJ2	PBTA	NA	RNA-Seq	Initial CNS Tumor
 PT_AYZA2WCW	BS_ZN8136D9	PBTA	Choroid plexus tumor	RNA-Seq	Initial CNS Tumor
 PT_ZBFGMNXT	BS_ZP1ZDA22	PBTA	Astrocytoma	Targeted Sequencing	Progressive
@@ -2999,6 +2999,7 @@ PT_ZVYRFGEN	BS_ZV1P6W9C	PBTA	Diffuse midline glioma	RNA-Seq	Deceased
 PT_F0N89D15	BS_ZV68CES9	PBTA	Medulloblastoma	RNA-Seq	Initial CNS Tumor
 PT_S3FJSBJT	BS_ZV9Z3SY6	PBTA	Low-grade glioma	RNA-Seq	Progressive
 PT_81N5VZGB	BS_ZVM8CAB0	PBTA	High-grade glioma	RNA-Seq	Initial CNS Tumor
+PT_59D00MBQ	BS_ZVWE73JZ	PBTA	Diffuse midline glioma	RNA-Seq	Initial CNS Tumor
 PT_RKECV80K	BS_ZVX2GRD6	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_E3ADF4ZB	BS_ZVZDDW2G	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_47YEHV75	BS_ZW4HD9ZS	PBTA	Choroid plexus tumor	RNA-Seq	Initial CNS Tumor
@@ -3016,7 +3017,6 @@ PT_9R8JW346	BS_ZZ87PZ8R	PBTA	Dysembryoplastic neuroepithelial tumor	RNA-Seq	Init
 PT_8KF6YSTW	BS_ZZA88AMB	DGD	Neuroblastoma	Targeted Sequencing	Primary Tumor
 PT_5M8A47WW	BS_ZZMYDZJW	PBTA	Low-grade glioma	RNA-Seq	Initial CNS Tumor
 PT_9YNQJZ5G	BS_ZZPBANDD	PBTA	Dysembryoplastic neuroepithelial tumor	RNA-Seq	Progressive
-PT_RGX23JFP	BS_ZZWMD6FA	PBTA	Ganglioglioma	RNA-Seq	Progressive
 PPTC_P0107	PPTC_0BTTJ3DO	PPTC	High-grade glioma	RNA-Seq	Primary Tumor
 PPTC_P0150	PPTC_0DFNR5QJ	PPTC	Rhabdoid tumor of the kidney	RNA-Seq	Relapse
 PPTC_P0174	PPTC_0KKYMHWV	PPTC	Colon Carcinoma	RNA-Seq	Primary Tumor
@@ -3116,7 +3116,6 @@ PPTC_P0154	PPTC_HI0CV2BJ	PPTC	Wilms tumor	RNA-Seq	Primary Tumor
 PPTC_P0158	PPTC_HJRRD10Z	PPTC	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 PPTC_P0203	PPTC_HKMXTQZY	PPTC	Osteosarcoma	RNA-Seq	Relapse
 PPTC_P0039	PPTC_HLZYDQAW	PPTC	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
-PPTC_P0067	PPTC_HSR1JTCY	PPTC	Neuroblastoma	RNA-Seq	Relapse
 PPTC_P0058	PPTC_HXGWRDRT	PPTC	CNS Embryonal tumor	RNA-Seq	Unknown
 PPTC_P0219	PPTC_I8X9KDAS	PPTC	Osteosarcoma	RNA-Seq	Unknown
 PPTC_P0046	PPTC_IC6OVTWE	PPTC	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
@@ -3163,6 +3162,7 @@ PPTC_P0141	PPTC_OAAXTZSW	PPTC	Medulloblastoma	RNA-Seq	Relapse
 PPTC_P0034	PPTC_OBFZLKBH	PPTC	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 PPTC_P0013	PPTC_OBLSWNF5	PPTC	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 PPTC_P0187	PPTC_OBMYTSXZ	PPTC	Wilms tumor	RNA-Seq	Primary Tumor
+PPTC_P0067	PPTC_OKKFERDA	PPTC	Neuroblastoma	RNA-Seq	Relapse
 PPTC_P0098	PPTC_OM0JCZUP	PPTC	Embryonal tumor with multilayer rosettes	RNA-Seq	Primary Tumor
 PPTC_P0111	PPTC_OMTNBDYU	PPTC	High-grade glioma	RNA-Seq	Primary Tumor
 PPTC_P0153	PPTC_OMYYDNIE	PPTC	Wilms tumor	RNA-Seq	Primary Tumor
@@ -3275,10 +3275,10 @@ PANKGK	TARGET-10-PANKGK-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Prim
 PANKMB	TARGET-10-PANKMB-09A-02R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 PANKRG	TARGET-10-PANKRG-03A-02R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 PANLGK	TARGET-10-PANLGK-03B-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
-PANLIC	TARGET-10-PANLIC-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
+PANLIC	TARGET-10-PANLIC-09A-02R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 PANNGL	TARGET-10-PANNGL-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 PANPJI	TARGET-10-PANPJI-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
-PANRDC	TARGET-10-PANRDC-03A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
+PANRDC	TARGET-10-PANRDC-03A-02R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 PANRWG	TARGET-10-PANRWG-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 PANRYM	TARGET-10-PANRYM-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 PANSBK	TARGET-10-PANSBK-03B-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
@@ -3290,7 +3290,7 @@ PANSIA	TARGET-10-PANSIA-09A-02R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Prim
 PANSPW	TARGET-10-PANSPW-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 PANSUL	TARGET-10-PANSUL-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 PANSXG	TARGET-10-PANSXG-09A-02R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
-PANTSM	TARGET-10-PANTSM-04A-02R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Recurrence
+PANTSM	TARGET-10-PANTSM-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 PANTTZ	TARGET-10-PANTTZ-09B-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 PANUHA	TARGET-10-PANUHA-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 PANUSN	TARGET-10-PANUSN-03A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
@@ -3311,7 +3311,7 @@ PANYZE	TARGET-10-PANYZE-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Prim
 PANZPJ	TARGET-10-PANZPJ-09A-02R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 PANZXZ	TARGET-10-PANZXZ-03A-02R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 PAPACP	TARGET-10-PAPACP-04A-02R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Recurrence
-PAPAGK	TARGET-10-PAPAGK-04A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Recurrence
+PAPAGK	TARGET-10-PAPAGK-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 PAPAIZ	TARGET-10-PAPAIZ-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 PAPAXK	TARGET-10-PAPAXK-09B-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 PAPBCI	TARGET-10-PAPBCI-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
@@ -3323,11 +3323,11 @@ PAPCUR	TARGET-10-PAPCUR-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Prim
 PAPCVZ	TARGET-10-PAPCVZ-04A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Recurrence
 PAPDKJ	TARGET-10-PAPDKJ-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 PAPDUF	TARGET-10-PAPDUF-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
-PAPDUV	TARGET-10-PAPDUV-04A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Recurrence
+PAPDUV	TARGET-10-PAPDUV-09A-02R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 PAPDWT	TARGET-10-PAPDWT-04A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Recurrence
 PAPEAB	TARGET-10-PAPEAB-04A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Recurrence
 PAPECF	TARGET-10-PAPECF-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
-PAPEFH	TARGET-10-PAPEFH-04A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Recurrence
+PAPEFH	TARGET-10-PAPEFH-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 PAPEJN	TARGET-10-PAPEJN-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 PAPESW	TARGET-10-PAPESW-09A-02R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 PAPEWB	TARGET-10-PAPEWB-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
@@ -3339,13 +3339,13 @@ PAPGNC	TARGET-10-PAPGNC-03A-02R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Prim
 PAPGYC	TARGET-10-PAPGYC-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 PAPHEK	TARGET-10-PAPHEK-03A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 PAPHGD	TARGET-10-PAPHGD-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
-PAPHJF	TARGET-10-PAPHJF-04A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Recurrence
+PAPHJF	TARGET-10-PAPHJF-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 PAPHMH	TARGET-10-PAPHMH-09A-02R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 PAPHPX	TARGET-10-PAPHPX-03B-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 PAPHYN	TARGET-10-PAPHYN-09B-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 PAPHZT	TARGET-10-PAPHZT-09B-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 PAPIJB	TARGET-10-PAPIJB-04A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Recurrence
-PAPIJM	TARGET-10-PAPIJM-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
+PAPIJM	TARGET-10-PAPIJM-09A-02R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 PAPIRZ	TARGET-10-PAPIRZ-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 PAPISG	TARGET-10-PAPISG-04A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Recurrence
 PAPIYG	TARGET-10-PAPIYG-03B-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
@@ -3355,7 +3355,7 @@ PAPJIB	TARGET-10-PAPJIB-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Prim
 PAPJXI	TARGET-10-PAPJXI-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 PAPKNC	TARGET-10-PAPKNC-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 PAPKNJ	TARGET-10-PAPKNJ-09B-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
-PAPLDL	TARGET-10-PAPLDL-04A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Recurrence
+PAPLDL	TARGET-10-PAPLDL-03A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 PAPLDM	TARGET-10-PAPLDM-04A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Recurrence
 PAPLTZ	TARGET-10-PAPLTZ-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 PAPLUG	TARGET-10-PAPLUG-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
@@ -3364,20 +3364,20 @@ PAPMVB	TARGET-10-PAPMVB-09A-02R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Prim
 PAPMYD	TARGET-10-PAPMYD-03A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 PAPNFY	TARGET-10-PAPNFY-03A-02R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 PAPNMY	TARGET-10-PAPNMY-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
-PAPNNX	TARGET-10-PAPNNX-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
+PAPNNX	TARGET-10-PAPNNX-09A-02R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 PAPPGN	TARGET-10-PAPPGN-04A-02R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Recurrence
 PAPRCS	TARGET-10-PAPRCS-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 PAPRFE	TARGET-10-PAPRFE-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 PAPRMM	TARGET-10-PAPRMM-09B-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
-PAPSPG	TARGET-10-PAPSPG-04A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Recurrence
+PAPSPG	TARGET-10-PAPSPG-04A-02R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Recurrence
 PAPSPN	TARGET-10-PAPSPN-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 PAPTAT	TARGET-10-PAPTAT-09B-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 PAPTLM	TARGET-10-PAPTLM-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 PAPVTA	TARGET-10-PAPVTA-09A-02R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
-PAPZNK	TARGET-10-PAPZNK-04A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Recurrence
+PAPZNK	TARGET-10-PAPZNK-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 PAPZST	TARGET-10-PAPZST-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 PARACA	TARGET-10-PARACA-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
-PARAKF	TARGET-10-PARAKF-04A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Recurrence
+PARAKF	TARGET-10-PARAKF-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 PARAPE	TARGET-10-PARAPE-09B-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 PARARJ	TARGET-10-PARARJ-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 PARASZ	TARGET-10-PARASZ-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
@@ -3393,7 +3393,7 @@ PARFDL	TARGET-10-PARFDL-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Prim
 PARFIH	TARGET-10-PARFIH-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 PARFLV	TARGET-10-PARFLV-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 PARFPJ	TARGET-10-PARFPJ-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
-PARFTR	TARGET-10-PARFTR-04A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Recurrence
+PARFTR	TARGET-10-PARFTR-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 PARFWD	TARGET-10-PARFWD-03B-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 PARFXJ	TARGET-10-PARFXJ-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 PARGFL	TARGET-10-PARGFL-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
@@ -3404,7 +3404,7 @@ PARGVZ	TARGET-10-PARGVZ-04A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Recu
 PARHBI	TARGET-10-PARHBI-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 PARHBT	TARGET-10-PARHBT-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 PARHES	TARGET-10-PARHES-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
-PARIAD	TARGET-10-PARIAD-04A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Recurrence
+PARIAD	TARGET-10-PARIAD-03A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 PARIYD	TARGET-10-PARIYD-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 PARIZN	TARGET-10-PARIZN-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 PARJAY	TARGET-10-PARJAY-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
@@ -3439,7 +3439,7 @@ PARNXJ	TARGET-10-PARNXJ-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Prim
 PARPET	TARGET-10-PARPET-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 PARPHB	TARGET-10-PARPHB-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 PARPNM	TARGET-10-PARPNM-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
-PARPRW	TARGET-10-PARPRW-04A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Recurrence
+PARPRW	TARGET-10-PARPRW-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 PARPUL	TARGET-10-PARPUL-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 PARPYJ	TARGET-10-PARPYJ-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 PARPZJ	TARGET-10-PARPZJ-03A-02R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
@@ -3483,14 +3483,14 @@ PARXVS	TARGET-10-PARXVS-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Prim
 PARYAJ	TARGET-10-PARYAJ-09B-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 PARYGI	TARGET-10-PARYGI-03A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 PARZYX	TARGET-10-PARZYX-09B-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
-PASCIU	TARGET-10-PASCIU-03A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
+PASCIU	TARGET-10-PASCIU-03A-02R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 PASDYK	TARGET-10-PASDYK-03A-02R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 PASDYM	TARGET-10-PASDYM-09B-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 PASEVJ	TARGET-10-PASEVJ-09B-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 PASFHR	TARGET-10-PASFHR-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 PASFKA	TARGET-10-PASFKA-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 PASFLK	TARGET-10-PASFLK-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
-PASFXA	TARGET-10-PASFXA-04A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Recurrence
+PASFXA	TARGET-10-PASFXA-03A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 PASHDV	TARGET-10-PASHDV-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 PASHNK	TARGET-10-PASHNK-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 PASHUI	TARGET-10-PASHUI-09A-02R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
@@ -3724,11 +3724,11 @@ SJMPAL005001	TARGET-15-SJMPAL005001-04A-01R	TARGET	Acute Lymphoblastic Leukemia	
 SJMPAL011911	TARGET-15-SJMPAL011911-03A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 SJMPAL011912	TARGET-15-SJMPAL011912-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 SJMPAL011913	TARGET-15-SJMPAL011913-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
-SJMPAL011914	TARGET-15-SJMPAL011914-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
+SJMPAL011914	TARGET-15-SJMPAL011914-09B-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 SJMPAL011915	TARGET-15-SJMPAL011915-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 SJMPAL012417	TARGET-15-SJMPAL012417-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 SJMPAL012418	TARGET-15-SJMPAL012418-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
-SJMPAL012419	TARGET-15-SJMPAL012419-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
+SJMPAL012419	TARGET-15-SJMPAL012419-09B-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 SJMPAL012420	TARGET-15-SJMPAL012420-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 SJMPAL012421	TARGET-15-SJMPAL012421-09B-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 SJMPAL012422	TARGET-15-SJMPAL012422-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
@@ -3747,7 +3747,7 @@ SJMPAL017981	TARGET-15-SJMPAL017981-03A-01R	TARGET	Acute Lymphoblastic Leukemia	
 SJMPAL019076	TARGET-15-SJMPAL019076-04B-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Recurrence
 SJMPAL022667	TARGET-15-SJMPAL022667-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 SJMPAL040024	TARGET-15-SJMPAL040024-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
-SJMPAL040025	TARGET-15-SJMPAL040025-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
+SJMPAL040025	TARGET-15-SJMPAL040025-09B-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 SJMPAL040026	TARGET-15-SJMPAL040026-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 SJMPAL040027	TARGET-15-SJMPAL040027-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 SJMPAL040028	TARGET-15-SJMPAL040028-04A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Recurrence
@@ -3756,28 +3756,28 @@ SJMPAL040031	TARGET-15-SJMPAL040031-09A-01R	TARGET	Acute Lymphoblastic Leukemia	
 SJMPAL040033	TARGET-15-SJMPAL040033-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 SJMPAL040034	TARGET-15-SJMPAL040034-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 SJMPAL040035	TARGET-15-SJMPAL040035-03A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
-SJMPAL040036	TARGET-15-SJMPAL040036-03A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
-SJMPAL040037	TARGET-15-SJMPAL040037-09B-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
+SJMPAL040036	TARGET-15-SJMPAL040036-03B-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
+SJMPAL040037	TARGET-15-SJMPAL040037-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 SJMPAL040038	TARGET-15-SJMPAL040038-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
-SJMPAL040039	TARGET-15-SJMPAL040039-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
-SJMPAL040459	TARGET-15-SJMPAL040459-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
+SJMPAL040039	TARGET-15-SJMPAL040039-09B-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
+SJMPAL040459	TARGET-15-SJMPAL040459-09B-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 SJMPAL041117	TARGET-15-SJMPAL041117-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 SJMPAL041118	TARGET-15-SJMPAL041118-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
-SJMPAL041119	TARGET-15-SJMPAL041119-09B-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
-SJMPAL041120	TARGET-15-SJMPAL041120-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
+SJMPAL041119	TARGET-15-SJMPAL041119-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
+SJMPAL041120	TARGET-15-SJMPAL041120-09B-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 SJMPAL041122	TARGET-15-SJMPAL041122-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
-SJMPAL042787	TARGET-15-SJMPAL042787-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
+SJMPAL042787	TARGET-15-SJMPAL042787-09B-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 SJMPAL042791	TARGET-15-SJMPAL042791-09B-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 SJMPAL042792	TARGET-15-SJMPAL042792-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
-SJMPAL042793	TARGET-15-SJMPAL042793-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
+SJMPAL042793	TARGET-15-SJMPAL042793-09B-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 SJMPAL042794	TARGET-15-SJMPAL042794-09B-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 SJMPAL042796	TARGET-15-SJMPAL042796-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 SJMPAL042797	TARGET-15-SJMPAL042797-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
-SJMPAL042798	TARGET-15-SJMPAL042798-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
-SJMPAL042799	TARGET-15-SJMPAL042799-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
+SJMPAL042798	TARGET-15-SJMPAL042798-09B-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
+SJMPAL042799	TARGET-15-SJMPAL042799-09B-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 SJMPAL042801	TARGET-15-SJMPAL042801-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 SJMPAL042943	TARGET-15-SJMPAL042943-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
-SJMPAL042946	TARGET-15-SJMPAL042946-09A-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
+SJMPAL042946	TARGET-15-SJMPAL042946-09B-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 SJMPAL043505	TARGET-15-SJMPAL043505-09B-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Primary Tumor
 SJMPAL043506	TARGET-15-SJMPAL043506-04B-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Recurrence
 SJMPAL043507	TARGET-15-SJMPAL043507-04B-01R	TARGET	Acute Lymphoblastic Leukemia	RNA-Seq	Recurrence
@@ -3844,7 +3844,7 @@ PANKFZ	TARGET-20-PANKFZ-09A-04R	TARGET	Acute Myeloid Leukemia	RNA-Seq	Primary Tu
 PANKKE	TARGET-20-PANKKE-09A-03R	TARGET	Acute Myeloid Leukemia	RNA-Seq	Primary Tumor
 PANKNB	TARGET-20-PANKNB-09A-03R	TARGET	Acute Myeloid Leukemia	RNA-Seq	Primary Tumor
 PANLIR	TARGET-20-PANLIR-09A-02R	TARGET	Acute Myeloid Leukemia	RNA-Seq	Primary Tumor
-PANLIZ	TARGET-20-PANLIZ-04A-02R	TARGET	Acute Myeloid Leukemia	RNA-Seq	Recurrence
+PANLIZ	TARGET-20-PANLIZ-09A-03R	TARGET	Acute Myeloid Leukemia	RNA-Seq	Primary Tumor
 PANLJN	TARGET-20-PANLJN-09A-03R	TARGET	Acute Myeloid Leukemia	RNA-Seq	Primary Tumor
 PANLKB	TARGET-20-PANLKB-09A-03R	TARGET	Acute Myeloid Leukemia	RNA-Seq	Primary Tumor
 PANLLX	TARGET-20-PANLLX-09A-01R	TARGET	Acute Myeloid Leukemia	RNA-Seq	Primary Tumor
@@ -3905,7 +3905,7 @@ PARSHM	TARGET-20-PARSHM-03A-02R	TARGET	Acute Myeloid Leukemia	RNA-Seq	Primary Tu
 PARTAL	TARGET-20-PARTAL-09A-02R	TARGET	Acute Myeloid Leukemia	RNA-Seq	Primary Tumor
 PARUBT	TARGET-20-PARUBT-40A-01R	TARGET	Acute Myeloid Leukemia	RNA-Seq	Recurrence
 PARUDL	TARGET-20-PARUDL-03A-01R	TARGET	Acute Myeloid Leukemia	RNA-Seq	Primary Tumor
-PARUNX	TARGET-20-PARUNX-04A-01R	TARGET	Acute Myeloid Leukemia	RNA-Seq	Recurrence
+PARUNX	TARGET-20-PARUNX-09A-04R	TARGET	Acute Myeloid Leukemia	RNA-Seq	Primary Tumor
 PARUTH	TARGET-20-PARUTH-09A-04R	TARGET	Acute Myeloid Leukemia	RNA-Seq	Primary Tumor
 PARUUB	TARGET-20-PARUUB-09A-02R	TARGET	Acute Myeloid Leukemia	RNA-Seq	Primary Tumor
 PARUWX	TARGET-20-PARUWX-09A-02R	TARGET	Acute Myeloid Leukemia	RNA-Seq	Primary Tumor
@@ -3970,19 +3970,19 @@ PANZLR	TARGET-21-PANZLR-09A-03R	TARGET	Acute Myeloid Leukemia	RNA-Seq	Primary Tu
 PARLSL	TARGET-21-PARLSL-09A-02R	TARGET	Acute Myeloid Leukemia	RNA-Seq	Primary Tumor
 PARXYR	TARGET-21-PARXYR-03A-03R	TARGET	Acute Myeloid Leukemia	RNA-Seq	Primary Tumor
 PASFHK	TARGET-21-PASFHK-41A-01R	TARGET	Acute Myeloid Leukemia	RNA-Seq	Primary Tumor
-PASFJJ	TARGET-21-PASFJJ-09A-01R	TARGET	Acute Myeloid Leukemia	RNA-Seq	Primary Tumor
+PASFJJ	TARGET-21-PASFJJ-41A-01R	TARGET	Acute Myeloid Leukemia	RNA-Seq	Primary Tumor
 PASFLG	TARGET-21-PASFLG-41A-03R	TARGET	Acute Myeloid Leukemia	RNA-Seq	Primary Tumor
 PASLZE	TARGET-21-PASLZE-09A-01R	TARGET	Acute Myeloid Leukemia	RNA-Seq	Primary Tumor
 PASNKZ	TARGET-21-PASNKZ-09A-01R	TARGET	Acute Myeloid Leukemia	RNA-Seq	Primary Tumor
 PASSLT	TARGET-21-PASSLT-41A-02R	TARGET	Acute Myeloid Leukemia	RNA-Seq	Primary Tumor
-PASTZK	TARGET-21-PASTZK-09A-01R	TARGET	Acute Myeloid Leukemia	RNA-Seq	Primary Tumor
+PASTZK	TARGET-21-PASTZK-41A-03R	TARGET	Acute Myeloid Leukemia	RNA-Seq	Primary Tumor
 PASVJS	TARGET-21-PASVJS-09A-01R	TARGET	Acute Myeloid Leukemia	RNA-Seq	Primary Tumor
 PASYEJ	TARGET-21-PASYEJ-09A-01R	TARGET	Acute Myeloid Leukemia	RNA-Seq	Primary Tumor
-PASYWA	TARGET-21-PASYWA-41A-01R	TARGET	Acute Myeloid Leukemia	RNA-Seq	Primary Tumor
+PASYWA	TARGET-21-PASYWA-09A-01R	TARGET	Acute Myeloid Leukemia	RNA-Seq	Primary Tumor
 PATAIJ	TARGET-21-PATAIJ-42A-01R	TARGET	Acute Myeloid Leukemia	RNA-Seq	Primary Tumor
 PATHIU	TARGET-21-PATHIU-09A-01R	TARGET	Acute Myeloid Leukemia	RNA-Seq	Primary Tumor
 PATISD	TARGET-21-PATISD-09A-01R	TARGET	Acute Myeloid Leukemia	RNA-Seq	Primary Tumor
-PATJMY	TARGET-21-PATJMY-09A-01R	TARGET	Acute Myeloid Leukemia	RNA-Seq	Primary Tumor
+PATJMY	TARGET-21-PATJMY-41A-01R	TARGET	Acute Myeloid Leukemia	RNA-Seq	Primary Tumor
 PATKBK	TARGET-21-PATKBK-03A-01R	TARGET	Acute Myeloid Leukemia	RNA-Seq	Primary Tumor
 PATKKJ	TARGET-21-PATKKJ-41A-01R	TARGET	Acute Myeloid Leukemia	RNA-Seq	Primary Tumor
 PATKWH	TARGET-21-PATKWH-09A-01R	TARGET	Acute Myeloid Leukemia	RNA-Seq	Primary Tumor
@@ -4264,7 +4264,7 @@ PAJNCJ	TARGET-50-PAJNCJ-01A-01R	TARGET	Wilms tumor	RNA-Seq	Primary Tumor
 PAJNCZ	TARGET-50-PAJNCZ-01A-01R	TARGET	Wilms tumor	RNA-Seq	Primary Tumor
 PAJNDU	TARGET-50-PAJNDU-01A-01R	TARGET	Wilms tumor	RNA-Seq	Primary Tumor
 PAJNEC	TARGET-50-PAJNEC-01A-01R	TARGET	Wilms tumor	RNA-Seq	Primary Tumor
-PAJNGH	TARGET-50-PAJNGH-02A-01R	TARGET	Wilms tumor	RNA-Seq	Recurrence
+PAJNGH	TARGET-50-PAJNGH-01A-01R	TARGET	Wilms tumor	RNA-Seq	Primary Tumor
 PAJNJJ	TARGET-50-PAJNJJ-01A-01R	TARGET	Wilms tumor	RNA-Seq	Primary Tumor
 PAJNLT	TARGET-50-PAJNLT-01A-01R	TARGET	Wilms tumor	RNA-Seq	Primary Tumor
 PAJNNC	TARGET-50-PAJNNC-01A-01R	TARGET	Wilms tumor	RNA-Seq	Primary Tumor
@@ -4285,7 +4285,7 @@ PAJNZU	TARGET-50-PAJNZU-01A-01R	TARGET	Wilms tumor	RNA-Seq	Primary Tumor
 PAJPAR	TARGET-50-PAJPAR-01A-01R	TARGET	Wilms tumor	RNA-Seq	Primary Tumor
 PAJPAU	TARGET-50-PAJPAU-01A-01R	TARGET	Wilms tumor	RNA-Seq	Primary Tumor
 PAJPCM	TARGET-50-PAJPCM-01A-01R	TARGET	Wilms tumor	RNA-Seq	Primary Tumor
-PAJPDC	TARGET-50-PAJPDC-02A-01R	TARGET	Wilms tumor	RNA-Seq	Recurrence
+PAJPDC	TARGET-50-PAJPDC-01A-01R	TARGET	Wilms tumor	RNA-Seq	Primary Tumor
 PAJPDN	TARGET-50-PAJPDN-01A-01R	TARGET	Wilms tumor	RNA-Seq	Primary Tumor
 PAJPEW	TARGET-50-PAJPEW-01A-01R	TARGET	Wilms tumor	RNA-Seq	Primary Tumor
 PAJPGY	TARGET-50-PAJPGY-01A-01R	TARGET	Wilms tumor	RNA-Seq	Primary Tumor
@@ -4326,12 +4326,12 @@ PALDTE	TARGET-50-PALDTE-01A-01R	TARGET	Wilms tumor	RNA-Seq	Primary Tumor
 PALDWP	TARGET-50-PALDWP-01A-01R	TARGET	Wilms tumor	RNA-Seq	Primary Tumor
 PALERC	TARGET-50-PALERC-01A-01R	TARGET	Wilms tumor	RNA-Seq	Primary Tumor
 PALEZT	TARGET-50-PALEZT-01A-01R	TARGET	Wilms tumor	RNA-Seq	Primary Tumor
-PALFME	TARGET-50-PALFME-02A-01R	TARGET	Wilms tumor	RNA-Seq	Recurrence
+PALFME	TARGET-50-PALFME-01A-01R	TARGET	Wilms tumor	RNA-Seq	Primary Tumor
 PALFRD	TARGET-50-PALFRD-01A-01R	TARGET	Wilms tumor	RNA-Seq	Primary Tumor
 PALGAZ	TARGET-50-PALGAZ-01A-01R	TARGET	Wilms tumor	RNA-Seq	Primary Tumor
 PALGLU	TARGET-50-PALGLU-01A-01R	TARGET	Wilms tumor	RNA-Seq	Primary Tumor
 PALGVY	TARGET-50-PALGVY-01A-01R	TARGET	Wilms tumor	RNA-Seq	Primary Tumor
-PALJIP	TARGET-50-PALJIP-02A-01R	TARGET	Wilms tumor	RNA-Seq	Recurrence
+PALJIP	TARGET-50-PALJIP-01A-01R	TARGET	Wilms tumor	RNA-Seq	Primary Tumor
 PALKCW	TARGET-50-PALKCW-01A-01R	TARGET	Wilms tumor	RNA-Seq	Primary Tumor
 PALKRS	TARGET-50-PALKRS-01A-01R	TARGET	Wilms tumor	RNA-Seq	Primary Tumor
 PALLFB	TARGET-50-PALLFB-01A-01R	TARGET	Wilms tumor	RNA-Seq	Primary Tumor
@@ -4478,7 +4478,7 @@ PAWFWK	TARGET-52-PAWFWK-01A-01R	TARGET	Rhabdoid tumor of the kidney	RNA-Seq	Prim
 0139	TCGA-06-0139-01A-01R-1849-01	TCGA	Glioblastoma Multiforme	RNA-Seq	Primary Tumor
 0141	TCGA-06-0141-01A-01R-1849-01	TCGA	Glioblastoma Multiforme	RNA-Seq	Primary Tumor
 0152	TCGA-06-0152-02A-01R-2005-01	TCGA	Glioblastoma Multiforme	RNA-Seq	Recurrence
-0156	TCGA-06-0156-01A-02R-1849-01	TCGA	Glioblastoma Multiforme	RNA-Seq	Primary Tumor
+0156	TCGA-06-0156-01A-03R-1849-01	TCGA	Glioblastoma Multiforme	RNA-Seq	Primary Tumor
 0157	TCGA-06-0157-01A-01R-1849-01	TCGA	Glioblastoma Multiforme	RNA-Seq	Primary Tumor
 0158	TCGA-06-0158-01A-01R-1849-01	TCGA	Glioblastoma Multiforme	RNA-Seq	Primary Tumor
 0168	TCGA-06-0168-01A-01R-1849-01	TCGA	Glioblastoma Multiforme	RNA-Seq	Primary Tumor
@@ -5009,7 +5009,7 @@ AAGT	TCGA-2G-AAGT-01A-11R-A430-07	TCGA	Testicular Germ Cell Tumor	RNA-Seq	Primar
 AAGV	TCGA-2G-AAGV-01A-11R-A430-07	TCGA	Testicular Germ Cell Tumor	RNA-Seq	Primary Tumor
 AAGW	TCGA-2G-AAGW-01A-11R-A430-07	TCGA	Testicular Germ Cell Tumor	RNA-Seq	Primary Tumor
 AAGX	TCGA-2G-AAGX-01A-11R-A430-07	TCGA	Testicular Germ Cell Tumor	RNA-Seq	Primary Tumor
-AAGY	TCGA-2G-AAGY-05A-11R-A430-07	TCGA	Testicular Germ Cell Tumor	RNA-Seq	Primary Tumor
+AAGY	TCGA-2G-AAGY-01A-11R-A430-07	TCGA	Testicular Germ Cell Tumor	RNA-Seq	Primary Tumor
 AAGZ	TCGA-2G-AAGZ-01A-11R-A430-07	TCGA	Testicular Germ Cell Tumor	RNA-Seq	Primary Tumor
 AAH0	TCGA-2G-AAH0-01A-11R-A430-07	TCGA	Testicular Germ Cell Tumor	RNA-Seq	Primary Tumor
 AAH2	TCGA-2G-AAH2-01A-11R-A430-07	TCGA	Testicular Germ Cell Tumor	RNA-Seq	Primary Tumor
@@ -5355,13 +5355,13 @@ A56V	TCGA-43-A56V-01A-11R-A26W-07	TCGA	Lung Squamous Cell Carcinoma	RNA-Seq	Prim
 2657	TCGA-44-2657-01A-01R-1107-07	TCGA	Lung Adenocarcinoma	RNA-Seq	Primary Tumor
 2659	TCGA-44-2659-01A-01R-0946-07	TCGA	Lung Adenocarcinoma	RNA-Seq	Primary Tumor
 2661	TCGA-44-2661-01A-01R-1107-07	TCGA	Lung Adenocarcinoma	RNA-Seq	Primary Tumor
-2662	TCGA-44-2662-01B-02R-A277-07	TCGA	Lung Adenocarcinoma	RNA-Seq	Primary Tumor
-2665	TCGA-44-2665-01B-06R-A277-07	TCGA	Lung Adenocarcinoma	RNA-Seq	Primary Tumor
-2666	TCGA-44-2666-01A-01R-0946-07	TCGA	Lung Adenocarcinoma	RNA-Seq	Primary Tumor
-2668	TCGA-44-2668-01A-01R-0946-07	TCGA	Lung Adenocarcinoma	RNA-Seq	Primary Tumor
+2662	TCGA-44-2662-01A-01R-A278-07	TCGA	Lung Adenocarcinoma	RNA-Seq	Primary Tumor
+2665	TCGA-44-2665-01A-01R-0946-07	TCGA	Lung Adenocarcinoma	RNA-Seq	Primary Tumor
+2666	TCGA-44-2666-01B-02R-A277-07	TCGA	Lung Adenocarcinoma	RNA-Seq	Primary Tumor
+2668	TCGA-44-2668-01A-01R-A278-07	TCGA	Lung Adenocarcinoma	RNA-Seq	Primary Tumor
 3396	TCGA-44-3396-01A-01R-1206-07	TCGA	Lung Adenocarcinoma	RNA-Seq	Primary Tumor
 3398	TCGA-44-3398-01A-01R-1107-07	TCGA	Lung Adenocarcinoma	RNA-Seq	Primary Tumor
-3917	TCGA-44-3917-01A-01R-A278-07	TCGA	Lung Adenocarcinoma	RNA-Seq	Primary Tumor
+3917	TCGA-44-3917-01B-02R-A277-07	TCGA	Lung Adenocarcinoma	RNA-Seq	Primary Tumor
 3918	TCGA-44-3918-01A-01R-A278-07	TCGA	Lung Adenocarcinoma	RNA-Seq	Primary Tumor
 3919	TCGA-44-3919-01A-02R-1107-07	TCGA	Lung Adenocarcinoma	RNA-Seq	Primary Tumor
 4112	TCGA-44-4112-01B-06R-A277-07	TCGA	Lung Adenocarcinoma	RNA-Seq	Primary Tumor
@@ -5369,7 +5369,7 @@ A56V	TCGA-43-A56V-01A-11R-A26W-07	TCGA	Lung Squamous Cell Carcinoma	RNA-Seq	Prim
 5644	TCGA-44-5644-01A-21R-2039-07	TCGA	Lung Adenocarcinoma	RNA-Seq	Primary Tumor
 5645	TCGA-44-5645-01A-01R-A278-07	TCGA	Lung Adenocarcinoma	RNA-Seq	Primary Tumor
 6145	TCGA-44-6145-01A-11R-1755-07	TCGA	Lung Adenocarcinoma	RNA-Seq	Primary Tumor
-6146	TCGA-44-6146-01A-11R-A278-07	TCGA	Lung Adenocarcinoma	RNA-Seq	Primary Tumor
+6146	TCGA-44-6146-01B-04R-A277-07	TCGA	Lung Adenocarcinoma	RNA-Seq	Primary Tumor
 6147	TCGA-44-6147-01B-06R-A277-07	TCGA	Lung Adenocarcinoma	RNA-Seq	Primary Tumor
 6148	TCGA-44-6148-01A-11R-1755-07	TCGA	Lung Adenocarcinoma	RNA-Seq	Primary Tumor
 6774	TCGA-44-6774-01A-21R-1858-07	TCGA	Lung Adenocarcinoma	RNA-Seq	Primary Tumor
@@ -6426,24 +6426,24 @@ A7WJ	TCGA-A5-A7WJ-01A-12R-A34R-07	TCGA	Uterine Corpus Endometrial Carcinoma	RNA-
 A7WK	TCGA-A5-A7WK-01A-11R-A34R-07	TCGA	Uterine Corpus Endometrial Carcinoma	RNA-Seq	Primary Tumor
 AB3J	TCGA-A5-AB3J-01A-11R-A40A-07	TCGA	Uterine Corpus Endometrial Carcinoma	RNA-Seq	Primary Tumor
 2672	TCGA-A6-2672-01B-03R-2302-07	TCGA	Colon Adenocarcinoma	RNA-Seq	Primary Tumor
-2674	TCGA-A6-2674-01A-02R-A278-07	TCGA	Colon Adenocarcinoma	RNA-Seq	Primary Tumor
+2674	TCGA-A6-2674-01B-04R-A277-07	TCGA	Colon Adenocarcinoma	RNA-Seq	Primary Tumor
 2675	TCGA-A6-2675-01A-02R-1723-07	TCGA	Colon Adenocarcinoma	RNA-Seq	Primary Tumor
 2677	TCGA-A6-2677-01B-02R-A277-07	TCGA	Colon Adenocarcinoma	RNA-Seq	Primary Tumor
 2682	TCGA-A6-2682-01A-01R-1410-07	TCGA	Colon Adenocarcinoma	RNA-Seq	Primary Tumor
 2684	TCGA-A6-2684-01C-08R-A277-07	TCGA	Colon Adenocarcinoma	RNA-Seq	Primary Tumor
 2685	TCGA-A6-2685-01A-01R-1410-07	TCGA	Colon Adenocarcinoma	RNA-Seq	Primary Tumor
 2686	TCGA-A6-2686-01A-01R-A32Z-07	TCGA	Colon Adenocarcinoma	RNA-Seq	Primary Tumor
-3809	TCGA-A6-3809-01B-04R-A277-07	TCGA	Colon Adenocarcinoma	RNA-Seq	Primary Tumor
-3810	TCGA-A6-3810-01A-01R-A278-07	TCGA	Colon Adenocarcinoma	RNA-Seq	Primary Tumor
+3809	TCGA-A6-3809-01A-01R-A278-07	TCGA	Colon Adenocarcinoma	RNA-Seq	Primary Tumor
+3810	TCGA-A6-3810-01B-04R-A277-07	TCGA	Colon Adenocarcinoma	RNA-Seq	Primary Tumor
 4105	TCGA-A6-4105-01A-02R-1774-07	TCGA	Colon Adenocarcinoma	RNA-Seq	Primary Tumor
 5656	TCGA-A6-5656-01A-21R-A278-07	TCGA	Colon Adenocarcinoma	RNA-Seq	Primary Tumor
 5657	TCGA-A6-5657-01A-01R-A32Z-07	TCGA	Colon Adenocarcinoma	RNA-Seq	Primary Tumor
-5659	TCGA-A6-5659-01A-01R-1653-07	TCGA	Colon Adenocarcinoma	RNA-Seq	Primary Tumor
+5659	TCGA-A6-5659-01A-01R-A278-07	TCGA	Colon Adenocarcinoma	RNA-Seq	Primary Tumor
 5660	TCGA-A6-5660-01A-01R-1653-07	TCGA	Colon Adenocarcinoma	RNA-Seq	Primary Tumor
-5661	TCGA-A6-5661-01A-01R-1653-07	TCGA	Colon Adenocarcinoma	RNA-Seq	Primary Tumor
+5661	TCGA-A6-5661-01B-05R-2302-07	TCGA	Colon Adenocarcinoma	RNA-Seq	Primary Tumor
 5662	TCGA-A6-5662-01A-01R-1653-07	TCGA	Colon Adenocarcinoma	RNA-Seq	Primary Tumor
 5664	TCGA-A6-5664-01A-21R-1839-07	TCGA	Colon Adenocarcinoma	RNA-Seq	Primary Tumor
-5665	TCGA-A6-5665-01B-03R-2302-07	TCGA	Colon Adenocarcinoma	RNA-Seq	Primary Tumor
+5665	TCGA-A6-5665-01A-01R-1653-07	TCGA	Colon Adenocarcinoma	RNA-Seq	Primary Tumor
 5666	TCGA-A6-5666-01A-01R-1653-07	TCGA	Colon Adenocarcinoma	RNA-Seq	Primary Tumor
 5667	TCGA-A6-5667-01A-21R-1723-07	TCGA	Colon Adenocarcinoma	RNA-Seq	Primary Tumor
 6137	TCGA-A6-6137-01A-11R-1774-07	TCGA	Colon Adenocarcinoma	RNA-Seq	Primary Tumor
@@ -6453,12 +6453,12 @@ AB3J	TCGA-A5-AB3J-01A-11R-A40A-07	TCGA	Uterine Corpus Endometrial Carcinoma	RNA-
 6142	TCGA-A6-6142-01A-11R-1774-07	TCGA	Colon Adenocarcinoma	RNA-Seq	Primary Tumor
 6648	TCGA-A6-6648-01A-11R-1774-07	TCGA	Colon Adenocarcinoma	RNA-Seq	Primary Tumor
 6649	TCGA-A6-6649-01A-11R-1774-07	TCGA	Colon Adenocarcinoma	RNA-Seq	Primary Tumor
-6650	TCGA-A6-6650-01A-11R-A278-07	TCGA	Colon Adenocarcinoma	RNA-Seq	Primary Tumor
+6650	TCGA-A6-6650-01A-11R-1774-07	TCGA	Colon Adenocarcinoma	RNA-Seq	Primary Tumor
 6651	TCGA-A6-6651-01A-21R-1839-07	TCGA	Colon Adenocarcinoma	RNA-Seq	Primary Tumor
 6652	TCGA-A6-6652-01A-11R-1774-07	TCGA	Colon Adenocarcinoma	RNA-Seq	Primary Tumor
 6653	TCGA-A6-6653-01A-11R-1774-07	TCGA	Colon Adenocarcinoma	RNA-Seq	Primary Tumor
 6654	TCGA-A6-6654-01A-21R-1839-07	TCGA	Colon Adenocarcinoma	RNA-Seq	Primary Tumor
-6780	TCGA-A6-6780-01B-04R-A277-07	TCGA	Colon Adenocarcinoma	RNA-Seq	Primary Tumor
+6780	TCGA-A6-6780-01A-11R-1839-07	TCGA	Colon Adenocarcinoma	RNA-Seq	Primary Tumor
 6781	TCGA-A6-6781-01A-22R-1928-07	TCGA	Colon Adenocarcinoma	RNA-Seq	Primary Tumor
 6782	TCGA-A6-6782-01A-11R-1839-07	TCGA	Colon Adenocarcinoma	RNA-Seq	Primary Tumor
 A565	TCGA-A6-A565-01A-31R-A28H-07	TCGA	Colon Adenocarcinoma	RNA-Seq	Primary Tumor
@@ -6473,19 +6473,19 @@ A0CH	TCGA-A7-A0CH-01A-21R-A00Z-07	TCGA	Breast Invasive Carcinoma	RNA-Seq	Primary
 A0CJ	TCGA-A7-A0CJ-01A-21R-A00Z-07	TCGA	Breast Invasive Carcinoma	RNA-Seq	Primary Tumor
 A0D9	TCGA-A7-A0D9-01A-31R-A056-07	TCGA	Breast Invasive Carcinoma	RNA-Seq	Primary Tumor
 A0DA	TCGA-A7-A0DA-01A-31R-A115-07	TCGA	Breast Invasive Carcinoma	RNA-Seq	Primary Tumor
-A0DB	TCGA-A7-A0DB-01C-02R-A277-07	TCGA	Breast Invasive Carcinoma	RNA-Seq	Primary Tumor
+A0DB	TCGA-A7-A0DB-01A-11R-A277-07	TCGA	Breast Invasive Carcinoma	RNA-Seq	Primary Tumor
 A0DC	TCGA-A7-A0DC-01B-04R-A22O-07	TCGA	Breast Invasive Carcinoma	RNA-Seq	Primary Tumor
-A13D	TCGA-A7-A13D-01A-13R-A277-07	TCGA	Breast Invasive Carcinoma	RNA-Seq	Primary Tumor
-A13E	TCGA-A7-A13E-01A-11R-A277-07	TCGA	Breast Invasive Carcinoma	RNA-Seq	Primary Tumor
+A13D	TCGA-A7-A13D-01A-13R-A12P-07	TCGA	Breast Invasive Carcinoma	RNA-Seq	Primary Tumor
+A13E	TCGA-A7-A13E-01A-11R-A12P-07	TCGA	Breast Invasive Carcinoma	RNA-Seq	Primary Tumor
 A13F	TCGA-A7-A13F-01A-11R-A12P-07	TCGA	Breast Invasive Carcinoma	RNA-Seq	Primary Tumor
 A13G	TCGA-A7-A13G-01B-04R-A22O-07	TCGA	Breast Invasive Carcinoma	RNA-Seq	Primary Tumor
 A13H	TCGA-A7-A13H-01A-11R-A22K-07	TCGA	Breast Invasive Carcinoma	RNA-Seq	Primary Tumor
-A26E	TCGA-A7-A26E-01A-11R-A277-07	TCGA	Breast Invasive Carcinoma	RNA-Seq	Primary Tumor
+A26E	TCGA-A7-A26E-01A-11R-A169-07	TCGA	Breast Invasive Carcinoma	RNA-Seq	Primary Tumor
 A26F	TCGA-A7-A26F-01B-04R-A22O-07	TCGA	Breast Invasive Carcinoma	RNA-Seq	Primary Tumor
 A26G	TCGA-A7-A26G-01A-21R-A169-07	TCGA	Breast Invasive Carcinoma	RNA-Seq	Primary Tumor
 A26H	TCGA-A7-A26H-01A-11R-A169-07	TCGA	Breast Invasive Carcinoma	RNA-Seq	Primary Tumor
 A26I	TCGA-A7-A26I-01B-06R-A22O-07	TCGA	Breast Invasive Carcinoma	RNA-Seq	Primary Tumor
-A26J	TCGA-A7-A26J-01B-02R-A277-07	TCGA	Breast Invasive Carcinoma	RNA-Seq	Primary Tumor
+A26J	TCGA-A7-A26J-01A-11R-A277-07	TCGA	Breast Invasive Carcinoma	RNA-Seq	Primary Tumor
 A2KD	TCGA-A7-A2KD-01A-31R-A21T-07	TCGA	Breast Invasive Carcinoma	RNA-Seq	Primary Tumor
 A3IY	TCGA-A7-A3IY-01A-21R-A21T-07	TCGA	Breast Invasive Carcinoma	RNA-Seq	Primary Tumor
 A3IZ	TCGA-A7-A3IZ-01A-11R-A213-07	TCGA	Breast Invasive Carcinoma	RNA-Seq	Primary Tumor
@@ -7245,13 +7245,13 @@ A655	TCGA-B1-A655-01A-11R-A31O-07	TCGA	Renal Papillary Cell Carcinoma	RNA-Seq	Pr
 A656	TCGA-B1-A656-01A-11R-A31O-07	TCGA	Renal Papillary Cell Carcinoma	RNA-Seq	Primary Tumor
 A657	TCGA-B1-A657-01A-11R-A31O-07	TCGA	Renal Papillary Cell Carcinoma	RNA-Seq	Primary Tumor
 3923	TCGA-B2-3923-01A-02R-1325-07	TCGA	Renal Clear Cell Carcinoma	RNA-Seq	Primary Tumor
-3924	TCGA-B2-3924-01A-02R-A277-07	TCGA	Renal Clear Cell Carcinoma	RNA-Seq	Primary Tumor
+3924	TCGA-B2-3924-01B-03R-A277-07	TCGA	Renal Clear Cell Carcinoma	RNA-Seq	Primary Tumor
 4098	TCGA-B2-4098-01A-02R-1325-07	TCGA	Renal Clear Cell Carcinoma	RNA-Seq	Primary Tumor
 4099	TCGA-B2-4099-01A-02R-1188-07	TCGA	Renal Clear Cell Carcinoma	RNA-Seq	Primary Tumor
 4101	TCGA-B2-4101-01A-02R-1277-07	TCGA	Renal Clear Cell Carcinoma	RNA-Seq	Primary Tumor
 4102	TCGA-B2-4102-01A-02R-1325-07	TCGA	Renal Clear Cell Carcinoma	RNA-Seq	Primary Tumor
 5633	TCGA-B2-5633-01B-04R-A277-07	TCGA	Renal Clear Cell Carcinoma	RNA-Seq	Primary Tumor
-5635	TCGA-B2-5635-01B-04R-A277-07	TCGA	Renal Clear Cell Carcinoma	RNA-Seq	Primary Tumor
+5635	TCGA-B2-5635-01A-01R-1541-07	TCGA	Renal Clear Cell Carcinoma	RNA-Seq	Primary Tumor
 5636	TCGA-B2-5636-01A-02R-1541-07	TCGA	Renal Clear Cell Carcinoma	RNA-Seq	Primary Tumor
 5639	TCGA-B2-5639-01A-01R-1541-07	TCGA	Renal Clear Cell Carcinoma	RNA-Seq	Primary Tumor
 5641	TCGA-B2-5641-01A-01R-1541-07	TCGA	Renal Clear Cell Carcinoma	RNA-Seq	Primary Tumor
@@ -7701,13 +7701,13 @@ A0CA	TCGA-BK-A0CA-01A-21R-A277-07	TCGA	Uterine Corpus Endometrial Carcinoma	RNA-
 A0CC	TCGA-BK-A0CC-01A-21R-A277-07	TCGA	Uterine Corpus Endometrial Carcinoma	RNA-Seq	Primary Tumor
 A139	TCGA-BK-A139-01A-11R-A277-07	TCGA	Uterine Corpus Endometrial Carcinoma	RNA-Seq	Primary Tumor
 A13B	TCGA-BK-A13B-01A-51R-A22K-07	TCGA	Uterine Corpus Endometrial Carcinoma	RNA-Seq	Primary Tumor
-A26L	TCGA-BK-A26L-01C-04R-A277-07	TCGA	Uterine Corpus Endometrial Carcinoma	RNA-Seq	Primary Tumor
+A26L	TCGA-BK-A26L-01A-11R-A277-07	TCGA	Uterine Corpus Endometrial Carcinoma	RNA-Seq	Primary Tumor
 A4ZD	TCGA-BK-A4ZD-01A-11R-A27V-07	TCGA	Uterine Corpus Endometrial Carcinoma	RNA-Seq	Primary Tumor
 A56F	TCGA-BK-A56F-01A-32R-A27V-07	TCGA	Uterine Corpus Endometrial Carcinoma	RNA-Seq	Primary Tumor
 A6W3	TCGA-BK-A6W3-01A-12R-A34R-07	TCGA	Uterine Corpus Endometrial Carcinoma	RNA-Seq	Primary Tumor
 A6W4	TCGA-BK-A6W4-01A-12R-A34R-07	TCGA	Uterine Corpus Endometrial Carcinoma	RNA-Seq	Primary Tumor
 A0C8	TCGA-BL-A0C8-01A-11R-A277-07	TCGA	Bladder Urothelial Carcinoma	RNA-Seq	Primary Tumor
-A13I	TCGA-BL-A13I-01A-11R-A277-07	TCGA	Bladder Urothelial Carcinoma	RNA-Seq	Primary Tumor
+A13I	TCGA-BL-A13I-01B-04R-A277-07	TCGA	Bladder Urothelial Carcinoma	RNA-Seq	Primary Tumor
 A13J	TCGA-BL-A13J-01B-04R-A277-07	TCGA	Bladder Urothelial Carcinoma	RNA-Seq	Primary Tumor
 A3JM	TCGA-BL-A3JM-01A-12R-A21D-07	TCGA	Bladder Urothelial Carcinoma	RNA-Seq	Primary Tumor
 A5ZZ	TCGA-BL-A5ZZ-01A-31R-A30C-07	TCGA	Bladder Urothelial Carcinoma	RNA-Seq	Primary Tumor
@@ -9616,7 +9616,7 @@ A7TJ	TCGA-DU-A7TJ-01A-11R-A34R-07	TCGA	Low-grade glioma	RNA-Seq	Primary Tumor
 5576	TCGA-DV-5576-01A-01R-1541-07	TCGA	Renal Clear Cell Carcinoma	RNA-Seq	Primary Tumor
 A4VX	TCGA-DV-A4VX-01A-11R-A266-07	TCGA	Renal Clear Cell Carcinoma	RNA-Seq	Primary Tumor
 A4VZ	TCGA-DV-A4VZ-01A-11R-A266-07	TCGA	Renal Clear Cell Carcinoma	RNA-Seq	Primary Tumor
-A4W0	TCGA-DV-A4W0-05A-11R-A266-07	TCGA	Renal Clear Cell Carcinoma	RNA-Seq	Primary Tumor
+A4W0	TCGA-DV-A4W0-01A-11R-A266-07	TCGA	Renal Clear Cell Carcinoma	RNA-Seq	Primary Tumor
 5560	TCGA-DW-5560-01A-01R-1592-07	TCGA	Renal Papillary Cell Carcinoma	RNA-Seq	Primary Tumor
 5561	TCGA-DW-5561-01A-01R-1592-07	TCGA	Renal Papillary Cell Carcinoma	RNA-Seq	Primary Tumor
 7834	TCGA-DW-7834-01A-11R-2139-07	TCGA	Renal Papillary Cell Carcinoma	RNA-Seq	Primary Tumor
@@ -11338,7 +11338,7 @@ A5W3	TCGA-HB-A5W3-01A-11R-A29R-07	TCGA	Sarcoma	RNA-Seq	Primary Tumor
 7736	TCGA-HC-7736-01A-11R-2118-07	TCGA	Prostate Adenocarcinoma	RNA-Seq	Primary Tumor
 7737	TCGA-HC-7737-01A-11R-2118-07	TCGA	Prostate Adenocarcinoma	RNA-Seq	Primary Tumor
 7738	TCGA-HC-7738-01A-11R-2118-07	TCGA	Prostate Adenocarcinoma	RNA-Seq	Primary Tumor
-7740	TCGA-HC-7740-01B-04R-2302-07	TCGA	Prostate Adenocarcinoma	RNA-Seq	Primary Tumor
+7740	TCGA-HC-7740-01A-11R-2118-07	TCGA	Prostate Adenocarcinoma	RNA-Seq	Primary Tumor
 7742	TCGA-HC-7742-01A-11R-2118-07	TCGA	Prostate Adenocarcinoma	RNA-Seq	Primary Tumor
 7744	TCGA-HC-7744-01A-11R-2118-07	TCGA	Prostate Adenocarcinoma	RNA-Seq	Primary Tumor
 7745	TCGA-HC-7745-01A-11R-2118-07	TCGA	Prostate Adenocarcinoma	RNA-Seq	Primary Tumor
@@ -11356,13 +11356,13 @@ A5W3	TCGA-HB-A5W3-01A-11R-A29R-07	TCGA	Sarcoma	RNA-Seq	Primary Tumor
 8216	TCGA-HC-8216-01A-11R-A29R-07	TCGA	Prostate Adenocarcinoma	RNA-Seq	Primary Tumor
 8256	TCGA-HC-8256-01A-11R-2263-07	TCGA	Prostate Adenocarcinoma	RNA-Seq	Primary Tumor
 8257	TCGA-HC-8257-01A-11R-2263-07	TCGA	Prostate Adenocarcinoma	RNA-Seq	Primary Tumor
-8258	TCGA-HC-8258-01A-11R-2263-07	TCGA	Prostate Adenocarcinoma	RNA-Seq	Primary Tumor
+8258	TCGA-HC-8258-01B-05R-2302-07	TCGA	Prostate Adenocarcinoma	RNA-Seq	Primary Tumor
 8259	TCGA-HC-8259-01A-11R-2263-07	TCGA	Prostate Adenocarcinoma	RNA-Seq	Primary Tumor
 8260	TCGA-HC-8260-01A-11R-2263-07	TCGA	Prostate Adenocarcinoma	RNA-Seq	Primary Tumor
 8261	TCGA-HC-8261-01A-11R-2263-07	TCGA	Prostate Adenocarcinoma	RNA-Seq	Primary Tumor
 8262	TCGA-HC-8262-01A-11R-2263-07	TCGA	Prostate Adenocarcinoma	RNA-Seq	Primary Tumor
 8264	TCGA-HC-8264-01B-11R-2403-07	TCGA	Prostate Adenocarcinoma	RNA-Seq	Primary Tumor
-8265	TCGA-HC-8265-01B-04R-2302-07	TCGA	Prostate Adenocarcinoma	RNA-Seq	Primary Tumor
+8265	TCGA-HC-8265-01A-11R-2263-07	TCGA	Prostate Adenocarcinoma	RNA-Seq	Primary Tumor
 8266	TCGA-HC-8266-01A-11R-2263-07	TCGA	Prostate Adenocarcinoma	RNA-Seq	Primary Tumor
 A48F	TCGA-HC-A48F-01A-11R-A250-07	TCGA	Prostate Adenocarcinoma	RNA-Seq	Primary Tumor
 A4ZV	TCGA-HC-A4ZV-01A-11R-A26U-07	TCGA	Prostate Adenocarcinoma	RNA-Seq	Primary Tumor

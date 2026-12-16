@@ -152,10 +152,6 @@ jobs:
           - name: Independent Specimens
             entrypoint: independent-samples/run-independent-samples.sh
 
-          - name: Independent Specimens pre-release
-            entrypoint: independent-samples/run-independent-samples.sh
-            run_for_subtyping: 1
-
           - name: Gene set enrichment
             entrypoint: gene-set-enrichment-analysis/run-gsea.sh
             run_for_subtyping: 1
