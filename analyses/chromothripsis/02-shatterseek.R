@@ -43,7 +43,8 @@ if (!dir.exists(output_directory)) {
 
 
 ## ===================== Load  Independent Specimen List =====================
-independent_specimen_list <- read.table(file.path(root_dir,"data","independent-specimens.wgs.primary-plus.tsv"),header = TRUE,sep = "\t")
+source(file.path(root_dir, "scripts", "utils", "opc-independent.R"))
+independent_specimen_list <- opc_independent("wgs", "primary-plus")
 # bioid including all sample's names will be used later
 bioid <- unique(independent_specimen_list$Kids_First_Biospecimen_ID)
 

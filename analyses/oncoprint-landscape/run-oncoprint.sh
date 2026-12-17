@@ -44,6 +44,13 @@ Rscript --vanilla 00-prepare-goi-lists.R
 
 #### Map between DNA and RNA specimens -----------------------------------------
 
+# independent specimen lists (from the release table, scripts/utils/opc-independent.R)
+mkdir -p ${intermediate_directory}
+independent_primary=${intermediate_directory}/independent-specimens.wgs.primary.tsv
+independent_primaryplus=${intermediate_directory}/independent-specimens.wgs.primary-plus.tsv
+Rscript --vanilla ../../scripts/utils/opc-independent.R wgs primary ${independent_primary}
+Rscript --vanilla ../../scripts/utils/opc-independent.R wgs primary-plus ${independent_primaryplus}
+
 ### Primary only samples mapping for oncoprint
 echo "Primary only samples mapping for oncoprint"
 Rscript --vanilla 01-map-to-sample_id.R \
@@ -55,7 +62,7 @@ Rscript --vanilla 01-map-to-sample_id.R \
   --palette_file "${palette_file}" \
   --output_directory ${intermediate_directory} \
   --filename_lead ${primary_filename} \
-  --independent_specimens ../../data/independent-specimens.wgs.primary.tsv
+  --independent_specimens ${independent_primary}
 
 #### Primary plus samples mapping for oncoprint
 echo "Primary plus samples mapping for oncoprint"
@@ -68,7 +75,7 @@ Rscript --vanilla 01-map-to-sample_id.R \
   --palette_file "${palette_file}" \
   --output_directory ${intermediate_directory} \
   --filename_lead ${primaryplus_filename} \
-  --independent_specimens ../../data/independent-specimens.wgs.primary-plus.tsv
+  --independent_specimens ${independent_primaryplus}
 
 #### Oncoprints by broad histology ---------------------------------------------
 

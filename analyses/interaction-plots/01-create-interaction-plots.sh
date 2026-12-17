@@ -23,7 +23,9 @@ mkdir -p $temp_dir
 
 ALL=${OPENPBTA_ALL:-1}
 
-ind_samples=${base_dir}/data/independent-specimens.wgs.primary-plus.tsv
+# from the release table (scripts/utils/opc-independent.R)
+ind_samples=${temp_dir}/independent-specimens.wgs.primary-plus.tsv
+Rscript --vanilla ${base_dir}/scripts/utils/opc-independent.R wgs primary-plus ${ind_samples}
 metadata=${base_dir}/data/pbta-histologies.tsv
 
 # using consensus

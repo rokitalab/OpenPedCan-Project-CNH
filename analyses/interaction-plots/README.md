@@ -1,5 +1,7 @@
 # Mutation interaction plot (co-occurence and mutual exclusivity) generation
 
+**Updated by:** Jo Lynne Rokita ([@jharenza](https://github.com/jharenza))
+
 The scripts in this directory create a plot to display co-occurence and mutual exclusivity of mutations across tumors.
 
 Currently this is done across all tumor types, with all available individuals for which whole genome sequences are available for at least one tumor.

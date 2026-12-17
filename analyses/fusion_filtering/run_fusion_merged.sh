@@ -44,8 +44,12 @@ rna_expression_file="${data_path}/gene-expression-rsem-tpm-collapsed.rds"
 gtex_file="${data_path}/gtex_gene-expression-rsem-tpm-collapsed.rds"
 
 # independent sample list
-independent_RNA_primary="${data_path}/independent-specimens.rnaseq.primary-pre-release.tsv"
-independent_RNA_relapse="${data_path}/independent-specimens.rnaseq.relapse-pre-release.tsv"
+# (from the release table, scripts/utils/opc-independent.R)
+mkdir -p ${scratch_path}
+independent_RNA_primary="${scratch_path}/independent-specimens.rnaseq.primary-pre-release.tsv"
+independent_RNA_relapse="${scratch_path}/independent-specimens.rnaseq.relapse-pre-release.tsv"
+Rscript --vanilla ../../scripts/utils/opc-independent.R rnaseq primary $independent_RNA_primary
+Rscript --vanilla ../../scripts/utils/opc-independent.R rnaseq relapse $independent_RNA_relapse
    
 # metadata files
 if [[ "$RUN_FOR_SUBTYPING" -eq "0" ]]

@@ -61,9 +61,8 @@ Declare input file paths and useful variables
 
 ```{r Set input file paths}
 metadata_file <- file.path(data_dir, "pbta-histologies.tsv")
-independent_primary_file <- file.path(
-  data_dir,
-  "independent-specimens.wgswxs.primary.tsv")
+# the wgswxspanel primary list (prefer WGS), from the release table
+source(file.path("..", "..", "scripts", "utils", "opc-independent.R"))
 
 # Number of participants required to consider a subtype in survival analysis
 n_participants <- 3
@@ -107,7 +106,7 @@ This way we subset the metadata to 1 single primary sample per patient ID
 ```{r Read in independent}
 
 # Patients with multiple different molecular subtype might affect downstream analysis for survival so using independent_primary sample set which has 1-1 sample-patient matches
-independent_primary <- readr::read_tsv(independent_primary_file)
+independent_primary <- opc_independent("wgswxspanel", "primary")
 
 # select only independent primary bs_ids to get overall survival
 metadata_ind_dna <- metadata %>%
