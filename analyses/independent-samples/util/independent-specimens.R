@@ -39,7 +39,7 @@ tie_break <- function(biospecimen_id, salt = "opc-independent-specimens") {
 eligible_tumors <- function(histology_df) {
   histology_df %>%
     dplyr::filter(sample_type == "Tumor",
-                  !composition %in% c("Derived Cell Line", "PDX"),
+                  !composition %in% c("Derived Cell Line", "PDX", "Patient Derived Xenograft"),
                   !grepl("Metastatic secondary tumors", pathology_diagnosis,
                          fixed = TRUE)) %>%
     dplyr::mutate(tie = tie_break(Kids_First_Biospecimen_ID))
