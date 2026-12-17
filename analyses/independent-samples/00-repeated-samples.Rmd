@@ -27,9 +27,7 @@ library(readr)
 root_dir <- rprojroot::find_root(rprojroot::has_dir(".git"))
 
 # source sample selection function
-source(file.path("util", "independent-dna-samples.R"))
-
-set.seed(201910)
+source(file.path("util", "independent-specimens.R"))
 ```
 
 
@@ -207,20 +205,16 @@ though this can be adjusted with `tumor_types = "prefer_primary"` or
 are defined as those designated "Initial CNS Tumor" in the
 `tumor_descriptor` field.
 
-In the accompanying script, I will generate both `primary_only` and `primary_plus` 
-sets using the `"primary"` and `"prefer_primary"` resepectively.
+`01-generate-independent-specimens.R` generates the `primary`, `relapse` and `primary-plus` lists with the functions in `util/independent-specimens.R`.
 
 
 
 ```{r}
 independents <- sample_df %>%
-  filter(experimental_strategy == "WGS",
-         sample_type == "Tumor", 
-         composition != "Derived Cell Line",
-         !grepl("Metastatic secondary tumors", pathology_diagnosis, ignore.case = FALSE, perl = FALSE,
-               fixed = FALSE, useBytes = FALSE)
-         ) %>%
-  independent_dna_samples(tumor_types = "primary")
+  eligible_tumors() %>%
+  filter(experimental_strategy == "WGS") %>%
+  timepoint_candidates("primary") %>%
+  pick_one("Kids_First_Participant_ID")
 
 nrow(independents)
 ```

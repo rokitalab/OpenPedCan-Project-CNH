@@ -21,7 +21,7 @@
 #   --palette_file ../../figures/palettes/broad_histology_cancer_group_palette.tsv \
 #   --output_directory ../../scratch/oncoprint_files \
 #   --filename_lead "primary_only" \
-#   --independent_specimens ../../data/independent-specimens.wgswxs.primary.tsv
+#   --independent_specimens <a list written by scripts/utils/opc-independent.R>
 
 suppressPackageStartupMessages({
   library(dplyr)

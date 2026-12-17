@@ -2,7 +2,7 @@
 # 00-methylation-embedding.R
 #
 # The methylation space of the PBTA arrays: a PCA and a UMAP of one array per PBTA patient
-# (data/independent-specimens.methyl.primary-plus.tsv), and
+# (the methyl primary-plus independent specimen list, scripts/utils/opc-independent.R), and
 # the metrics of the space, to look up where an array sits next to the others and to
 # the classifier calls. The other steps and 12-plot-methylation-embedding.R read
 # the results; this step reads only the beta values, the histologies and the
@@ -71,10 +71,10 @@ hist <- read_tsv(file.path(root_dir, "data", "histologies-base.tsv"),
 # tumor, or the other timepoint for the patients with no primary array). Replicate arrays
 # and later timepoints of a patient sit on top of each other in the space and inflate the
 # neighbor agreement.
-independent_file <- file.path(root_dir, "data", "independent-specimens.methyl.primary-plus.tsv")
+source(file.path(root_dir, "scripts", "utils", "opc-independent.R"))
 n_all <- nrow(hist)
-if (file.exists(independent_file)) {
-  independent <- read_tsv(independent_file, show_col_types = FALSE)
+independent <- tryCatch(opc_independent("methyl", "primary-plus"), error = function(e) NULL)
+if (!is.null(independent)) {
   hist <- hist %>% filter(Kids_First_Biospecimen_ID %in% independent$Kids_First_Biospecimen_ID)
   message(nrow(hist), " of the ", n_all, " PBTA arrays are independent samples (one per patient)")
 } else {

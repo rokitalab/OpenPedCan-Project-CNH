@@ -49,9 +49,10 @@ echo "Create independent sample list"
 cd ${analyses_dir}/independent-samples
 bash run-independent-samples.sh
 
-# Copy over independent specimen lists
-cp ${analyses_dir}/independent-samples/results/independent-specimens.* ${data_dir}
-cp ${analyses_dir}/independent-samples/results/independent-specimens.* ${release_dir}
+# Copy over the independent specimen table (read lists with
+# scripts/utils/opc-independent.R)
+cp ${analyses_dir}/independent-samples/results/independent-specimens.tsv.gz ${data_dir}
+cp ${analyses_dir}/independent-samples/results/independent-specimens.tsv.gz ${release_dir}
 
 
 # Create an md5sum file for all the files in the directories where the analysis
