@@ -1,5 +1,7 @@
 # Create subset files (the testing release)
 
+**Updated by:** Jo Lynne Rokita ([@jharenza](https://github.com/jharenza)) (rebuilt on duckdb for v15a)
+
 The CI jobs (`.github/workflows/run_analysis.yml`) run the modules on `testing`, a small subset of a data release, to save download time, run time and memory. This module makes that subset from a release in `data/`.
 
 ## Run

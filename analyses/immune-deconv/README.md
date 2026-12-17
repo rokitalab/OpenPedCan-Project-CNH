@@ -1,6 +1,6 @@
 ## Immune Deconvolution
 
-**Module authors:** Komal S. Rathi ([@komalsrathi](https://github.com/komalsrathi)), updated Kelsey Keith ([@kelseykeith](https://github.com/kelseykeith))
+**Module authors:** Komal S. Rathi ([@komalsrathi](https://github.com/komalsrathi)), updated Kelsey Keith ([@kelseykeith](https://github.com/kelseykeith)) and Jo Lynne Rokita ([@jharenza](https://github.com/jharenza))
 
 ### Description
 

@@ -2,7 +2,7 @@
 
 **Module authors:** Chante Bethell ([@cbethell](https://github.com/cbethell)), Joshua Shapiro ([@jashapiro](https://github.com/jashapiro)), and Jaclyn Taroni ([@jaclyn-taroni](https://github.com/jaclyn-taroni))
 
-**Modified by:** Komal S. Rathi([@komalsrathi](https://github.com/komalsrathi)), Run Jin ([@runjin326](https://github.com/runjin326)), Ryan Corbett ([@rjcorb](https://github.com/rjcorb))
+**Modified by:** Komal S. Rathi([@komalsrathi](https://github.com/komalsrathi)), Run Jin ([@runjin326](https://github.com/runjin326)), Ryan Corbett ([@rjcorb](https://github.com/rjcorb)), Jo Lynne Rokita ([@jharenza](https://github.com/jharenza))
 
 The copy number data from OpenPedCan are provided as ranges or segments.
 The purpose of this module is to map from those ranges to gene identifiers for consumption by downstream analyses (e.g., OncoPrint plotting).

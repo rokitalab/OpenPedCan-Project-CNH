@@ -1,5 +1,7 @@
 ## OpenPedCan Data Pre-release QC
 
+**Updated by:** Jo Lynne Rokita ([@jharenza](https://github.com/jharenza))
+
 ### Purpose
 Performs QC on data pre-release files with requirements which should pass before hand off between BIXU Engineering team to the OpenPedCan team.
 
