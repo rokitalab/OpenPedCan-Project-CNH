@@ -12,9 +12,11 @@ primary_descs <- c("Initial CNS Tumor", "Primary Tumor")
 relapse_descs <- c("Recurrence", "Relapse", "Progressive",
                    "Progressive Disease Post-Mortem", "Deceased")
 
-# RNA library preference (#171): stranded total RNA first
-rna_library_rank <- c("stranded" = 1, "poly-A stranded" = 2, "poly-A" = 3,
-                      "exome_capture" = 4)
+# RNA library preference (#171): stranded total RNA first. Both spellings of
+# exome capture (exome capture from v15a, as opc-histologies-qc writes it) and
+# total RNA stranded (the opc-histologies-qc name of stranded, from v16)
+rna_library_rank <- c("stranded" = 1, "total RNA stranded" = 1, "poly-A stranded" = 2,
+                      "poly-A" = 3, "exome capture" = 4, "exome_capture" = 4)
 
 # DKFZ v12 subclass score from which a methylation call is high confidence (#176)
 methyl_high_confidence <- 0.8

@@ -16,7 +16,10 @@
 #      uses (scripts/v16.R there). In v15 these are 117 tumors and 119 normals
 #      (the report's other 86 onco1500 biospecimens are not in v15). The tumors'
 #      copy number was already removed in v15a (#192).
-#   2. DGD double registration (#18): ET_DRG8ESCE has one fusion panel aliquot
+#   2. RNA_library exome_capture -> exome capture, the spelling of the
+#      histologies build in opc-histologies-qc (02-apply-histology-fixes.R) and of
+#      the 10 v15 rows that already have it, so the value has one spelling.
+#   3. DGD double registration (#18): ET_DRG8ESCE has one fusion panel aliquot
 #      (ET_DRG8ESCE_DGD_FUSIP_64) registered under two participants, PT_BZ0KR7Q1
 #      (no sex, race or ethnicity) and PT_P6GA1ZBD. The PT_BZ0KR7Q1 row
 #      (BS_NC976TBP, no data in any release file) is dropped, from histologies and
@@ -70,6 +73,10 @@ bed_panel <- read_tsv(file.path(in_dir, "biospecimen_id_to_bed_map.tsv"),
   pull(Kids_First_Biospecimen_ID)
 stopifnot(all(bed_panel %in% panel_ids))
 
+# 2. RNA_library: one spelling of exome capture, as opc-histologies-qc writes it
+exome_ids <- v15_base$Kids_First_Biospecimen_ID[v15_base$RNA_library %in% "exome_capture"]
+stopifnot(length(exome_ids) == 1585, !any(exome_ids %in% c(panel_ids, normal_ids)))
+
 # set field `column` of the rows in `ids` to `value`, checking the old value
 edit_field <- function(lines, column, ids, old, value) {
   header <- strsplit(lines[1], "\t", fixed = TRUE)[[1]]
@@ -95,7 +102,7 @@ edit_field <- function(lines, column, ids, old, value) {
                         v15 = old_values, v15a = value))
 }
 
-# 2. the DGD double registration
+# 3. the DGD double registration
 drop_id <- "BS_NC976TBP"
 drop_expected <- c(Kids_First_Participant_ID = "PT_BZ0KR7Q1", sample_id = "ET_DRG8ESCE",
                    aliquot_id = "ET_DRG8ESCE_DGD_FUSIP_64")
@@ -118,6 +125,14 @@ for (file in c("histologies-base.tsv", "histologies.tsv")) {
   lines <- read_lines(file.path(in_dir, file))
   res <- edit_field(lines, "experimental_strategy", c(panel_ids, normal_ids),
                     old = "WXS", value = "Targeted Sequencing")
+  res_rna <- edit_field(res$lines, "RNA_library", exome_ids,
+                        old = "exome_capture", value = "exome capture")
+  res$changes <- bind_rows(
+    mutate(res$changes, reason = if_else(Kids_First_Biospecimen_ID %in% normal_ids,
+                                         "Mioncoseq onco1500 panel normal (opc-histologies-qc#67)",
+                                         "Mioncoseq onco1500 panel tumor (opc-histologies-qc#67)")),
+    mutate(res_rna$changes, reason = "RNA_library spelling of opc-histologies-qc (exome capture)"))
+  res$lines <- res_rna$lines
   dropped <- drop_rows(res$lines, drop_id, drop_expected)
   stopifnot(dropped$n == 1)
   out_file <- file.path(out_dir, file)
@@ -125,17 +140,16 @@ for (file in c("histologies-base.tsv", "histologies.tsv")) {
   writeLines(dropped$lines, out_file, sep = "\n", useBytes = TRUE)
   # nothing but the edited rows differs from v15
   stopifnot(length(res$lines) == length(lines),
-            sum(res$lines != lines) == length(panel_ids) + length(normal_ids),
+            sum(res$lines != lines) == length(panel_ids) + length(normal_ids) + length(exome_ids),
             length(dropped$lines) == length(lines) - 1)
   changes[[file]] <- bind_rows(
-    mutate(res$changes, reason = if_else(Kids_First_Biospecimen_ID %in% normal_ids,
-                                         "Mioncoseq onco1500 panel normal (opc-histologies-qc#67)",
-                                         "Mioncoseq onco1500 panel tumor (opc-histologies-qc#67)")),
+    res$changes,
     tibble(Kids_First_Biospecimen_ID = drop_id, column = "row", v15 = "present", v15a = "dropped",
            reason = "DGD double registration of ET_DRG8ESCE under PT_BZ0KR7Q1 (#18)")) %>%
     mutate(file = file, .before = 1)
   message(file, ": ", length(panel_ids), " tumors and ", length(normal_ids),
           " normals changed (experimental_strategy WXS -> Targeted Sequencing), ",
+          length(exome_ids), " RNA_library exome_capture -> exome capture, ",
           drop_id, " dropped")
 }
 
