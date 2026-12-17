@@ -8,15 +8,14 @@
 # every other byte of the files stays as it is in v15.
 #
 # Changes:
-#   1. Mioncoseq onco1500 panel tumors and their normals (rokitalab/opc-histologies-qc#67, #68):
-#      experimental_strategy WXS -> Targeted Sequencing for the tumors whose
-#      capture in biospecimen_id_to_bed_map.tsv is an onco1500 panel (117 in v15).
-#      Their copy number was already removed in v15a (#192).
-#      Their matched normals get the same change: the 117 WXS normals listed in
-#      scripts/input/mioncoseq-onco1500-matched-normals.tsv, each the matched normal of
-#      a panel tumor in the v15 consensus MAF (one, whose panel tumor has no MAF rows,
-#      is its participant's only normal). The 3 other WXS normals of these
-#      participants are paired with Agilent v4 exome tumors and stay WXS.
+#   1. Mioncoseq onco1500 panel tumors and normals (rokitalab/opc-histologies-qc#67, #68):
+#      experimental_strategy WXS -> Targeted Sequencing for every biospecimen whose
+#      bait set is an onco1500 panel in the warehouse WXS/targeted metrics report of
+#      the opc-histologies-qc submodule
+#      (input/warehouse/bix_wxs_target_sample_metrics_report.csv), the source v16
+#      uses (scripts/v16.R there). In v15 these are 117 tumors and 119 normals
+#      (the report's other 86 onco1500 biospecimens are not in v15). The tumors'
+#      copy number was already removed in v15a (#192).
 #   2. DGD double registration (#18): ET_DRG8ESCE has one fusion panel aliquot
 #      (ET_DRG8ESCE_DGD_FUSIP_64) registered under two participants, PT_BZ0KR7Q1
 #      (no sex, race or ethnicity) and PT_P6GA1ZBD. The PT_BZ0KR7Q1 row
@@ -45,20 +44,31 @@ in_dir <- file.path(root_dir, "data", "v15")
 out_dir <- file.path(root_dir, "data", "v15a")
 dir.create(out_dir, showWarnings = FALSE)
 
-# 1. the onco1500 panel tumors
-bed_map <- read_tsv(file.path(in_dir, "biospecimen_id_to_bed_map.tsv"),
-                    col_types = cols(.default = "c"))
-panel_ids <- bed_map %>%
-  filter(str_detect(bed_to_use, "^onco1500")) %>%
-  pull(Kids_First_Biospecimen_ID) %>%
+# 1. the onco1500 panel biospecimens, from the warehouse report in the
+# opc-histologies-qc submodule (git submodule update --init)
+qc_dir <- file.path(root_dir, "analyses", "molecular-subtyping-integrate", "opc-histologies-qc")
+metrics_file <- file.path(qc_dir, "input", "warehouse", "bix_wxs_target_sample_metrics_report.csv")
+if (!file.exists(metrics_file)) stop(metrics_file, " is missing: run git submodule update --init")
+onco1500_ids <- read_csv(metrics_file, guess_max = 100000, show_col_types = FALSE,
+                         col_types = cols(.default = "c")) %>%
+  filter(str_detect(BAIT_SET, "^onco1500")) %>%
+  pull(biospecimen_id) %>%
   unique()
-stopifnot(length(panel_ids) == 117)
-panel_normals <- read_tsv(file.path(root_dir, "scripts", "input",
-                                    "mioncoseq-onco1500-matched-normals.tsv"),
-                          col_types = cols(.default = "c"))
-normal_ids <- panel_normals$Kids_First_Biospecimen_ID
-stopifnot(length(normal_ids) == 117, !anyDuplicated(normal_ids),
-          all(panel_normals$panel_tumor_biospecimen_id %in% panel_ids))
+v15_base <- read_tsv(file.path(in_dir, "histologies-base.tsv"), guess_max = 100000,
+                     col_types = cols(.default = "c"))
+panel_rows <- v15_base %>% filter(Kids_First_Biospecimen_ID %in% onco1500_ids)
+stopifnot(all(panel_rows$experimental_strategy == "WXS"),
+          all(panel_rows$sub_cohort == "Mioncoseq"))
+panel_ids <- panel_rows$Kids_First_Biospecimen_ID[panel_rows$sample_type == "Tumor"]
+normal_ids <- panel_rows$Kids_First_Biospecimen_ID[panel_rows$sample_type == "Normal"]
+stopifnot(length(panel_ids) + length(normal_ids) == nrow(panel_rows),
+          length(panel_ids) == 117, length(normal_ids) == 119)
+# the panel tumors of the bed map are among them
+bed_panel <- read_tsv(file.path(in_dir, "biospecimen_id_to_bed_map.tsv"),
+                      col_types = cols(.default = "c")) %>%
+  filter(str_detect(bed_to_use, "^onco1500")) %>%
+  pull(Kids_First_Biospecimen_ID)
+stopifnot(all(bed_panel %in% panel_ids))
 
 # set field `column` of the rows in `ids` to `value`, checking the old value
 edit_field <- function(lines, column, ids, old, value) {
@@ -119,7 +129,7 @@ for (file in c("histologies-base.tsv", "histologies.tsv")) {
             length(dropped$lines) == length(lines) - 1)
   changes[[file]] <- bind_rows(
     mutate(res$changes, reason = if_else(Kids_First_Biospecimen_ID %in% normal_ids,
-                                         "matched normal of a Mioncoseq onco1500 panel tumor (opc-histologies-qc#67)",
+                                         "Mioncoseq onco1500 panel normal (opc-histologies-qc#67)",
                                          "Mioncoseq onco1500 panel tumor (opc-histologies-qc#67)")),
     tibble(Kids_First_Biospecimen_ID = drop_id, column = "row", v15 = "present", v15a = "dropped",
            reason = "DGD double registration of ET_DRG8ESCE under PT_BZ0KR7Q1 (#18)")) %>%
