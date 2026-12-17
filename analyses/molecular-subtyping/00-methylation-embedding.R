@@ -73,13 +73,16 @@ hist <- read_tsv(file.path(root_dir, "data", "histologies-base.tsv"),
 # neighbor agreement.
 source(file.path(root_dir, "scripts", "utils", "opc-independent.R"))
 n_all <- nrow(hist)
-independent <- tryCatch(opc_independent("methyl", "primary-plus"), error = function(e) NULL)
-if (!is.null(independent)) {
+independent <- tryCatch(opc_independent("methyl", "primary-plus"),
+                        error = function(e) conditionMessage(e))
+if (is.data.frame(independent)) {
   hist <- hist %>% filter(Kids_First_Biospecimen_ID %in% independent$Kids_First_Biospecimen_ID)
   message(nrow(hist), " of the ", n_all, " PBTA arrays are independent samples (one per patient)")
 } else {
-  # the small testing release has no list of independent methylation samples
-  message(independent_file, " not found: all ", n_all, " PBTA arrays are used")
+  # a release without the independent methylation list (the reader's error says
+  # which file it looked for)
+  message("No independent methylation list (", independent, "): all ", n_all,
+          " PBTA arrays are used")
 }
 # the arrays of the matrix under their biospecimen IDs (some are named by Sentrix ID)
 beta_arrays <- beta_array_columns(con, src,
