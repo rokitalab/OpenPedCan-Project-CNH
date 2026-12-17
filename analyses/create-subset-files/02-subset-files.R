@@ -7,7 +7,7 @@
 #     filtered line by line, so the kept lines are byte for byte those of the release
 #     file; files with a parquet table in the release also get a parquet copy, cut
 #     with the same filter, and the two must have the same rows.
-#   - the expression matrix as RDS and parquet (selected columns)
+#   - the expression matrix as parquet only (selected columns; the release has no RDS)
 #   - methyl-beta-values.parquet: the selected arrays, and the probes the molecular
 #     subtyping reads (the G-CIMP probes of 08-score-gcimp.R and the 20,000 most
 #     variable probes of the medulloblastoma arrays, for 10-plot-mb-methylation.R)
@@ -103,19 +103,17 @@ subset_parquet <- function(row, out_file) {
   dbGetQuery(con, sprintf("SELECT count(*) AS n FROM read_parquet(%s)", sql_str(out_file)))$n
 }
 
-# a wide matrix (genes in rows, biospecimens in columns): RDS and parquet
+# a wide matrix (genes in rows, biospecimens in columns): parquet only, so CI
+# reads the matrix as a release does (scripts/utils/opc-data.R)
 subset_wide <- function(row) {
-  rds <- readRDS(row$source)
-  rds <- rds[, colnames(rds) %in% keep_ids, drop = FALSE]
-  saveRDS(rds, file.path(out_dir, row$file))
   columns <- parquet_columns(con, row$parquet_source)
   sel <- c(columns[1], columns[-1][columns[-1] %in% keep_ids])
   out_file <- file.path(out_dir, paste0(row$parquet, ".parquet"))
   dbExecute(con, sprintf("COPY (SELECT %s FROM read_parquet(%s)) TO %s (FORMAT PARQUET, COMPRESSION ZSTD)",
                          paste(sql_ident(sel), collapse = ", "), sql_str(row$parquet_source),
                          sql_str(out_file)))
-  stopifnot(setequal(colnames(rds), sel[-1]))
-  message(sprintf("  %-70s %5d columns", row$file, ncol(rds)))
+  stopifnot(setequal(parquet_columns(con, out_file)[-1], sel[-1]))
+  message(sprintf("  %-70s %5d columns", row$file, length(sel) - 1))
 }
 
 #### Files of the spec -----------------------------------------------------------

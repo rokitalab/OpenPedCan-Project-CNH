@@ -68,8 +68,11 @@ Read in expression matrices and filter expression matrices to only contain cohor
 
 ```{r}
 
-exp_file <- file.path(data_dir,"gene-expression-rsem-tpm-collapsed.rds")
-expressionMatrix<-readRDS(exp_file) 
+# the release parquet (data/parquet, or on demand from the bucket); an .rds in
+# data/ is read as it is (older releases)
+source(file.path(root_dir, "scripts", "utils", "opc-data.R"))
+exp_file <- file.path(data_dir, "gene-expression-rsem-tpm-collapsed.rds")
+expressionMatrix <- read_matrix_file(exp_file, root_dir)
 
 clinical_filtered <- clinical %>% 
   filter(Kids_First_Biospecimen_ID %in% names(expressionMatrix))

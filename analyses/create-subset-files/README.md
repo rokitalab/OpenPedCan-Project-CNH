@@ -57,7 +57,7 @@ The rows are the probes the subtyping reads: the G-CIMP probes (`analyses/molecu
 
 - TSV files are filtered line by line, so the kept lines are byte for byte those of the release file.
 - Files with a parquet table get a parquet copy too, cut with the same filter; the TSV and the parquet copy must have the same number of rows, or the run stops.
-- The expression matrix is written as RDS and parquet.
+- The expression matrix is written as parquet only (no RDS, as in the release), so the CI jobs read it through `scripts/utils/opc-data.R` as they do on a release.
 
 Copied whole: `histologies.tsv`, `histologies-base.tsv`, the bed files, `efo-mondo-map.tsv`, `cnv-consensus-gistic.zip` and the release notes.
 
