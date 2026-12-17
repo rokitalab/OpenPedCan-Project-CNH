@@ -14,20 +14,20 @@
 # Two variants of the RNA, matched DNA and methylation lists (preference column):
 #   dna (DNA first; the lists of v15): DNA is picked first, RNA follows it
 #   rna (RNA first): RNA is picked on its own (primary,
-#     then stranded > poly-A stranded > poly-A > exome capture), and DNA
+#     then total RNA stranded > poly-A stranded > poly-A > exome capture), and DNA
 #     (wgswxspanel ... prefer.rna) follows it: the same event as the RNA pick >
 #     primary > WGS > WXS > panel > an event with RNA
 #   methylation follows the RNA picks of each variant
 # - RNA (rnaseqpanel, DNA first): matched to the wgswxspanel primary-plus prefer.wgs picks.
 #   A specimen of the same event (match_id) as the DNA pick first, then a primary
-#   tumor, then stranded > poly-A stranded > poly-A > exome capture (#171)
+#   tumor, then total RNA stranded > poly-A stranded > poly-A > exome capture (#171)
 # - methylation: matched to the rnaseqpanel primary-plus picks. The same event as
 #   the RNA pick first, then a primary tumor, then a tumor class over a control
 #   or inflammatory class (CTRL_*, INFLAM_*: normal tissue, often in
 #   multi-region autopsy cases; picked only when the participant has nothing
 #   else), then the higher DKFZ v12 subclass score (#176)
 # - pre-release RNA-Seq lists (from histologies-base.tsv, for the subtyping
-#   run): RNA-Seq only, not matched, stranded first
+#   run): RNA-Seq only, not matched, total RNA stranded first
 #
 # Methylation arrays of one event with high-confidence (score >= 0.8) DKFZ v12
 # calls of different tumor subclasses are written to
