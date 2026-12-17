@@ -1007,6 +1007,7 @@ independent-specimens.rnaseq.relapse-pre-release.tsv	AACA	NA	TCGA-DD-AACA-02B-11
 independent-specimens.rnaseq.relapse-pre-release.tsv	6407	NA	TCGA-DU-6407-02A-12R-A36H-07	TCGA-DU-6407-02B-11R-A36H-07	tie-break
 independent-specimens.rnaseq.relapse-pre-release.tsv	5965	NA	TCGA-FG-5965-02A-11R-A29R-07	TCGA-FG-5965-02B-11R-A29R-07	tie-break
 independent-specimens.rnaseq.relapse-pre-release.tsv	A7RK	NA	TCGA-TQ-A7RK-02A-11R-A36H-07	TCGA-TQ-A7RK-02B-11R-A40A-07	tie-break
+independent-specimens.rnaseqpanel.primary.tsv	PT_H7KCKZRE	NA	BS_0G34BJX2	BS_D8WKJSXH	experimental_strategy
 independent-specimens.rnaseqpanel.primary.tsv	PT_14Z5353Q	NA	BS_0GPKZTHH	BS_KS2HY842	same event as DNA pick
 independent-specimens.rnaseqpanel.primary.tsv	PT_CWXSP19D	NA	BS_0QNRXSFG	BS_T5AP9EEQ	same event as DNA pick
 independent-specimens.rnaseqpanel.primary.tsv	PT_C6NDFST5	NA	BS_0TN4ABA8	BS_VM548G8F	tie-break
@@ -1035,8 +1036,10 @@ independent-specimens.rnaseqpanel.primary.tsv	PT_5R8KC1A1	NA	BS_E2849BJR	BS_GW0J
 independent-specimens.rnaseqpanel.primary.tsv	PT_17H2AASA	NA	BS_E7K6ZHCY	BS_G8SW88C8	tie-break
 independent-specimens.rnaseqpanel.primary.tsv	PT_AQ0RFSVQ	NA	BS_FTYVE4GG	BS_03XEXKME	tie-break
 independent-specimens.rnaseqpanel.primary.tsv	PT_RC1THQGJ	NA	BS_G96H8DZ3	BS_JEE020F8	tie-break
+independent-specimens.rnaseqpanel.primary.tsv	PT_8GZB60HQ	NA	BS_GGVB8G4J	BS_M8DN09S6	experimental_strategy
 independent-specimens.rnaseqpanel.primary.tsv	PT_2CA9MM6W	NA	BS_GK6W5K5J	BS_STX3V5MF	tie-break
 independent-specimens.rnaseqpanel.primary.tsv	PT_6WZ8RVRQ	NA	BS_H7QPBDS9	BS_Z7Y12BZC	same event as DNA pick
+independent-specimens.rnaseqpanel.primary.tsv	PT_6GGV7Q84	NA	BS_HB3WV8Y5	BS_62KZRS4W	experimental_strategy
 independent-specimens.rnaseqpanel.primary.tsv	PT_PZAXT2BJ	NA	BS_HBPS5E2A	BS_B1Y3T2TS	tie-break
 independent-specimens.rnaseqpanel.primary.tsv	PT_JT9HH7M6	NA	BS_HWGWYCY7	BS_HE0WJRW6	RNA library
 independent-specimens.rnaseqpanel.primary.tsv	PT_WE1CHTWK	NA	BS_JGA9BP3A	BS_1HQ76V6D	RNA library
@@ -1281,6 +1284,7 @@ independent-specimens.rnaseqpanel.primary.tsv	A4W0	NA	TCGA-DV-A4W0-05A-11R-A266-
 independent-specimens.rnaseqpanel.primary.tsv	7740	NA	TCGA-HC-7740-01B-04R-2302-07	TCGA-HC-7740-01A-11R-2118-07	tie-break
 independent-specimens.rnaseqpanel.primary.tsv	8258	NA	TCGA-HC-8258-01A-11R-2263-07	TCGA-HC-8258-01B-05R-2302-07	tie-break
 independent-specimens.rnaseqpanel.primary.tsv	8265	NA	TCGA-HC-8265-01B-04R-2302-07	TCGA-HC-8265-01A-11R-2263-07	tie-break
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PT_H7KCKZRE	DGD	BS_0G34BJX2	BS_D8WKJSXH	experimental_strategy
 independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PT_14Z5353Q	PBTA	BS_0GPKZTHH	BS_KS2HY842	same event as DNA pick
 independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PT_CWXSP19D	PBTA	BS_0QNRXSFG	BS_T5AP9EEQ	same event as DNA pick
 independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PT_C6NDFST5	PBTA	BS_0TN4ABA8	BS_VM548G8F	tie-break
@@ -1306,8 +1310,10 @@ independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PT_WFQNVJ4Z	PBTA	BS_CKX
 independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PT_5R8KC1A1	PBTA	BS_E2849BJR	BS_GW0J1049	same event as DNA pick
 independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PT_17H2AASA	PBTA	BS_E7K6ZHCY	BS_G8SW88C8	tie-break
 independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PT_RC1THQGJ	PBTA	BS_G96H8DZ3	BS_JEE020F8	tie-break
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PT_8GZB60HQ	DGD	BS_GGVB8G4J	BS_M8DN09S6	experimental_strategy
 independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PT_2CA9MM6W	DGD	BS_GK6W5K5J	BS_STX3V5MF	tie-break
 independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PT_6WZ8RVRQ	PBTA	BS_H7QPBDS9	BS_Z7Y12BZC	same event as DNA pick
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PT_6GGV7Q84	DGD	BS_HB3WV8Y5	BS_62KZRS4W	experimental_strategy
 independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PT_PZAXT2BJ	PBTA	BS_HBPS5E2A	BS_B1Y3T2TS	tie-break
 independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PT_JT9HH7M6	PBTA	BS_HWGWYCY7	BS_HE0WJRW6	RNA library
 independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PT_WE1CHTWK	PBTA	BS_JGA9BP3A	BS_1HQ76V6D	RNA library
@@ -1543,6 +1549,7 @@ independent-specimens.rnaseqpanel.primary.eachcohort.tsv	8265	TCGA	TCGA-HC-8265-
 independent-specimens.rnaseqpanel.primary-plus.tsv	PT_394ZA6P7	NA	BS_028YFYJ6	BS_WBPTY8NH	timepoint
 independent-specimens.rnaseqpanel.primary-plus.tsv	PT_D5KKHPAE	NA	BS_0BBCFXDQ	BS_1BJNPHMD	timepoint
 independent-specimens.rnaseqpanel.primary-plus.tsv	PT_3GYW6P6P	NA	BS_0CNMRHGW	BS_CPWBFHAC	timepoint
+independent-specimens.rnaseqpanel.primary-plus.tsv	PT_H7KCKZRE	NA	BS_0G34BJX2	BS_D8WKJSXH	experimental_strategy
 independent-specimens.rnaseqpanel.primary-plus.tsv	PT_14Z5353Q	NA	BS_0GPKZTHH	BS_KS2HY842	same event as DNA pick
 independent-specimens.rnaseqpanel.primary-plus.tsv	PT_CWXSP19D	NA	BS_0QNRXSFG	BS_T5AP9EEQ	same event as DNA pick
 independent-specimens.rnaseqpanel.primary-plus.tsv	PT_C6NDFST5	NA	BS_0TN4ABA8	BS_VM548G8F	tie-break
@@ -1571,6 +1578,7 @@ independent-specimens.rnaseqpanel.primary-plus.tsv	PT_DW2XRPC9	NA	BS_5CTVXVRX	BS
 independent-specimens.rnaseqpanel.primary-plus.tsv	PT_44FPNNS3	NA	BS_5JA6Z5PJ	BS_7GRF8GMW	tie-break
 independent-specimens.rnaseqpanel.primary-plus.tsv	PT_V0Q3SPHV	NA	BS_5MA18ZPM	BS_YJBXT09T	tie-break
 independent-specimens.rnaseqpanel.primary-plus.tsv	PT_6Q7DD6RZ	NA	BS_5MGAKGJA	BS_HP1XH3VF	tie-break
+independent-specimens.rnaseqpanel.primary-plus.tsv	PT_W9PJV46Y	NA	BS_61BC6974	BS_9EWXXS1J	experimental_strategy
 independent-specimens.rnaseqpanel.primary-plus.tsv	PT_RYMG3M91	NA	BS_68KX6A42	BS_D7XRFE0R	RNA library
 independent-specimens.rnaseqpanel.primary-plus.tsv	PT_PAPEQ0T0	NA	BS_6AQ5RR83	BS_S2XGY5RN	experimental_strategy
 independent-specimens.rnaseqpanel.primary-plus.tsv	PT_R3MXG7SY	NA	BS_6N1WX5S7	BS_DYJ15YDP	tie-break
@@ -1623,12 +1631,14 @@ independent-specimens.rnaseqpanel.primary-plus.tsv	PT_B8TQ192C	NA	BS_FWPAXPJM	BS
 independent-specimens.rnaseqpanel.primary-plus.tsv	PT_3CHB9PK5	NA	BS_G3RJTBZD	BS_W9N9844Q	timepoint
 independent-specimens.rnaseqpanel.primary-plus.tsv	PT_GS68Z9B6	NA	BS_G7MH3910	BS_APKVNXJC	timepoint
 independent-specimens.rnaseqpanel.primary-plus.tsv	PT_RC1THQGJ	NA	BS_G96H8DZ3	BS_JEE020F8	tie-break
+independent-specimens.rnaseqpanel.primary-plus.tsv	PT_8GZB60HQ	NA	BS_GGVB8G4J	BS_M8DN09S6	experimental_strategy
 independent-specimens.rnaseqpanel.primary-plus.tsv	PT_EQX0VT4F	NA	BS_GH7Z6YTG	BS_ANSVC5T8	experimental_strategy
 independent-specimens.rnaseqpanel.primary-plus.tsv	PT_2CA9MM6W	NA	BS_GK6W5K5J	BS_STX3V5MF	tie-break
 independent-specimens.rnaseqpanel.primary-plus.tsv	PT_1JP2ANQK	NA	BS_H6YSDEDB	BS_FWGN79WB	experimental_strategy
 independent-specimens.rnaseqpanel.primary-plus.tsv	PT_G9D39RG0	NA	BS_H7M78DXR	BS_8101EMXF	tie-break
 independent-specimens.rnaseqpanel.primary-plus.tsv	PT_6WZ8RVRQ	NA	BS_H7QPBDS9	BS_Z7Y12BZC	same event as DNA pick
 independent-specimens.rnaseqpanel.primary-plus.tsv	PT_M1X9HETP	NA	BS_H80M4MJA	BS_5A08A2MS	timepoint
+independent-specimens.rnaseqpanel.primary-plus.tsv	PT_6GGV7Q84	NA	BS_HB3WV8Y5	BS_62KZRS4W	experimental_strategy
 independent-specimens.rnaseqpanel.primary-plus.tsv	PT_PZAXT2BJ	NA	BS_HBPS5E2A	BS_B1Y3T2TS	tie-break
 independent-specimens.rnaseqpanel.primary-plus.tsv	PT_19GCSK2S	NA	BS_HDHXX8Q7	BS_25KYGJ71	timepoint
 independent-specimens.rnaseqpanel.primary-plus.tsv	PT_XA8ASFJK	NA	BS_HQNTHFJT	BS_KX6J8TRK	same event as DNA pick
@@ -2032,7 +2042,9 @@ independent-specimens.rnaseqpanel.primary-plus.tsv	A4W0	NA	TCGA-DV-A4W0-05A-11R-
 independent-specimens.rnaseqpanel.primary-plus.tsv	7740	NA	TCGA-HC-7740-01B-04R-2302-07	TCGA-HC-7740-01A-11R-2118-07	tie-break
 independent-specimens.rnaseqpanel.primary-plus.tsv	8258	NA	TCGA-HC-8258-01A-11R-2263-07	TCGA-HC-8258-01B-05R-2302-07	tie-break
 independent-specimens.rnaseqpanel.primary-plus.tsv	8265	NA	TCGA-HC-8265-01B-04R-2302-07	TCGA-HC-8265-01A-11R-2263-07	tie-break
+independent-specimens.rnaseqpanel.primary-plus.tsv	PT_E3WS3ZXV	NA	NA	BS_C397D84Q	participant added
 independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_394ZA6P7	PBTA	BS_028YFYJ6	BS_WBPTY8NH	timepoint
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_H7KCKZRE	DGD	BS_0G34BJX2	BS_D8WKJSXH	experimental_strategy
 independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_14Z5353Q	PBTA	BS_0GPKZTHH	BS_KS2HY842	same event as DNA pick
 independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_CWXSP19D	PBTA	BS_0QNRXSFG	BS_T5AP9EEQ	same event as DNA pick
 independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_C6NDFST5	PBTA	BS_0TN4ABA8	BS_VM548G8F	tie-break
@@ -2061,6 +2073,7 @@ independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_DW2XRPC9	PBTA	B
 independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_44FPNNS3	PBTA	BS_5JA6Z5PJ	BS_7GRF8GMW	tie-break
 independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_V0Q3SPHV	DGD	BS_5MA18ZPM	BS_YJBXT09T	tie-break
 independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_6Q7DD6RZ	DGD	BS_5MGAKGJA	BS_HP1XH3VF	tie-break
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_W9PJV46Y	DGD	BS_61BC6974	BS_9EWXXS1J	experimental_strategy
 independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_RYMG3M91	PBTA	BS_68KX6A42	BS_D7XRFE0R	RNA library
 independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_PAPEQ0T0	PBTA	BS_6AQ5RR83	BS_S2XGY5RN	experimental_strategy
 independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_R3MXG7SY	PBTA	BS_6N1WX5S7	BS_DYJ15YDP	tie-break
@@ -2109,10 +2122,12 @@ independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_N4563ERM	PBTA	B
 independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_3CHB9PK5	PBTA	BS_G3RJTBZD	BS_W9N9844Q	timepoint
 independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_GS68Z9B6	PBTA	BS_G7MH3910	BS_APKVNXJC	timepoint
 independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_RC1THQGJ	PBTA	BS_G96H8DZ3	BS_JEE020F8	tie-break
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_8GZB60HQ	DGD	BS_GGVB8G4J	BS_M8DN09S6	experimental_strategy
 independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_EQX0VT4F	PBTA	BS_GH7Z6YTG	BS_ANSVC5T8	experimental_strategy
 independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_2CA9MM6W	DGD	BS_GK6W5K5J	BS_STX3V5MF	tie-break
 independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_1JP2ANQK	PBTA	BS_H6YSDEDB	BS_FWGN79WB	experimental_strategy
 independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_6WZ8RVRQ	PBTA	BS_H7QPBDS9	BS_Z7Y12BZC	same event as DNA pick
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_6GGV7Q84	DGD	BS_HB3WV8Y5	BS_62KZRS4W	experimental_strategy
 independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_PZAXT2BJ	PBTA	BS_HBPS5E2A	BS_B1Y3T2TS	tie-break
 independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_JT9HH7M6	PBTA	BS_HWGWYCY7	BS_HE0WJRW6	RNA library
 independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_HJMP6PH2	PBTA	BS_JG55VBHJ	BS_XZTV0J8W	timepoint
@@ -2494,6 +2509,7 @@ independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	A4W0	TCGA	TCGA-DV-
 independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	7740	TCGA	TCGA-HC-7740-01B-04R-2302-07	TCGA-HC-7740-01A-11R-2118-07	tie-break
 independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	8258	TCGA	TCGA-HC-8258-01A-11R-2263-07	TCGA-HC-8258-01B-05R-2302-07	tie-break
 independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	8265	TCGA	TCGA-HC-8265-01B-04R-2302-07	TCGA-HC-8265-01A-11R-2263-07	tie-break
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_E3WS3ZXV	PBTA	NA	BS_C397D84Q	participant added
 independent-specimens.rnaseqpanel.relapse.tsv	PT_9CCEQ57K	NA	BS_10Z4QJA8	BS_KAFZ6X4K	same event as DNA pick
 independent-specimens.rnaseqpanel.relapse.tsv	PT_062ZW10V	NA	BS_1719EQ53	BS_51FQXETB	tie-break
 independent-specimens.rnaseqpanel.relapse.tsv	PT_VREE80NP	NA	BS_1VVNM00A	BS_ZJZXDPTP	RNA library
@@ -2507,6 +2523,7 @@ independent-specimens.rnaseqpanel.relapse.tsv	PT_DW2XRPC9	NA	BS_5CTVXVRX	BS_8ZS9
 independent-specimens.rnaseqpanel.relapse.tsv	PT_V0Q3SPHV	NA	BS_5MA18ZPM	BS_YJBXT09T	tie-break
 independent-specimens.rnaseqpanel.relapse.tsv	PT_6Q7DD6RZ	NA	BS_5MGAKGJA	BS_HP1XH3VF	tie-break
 independent-specimens.rnaseqpanel.relapse.tsv	PT_82MX6J77	NA	BS_5MVW2ZCC	BS_8RWG2640	tie-break
+independent-specimens.rnaseqpanel.relapse.tsv	PT_W9PJV46Y	NA	BS_61BC6974	BS_9EWXXS1J	experimental_strategy
 independent-specimens.rnaseqpanel.relapse.tsv	PT_WJY6K9H9	NA	BS_73MG25Q3	BS_4QABSGSJ	same event as DNA pick
 independent-specimens.rnaseqpanel.relapse.tsv	PT_E3WNEDD4	NA	BS_7AEF4D4G	BS_RYW3WZJP	tie-break
 independent-specimens.rnaseqpanel.relapse.tsv	PT_GTHZF21E	NA	BS_7APCGCVF	BS_QQEAVBCP	tie-break
@@ -2650,6 +2667,7 @@ independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PT_STE26Y8Z	DGD	BS_547Z
 independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PT_DW2XRPC9	PBTA	BS_5CTVXVRX	BS_8ZS9F31R	same event as DNA pick
 independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PT_V0Q3SPHV	DGD	BS_5MA18ZPM	BS_YJBXT09T	tie-break
 independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PT_6Q7DD6RZ	DGD	BS_5MGAKGJA	BS_HP1XH3VF	tie-break
+independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PT_W9PJV46Y	DGD	BS_61BC6974	BS_9EWXXS1J	experimental_strategy
 independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PT_WJY6K9H9	PBTA	BS_73MG25Q3	BS_4QABSGSJ	same event as DNA pick
 independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PT_E3WNEDD4	PBTA	BS_7AEF4D4G	BS_RYW3WZJP	tie-break
 independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PT_GTHZF21E	PBTA	BS_7APCGCVF	BS_QQEAVBCP	tie-break
