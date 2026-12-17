@@ -2,7 +2,7 @@
 
 **Module authors:** Chante Bethell ([@cbethell](https://github.com/cbethell)) and Jaclyn Taroni ([@jaclyn-taroni](https://github.com/jaclyn-taroni))
 
-**Updated by:** Komal S. Rathi ([@komalsrathi](https://github.com/komalsrathi))
+**Updated by:** Komal S. Rathi ([@komalsrathi](https://github.com/komalsrathi)), Jo Lynne Rokita ([@jharenza](https://github.com/jharenza))
 
 The purpose of this module is to plot the landscape of the consensus CNV, SNV and fusion datasets for OpenPedCan.
 

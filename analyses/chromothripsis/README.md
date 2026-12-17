@@ -3,6 +3,7 @@
 **Module authors :**
 Yang Yang ([@yangyangclover](https://github.com/yangyangclover))
 Modifications in progress by Laura Egolf ([@LauraEgolf](https://github.com/LauraEgolf/))
+Updated by Jo Lynne Rokita ([@jharenza](https://github.com/jharenza))
 
 This module runs ShatterSeek, classifies chromothripsis regions, and visualizes the results.
 
