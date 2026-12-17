@@ -177,10 +177,11 @@ rna <- read_matrix_file(expFile, root_dir)
 hist_rna <- histology %>%
   filter(Kids_First_Biospecimen_ID %in% names(rna),
          cohort %in% cohort_interest) %>%
-  # library names for the file names that run_classifier.sh reads (exome capture
-  # is spelled with a space from v15a)
+  # library names for the file names that run_classifier.sh reads (from v15a the
+  # histologies use the opc-histologies-qc names exome capture and total RNA stranded)
   mutate(RNA_library = case_when(RNA_library == "poly-A stranded" ~ "poly-A-stranded",
                                  RNA_library == "exome capture" ~ "exome_capture",
+                                 RNA_library == "total RNA stranded" ~ "stranded",
                                  TRUE ~ as.character(RNA_library)))
 
 # prepare rna-seq files

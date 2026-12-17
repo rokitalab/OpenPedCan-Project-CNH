@@ -33,6 +33,9 @@ if ( params$base_run ==0 ){
 } else{
   clinical<-read.delim(file.path(data_dir,"histologies-base.tsv"), stringsAsFactors = FALSE)  
 }
+# the library names of this notebook (from v15a the histologies call stranded
+# "total RNA stranded", as opc-histologies-qc does)
+clinical$RNA_library[clinical$RNA_library %in% "total RNA stranded"] <- "stranded"
 
 # recording of "BS_ETC8R0TD" GMKF NBL sample; needs to be remove once updated in v12
 #clinical$RNA_library[clinical$Kids_First_Biospecimen_ID == "BS_ETC8R0TD"] <- "stranded"

@@ -143,7 +143,10 @@ sample_by_sex <- function(x, n) {
 # per cohort and RNA library; matched participants first, then any with data
 rna_rows <- hist %>%
   filter(!is.na(RNA_library), Kids_First_Participant_ID %in% with_data) %>%
-  mutate(RNA_library = str_replace(RNA_library, "exome capture", "exome_capture"))
+  # the quota names (from v15a the histologies use the opc-histologies-qc names)
+  mutate(RNA_library = case_when(RNA_library == "exome capture" ~ "exome_capture",
+                                 RNA_library == "total RNA stranded" ~ "stranded",
+                                 TRUE ~ RNA_library))
 strata <- rna_rows %>%
   distinct(cohort, RNA_library) %>%
   left_join(library_share, by = c("cohort", "RNA_library")) %>%

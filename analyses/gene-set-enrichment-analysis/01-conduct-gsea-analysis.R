@@ -141,12 +141,13 @@ for(i in 1:length(rna_library_list)){
    }
   
     else if (opt$library == "stranded") {
-     rna_library = "stranded"
+     # stranded is "total RNA stranded" from v15a (the opc-histologies-qc name)
+     rna_library = c("stranded", "total RNA stranded")
     }
   
   # get bs id for one particular rna library type
   rna_library_type_bs_id <- histology_rna_df %>% 
-    dplyr::filter(RNA_library == rna_library) %>% 
+    dplyr::filter(RNA_library %in% rna_library) %>% 
     pull(Kids_First_Biospecimen_ID) %>%
     unique()
   

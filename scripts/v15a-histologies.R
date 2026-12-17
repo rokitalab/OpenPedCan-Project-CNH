@@ -16,9 +16,10 @@
 #      uses (scripts/v16.R there). In v15 these are 117 tumors and 119 normals
 #      (the report's other 86 onco1500 biospecimens are not in v15). The tumors'
 #      copy number was already removed in v15a (#192).
-#   2. RNA_library exome_capture -> exome capture, the spelling of the
-#      histologies build in opc-histologies-qc (02-apply-histology-fixes.R) and of
-#      the 10 v15 rows that already have it, so the value has one spelling.
+#   2. RNA_library names of the histologies build in opc-histologies-qc
+#      (02-apply-histology-fixes.R; OpenPedCan-Project-CNH#47): exome_capture ->
+#      exome capture (the spelling of the 10 v15 rows that already have it, so the
+#      value has one spelling) and stranded -> total RNA stranded.
 #   3. DGD double registration (#18): ET_DRG8ESCE has one fusion panel aliquot
 #      (ET_DRG8ESCE_DGD_FUSIP_64) registered under two participants, PT_BZ0KR7Q1
 #      (no sex, race or ethnicity) and PT_P6GA1ZBD. The PT_BZ0KR7Q1 row
@@ -73,9 +74,11 @@ bed_panel <- read_tsv(file.path(in_dir, "biospecimen_id_to_bed_map.tsv"),
   pull(Kids_First_Biospecimen_ID)
 stopifnot(all(bed_panel %in% panel_ids))
 
-# 2. RNA_library: one spelling of exome capture, as opc-histologies-qc writes it
+# 2. RNA_library: the names opc-histologies-qc writes
 exome_ids <- v15_base$Kids_First_Biospecimen_ID[v15_base$RNA_library %in% "exome_capture"]
-stopifnot(length(exome_ids) == 1585, !any(exome_ids %in% c(panel_ids, normal_ids)))
+stranded_ids <- v15_base$Kids_First_Biospecimen_ID[v15_base$RNA_library %in% "stranded"]
+stopifnot(length(exome_ids) == 1585, length(stranded_ids) == 1986,
+          !any(c(exome_ids, stranded_ids) %in% c(panel_ids, normal_ids)))
 
 # set field `column` of the rows in `ids` to `value`, checking the old value
 edit_field <- function(lines, column, ids, old, value) {
@@ -127,12 +130,15 @@ for (file in c("histologies-base.tsv", "histologies.tsv")) {
                     old = "WXS", value = "Targeted Sequencing")
   res_rna <- edit_field(res$lines, "RNA_library", exome_ids,
                         old = "exome_capture", value = "exome capture")
+  res_str <- edit_field(res_rna$lines, "RNA_library", stranded_ids,
+                        old = "stranded", value = "total RNA stranded")
   res$changes <- bind_rows(
     mutate(res$changes, reason = if_else(Kids_First_Biospecimen_ID %in% normal_ids,
                                          "Mioncoseq onco1500 panel normal (opc-histologies-qc#67)",
                                          "Mioncoseq onco1500 panel tumor (opc-histologies-qc#67)")),
-    mutate(res_rna$changes, reason = "RNA_library spelling of opc-histologies-qc (exome capture)"))
-  res$lines <- res_rna$lines
+    mutate(res_rna$changes, reason = "RNA_library name of opc-histologies-qc (exome capture)"),
+    mutate(res_str$changes, reason = "RNA_library name of opc-histologies-qc (total RNA stranded, #47)"))
+  res$lines <- res_str$lines
   dropped <- drop_rows(res$lines, drop_id, drop_expected)
   stopifnot(dropped$n == 1)
   out_file <- file.path(out_dir, file)
@@ -140,7 +146,8 @@ for (file in c("histologies-base.tsv", "histologies.tsv")) {
   writeLines(dropped$lines, out_file, sep = "\n", useBytes = TRUE)
   # nothing but the edited rows differs from v15
   stopifnot(length(res$lines) == length(lines),
-            sum(res$lines != lines) == length(panel_ids) + length(normal_ids) + length(exome_ids),
+            sum(res$lines != lines) == length(panel_ids) + length(normal_ids) + length(exome_ids) +
+              length(stranded_ids),
             length(dropped$lines) == length(lines) - 1)
   changes[[file]] <- bind_rows(
     res$changes,
@@ -150,6 +157,7 @@ for (file in c("histologies-base.tsv", "histologies.tsv")) {
   message(file, ": ", length(panel_ids), " tumors and ", length(normal_ids),
           " normals changed (experimental_strategy WXS -> Targeted Sequencing), ",
           length(exome_ids), " RNA_library exome_capture -> exome capture, ",
+          length(stranded_ids), " stranded -> total RNA stranded, ",
           drop_id, " dropped")
 }
 
