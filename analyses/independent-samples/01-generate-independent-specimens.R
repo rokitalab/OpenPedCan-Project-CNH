@@ -208,8 +208,7 @@ if (!pre_release_only) {
 #### Write the table --------------------------------------------------------------
 # One file, results/independent-specimens.tsv.gz. With --pre-release-only it
 # has only the pre-release lists (the full run writes them again, the same).
-# Read a list with opc_independent() (scripts/utils/opc-independent.R);
-# write-legacy-lists.R writes the per-list files of earlier releases.
+# Read a list with opc_independent() (scripts/utils/opc-independent.R).
 table <- dplyr::bind_rows(lists) %>%
   dplyr::arrange(data_type, timepoint, scope, preference, Kids_First_Biospecimen_ID)
 readr::write_tsv(table, file.path(out_dir, "independent-specimens.tsv.gz"))

@@ -34,8 +34,8 @@ independent_default_preference <- function(data_type) {
   switch(data_type, wgswxspanel = "wgs", rnaseqpanel = "dna", methyl = "dna", "none")
 }
 
-# The file name of a list in releases up to v15 (and of the legacy files written
-# for v15a). DNA-first RNA and methylation lists have no preference suffix.
+# The file name of a list in releases up to v15, which have per-list files and
+# no table. DNA-first RNA and methylation lists have no preference suffix.
 independent_list_file <- function(data_type, timepoint, scope = "all-cohorts",
                                   preference = independent_default_preference(data_type),
                                   pre_release = FALSE) {

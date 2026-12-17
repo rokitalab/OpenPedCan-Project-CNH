@@ -52,11 +52,9 @@ cd ${analyses_dir}/independent-samples
 OPENPBTA_BASE_SUBTYPING=1 bash run-independent-samples.sh
 
 # Copy over the independent specimen table (pre-release lists only at this
-# step; run-for-subtyping.sh replaces it with every list), and the per-list
-# pre-release files of earlier releases for v15a
+# step; run-for-subtyping.sh replaces it with every list)
 cp ${analyses_dir}/independent-samples/results/independent-specimens.tsv.gz ${data_dir}
 cp ${analyses_dir}/independent-samples/results/independent-specimens.tsv.gz ${release_dir}
-Rscript --vanilla ${analyses_dir}/independent-samples/write-legacy-lists.R ${release_dir} --pre-release-only
 
 # Run fusion filtering; the putative oncogenic file only needs the base histologies
 # and is an input to molecular subtyping, so it must be made before subtyping

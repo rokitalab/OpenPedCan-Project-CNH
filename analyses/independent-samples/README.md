@@ -40,11 +40,10 @@ Rscript analyses/independent-samples/02-compare-previous-release.R data/v15
 ```
 .
 ├── 00-repeated-samples.Rmd            summary of repeated samples per participant
-├── 01-generate-independent-specimens.R  every list: the table and the list files
+├── 01-generate-independent-specimens.R  every list, in one table
 ├── 02-compare-previous-release.R      changes against a previous release's lists
 ├── 03-qc-independent-samples.Rmd      rows and participants per list
 ├── run-independent-samples.sh
-├── write-legacy-lists.R               per-list files of earlier releases, for a release folder
 ├── results
 │   ├── independent-specimens.tsv.gz            one row per biospecimen and list
 │   ├── methyl-subclass-conflicts.tsv           for review (#176)
@@ -98,7 +97,7 @@ Methylation arrays of one event with high-confidence (score ≥ 0.8) calls of di
 | `preference` | wgs, wxs (DNA-first `wgswxspanel`); dna, rna (the two variants); none (`wgs`, pre-release) |
 | `pre_release` | TRUE for the pre-release RNA-Seq lists |
 
-The module writes no per-list files. For releases that ship them (v15a, for outside code that reads them by name), `write-legacy-lists.R <release folder>` writes the 33 files of v15 from the table, with the v15 names and columns; `scripts/run-for-subtyping.sh` and `scripts/generate-analysis-files.sh` call it. The RNA-first lists are in the table only.
+The module writes no per-list files, and from v15a the release has only the table (the per-list `independent-specimens.*.tsv` files of v15 and earlier are no longer made). `opc_independent()` still reads those files from a release without the table, such as v15.
 
 ## Changes from v15
 
