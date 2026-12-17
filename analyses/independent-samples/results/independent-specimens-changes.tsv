@@ -370,9 +370,10 @@ independent-specimens.methyl.relapse.eachcohort.tsv	PT_19GCSK2S	PBTA	BS_YVWA1G4P
 independent-specimens.methyl.relapse.eachcohort.tsv	PT_3D74J8RZ	PBTA	BS_Z8BJAPNR	BS_7ADKRVHT	same event as RNA pick
 independent-specimens.methyl.relapse.eachcohort.tsv	PT_PKYY553K	PBTA	BS_ZH2V8YQH	BS_VB39JC7F	methylation score
 independent-specimens.methyl.relapse.eachcohort.tsv	PT_B2KF59PQ	PBTA	BS_ZNPPWNFE	BS_FR4K7JTC	same event as RNA pick
+independent-specimens.rnaseq.primary-pre-release.tsv	PT_0VS7CBZ1	NA	BS_2CT08QJ7	NA	participant removed
 independent-specimens.rnaseq.primary-pre-release.tsv	PT_9DMMZ08D	NA	BS_44A3ES23	BS_3V3KE3VT	tie-break
 independent-specimens.rnaseq.primary-pre-release.tsv	PT_W5GP3F6B	NA	BS_7WM3MNZ0	BS_KABQQA0T	RNA library
-independent-specimens.rnaseq.primary-pre-release.tsv	PT_6ZENTV3N	NA	BS_AWKTZKGF	BS_V943K59V	tie-break
+independent-specimens.rnaseq.primary-pre-release.tsv	PT_6ZENTV3N	NA	BS_AWKTZKGF	NA	participant removed
 independent-specimens.rnaseq.primary-pre-release.tsv	PT_BXXZE0CQ	NA	BS_BAG042V5	BS_S7CZY2CH	RNA library
 independent-specimens.rnaseq.primary-pre-release.tsv	PT_3AWKWXEV	NA	BS_BYCX6VK1	BS_SB12W1XT	RNA library
 independent-specimens.rnaseq.primary-pre-release.tsv	PT_8RB7TPS2	NA	BS_HC44ZA0V	BS_3F4FQJMR	tie-break
@@ -386,9 +387,161 @@ independent-specimens.rnaseq.primary-pre-release.tsv	PT_CWXSP19D	NA	BS_T5AP9EEQ	
 independent-specimens.rnaseq.primary-pre-release.tsv	PT_KCTZZA3G	NA	BS_TAHV8N04	BS_ENKG5GF3	tie-break
 independent-specimens.rnaseq.primary-pre-release.tsv	PT_X7HC5YCY	NA	BS_W4H1D4Y6	BS_FN07P04C	RNA library
 independent-specimens.rnaseq.primary-pre-release.tsv	PT_Z4BF2NSB	NA	BS_X0XXN9BK	BS_SHJA4MR0	RNA library
+independent-specimens.rnaseq.primary-pre-release.tsv	PT_MFF8XQES	NA	BS_XNGEZT9R	NA	participant removed
 independent-specimens.rnaseq.primary-pre-release.tsv	PT_H45M7M2T	NA	BS_YB2RXRHT	BS_HX0S30NE	tie-break
 independent-specimens.rnaseq.primary-pre-release.tsv	PT_89HXDTTW	NA	BS_YSZRQ95C	BS_2GSAPE1R	tie-break
-independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0201	NA	PPTC_GEGKMATD	PPTC_LB3LVVGQ	tie-break
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0107	NA	PPTC_0BTTJ3DO	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0174	NA	PPTC_0KKYMHWV	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0182	NA	PPTC_0SEBOIRG	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0139	NA	PPTC_0VBLCA6F	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0002	NA	PPTC_1F2NQYNV	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0021	NA	PPTC_1TXKLGM7	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0134	NA	PPTC_1VBXKGEP	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0042	NA	PPTC_26SCKSNX	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0189	NA	PPTC_26XO9EOQ	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0127	NA	PPTC_2BGWJADT	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0043	NA	PPTC_2DDKX49M	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0003	NA	PPTC_2NJW0IZP	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0225	NA	PPTC_2UAFXTKR	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0180	NA	PPTC_3FOYJRWJ	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0195	NA	PPTC_3R0PZOIT	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0093	NA	PPTC_3U4IK52G	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0217	NA	PPTC_4HBFEXN7	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0010	NA	PPTC_4KN5QCCT	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0178	NA	PPTC_4UX9ZCI1	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0027	NA	PPTC_4XWVMTQ5	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0025	NA	PPTC_4ZENVTY9	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0073	NA	PPTC_54DHIOQ8	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0166	NA	PPTC_5YRNDC30	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0230	NA	PPTC_5Z8LONMQ	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0015	NA	PPTC_6AR8MJNL	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0202	NA	PPTC_6HDZ2MEA	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0220	NA	PPTC_7VN0EK3H	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0145	NA	PPTC_87TOUF5I	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0085	NA	PPTC_8FU92WLB	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0074	NA	PPTC_8IVKZKFF	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0117	NA	PPTC_8JSGEYVN	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0147	NA	PPTC_8QLFTMA5	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0193	NA	PPTC_9SVURK4M	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0237	NA	PPTC_A1M6GHH9	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0008	NA	PPTC_AAX6YVV4	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0094	NA	PPTC_ABPEMIQU	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0092	NA	PPTC_AHOJ9KAQ	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0216	NA	PPTC_AJXEUZR5	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0069	NA	PPTC_AMXOJX4R	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0036	NA	PPTC_ANP1TEQW	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0204	NA	PPTC_AODFYMNI	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0014	NA	PPTC_ARFZWNSG	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0022	NA	PPTC_ATI2BNEM	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0234	NA	PPTC_ATKNYROR	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0188	NA	PPTC_AVNGCDXR	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0168	NA	PPTC_AWZ9HDXM	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0104	NA	PPTC_BCIUGV1N	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0144	NA	PPTC_BWAQ9HXA	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0207	NA	PPTC_BWTFG9LW	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0040	NA	PPTC_BZX20MAE	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0006	NA	PPTC_C0ACLTSN	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0118	NA	PPTC_CH8SW6RG	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0112	NA	PPTC_CSSLGYP3	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0228	NA	PPTC_DACAZF9U	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0041	NA	PPTC_DDBBYGWH	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0229	NA	PPTC_DSUKCA9R	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0031	NA	PPTC_DSYRWEPJ	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0200	NA	PPTC_DYJCRK3Y	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0019	NA	PPTC_EGZCFMAI	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0151	NA	PPTC_ELQJEDKZ	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0159	NA	PPTC_ERDJUF0W	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0227	NA	PPTC_ERDXFNHW	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0238	NA	PPTC_FIGBF02R	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0024	NA	PPTC_FILHJ9XN	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0044	NA	PPTC_FTXY9GAD	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0201	NA	PPTC_GEGKMATD	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0233	NA	PPTC_GIBF1SH9	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0009	NA	PPTC_GM0AC2PL	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0206	NA	PPTC_GNWIL0D9	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0154	NA	PPTC_HI0CV2BJ	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0158	NA	PPTC_HJRRD10Z	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0039	NA	PPTC_HLZYDQAW	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0046	NA	PPTC_IC6OVTWE	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0224	NA	PPTC_IVBLKXJ3	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0226	NA	PPTC_IZ9QKLHY	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0011	NA	PPTC_J48LOHZN	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0126	NA	PPTC_JBWQ9LAF	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0032	NA	PPTC_JNFS8CBR	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0012	NA	PPTC_JTUANN7H	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0103	NA	PPTC_JZFOEBAD	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0218	NA	PPTC_KDN0K8HO	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0131	NA	PPTC_LA2TYUP9	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0176	NA	PPTC_LHFMWPGE	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0130	NA	PPTC_LQSTORKN	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0124	NA	PPTC_MJCZO3SE	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0038	NA	PPTC_MTLVCDS8	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0091	NA	PPTC_N4YWHKLD	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0105	NA	PPTC_N5ZGB4MA	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0156	NA	PPTC_NC59EOPS	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0138	NA	PPTC_NE0QYRMF	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0191	NA	PPTC_NIJOHA1Q	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0017	NA	PPTC_NO95BRXR	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0179	NA	PPTC_NSWAXGTU	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0162	NA	PPTC_NWB4P5JD	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0136	NA	PPTC_NYOCUDRG	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0232	NA	PPTC_O4CDUZ7Q	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0034	NA	PPTC_OBFZLKBH	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0013	NA	PPTC_OBLSWNF5	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0187	NA	PPTC_OBMYTSXZ	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0098	NA	PPTC_OM0JCZUP	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0111	NA	PPTC_OMTNBDYU	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0153	NA	PPTC_OMYYDNIE	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0208	NA	PPTC_ONIX2OUQ	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0096	NA	PPTC_P0ZLDYX1	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0033	NA	PPTC_PDZPNOQS	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0070	NA	PPTC_PROQBSZV	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0149	NA	PPTC_PXATEUM3	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0222	NA	PPTC_PXIEGPDN	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0018	NA	PPTC_QL8WKPTN	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0077	NA	PPTC_QNLYDL7E	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0029	NA	PPTC_RFBY14FU	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0090	NA	PPTC_RGDKCUY9	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0097	NA	PPTC_ROYBCLFP	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0231	NA	PPTC_ROYQY6FA	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0095	NA	PPTC_RTTBHIGM	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0212	NA	PPTC_SXJOYIFN	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0116	NA	PPTC_T4HUMP5O	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0122	NA	PPTC_T6XDCWG5	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0004	NA	PPTC_THNC7QJU	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0209	NA	PPTC_TM6SSY3A	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0078	NA	PPTC_TPFVVATE	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0242	NA	PPTC_TR2YZK4U	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0146	NA	PPTC_TSWFBHTQ	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0161	NA	PPTC_U2YXO1S3	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0047	NA	PPTC_U9VYDUIO	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0183	NA	PPTC_UCBE34K1	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0199	NA	PPTC_UCETYUGB	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0007	NA	PPTC_UMZQEWLR	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0140	NA	PPTC_US2HAP7Z	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0037	NA	PPTC_UVDGUNOE	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0121	NA	PPTC_VBSQ8QPM	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0235	NA	PPTC_VFEZCN4E	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0198	NA	PPTC_VGSIMDQZ	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0148	NA	PPTC_VPAEHQ6T	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0163	NA	PPTC_VT41AM3Q	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0035	NA	PPTC_W8HVDSZP	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0064	NA	PPTC_WESCL9QP	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0129	NA	PPTC_WRUCBXTZ	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0181	NA	PPTC_WS87CENR	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0186	NA	PPTC_WTDE4P9T	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0173	NA	PPTC_WXDTSV0D	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0026	NA	PPTC_X1WMQHXD	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0132	NA	PPTC_XGA6F4WX	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0213	NA	PPTC_Y1SHZMSW	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0119	NA	PPTC_Y6TUHSFA	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0023	NA	PPTC_YCDLFM9Z	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0157	NA	PPTC_YDPK5ISE	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0160	NA	PPTC_YUSQG6GC	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0210	NA	PPTC_Z6KSXVO5	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0089	NA	PPTC_ZFGLUN4R	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0059	NA	PPTC_ZLVJRHPW	NA	participant removed
+independent-specimens.rnaseq.primary-pre-release.tsv	PPTC_P0079	NA	PPTC_ZVWIYKN9	NA	participant removed
 independent-specimens.rnaseq.primary-pre-release.tsv	PANKAK	NA	TARGET-10-PANKAK-09A-01R	TARGET-10-PANKAK-09A-02R	RNA library
 independent-specimens.rnaseq.primary-pre-release.tsv	PANLIC	NA	TARGET-10-PANLIC-09A-01R	TARGET-10-PANLIC-09A-02R	RNA library
 independent-specimens.rnaseq.primary-pre-release.tsv	PANWYH	NA	TARGET-10-PANWYH-09A-02R	TARGET-10-PANWYH-09B-01R	tie-break
@@ -445,8 +598,10 @@ independent-specimens.rnaseq.primary-pre-release.tsv	A4W0	NA	TCGA-DV-A4W0-05A-11
 independent-specimens.rnaseq.primary-pre-release.tsv	7740	NA	TCGA-HC-7740-01B-04R-2302-07	TCGA-HC-7740-01A-11R-2118-07	tie-break
 independent-specimens.rnaseq.primary-pre-release.tsv	8258	NA	TCGA-HC-8258-01A-11R-2263-07	TCGA-HC-8258-01B-05R-2302-07	tie-break
 independent-specimens.rnaseq.primary-pre-release.tsv	8265	NA	TCGA-HC-8265-01B-04R-2302-07	TCGA-HC-8265-01A-11R-2263-07	tie-break
-independent-specimens.rnaseq.primary-plus-pre-release.tsv	PT_YJY2QXDM	NA	BS_1EPBB086	BS_S8J3E922	tie-break
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PT_YJY2QXDM	NA	BS_1EPBB086	NA	participant removed
 independent-specimens.rnaseq.primary-plus-pre-release.tsv	PT_VREE80NP	NA	BS_1VVNM00A	BS_ZJZXDPTP	RNA library
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PT_CGVPMMD8	NA	BS_289A7KD6	BS_G3W0DTAX	tie-break
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PT_0VS7CBZ1	NA	BS_2CT08QJ7	NA	participant removed
 independent-specimens.rnaseq.primary-plus-pre-release.tsv	PT_9DMMZ08D	NA	BS_44A3ES23	BS_3V3KE3VT	tie-break
 independent-specimens.rnaseq.primary-plus-pre-release.tsv	PT_3D74J8RZ	NA	BS_53CTGDQG	BS_10APZRVT	tie-break
 independent-specimens.rnaseq.primary-plus-pre-release.tsv	PT_DW2XRPC9	NA	BS_5CTVXVRX	BS_8ZS9F31R	tie-break
@@ -455,11 +610,11 @@ independent-specimens.rnaseq.primary-plus-pre-release.tsv	PT_2ECVKTTQ	NA	BS_6P50
 independent-specimens.rnaseq.primary-plus-pre-release.tsv	PT_W5GP3F6B	NA	BS_7WM3MNZ0	BS_KABQQA0T	RNA library
 independent-specimens.rnaseq.primary-plus-pre-release.tsv	PT_DY2GNA83	NA	BS_8B2RAF9R	BS_WKJZJYBG	tie-break
 independent-specimens.rnaseq.primary-plus-pre-release.tsv	PT_T0MRCE9A	NA	BS_91DFC8Z3	BS_9ABXKE6Y	tie-break
-independent-specimens.rnaseq.primary-plus-pre-release.tsv	PT_7HEDWKTM	NA	BS_93CJNVZ1	BS_QX5KC0SM	tie-break
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PT_7HEDWKTM	NA	BS_93CJNVZ1	NA	participant removed
 independent-specimens.rnaseq.primary-plus-pre-release.tsv	PT_DNAJYFZT	NA	BS_99BJN8NC	BS_WGK8ZMVA	RNA library
 independent-specimens.rnaseq.primary-plus-pre-release.tsv	PT_X8SK8120	NA	BS_A5FF7189	BS_DGTPWJ59	RNA library
 independent-specimens.rnaseq.primary-plus-pre-release.tsv	PT_MYNKT1TK	NA	BS_AQFQBR2R	BS_27GVG2B7	tie-break
-independent-specimens.rnaseq.primary-plus-pre-release.tsv	PT_6ZENTV3N	NA	BS_AWKTZKGF	BS_V943K59V	tie-break
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PT_6ZENTV3N	NA	BS_AWKTZKGF	NA	participant removed
 independent-specimens.rnaseq.primary-plus-pre-release.tsv	PT_BXXZE0CQ	NA	BS_BAG042V5	BS_S7CZY2CH	RNA library
 independent-specimens.rnaseq.primary-plus-pre-release.tsv	PT_JEW5HG4W	NA	BS_BX7K8WF8	BS_8NY9J9NQ	RNA library
 independent-specimens.rnaseq.primary-plus-pre-release.tsv	PT_3AWKWXEV	NA	BS_BYCX6VK1	BS_SB12W1XT	RNA library
@@ -477,7 +632,7 @@ independent-specimens.rnaseq.primary-plus-pre-release.tsv	PT_ZZWYKZZ8	NA	BS_KEC4
 independent-specimens.rnaseq.primary-plus-pre-release.tsv	PT_YND59052	NA	BS_M62BBERH	BS_BANCTAV6	RNA library
 independent-specimens.rnaseq.primary-plus-pre-release.tsv	PT_2JGWN6EA	NA	BS_MMEVDXGV	BS_YV1E1G58	tie-break
 independent-specimens.rnaseq.primary-plus-pre-release.tsv	PT_RXT6KRR6	NA	BS_NGAWSN7T	BS_NFRXNAFE	RNA library
-independent-specimens.rnaseq.primary-plus-pre-release.tsv	PT_XX33CWA3	NA	BS_NTADWQ6M	BS_E744QAAE	tie-break
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PT_XX33CWA3	NA	BS_NTADWQ6M	BS_6VPPC681	tie-break
 independent-specimens.rnaseq.primary-plus-pre-release.tsv	PT_8GN3TQRM	NA	BS_P0QF87WC	BS_WAXJY4XQ	tie-break
 independent-specimens.rnaseq.primary-plus-pre-release.tsv	PT_DH8A0SNQ	NA	BS_P0W5VJH4	BS_WYG77VVP	tie-break
 independent-specimens.rnaseq.primary-plus-pre-release.tsv	PT_M0AP3Z15	NA	BS_QEYPFYHD	BS_Z7PKVY9J	tie-break
@@ -498,13 +653,242 @@ independent-specimens.rnaseq.primary-plus-pre-release.tsv	PT_X7HC5YCY	NA	BS_W4H1
 independent-specimens.rnaseq.primary-plus-pre-release.tsv	PT_K71TQSF4	NA	BS_WJMR3X7P	BS_6BQ2Q78K	tie-break
 independent-specimens.rnaseq.primary-plus-pre-release.tsv	PT_R604JG6B	NA	BS_WRQM11XH	BS_ZJXEZ4R6	tie-break
 independent-specimens.rnaseq.primary-plus-pre-release.tsv	PT_Z4BF2NSB	NA	BS_X0XXN9BK	BS_SHJA4MR0	RNA library
-independent-specimens.rnaseq.primary-plus-pre-release.tsv	PT_EPW84DJW	NA	BS_XVYHBFJX	BS_JKCYCHJ8	tie-break
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PT_MFF8XQES	NA	BS_XNGEZT9R	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PT_EPW84DJW	NA	BS_XVYHBFJX	NA	participant removed
 independent-specimens.rnaseq.primary-plus-pre-release.tsv	PT_FWWRWTV2	NA	BS_XYVCMF4A	BS_KD8KG8G4	tie-break
 independent-specimens.rnaseq.primary-plus-pre-release.tsv	PT_H45M7M2T	NA	BS_YB2RXRHT	BS_HX0S30NE	tie-break
 independent-specimens.rnaseq.primary-plus-pre-release.tsv	PT_89HXDTTW	NA	BS_YSZRQ95C	BS_2GSAPE1R	tie-break
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PT_YAF9B3CC	NA	BS_Z2FRDNFX	NA	participant removed
 independent-specimens.rnaseq.primary-plus-pre-release.tsv	PT_RGX23JFP	NA	BS_ZZWMD6FA	BS_PQ6QEVE8	tie-break
-independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0201	NA	PPTC_GEGKMATD	PPTC_LB3LVVGQ	tie-break
-independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0067	NA	PPTC_HSR1JTCY	PPTC_OKKFERDA	tie-break
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0107	NA	PPTC_0BTTJ3DO	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0150	NA	PPTC_0DFNR5QJ	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0174	NA	PPTC_0KKYMHWV	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0169	NA	PPTC_0OCOQKP9	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0182	NA	PPTC_0SEBOIRG	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0139	NA	PPTC_0VBLCA6F	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0002	NA	PPTC_1F2NQYNV	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0001	NA	PPTC_1LTWK45C	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0021	NA	PPTC_1TXKLGM7	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0055	NA	PPTC_1URX7AYH	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0134	NA	PPTC_1VBXKGEP	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0042	NA	PPTC_26SCKSNX	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0189	NA	PPTC_26XO9EOQ	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0127	NA	PPTC_2BGWJADT	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0043	NA	PPTC_2DDKX49M	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0003	NA	PPTC_2NJW0IZP	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0225	NA	PPTC_2UAFXTKR	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0016	NA	PPTC_31PW2ISO	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0180	NA	PPTC_3FOYJRWJ	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0236	NA	PPTC_3FSILWGW	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0195	NA	PPTC_3R0PZOIT	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0093	NA	PPTC_3U4IK52G	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0217	NA	PPTC_4HBFEXN7	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0010	NA	PPTC_4KN5QCCT	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0102	NA	PPTC_4UKUZZKD	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0178	NA	PPTC_4UX9ZCI1	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0027	NA	PPTC_4XWVMTQ5	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0025	NA	PPTC_4ZENVTY9	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0073	NA	PPTC_54DHIOQ8	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0205	NA	PPTC_5FBHWSVW	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0114	NA	PPTC_5GOEA2P1	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0166	NA	PPTC_5YRNDC30	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0230	NA	PPTC_5Z8LONMQ	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0015	NA	PPTC_6AR8MJNL	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0202	NA	PPTC_6HDZ2MEA	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0243	NA	PPTC_6NAVTLHB	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0220	NA	PPTC_7VN0EK3H	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0145	NA	PPTC_87TOUF5I	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0185	NA	PPTC_8CXZZTWL	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0051	NA	PPTC_8DJ76QEB	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0085	NA	PPTC_8FU92WLB	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0074	NA	PPTC_8IVKZKFF	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0117	NA	PPTC_8JSGEYVN	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0147	NA	PPTC_8QLFTMA5	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0193	NA	PPTC_9SVURK4M	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0237	NA	PPTC_A1M6GHH9	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0008	NA	PPTC_AAX6YVV4	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0094	NA	PPTC_ABPEMIQU	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0092	NA	PPTC_AHOJ9KAQ	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0216	NA	PPTC_AJXEUZR5	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0069	NA	PPTC_AMXOJX4R	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0036	NA	PPTC_ANP1TEQW	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0204	NA	PPTC_AODFYMNI	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0014	NA	PPTC_ARFZWNSG	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0062	NA	PPTC_ATC9QVCW	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0022	NA	PPTC_ATI2BNEM	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0234	NA	PPTC_ATKNYROR	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0083	NA	PPTC_AVD76PB4	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0188	NA	PPTC_AVNGCDXR	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0168	NA	PPTC_AWZ9HDXM	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0065	NA	PPTC_AZ37GWMQ	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0104	NA	PPTC_BCIUGV1N	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0101	NA	PPTC_BEMKRKC0	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0052	NA	PPTC_BKJSZ1YW	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0108	NA	PPTC_BNBI0FG6	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0144	NA	PPTC_BWAQ9HXA	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0207	NA	PPTC_BWTFG9LW	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0192	NA	PPTC_BXLWLMJA	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0040	NA	PPTC_BZX20MAE	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0006	NA	PPTC_C0ACLTSN	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0215	NA	PPTC_C12M43YZ	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0244	NA	PPTC_C1EQHFWZ	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0118	NA	PPTC_CH8SW6RG	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0112	NA	PPTC_CSSLGYP3	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0228	NA	PPTC_DACAZF9U	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0041	NA	PPTC_DDBBYGWH	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0050	NA	PPTC_DEPUNJXG	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0128	NA	PPTC_DJVXMH8Y	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0229	NA	PPTC_DSUKCA9R	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0031	NA	PPTC_DSYRWEPJ	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0200	NA	PPTC_DYJCRK3Y	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0019	NA	PPTC_EGZCFMAI	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0053	NA	PPTC_EGZTP80O	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0151	NA	PPTC_ELQJEDKZ	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0159	NA	PPTC_ERDJUF0W	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0227	NA	PPTC_ERDXFNHW	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0238	NA	PPTC_FIGBF02R	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0024	NA	PPTC_FILHJ9XN	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0172	NA	PPTC_FNIPDG3B	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0044	NA	PPTC_FTXY9GAD	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0201	NA	PPTC_GEGKMATD	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0233	NA	PPTC_GIBF1SH9	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0009	NA	PPTC_GM0AC2PL	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0206	NA	PPTC_GNWIL0D9	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0197	NA	PPTC_GRHEJMRI	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0082	NA	PPTC_HDGGBVIL	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0154	NA	PPTC_HI0CV2BJ	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0158	NA	PPTC_HJRRD10Z	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0203	NA	PPTC_HKMXTQZY	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0039	NA	PPTC_HLZYDQAW	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0067	NA	PPTC_HSR1JTCY	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0058	NA	PPTC_HXGWRDRT	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0219	NA	PPTC_I8X9KDAS	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0046	NA	PPTC_IC6OVTWE	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0057	NA	PPTC_IEMLLO4D	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0211	NA	PPTC_IETT37PV	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0190	NA	PPTC_IK3RVEDP	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0056	NA	PPTC_IMRDHMSK	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0224	NA	PPTC_IVBLKXJ3	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0165	NA	PPTC_IW87M9YQ	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0226	NA	PPTC_IZ9QKLHY	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0011	NA	PPTC_J48LOHZN	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0126	NA	PPTC_JBWQ9LAF	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0020	NA	PPTC_JMFJSC1Y	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0032	NA	PPTC_JNFS8CBR	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0012	NA	PPTC_JTUANN7H	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0103	NA	PPTC_JZFOEBAD	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0171	NA	PPTC_KB5T2UVM	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0133	NA	PPTC_KC0XYBEM	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0054	NA	PPTC_KDDSFOMR	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0218	NA	PPTC_KDN0K8HO	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0131	NA	PPTC_LA2TYUP9	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0176	NA	PPTC_LHFMWPGE	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0063	NA	PPTC_LOUMEHPY	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0072	NA	PPTC_LQ6Y7A1M	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0130	NA	PPTC_LQSTORKN	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0088	NA	PPTC_MJCGYUSF	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0124	NA	PPTC_MJCZO3SE	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0038	NA	PPTC_MTLVCDS8	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0110	NA	PPTC_MW31BSHL	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0091	NA	PPTC_N4YWHKLD	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0105	NA	PPTC_N5ZGB4MA	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0241	NA	PPTC_N7FNZTJW	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0156	NA	PPTC_NC59EOPS	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0138	NA	PPTC_NE0QYRMF	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0068	NA	PPTC_NEVTLBQX	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0191	NA	PPTC_NIJOHA1Q	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0017	NA	PPTC_NO95BRXR	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0179	NA	PPTC_NSWAXGTU	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0162	NA	PPTC_NWB4P5JD	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0136	NA	PPTC_NYOCUDRG	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0232	NA	PPTC_O4CDUZ7Q	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0141	NA	PPTC_OAAXTZSW	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0034	NA	PPTC_OBFZLKBH	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0013	NA	PPTC_OBLSWNF5	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0187	NA	PPTC_OBMYTSXZ	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0098	NA	PPTC_OM0JCZUP	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0111	NA	PPTC_OMTNBDYU	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0153	NA	PPTC_OMYYDNIE	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0208	NA	PPTC_ONIX2OUQ	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0081	NA	PPTC_OPN43SQN	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0096	NA	PPTC_P0ZLDYX1	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0076	NA	PPTC_PA8ZOTZO	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0033	NA	PPTC_PDZPNOQS	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0070	NA	PPTC_PROQBSZV	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0164	NA	PPTC_PWS4VOOF	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0149	NA	PPTC_PXATEUM3	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0222	NA	PPTC_PXIEGPDN	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0113	NA	PPTC_QEEFX28F	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0018	NA	PPTC_QL8WKPTN	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0077	NA	PPTC_QNLYDL7E	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0115	NA	PPTC_R9NRW0SB	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0029	NA	PPTC_RFBY14FU	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0090	NA	PPTC_RGDKCUY9	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0223	NA	PPTC_RKVE3BVH	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0097	NA	PPTC_ROYBCLFP	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0231	NA	PPTC_ROYQY6FA	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0095	NA	PPTC_RTTBHIGM	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0075	NA	PPTC_SL7X6FA8	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0049	NA	PPTC_SPCD6MEM	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0239	NA	PPTC_SPSAPLY7	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0155	NA	PPTC_STCKL0W6	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0212	NA	PPTC_SXJOYIFN	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0116	NA	PPTC_T4HUMP5O	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0122	NA	PPTC_T6XDCWG5	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0240	NA	PPTC_T9PZ1IEB	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0004	NA	PPTC_THNC7QJU	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0209	NA	PPTC_TM6SSY3A	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0078	NA	PPTC_TPFVVATE	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0242	NA	PPTC_TR2YZK4U	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0146	NA	PPTC_TSWFBHTQ	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0060	NA	PPTC_TVALFRGF	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0161	NA	PPTC_U2YXO1S3	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0047	NA	PPTC_U9VYDUIO	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0183	NA	PPTC_UCBE34K1	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0199	NA	PPTC_UCETYUGB	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0071	NA	PPTC_UKKD06QF	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0007	NA	PPTC_UMZQEWLR	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0140	NA	PPTC_US2HAP7Z	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0037	NA	PPTC_UVDGUNOE	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0142	NA	PPTC_VBQI3RMZ	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0121	NA	PPTC_VBSQ8QPM	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0235	NA	PPTC_VFEZCN4E	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0048	NA	PPTC_VGGB3IXB	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0198	NA	PPTC_VGSIMDQZ	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0061	NA	PPTC_VID4Q7JK	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0148	NA	PPTC_VPAEHQ6T	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0005	NA	PPTC_VPO2GVMT	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0163	NA	PPTC_VT41AM3Q	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0086	NA	PPTC_VVIZKDPE	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0035	NA	PPTC_W8HVDSZP	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0170	NA	PPTC_WB6OSRXV	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0064	NA	PPTC_WESCL9QP	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0129	NA	PPTC_WRUCBXTZ	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0181	NA	PPTC_WS87CENR	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0186	NA	PPTC_WTDE4P9T	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0045	NA	PPTC_WUKQBC96	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0173	NA	PPTC_WXDTSV0D	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0026	NA	PPTC_X1WMQHXD	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0030	NA	PPTC_XFEQHDGT	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0132	NA	PPTC_XGA6F4WX	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0080	NA	PPTC_XI4JM8IG	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0143	NA	PPTC_XTIO37FZ	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0213	NA	PPTC_Y1SHZMSW	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0135	NA	PPTC_Y5CIZ6MP	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0119	NA	PPTC_Y6TUHSFA	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0175	NA	PPTC_YC6U3SFY	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0023	NA	PPTC_YCDLFM9Z	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0157	NA	PPTC_YDPK5ISE	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0160	NA	PPTC_YUSQG6GC	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0087	NA	PPTC_Z6FKX3MA	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0210	NA	PPTC_Z6KSXVO5	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0066	NA	PPTC_Z83IPQ2P	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0028	NA	PPTC_ZCUNDF78	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0089	NA	PPTC_ZFGLUN4R	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0167	NA	PPTC_ZFRSXHVQ	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0100	NA	PPTC_ZJ1S3BGD	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0059	NA	PPTC_ZLVJRHPW	NA	participant removed
+independent-specimens.rnaseq.primary-plus-pre-release.tsv	PPTC_P0079	NA	PPTC_ZVWIYKN9	NA	participant removed
 independent-specimens.rnaseq.primary-plus-pre-release.tsv	PANKAK	NA	TARGET-10-PANKAK-09A-01R	TARGET-10-PANKAK-09A-02R	RNA library
 independent-specimens.rnaseq.primary-plus-pre-release.tsv	PANLIC	NA	TARGET-10-PANLIC-09A-01R	TARGET-10-PANLIC-09A-02R	RNA library
 independent-specimens.rnaseq.primary-plus-pre-release.tsv	PANWYH	NA	TARGET-10-PANWYH-09A-02R	TARGET-10-PANWYH-09B-01R	tie-break
@@ -563,6 +947,7 @@ independent-specimens.rnaseq.primary-plus-pre-release.tsv	7740	NA	TCGA-HC-7740-0
 independent-specimens.rnaseq.primary-plus-pre-release.tsv	8258	NA	TCGA-HC-8258-01A-11R-2263-07	TCGA-HC-8258-01B-05R-2302-07	tie-break
 independent-specimens.rnaseq.primary-plus-pre-release.tsv	8265	NA	TCGA-HC-8265-01B-04R-2302-07	TCGA-HC-8265-01A-11R-2263-07	tie-break
 independent-specimens.rnaseq.relapse-pre-release.tsv	PT_VREE80NP	NA	BS_1VVNM00A	BS_ZJZXDPTP	RNA library
+independent-specimens.rnaseq.relapse-pre-release.tsv	PT_CGVPMMD8	NA	BS_289A7KD6	BS_G3W0DTAX	tie-break
 independent-specimens.rnaseq.relapse-pre-release.tsv	PT_3D74J8RZ	NA	BS_53CTGDQG	BS_10APZRVT	tie-break
 independent-specimens.rnaseq.relapse-pre-release.tsv	PT_DW2XRPC9	NA	BS_5CTVXVRX	BS_8ZS9F31R	tie-break
 independent-specimens.rnaseq.relapse-pre-release.tsv	PT_D6AJHDST	NA	BS_697054DJ	BS_SVBQN72V	RNA library
@@ -570,7 +955,7 @@ independent-specimens.rnaseq.relapse-pre-release.tsv	PT_ZZRBX5JT	NA	BS_6PJ5AWNE	
 independent-specimens.rnaseq.relapse-pre-release.tsv	PT_3WA7SBQ6	NA	BS_886BCX47	BS_1BHA8RJ6	tie-break
 independent-specimens.rnaseq.relapse-pre-release.tsv	PT_DY2GNA83	NA	BS_8B2RAF9R	BS_WKJZJYBG	tie-break
 independent-specimens.rnaseq.relapse-pre-release.tsv	PT_T0MRCE9A	NA	BS_91DFC8Z3	BS_9ABXKE6Y	tie-break
-independent-specimens.rnaseq.relapse-pre-release.tsv	PT_7HEDWKTM	NA	BS_93CJNVZ1	BS_QX5KC0SM	tie-break
+independent-specimens.rnaseq.relapse-pre-release.tsv	PT_7HEDWKTM	NA	BS_93CJNVZ1	NA	participant removed
 independent-specimens.rnaseq.relapse-pre-release.tsv	PT_DNAJYFZT	NA	BS_99BJN8NC	BS_WGK8ZMVA	RNA library
 independent-specimens.rnaseq.relapse-pre-release.tsv	PT_X8SK8120	NA	BS_A5FF7189	BS_DGTPWJ59	RNA library
 independent-specimens.rnaseq.relapse-pre-release.tsv	PT_MYNKT1TK	NA	BS_AQFQBR2R	BS_27GVG2B7	tie-break
@@ -602,81 +987,32 @@ independent-specimens.rnaseq.relapse-pre-release.tsv	PT_MDWPRDBT	NA	BS_TK84K675	
 independent-specimens.rnaseq.relapse-pre-release.tsv	PT_YM51XZH0	NA	BS_VSSVV6VY	BS_6N7YE1A4	tie-break
 independent-specimens.rnaseq.relapse-pre-release.tsv	PT_K71TQSF4	NA	BS_WJMR3X7P	BS_6BQ2Q78K	tie-break
 independent-specimens.rnaseq.relapse-pre-release.tsv	PT_R604JG6B	NA	BS_WRQM11XH	BS_ZJXEZ4R6	tie-break
-independent-specimens.rnaseq.relapse-pre-release.tsv	PT_EPW84DJW	NA	BS_XVYHBFJX	BS_JKCYCHJ8	tie-break
+independent-specimens.rnaseq.relapse-pre-release.tsv	PT_EPW84DJW	NA	BS_XVYHBFJX	NA	participant removed
+independent-specimens.rnaseq.relapse-pre-release.tsv	PT_YAF9B3CC	NA	BS_Z2FRDNFX	NA	participant removed
 independent-specimens.rnaseq.relapse-pre-release.tsv	PT_RGX23JFP	NA	BS_ZZWMD6FA	BS_PQ6QEVE8	tie-break
+independent-specimens.rnaseq.relapse-pre-release.tsv	PPTC_P0169	NA	PPTC_0OCOQKP9	NA	participant removed
+independent-specimens.rnaseq.relapse-pre-release.tsv	PPTC_P0079	NA	PPTC_9LVWBU8B	NA	participant removed
+independent-specimens.rnaseq.relapse-pre-release.tsv	PPTC_P0062	NA	PPTC_ATC9QVCW	NA	participant removed
+independent-specimens.rnaseq.relapse-pre-release.tsv	PPTC_P0083	NA	PPTC_AVD76PB4	NA	participant removed
+independent-specimens.rnaseq.relapse-pre-release.tsv	PPTC_P0082	NA	PPTC_HDGGBVIL	NA	participant removed
+independent-specimens.rnaseq.relapse-pre-release.tsv	PPTC_P0165	NA	PPTC_IW87M9YQ	NA	participant removed
+independent-specimens.rnaseq.relapse-pre-release.tsv	PPTC_P0171	NA	PPTC_KB5T2UVM	NA	participant removed
+independent-specimens.rnaseq.relapse-pre-release.tsv	PPTC_P0072	NA	PPTC_LQ6Y7A1M	NA	participant removed
+independent-specimens.rnaseq.relapse-pre-release.tsv	PPTC_P0081	NA	PPTC_OPN43SQN	NA	participant removed
+independent-specimens.rnaseq.relapse-pre-release.tsv	PPTC_P0061	NA	PPTC_VID4Q7JK	NA	participant removed
+independent-specimens.rnaseq.relapse-pre-release.tsv	PPTC_P0080	NA	PPTC_XI4JM8IG	NA	participant removed
+independent-specimens.rnaseq.relapse-pre-release.tsv	PPTC_P0167	NA	PPTC_ZFRSXHVQ	NA	participant removed
 independent-specimens.rnaseq.relapse-pre-release.tsv	PAPSPG	NA	TARGET-10-PAPSPG-04A-01R	TARGET-10-PAPSPG-04A-02R	RNA library
 independent-specimens.rnaseq.relapse-pre-release.tsv	AACA	NA	TCGA-DD-AACA-02B-11R-A41C-07	TCGA-DD-AACA-02A-11R-A41C-07	tie-break
 independent-specimens.rnaseq.relapse-pre-release.tsv	6407	NA	TCGA-DU-6407-02A-12R-A36H-07	TCGA-DU-6407-02B-11R-A36H-07	tie-break
 independent-specimens.rnaseq.relapse-pre-release.tsv	5965	NA	TCGA-FG-5965-02A-11R-A29R-07	TCGA-FG-5965-02B-11R-A29R-07	tie-break
 independent-specimens.rnaseq.relapse-pre-release.tsv	A7RK	NA	TCGA-TQ-A7RK-02A-11R-A36H-07	TCGA-TQ-A7RK-02B-11R-A40A-07	tie-break
-independent-specimens.rnaseq.relapse-pre-release.tsv	PPTC_P0150	NA	NA	PPTC_0DFNR5QJ	participant added
-independent-specimens.rnaseq.relapse-pre-release.tsv	PPTC_P0001	NA	NA	PPTC_1LTWK45C	participant added
-independent-specimens.rnaseq.relapse-pre-release.tsv	PPTC_P0055	NA	NA	PPTC_1URX7AYH	participant added
-independent-specimens.rnaseq.relapse-pre-release.tsv	PPTC_P0016	NA	NA	PPTC_31PW2ISO	participant added
-independent-specimens.rnaseq.relapse-pre-release.tsv	PPTC_P0236	NA	NA	PPTC_3FSILWGW	participant added
-independent-specimens.rnaseq.relapse-pre-release.tsv	PPTC_P0102	NA	NA	PPTC_4UKUZZKD	participant added
-independent-specimens.rnaseq.relapse-pre-release.tsv	PPTC_P0114	NA	NA	PPTC_5GOEA2P1	participant added
-independent-specimens.rnaseq.relapse-pre-release.tsv	PPTC_P0243	NA	NA	PPTC_6NAVTLHB	participant added
-independent-specimens.rnaseq.relapse-pre-release.tsv	PPTC_P0017	NA	NA	PPTC_6NERNXJS	participant added
-independent-specimens.rnaseq.relapse-pre-release.tsv	PPTC_P0051	NA	NA	PPTC_8DJ76QEB	participant added
-independent-specimens.rnaseq.relapse-pre-release.tsv	PPTC_P0015	NA	NA	PPTC_AGMRZC80	participant added
-independent-specimens.rnaseq.relapse-pre-release.tsv	PPTC_P0065	NA	NA	PPTC_AZ37GWMQ	participant added
-independent-specimens.rnaseq.relapse-pre-release.tsv	PPTC_P0052	NA	NA	PPTC_BKJSZ1YW	participant added
-independent-specimens.rnaseq.relapse-pre-release.tsv	PPTC_P0244	NA	NA	PPTC_C1EQHFWZ	participant added
-independent-specimens.rnaseq.relapse-pre-release.tsv	PPTC_P0050	NA	NA	PPTC_DEPUNJXG	participant added
-independent-specimens.rnaseq.relapse-pre-release.tsv	PPTC_P0128	NA	NA	PPTC_DJVXMH8Y	participant added
-independent-specimens.rnaseq.relapse-pre-release.tsv	PPTC_P0053	NA	NA	PPTC_EGZTP80O	participant added
-independent-specimens.rnaseq.relapse-pre-release.tsv	PPTC_P0047	NA	NA	PPTC_GDKVO2AN	participant added
-independent-specimens.rnaseq.relapse-pre-release.tsv	PPTC_P0197	NA	NA	PPTC_GRHEJMRI	participant added
-independent-specimens.rnaseq.relapse-pre-release.tsv	PPTC_P0203	NA	NA	PPTC_HKMXTQZY	participant added
-independent-specimens.rnaseq.relapse-pre-release.tsv	PPTC_P0190	NA	NA	PPTC_IK3RVEDP	participant added
-independent-specimens.rnaseq.relapse-pre-release.tsv	PPTC_P0056	NA	NA	PPTC_IMRDHMSK	participant added
-independent-specimens.rnaseq.relapse-pre-release.tsv	PPTC_P0020	NA	NA	PPTC_JMFJSC1Y	participant added
-independent-specimens.rnaseq.relapse-pre-release.tsv	PPTC_P0133	NA	NA	PPTC_KC0XYBEM	participant added
-independent-specimens.rnaseq.relapse-pre-release.tsv	PPTC_P0054	NA	NA	PPTC_KDDSFOMR	participant added
-independent-specimens.rnaseq.relapse-pre-release.tsv	PPTC_P0063	NA	NA	PPTC_LOUMEHPY	participant added
-independent-specimens.rnaseq.relapse-pre-release.tsv	PPTC_P0088	NA	NA	PPTC_MJCGYUSF	participant added
-independent-specimens.rnaseq.relapse-pre-release.tsv	PPTC_P0110	NA	NA	PPTC_MW31BSHL	participant added
-independent-specimens.rnaseq.relapse-pre-release.tsv	PPTC_P0241	NA	NA	PPTC_N7FNZTJW	participant added
-independent-specimens.rnaseq.relapse-pre-release.tsv	PPTC_P0068	NA	NA	PPTC_NEVTLBQX	participant added
-independent-specimens.rnaseq.relapse-pre-release.tsv	PPTC_P0141	NA	NA	PPTC_OAAXTZSW	participant added
-independent-specimens.rnaseq.relapse-pre-release.tsv	PPTC_P0067	NA	NA	PPTC_OKKFERDA	participant added
-independent-specimens.rnaseq.relapse-pre-release.tsv	PPTC_P0076	NA	NA	PPTC_PA8ZOTZO	participant added
-independent-specimens.rnaseq.relapse-pre-release.tsv	PPTC_P0007	NA	NA	PPTC_PPEIVLJA	participant added
-independent-specimens.rnaseq.relapse-pre-release.tsv	PPTC_P0164	NA	NA	PPTC_PWS4VOOF	participant added
-independent-specimens.rnaseq.relapse-pre-release.tsv	PPTC_P0113	NA	NA	PPTC_QEEFX28F	participant added
-independent-specimens.rnaseq.relapse-pre-release.tsv	PPTC_P0115	NA	NA	PPTC_R9NRW0SB	participant added
-independent-specimens.rnaseq.relapse-pre-release.tsv	PPTC_P0223	NA	NA	PPTC_RKVE3BVH	participant added
-independent-specimens.rnaseq.relapse-pre-release.tsv	PPTC_P0105	NA	NA	PPTC_RMDVWORM	participant added
-independent-specimens.rnaseq.relapse-pre-release.tsv	PPTC_P0075	NA	NA	PPTC_SL7X6FA8	participant added
-independent-specimens.rnaseq.relapse-pre-release.tsv	PPTC_P0049	NA	NA	PPTC_SPCD6MEM	participant added
-independent-specimens.rnaseq.relapse-pre-release.tsv	PPTC_P0239	NA	NA	PPTC_SPSAPLY7	participant added
-independent-specimens.rnaseq.relapse-pre-release.tsv	PPTC_P0240	NA	NA	PPTC_T9PZ1IEB	participant added
-independent-specimens.rnaseq.relapse-pre-release.tsv	PPTC_P0060	NA	NA	PPTC_TVALFRGF	participant added
-independent-specimens.rnaseq.relapse-pre-release.tsv	PPTC_P0071	NA	NA	PPTC_UKKD06QF	participant added
-independent-specimens.rnaseq.relapse-pre-release.tsv	PPTC_P0048	NA	NA	PPTC_VGGB3IXB	participant added
-independent-specimens.rnaseq.relapse-pre-release.tsv	PPTC_P0005	NA	NA	PPTC_VPO2GVMT	participant added
-independent-specimens.rnaseq.relapse-pre-release.tsv	PPTC_P0086	NA	NA	PPTC_VVIZKDPE	participant added
-independent-specimens.rnaseq.relapse-pre-release.tsv	PPTC_P0170	NA	NA	PPTC_WB6OSRXV	participant added
-independent-specimens.rnaseq.relapse-pre-release.tsv	PPTC_P0238	NA	NA	PPTC_WRA8P69M	participant added
-independent-specimens.rnaseq.relapse-pre-release.tsv	PPTC_P0045	NA	NA	PPTC_WUKQBC96	participant added
-independent-specimens.rnaseq.relapse-pre-release.tsv	PPTC_P0030	NA	NA	PPTC_XFEQHDGT	participant added
-independent-specimens.rnaseq.relapse-pre-release.tsv	PPTC_P0021	NA	NA	PPTC_XMKBPMCK	participant added
-independent-specimens.rnaseq.relapse-pre-release.tsv	PPTC_P0143	NA	NA	PPTC_XTIO37FZ	participant added
-independent-specimens.rnaseq.relapse-pre-release.tsv	PPTC_P0135	NA	NA	PPTC_Y5CIZ6MP	participant added
-independent-specimens.rnaseq.relapse-pre-release.tsv	PPTC_P0175	NA	NA	PPTC_YC6U3SFY	participant added
-independent-specimens.rnaseq.relapse-pre-release.tsv	PPTC_P0087	NA	NA	PPTC_Z6FKX3MA	participant added
-independent-specimens.rnaseq.relapse-pre-release.tsv	PPTC_P0066	NA	NA	PPTC_Z83IPQ2P	participant added
-independent-specimens.rnaseq.relapse-pre-release.tsv	PPTC_P0028	NA	NA	PPTC_ZCUNDF78	participant added
-independent-specimens.rnaseq.relapse-pre-release.tsv	PPTC_P0173	NA	NA	PPTC_ZHNIEDVS	participant added
-independent-specimens.rnaseq.relapse-pre-release.tsv	PPTC_P0100	NA	NA	PPTC_ZJ1S3BGD	participant added
-independent-specimens.rnaseq.relapse-pre-release.tsv	PPTC_P0046	NA	NA	PPTC_ZLMSKRB5	participant added
 independent-specimens.rnaseqpanel.primary.tsv	PT_14Z5353Q	NA	BS_0GPKZTHH	BS_KS2HY842	same event as DNA pick
 independent-specimens.rnaseqpanel.primary.tsv	PT_CWXSP19D	NA	BS_0QNRXSFG	BS_T5AP9EEQ	same event as DNA pick
 independent-specimens.rnaseqpanel.primary.tsv	PT_C6NDFST5	NA	BS_0TN4ABA8	BS_VM548G8F	tie-break
 independent-specimens.rnaseqpanel.primary.tsv	PT_GTQN90DF	NA	BS_0VE38HQN	BS_B6ZYES58	same event as DNA pick
 independent-specimens.rnaseqpanel.primary.tsv	PT_JGDY0YAC	NA	BS_11R35BE1	BS_E87XNSE5	tie-break
-independent-specimens.rnaseqpanel.primary.tsv	PT_0VS7CBZ1	NA	BS_1TQFKXNB	BS_2CT08QJ7	tie-break
+independent-specimens.rnaseqpanel.primary.tsv	PT_0VS7CBZ1	NA	BS_1TQFKXNB	NA	participant removed
 independent-specimens.rnaseqpanel.primary.tsv	PT_2E552BAR	NA	BS_2W3NC4K1	BS_RQSKD7PN	same event as DNA pick
 independent-specimens.rnaseqpanel.primary.tsv	PT_EQX0VT4F	NA	BS_37XTWG7A	BS_ANSVC5T8	tie-break
 independent-specimens.rnaseqpanel.primary.tsv	PT_8RB7TPS2	NA	BS_3F4FQJMR	BS_HC44ZA0V	same event as DNA pick
@@ -692,7 +1028,7 @@ independent-specimens.rnaseqpanel.primary.tsv	PT_2HA8XN0T	NA	BS_8KEV8HDE	BS_FNTF
 independent-specimens.rnaseqpanel.primary.tsv	PT_8FBR94AD	NA	BS_8MDN8KCP	BS_YSW34CCG	tie-break
 independent-specimens.rnaseqpanel.primary.tsv	PT_9MCA9HKD	NA	BS_93ZSCBD1	BS_1QPHKED1	tie-break
 independent-specimens.rnaseqpanel.primary.tsv	PT_FKCPVY7V	NA	BS_9FX3YREK	BS_862NMAR7	tie-break
-independent-specimens.rnaseqpanel.primary.tsv	PT_6ZENTV3N	NA	BS_AWKTZKGF	BS_V943K59V	tie-break
+independent-specimens.rnaseqpanel.primary.tsv	PT_6ZENTV3N	NA	BS_AWKTZKGF	NA	participant removed
 independent-specimens.rnaseqpanel.primary.tsv	PT_H6MHKR2J	NA	BS_C4MPKK2H	BS_V42WKCSW	tie-break
 independent-specimens.rnaseqpanel.primary.tsv	PT_WFQNVJ4Z	NA	BS_CKX8RW1J	BS_4Y93HVP4	tie-break
 independent-specimens.rnaseqpanel.primary.tsv	PT_5R8KC1A1	NA	BS_E2849BJR	BS_GW0J1049	same event as DNA pick
@@ -731,10 +1067,163 @@ independent-specimens.rnaseqpanel.primary.tsv	PT_S4YNE17X	NA	BS_VXEFKW5P	BS_B7QS
 independent-specimens.rnaseqpanel.primary.tsv	PT_DBNV494P	NA	BS_W05T2AJN	BS_C3NW0KFE	same event as DNA pick
 independent-specimens.rnaseqpanel.primary.tsv	PT_B880VBNQ	NA	BS_WZG6Y476	BS_XFH8MPJ0	tie-break
 independent-specimens.rnaseqpanel.primary.tsv	PT_Z4BF2NSB	NA	BS_X0XXN9BK	BS_SHJA4MR0	RNA library
+independent-specimens.rnaseqpanel.primary.tsv	PT_MFF8XQES	NA	BS_XNGEZT9R	NA	participant removed
 independent-specimens.rnaseqpanel.primary.tsv	PT_5VQE208D	NA	BS_XQ5KEXAH	BS_J187MVMG	tie-break
 independent-specimens.rnaseqpanel.primary.tsv	PT_GKFQN9WV	NA	BS_YH69GFS2	BS_03D8KK86	same event as DNA pick
 independent-specimens.rnaseqpanel.primary.tsv	PT_88AT07F1	NA	BS_YYBFBNKM	BS_JWQ5R1YF	same event as DNA pick
 independent-specimens.rnaseqpanel.primary.tsv	PT_V5DQJ4D4	NA	BS_Z7YJ0XTZ	BS_GBBKANN2	tie-break
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0107	NA	PPTC_0BTTJ3DO	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0174	NA	PPTC_0KKYMHWV	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0182	NA	PPTC_0SEBOIRG	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0139	NA	PPTC_0VBLCA6F	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0002	NA	PPTC_1F2NQYNV	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0021	NA	PPTC_1TXKLGM7	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0134	NA	PPTC_1VBXKGEP	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0042	NA	PPTC_26SCKSNX	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0189	NA	PPTC_26XO9EOQ	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0127	NA	PPTC_2BGWJADT	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0043	NA	PPTC_2DDKX49M	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0003	NA	PPTC_2NJW0IZP	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0225	NA	PPTC_2UAFXTKR	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0180	NA	PPTC_3FOYJRWJ	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0195	NA	PPTC_3R0PZOIT	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0093	NA	PPTC_3U4IK52G	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0217	NA	PPTC_4HBFEXN7	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0010	NA	PPTC_4KN5QCCT	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0178	NA	PPTC_4UX9ZCI1	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0027	NA	PPTC_4XWVMTQ5	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0025	NA	PPTC_4ZENVTY9	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0073	NA	PPTC_54DHIOQ8	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0166	NA	PPTC_5YRNDC30	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0230	NA	PPTC_5Z8LONMQ	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0015	NA	PPTC_6AR8MJNL	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0202	NA	PPTC_6HDZ2MEA	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0220	NA	PPTC_7VN0EK3H	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0145	NA	PPTC_87TOUF5I	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0085	NA	PPTC_8FU92WLB	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0074	NA	PPTC_8IVKZKFF	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0117	NA	PPTC_8JSGEYVN	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0147	NA	PPTC_8QLFTMA5	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0193	NA	PPTC_9SVURK4M	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0237	NA	PPTC_A1M6GHH9	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0008	NA	PPTC_AAX6YVV4	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0094	NA	PPTC_ABPEMIQU	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0092	NA	PPTC_AHOJ9KAQ	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0216	NA	PPTC_AJXEUZR5	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0069	NA	PPTC_AMXOJX4R	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0036	NA	PPTC_ANP1TEQW	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0204	NA	PPTC_AODFYMNI	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0014	NA	PPTC_ARFZWNSG	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0022	NA	PPTC_ATI2BNEM	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0234	NA	PPTC_ATKNYROR	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0188	NA	PPTC_AVNGCDXR	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0168	NA	PPTC_AWZ9HDXM	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0104	NA	PPTC_BCIUGV1N	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0144	NA	PPTC_BWAQ9HXA	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0207	NA	PPTC_BWTFG9LW	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0040	NA	PPTC_BZX20MAE	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0006	NA	PPTC_C0ACLTSN	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0118	NA	PPTC_CH8SW6RG	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0112	NA	PPTC_CSSLGYP3	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0228	NA	PPTC_DACAZF9U	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0041	NA	PPTC_DDBBYGWH	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0229	NA	PPTC_DSUKCA9R	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0031	NA	PPTC_DSYRWEPJ	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0200	NA	PPTC_DYJCRK3Y	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0019	NA	PPTC_EGZCFMAI	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0151	NA	PPTC_ELQJEDKZ	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0159	NA	PPTC_ERDJUF0W	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0227	NA	PPTC_ERDXFNHW	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0238	NA	PPTC_FIGBF02R	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0024	NA	PPTC_FILHJ9XN	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0044	NA	PPTC_FTXY9GAD	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0233	NA	PPTC_GIBF1SH9	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0009	NA	PPTC_GM0AC2PL	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0206	NA	PPTC_GNWIL0D9	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0154	NA	PPTC_HI0CV2BJ	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0158	NA	PPTC_HJRRD10Z	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0039	NA	PPTC_HLZYDQAW	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0046	NA	PPTC_IC6OVTWE	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0224	NA	PPTC_IVBLKXJ3	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0226	NA	PPTC_IZ9QKLHY	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0011	NA	PPTC_J48LOHZN	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0126	NA	PPTC_JBWQ9LAF	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0032	NA	PPTC_JNFS8CBR	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0012	NA	PPTC_JTUANN7H	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0103	NA	PPTC_JZFOEBAD	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0218	NA	PPTC_KDN0K8HO	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0131	NA	PPTC_LA2TYUP9	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0201	NA	PPTC_LB3LVVGQ	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0176	NA	PPTC_LHFMWPGE	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0130	NA	PPTC_LQSTORKN	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0124	NA	PPTC_MJCZO3SE	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0038	NA	PPTC_MTLVCDS8	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0091	NA	PPTC_N4YWHKLD	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0105	NA	PPTC_N5ZGB4MA	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0156	NA	PPTC_NC59EOPS	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0138	NA	PPTC_NE0QYRMF	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0191	NA	PPTC_NIJOHA1Q	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0017	NA	PPTC_NO95BRXR	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0179	NA	PPTC_NSWAXGTU	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0162	NA	PPTC_NWB4P5JD	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0136	NA	PPTC_NYOCUDRG	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0232	NA	PPTC_O4CDUZ7Q	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0034	NA	PPTC_OBFZLKBH	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0013	NA	PPTC_OBLSWNF5	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0187	NA	PPTC_OBMYTSXZ	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0098	NA	PPTC_OM0JCZUP	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0111	NA	PPTC_OMTNBDYU	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0153	NA	PPTC_OMYYDNIE	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0208	NA	PPTC_ONIX2OUQ	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0096	NA	PPTC_P0ZLDYX1	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0033	NA	PPTC_PDZPNOQS	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0070	NA	PPTC_PROQBSZV	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0149	NA	PPTC_PXATEUM3	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0222	NA	PPTC_PXIEGPDN	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0018	NA	PPTC_QL8WKPTN	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0077	NA	PPTC_QNLYDL7E	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0029	NA	PPTC_RFBY14FU	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0090	NA	PPTC_RGDKCUY9	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0097	NA	PPTC_ROYBCLFP	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0231	NA	PPTC_ROYQY6FA	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0095	NA	PPTC_RTTBHIGM	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0212	NA	PPTC_SXJOYIFN	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0116	NA	PPTC_T4HUMP5O	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0122	NA	PPTC_T6XDCWG5	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0004	NA	PPTC_THNC7QJU	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0209	NA	PPTC_TM6SSY3A	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0078	NA	PPTC_TPFVVATE	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0242	NA	PPTC_TR2YZK4U	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0146	NA	PPTC_TSWFBHTQ	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0161	NA	PPTC_U2YXO1S3	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0047	NA	PPTC_U9VYDUIO	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0183	NA	PPTC_UCBE34K1	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0199	NA	PPTC_UCETYUGB	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0007	NA	PPTC_UMZQEWLR	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0140	NA	PPTC_US2HAP7Z	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0037	NA	PPTC_UVDGUNOE	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0121	NA	PPTC_VBSQ8QPM	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0235	NA	PPTC_VFEZCN4E	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0198	NA	PPTC_VGSIMDQZ	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0148	NA	PPTC_VPAEHQ6T	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0163	NA	PPTC_VT41AM3Q	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0035	NA	PPTC_W8HVDSZP	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0064	NA	PPTC_WESCL9QP	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0129	NA	PPTC_WRUCBXTZ	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0181	NA	PPTC_WS87CENR	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0186	NA	PPTC_WTDE4P9T	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0173	NA	PPTC_WXDTSV0D	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0026	NA	PPTC_X1WMQHXD	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0132	NA	PPTC_XGA6F4WX	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0213	NA	PPTC_Y1SHZMSW	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0119	NA	PPTC_Y6TUHSFA	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0023	NA	PPTC_YCDLFM9Z	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0157	NA	PPTC_YDPK5ISE	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0160	NA	PPTC_YUSQG6GC	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0210	NA	PPTC_Z6KSXVO5	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0089	NA	PPTC_ZFGLUN4R	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0059	NA	PPTC_ZLVJRHPW	NA	participant removed
+independent-specimens.rnaseqpanel.primary.tsv	PPTC_P0079	NA	PPTC_ZVWIYKN9	NA	participant removed
 independent-specimens.rnaseqpanel.primary.tsv	PANLIC	NA	TARGET-10-PANLIC-09A-01R	TARGET-10-PANLIC-09A-02R	RNA library
 independent-specimens.rnaseqpanel.primary.tsv	PANRDC	NA	TARGET-10-PANRDC-03A-01R	TARGET-10-PANRDC-03A-02R	RNA library
 independent-specimens.rnaseqpanel.primary.tsv	PAPIJM	NA	TARGET-10-PAPIJM-09A-01R	TARGET-10-PAPIJM-09A-02R	RNA library
@@ -796,7 +1285,7 @@ independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PT_14Z5353Q	PBTA	BS_0GP
 independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PT_CWXSP19D	PBTA	BS_0QNRXSFG	BS_T5AP9EEQ	same event as DNA pick
 independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PT_C6NDFST5	PBTA	BS_0TN4ABA8	BS_VM548G8F	tie-break
 independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PT_GTQN90DF	PBTA	BS_0VE38HQN	BS_B6ZYES58	same event as DNA pick
-independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PT_0VS7CBZ1	PBTA	BS_1TQFKXNB	BS_2CT08QJ7	tie-break
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PT_0VS7CBZ1	PBTA	BS_1TQFKXNB	NA	participant removed
 independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PT_2E552BAR	PBTA	BS_2W3NC4K1	BS_RQSKD7PN	same event as DNA pick
 independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PT_9BZETM0M	PBTA	BS_34VJXXC2,BS_TV5B86ZD	BS_4C0GGV4E,BS_TV5B86ZD	tie-break
 independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PT_EQX0VT4F	PBTA	BS_37XTWG7A	BS_ANSVC5T8	tie-break
@@ -811,7 +1300,7 @@ independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PT_AQ40XY04	PBTA	BS_7WY
 independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PT_GR8P8NY5	PBTA	BS_8GW1TMV2	BS_RSRPX3S8	tie-break
 independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PT_FKCPVY7V	PBTA	BS_9FX3YREK	BS_862NMAR7	tie-break
 independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PT_Y9MZ7486	DGD	BS_9Y5XB5QM,BS_SVMQ9B7G	BS_9HFTNQXX,BS_9Y5XB5QM	tie-break
-independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PT_6ZENTV3N	PBTA	BS_AWKTZKGF	BS_V943K59V	tie-break
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PT_6ZENTV3N	PBTA	BS_AWKTZKGF	NA	participant removed
 independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PT_H6MHKR2J	PBTA	BS_C4MPKK2H	BS_V42WKCSW	tie-break
 independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PT_WFQNVJ4Z	PBTA	BS_CKX8RW1J	BS_4Y93HVP4	tie-break
 independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PT_5R8KC1A1	PBTA	BS_E2849BJR	BS_GW0J1049	same event as DNA pick
@@ -843,9 +1332,162 @@ independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PT_MGZXMQD8	PBTA	BS_V0J
 independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PT_BX4BBRRM	PBTA	BS_V1B42JPX	BS_7E838QJP	same event as DNA pick
 independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PT_B880VBNQ	PBTA	BS_WZG6Y476	BS_XFH8MPJ0	tie-break
 independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PT_Z4BF2NSB	PBTA	BS_X0XXN9BK	BS_SHJA4MR0	RNA library
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PT_MFF8XQES	PBTA	BS_XNGEZT9R	NA	participant removed
 independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PT_GKFQN9WV	PBTA	BS_YH69GFS2	BS_03D8KK86	same event as DNA pick
 independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PT_88AT07F1	PBTA	BS_YYBFBNKM	BS_JWQ5R1YF	same event as DNA pick
 independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PT_V5DQJ4D4	PBTA	BS_Z7YJ0XTZ	BS_GBBKANN2	tie-break
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0107	PPTC	PPTC_0BTTJ3DO	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0174	PPTC	PPTC_0KKYMHWV	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0182	PPTC	PPTC_0SEBOIRG	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0139	PPTC	PPTC_0VBLCA6F	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0002	PPTC	PPTC_1F2NQYNV	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0021	PPTC	PPTC_1TXKLGM7	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0134	PPTC	PPTC_1VBXKGEP	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0042	PPTC	PPTC_26SCKSNX	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0189	PPTC	PPTC_26XO9EOQ	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0127	PPTC	PPTC_2BGWJADT	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0043	PPTC	PPTC_2DDKX49M	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0003	PPTC	PPTC_2NJW0IZP	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0225	PPTC	PPTC_2UAFXTKR	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0180	PPTC	PPTC_3FOYJRWJ	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0195	PPTC	PPTC_3R0PZOIT	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0093	PPTC	PPTC_3U4IK52G	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0217	PPTC	PPTC_4HBFEXN7	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0010	PPTC	PPTC_4KN5QCCT	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0178	PPTC	PPTC_4UX9ZCI1	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0027	PPTC	PPTC_4XWVMTQ5	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0025	PPTC	PPTC_4ZENVTY9	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0073	PPTC	PPTC_54DHIOQ8	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0166	PPTC	PPTC_5YRNDC30	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0230	PPTC	PPTC_5Z8LONMQ	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0015	PPTC	PPTC_6AR8MJNL	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0202	PPTC	PPTC_6HDZ2MEA	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0220	PPTC	PPTC_7VN0EK3H	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0145	PPTC	PPTC_87TOUF5I	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0085	PPTC	PPTC_8FU92WLB	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0074	PPTC	PPTC_8IVKZKFF	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0117	PPTC	PPTC_8JSGEYVN	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0147	PPTC	PPTC_8QLFTMA5	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0193	PPTC	PPTC_9SVURK4M	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0237	PPTC	PPTC_A1M6GHH9	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0008	PPTC	PPTC_AAX6YVV4	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0094	PPTC	PPTC_ABPEMIQU	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0092	PPTC	PPTC_AHOJ9KAQ	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0216	PPTC	PPTC_AJXEUZR5	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0069	PPTC	PPTC_AMXOJX4R	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0036	PPTC	PPTC_ANP1TEQW	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0204	PPTC	PPTC_AODFYMNI	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0014	PPTC	PPTC_ARFZWNSG	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0022	PPTC	PPTC_ATI2BNEM	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0234	PPTC	PPTC_ATKNYROR	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0188	PPTC	PPTC_AVNGCDXR	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0168	PPTC	PPTC_AWZ9HDXM	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0104	PPTC	PPTC_BCIUGV1N	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0144	PPTC	PPTC_BWAQ9HXA	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0207	PPTC	PPTC_BWTFG9LW	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0040	PPTC	PPTC_BZX20MAE	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0006	PPTC	PPTC_C0ACLTSN	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0118	PPTC	PPTC_CH8SW6RG	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0112	PPTC	PPTC_CSSLGYP3	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0228	PPTC	PPTC_DACAZF9U	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0041	PPTC	PPTC_DDBBYGWH	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0229	PPTC	PPTC_DSUKCA9R	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0031	PPTC	PPTC_DSYRWEPJ	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0200	PPTC	PPTC_DYJCRK3Y	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0019	PPTC	PPTC_EGZCFMAI	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0151	PPTC	PPTC_ELQJEDKZ	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0159	PPTC	PPTC_ERDJUF0W	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0227	PPTC	PPTC_ERDXFNHW	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0238	PPTC	PPTC_FIGBF02R	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0024	PPTC	PPTC_FILHJ9XN	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0044	PPTC	PPTC_FTXY9GAD	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0233	PPTC	PPTC_GIBF1SH9	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0009	PPTC	PPTC_GM0AC2PL	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0206	PPTC	PPTC_GNWIL0D9	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0154	PPTC	PPTC_HI0CV2BJ	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0158	PPTC	PPTC_HJRRD10Z	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0039	PPTC	PPTC_HLZYDQAW	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0046	PPTC	PPTC_IC6OVTWE	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0224	PPTC	PPTC_IVBLKXJ3	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0226	PPTC	PPTC_IZ9QKLHY	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0011	PPTC	PPTC_J48LOHZN	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0126	PPTC	PPTC_JBWQ9LAF	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0032	PPTC	PPTC_JNFS8CBR	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0012	PPTC	PPTC_JTUANN7H	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0103	PPTC	PPTC_JZFOEBAD	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0218	PPTC	PPTC_KDN0K8HO	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0131	PPTC	PPTC_LA2TYUP9	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0201	PPTC	PPTC_LB3LVVGQ	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0176	PPTC	PPTC_LHFMWPGE	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0130	PPTC	PPTC_LQSTORKN	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0124	PPTC	PPTC_MJCZO3SE	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0038	PPTC	PPTC_MTLVCDS8	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0091	PPTC	PPTC_N4YWHKLD	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0105	PPTC	PPTC_N5ZGB4MA	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0156	PPTC	PPTC_NC59EOPS	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0138	PPTC	PPTC_NE0QYRMF	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0191	PPTC	PPTC_NIJOHA1Q	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0017	PPTC	PPTC_NO95BRXR	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0179	PPTC	PPTC_NSWAXGTU	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0162	PPTC	PPTC_NWB4P5JD	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0136	PPTC	PPTC_NYOCUDRG	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0232	PPTC	PPTC_O4CDUZ7Q	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0034	PPTC	PPTC_OBFZLKBH	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0013	PPTC	PPTC_OBLSWNF5	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0187	PPTC	PPTC_OBMYTSXZ	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0098	PPTC	PPTC_OM0JCZUP	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0111	PPTC	PPTC_OMTNBDYU	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0153	PPTC	PPTC_OMYYDNIE	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0208	PPTC	PPTC_ONIX2OUQ	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0096	PPTC	PPTC_P0ZLDYX1	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0033	PPTC	PPTC_PDZPNOQS	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0070	PPTC	PPTC_PROQBSZV	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0149	PPTC	PPTC_PXATEUM3	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0222	PPTC	PPTC_PXIEGPDN	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0018	PPTC	PPTC_QL8WKPTN	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0077	PPTC	PPTC_QNLYDL7E	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0029	PPTC	PPTC_RFBY14FU	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0090	PPTC	PPTC_RGDKCUY9	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0097	PPTC	PPTC_ROYBCLFP	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0231	PPTC	PPTC_ROYQY6FA	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0095	PPTC	PPTC_RTTBHIGM	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0212	PPTC	PPTC_SXJOYIFN	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0116	PPTC	PPTC_T4HUMP5O	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0122	PPTC	PPTC_T6XDCWG5	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0004	PPTC	PPTC_THNC7QJU	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0209	PPTC	PPTC_TM6SSY3A	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0078	PPTC	PPTC_TPFVVATE	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0242	PPTC	PPTC_TR2YZK4U	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0146	PPTC	PPTC_TSWFBHTQ	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0161	PPTC	PPTC_U2YXO1S3	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0047	PPTC	PPTC_U9VYDUIO	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0183	PPTC	PPTC_UCBE34K1	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0199	PPTC	PPTC_UCETYUGB	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0007	PPTC	PPTC_UMZQEWLR	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0140	PPTC	PPTC_US2HAP7Z	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0037	PPTC	PPTC_UVDGUNOE	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0121	PPTC	PPTC_VBSQ8QPM	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0235	PPTC	PPTC_VFEZCN4E	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0198	PPTC	PPTC_VGSIMDQZ	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0148	PPTC	PPTC_VPAEHQ6T	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0163	PPTC	PPTC_VT41AM3Q	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0035	PPTC	PPTC_W8HVDSZP	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0064	PPTC	PPTC_WESCL9QP	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0129	PPTC	PPTC_WRUCBXTZ	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0181	PPTC	PPTC_WS87CENR	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0186	PPTC	PPTC_WTDE4P9T	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0173	PPTC	PPTC_WXDTSV0D	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0026	PPTC	PPTC_X1WMQHXD	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0132	PPTC	PPTC_XGA6F4WX	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0213	PPTC	PPTC_Y1SHZMSW	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0119	PPTC	PPTC_Y6TUHSFA	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0023	PPTC	PPTC_YCDLFM9Z	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0157	PPTC	PPTC_YDPK5ISE	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0160	PPTC	PPTC_YUSQG6GC	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0210	PPTC	PPTC_Z6KSXVO5	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0089	PPTC	PPTC_ZFGLUN4R	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0059	PPTC	PPTC_ZLVJRHPW	NA	participant removed
+independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PPTC_P0079	PPTC	PPTC_ZVWIYKN9	NA	participant removed
 independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PANLIC	TARGET	TARGET-10-PANLIC-09A-01R	TARGET-10-PANLIC-09A-02R	RNA library
 independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PANRDC	TARGET	TARGET-10-PANRDC-03A-01R	TARGET-10-PANRDC-03A-02R	RNA library
 independent-specimens.rnaseqpanel.primary.eachcohort.tsv	PAPIJM	TARGET	TARGET-10-PAPIJM-09A-01R	TARGET-10-PAPIJM-09A-02R	RNA library
@@ -912,7 +1554,7 @@ independent-specimens.rnaseqpanel.primary-plus.tsv	PT_JSFBMK5V	NA	BS_1A6MQ9ZA	BS
 independent-specimens.rnaseqpanel.primary-plus.tsv	PT_YGN06RPZ	NA	BS_1KYGSMA7	BS_X9EGD530	timepoint
 independent-specimens.rnaseqpanel.primary-plus.tsv	PT_AQ0RFSVQ	NA	BS_1QC2BZQT	BS_03XEXKME	timepoint
 independent-specimens.rnaseqpanel.primary-plus.tsv	PT_FN4GEEFR	NA	BS_1QXEC43H	BS_BPWEFR89	timepoint
-independent-specimens.rnaseqpanel.primary-plus.tsv	PT_0VS7CBZ1	NA	BS_1TQFKXNB	BS_2CT08QJ7	tie-break
+independent-specimens.rnaseqpanel.primary-plus.tsv	PT_0VS7CBZ1	NA	BS_1TQFKXNB	NA	participant removed
 independent-specimens.rnaseqpanel.primary-plus.tsv	PT_VREE80NP	NA	BS_1VVNM00A	BS_ZJZXDPTP	RNA library
 independent-specimens.rnaseqpanel.primary-plus.tsv	PT_62G82T6Q	NA	BS_1Z9AX9JS	BS_HQYGYPCV	timepoint
 independent-specimens.rnaseqpanel.primary-plus.tsv	PT_PMEXVDFJ	NA	BS_25HNKZ79	BS_E9G2SWSR	tie-break
@@ -959,8 +1601,8 @@ independent-specimens.rnaseqpanel.primary-plus.tsv	PT_DNAJYFZT	NA	BS_99BJN8NC	BS
 independent-specimens.rnaseqpanel.primary-plus.tsv	PT_FKCPVY7V	NA	BS_9FX3YREK	BS_862NMAR7	tie-break
 independent-specimens.rnaseqpanel.primary-plus.tsv	PT_X8SK8120	NA	BS_A5FF7189	BS_DGTPWJ59	same event as DNA pick
 independent-specimens.rnaseqpanel.primary-plus.tsv	PT_PR4YBBH3	NA	BS_A7Q8G0Y1	BS_RXN5T5YT	timepoint
-independent-specimens.rnaseqpanel.primary-plus.tsv	PT_6ZENTV3N	NA	BS_AWKTZKGF	BS_V943K59V	tie-break
-independent-specimens.rnaseqpanel.primary-plus.tsv	PT_XX33CWA3	NA	BS_BE7KBY3Q	BS_E744QAAE	tie-break
+independent-specimens.rnaseqpanel.primary-plus.tsv	PT_6ZENTV3N	NA	BS_AWKTZKGF	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PT_XX33CWA3	NA	BS_BE7KBY3Q	BS_6VPPC681	tie-break
 independent-specimens.rnaseqpanel.primary-plus.tsv	PT_JXGMAHHN	NA	BS_BGRPWBNG	BS_C7A2TYAC	timepoint
 independent-specimens.rnaseqpanel.primary-plus.tsv	PT_H6MHKR2J	NA	BS_C4MPKK2H	BS_V42WKCSW	tie-break
 independent-specimens.rnaseqpanel.primary-plus.tsv	PT_HAK6TYRC	NA	BS_C522GDY0	BS_WKD7S669	tie-break
@@ -1001,9 +1643,9 @@ independent-specimens.rnaseqpanel.primary-plus.tsv	PT_GPCYHVMG	NA	BS_K3A257ZF	BS
 independent-specimens.rnaseqpanel.primary-plus.tsv	PT_803AVNGK	NA	BS_KC5J0RSK	BS_P4QZXRC6	tie-break
 independent-specimens.rnaseqpanel.primary-plus.tsv	PT_AQWDQW27	NA	BS_KR4MP5ET	BS_23M72ABG	timepoint
 independent-specimens.rnaseqpanel.primary-plus.tsv	PT_Q6CGR1G6	NA	BS_KT975AEF	BS_Z0E26P1R	same event as DNA pick
-independent-specimens.rnaseqpanel.primary-plus.tsv	PT_YJY2QXDM	NA	BS_KXRRNQ9C	BS_S8J3E922	tie-break
+independent-specimens.rnaseqpanel.primary-plus.tsv	PT_YJY2QXDM	NA	BS_KXRRNQ9C	NA	participant removed
 independent-specimens.rnaseqpanel.primary-plus.tsv	PT_6PP78VNE	NA	BS_M85CXHDV	BS_6VPKXXMR	tie-break
-independent-specimens.rnaseqpanel.primary-plus.tsv	PT_CGVPMMD8	NA	BS_M8VQDP1S	BS_289A7KD6	tie-break
+independent-specimens.rnaseqpanel.primary-plus.tsv	PT_CGVPMMD8	NA	BS_M8VQDP1S	BS_G3W0DTAX	tie-break
 independent-specimens.rnaseqpanel.primary-plus.tsv	PT_48WWMAAG	NA	BS_MCNKFZDF	BS_T2X8ZD79	same event as DNA pick
 independent-specimens.rnaseqpanel.primary-plus.tsv	PT_VAHFRMG5	NA	BS_MF2NVCZZ	BS_19XE7ZV0	tie-break
 independent-specimens.rnaseqpanel.primary-plus.tsv	PT_S1CYDVZW	NA	BS_MFDVC1P5	BS_5VQGQDD8	same event as DNA pick
@@ -1031,7 +1673,7 @@ independent-specimens.rnaseqpanel.primary-plus.tsv	PT_7JQ24F35	NA	BS_R634WKN7	BS
 independent-specimens.rnaseqpanel.primary-plus.tsv	PT_HXV713W6	NA	BS_RAQFEB0S	BS_VSSBS981	timepoint
 independent-specimens.rnaseqpanel.primary-plus.tsv	PT_E3Y5BBSF	NA	BS_RFMQ7T0T	BS_NVYZW8RR	timepoint
 independent-specimens.rnaseqpanel.primary-plus.tsv	PT_GWD2Z5AM	NA	BS_RHGGT9GR	BS_QQ19J2T7	same event as DNA pick
-independent-specimens.rnaseqpanel.primary-plus.tsv	PT_7HEDWKTM	NA	BS_RQ1G6WAK	BS_QX5KC0SM	tie-break
+independent-specimens.rnaseqpanel.primary-plus.tsv	PT_7HEDWKTM	NA	BS_RQ1G6WAK	NA	participant removed
 independent-specimens.rnaseqpanel.primary-plus.tsv	PT_DTP4MMRA	NA	BS_RR12T74P	BS_2HN96129	tie-break
 independent-specimens.rnaseqpanel.primary-plus.tsv	PT_S2SQJVGK	NA	BS_S458NMKH	BS_JFR750KD	same event as DNA pick
 independent-specimens.rnaseqpanel.primary-plus.tsv	PT_37B5JRP1	NA	BS_S6S7SK3P	BS_M0QYNVK8	timepoint
@@ -1056,7 +1698,7 @@ independent-specimens.rnaseqpanel.primary-plus.tsv	PT_JV9G8MFD	NA	BS_VVP8QQX8	BS
 independent-specimens.rnaseqpanel.primary-plus.tsv	PT_S4YNE17X	NA	BS_VXEFKW5P	BS_B7QS4DHK	same event as DNA pick
 independent-specimens.rnaseqpanel.primary-plus.tsv	PT_DBNV494P	NA	BS_W05T2AJN	BS_C3NW0KFE	same event as DNA pick
 independent-specimens.rnaseqpanel.primary-plus.tsv	PT_2ECVKTTQ	NA	BS_W3R88RFP	BS_6P50QTPP	same event as DNA pick
-independent-specimens.rnaseqpanel.primary-plus.tsv	PT_EPW84DJW	NA	BS_W4FR71ZE	BS_JKCYCHJ8	tie-break
+independent-specimens.rnaseqpanel.primary-plus.tsv	PT_EPW84DJW	NA	BS_W4FR71ZE	NA	participant removed
 independent-specimens.rnaseqpanel.primary-plus.tsv	PT_R604JG6B	NA	BS_WRQM11XH	BS_ZJXEZ4R6	tie-break
 independent-specimens.rnaseqpanel.primary-plus.tsv	PT_RJ1TJ2KH	NA	BS_WWKNJSJ5	BS_4E1G7E3G	timepoint
 independent-specimens.rnaseqpanel.primary-plus.tsv	PT_DH8A0SNQ	NA	BS_WYG77VVP	BS_P0W5VJH4	same event as DNA pick
@@ -1064,6 +1706,7 @@ independent-specimens.rnaseqpanel.primary-plus.tsv	PT_B880VBNQ	NA	BS_WZG6Y476	BS
 independent-specimens.rnaseqpanel.primary-plus.tsv	PT_Z4BF2NSB	NA	BS_X0XXN9BK	BS_SHJA4MR0	RNA library
 independent-specimens.rnaseqpanel.primary-plus.tsv	PT_BZCJMEX8	NA	BS_XBSV4AX4	BS_FRWB8E4P	tie-break
 independent-specimens.rnaseqpanel.primary-plus.tsv	PT_9JA20YPN	NA	BS_XD20PN3M	BS_N9AJXBDQ	tie-break
+independent-specimens.rnaseqpanel.primary-plus.tsv	PT_MFF8XQES	NA	BS_XNGEZT9R	NA	participant removed
 independent-specimens.rnaseqpanel.primary-plus.tsv	PT_5VQE208D	NA	BS_XQ5KEXAH	BS_J187MVMG	tie-break
 independent-specimens.rnaseqpanel.primary-plus.tsv	PT_AZQ230WT	NA	BS_XQYHPBFS	BS_DHYXD9KN	timepoint
 independent-specimens.rnaseqpanel.primary-plus.tsv	PT_EQ5C5TEA	NA	BS_XV4GV9Y9	BS_KEA474HN	timepoint
@@ -1076,13 +1719,242 @@ independent-specimens.rnaseqpanel.primary-plus.tsv	PT_VJZN69T9	NA	BS_Y89WNXXD	BS
 independent-specimens.rnaseqpanel.primary-plus.tsv	PT_GKFQN9WV	NA	BS_YH69GFS2	BS_03D8KK86	same event as DNA pick
 independent-specimens.rnaseqpanel.primary-plus.tsv	PT_ZMKMKCFQ	NA	BS_YMAJC22S	BS_2R9TCR03	timepoint
 independent-specimens.rnaseqpanel.primary-plus.tsv	PT_88AT07F1	NA	BS_YYBFBNKM	BS_JWQ5R1YF	same event as DNA pick
+independent-specimens.rnaseqpanel.primary-plus.tsv	PT_YAF9B3CC	NA	BS_Z2FRDNFX	NA	participant removed
 independent-specimens.rnaseqpanel.primary-plus.tsv	PT_99S5BPE3	NA	BS_Z7890YNR	BS_MT15SGJN	timepoint
 independent-specimens.rnaseqpanel.primary-plus.tsv	PT_V5DQJ4D4	NA	BS_Z7YJ0XTZ	BS_GBBKANN2	tie-break
 independent-specimens.rnaseqpanel.primary-plus.tsv	PT_WP871F5S	NA	BS_ZA9XT151	BS_MD3DT41J	timepoint
 independent-specimens.rnaseqpanel.primary-plus.tsv	PT_J06X17XH	NA	BS_ZHHAM3AN	BS_49F4RAA4	timepoint
 independent-specimens.rnaseqpanel.primary-plus.tsv	PT_E8XM8JFZ	NA	BS_ZN2P8BKH	BS_KVV7001W	timepoint
 independent-specimens.rnaseqpanel.primary-plus.tsv	PT_RGX23JFP	NA	BS_ZZWMD6FA	BS_PQ6QEVE8	same event as DNA pick
-independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0067	NA	PPTC_HSR1JTCY	PPTC_OKKFERDA	tie-break
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0107	NA	PPTC_0BTTJ3DO	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0150	NA	PPTC_0DFNR5QJ	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0174	NA	PPTC_0KKYMHWV	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0169	NA	PPTC_0OCOQKP9	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0182	NA	PPTC_0SEBOIRG	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0139	NA	PPTC_0VBLCA6F	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0002	NA	PPTC_1F2NQYNV	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0001	NA	PPTC_1LTWK45C	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0021	NA	PPTC_1TXKLGM7	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0055	NA	PPTC_1URX7AYH	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0134	NA	PPTC_1VBXKGEP	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0042	NA	PPTC_26SCKSNX	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0189	NA	PPTC_26XO9EOQ	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0127	NA	PPTC_2BGWJADT	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0043	NA	PPTC_2DDKX49M	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0003	NA	PPTC_2NJW0IZP	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0225	NA	PPTC_2UAFXTKR	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0016	NA	PPTC_31PW2ISO	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0180	NA	PPTC_3FOYJRWJ	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0236	NA	PPTC_3FSILWGW	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0195	NA	PPTC_3R0PZOIT	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0093	NA	PPTC_3U4IK52G	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0217	NA	PPTC_4HBFEXN7	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0010	NA	PPTC_4KN5QCCT	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0102	NA	PPTC_4UKUZZKD	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0178	NA	PPTC_4UX9ZCI1	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0027	NA	PPTC_4XWVMTQ5	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0025	NA	PPTC_4ZENVTY9	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0073	NA	PPTC_54DHIOQ8	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0205	NA	PPTC_5FBHWSVW	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0114	NA	PPTC_5GOEA2P1	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0166	NA	PPTC_5YRNDC30	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0230	NA	PPTC_5Z8LONMQ	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0015	NA	PPTC_6AR8MJNL	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0202	NA	PPTC_6HDZ2MEA	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0243	NA	PPTC_6NAVTLHB	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0220	NA	PPTC_7VN0EK3H	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0145	NA	PPTC_87TOUF5I	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0185	NA	PPTC_8CXZZTWL	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0051	NA	PPTC_8DJ76QEB	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0085	NA	PPTC_8FU92WLB	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0074	NA	PPTC_8IVKZKFF	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0117	NA	PPTC_8JSGEYVN	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0147	NA	PPTC_8QLFTMA5	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0193	NA	PPTC_9SVURK4M	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0237	NA	PPTC_A1M6GHH9	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0008	NA	PPTC_AAX6YVV4	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0094	NA	PPTC_ABPEMIQU	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0092	NA	PPTC_AHOJ9KAQ	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0216	NA	PPTC_AJXEUZR5	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0069	NA	PPTC_AMXOJX4R	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0036	NA	PPTC_ANP1TEQW	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0204	NA	PPTC_AODFYMNI	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0014	NA	PPTC_ARFZWNSG	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0062	NA	PPTC_ATC9QVCW	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0022	NA	PPTC_ATI2BNEM	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0234	NA	PPTC_ATKNYROR	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0083	NA	PPTC_AVD76PB4	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0188	NA	PPTC_AVNGCDXR	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0168	NA	PPTC_AWZ9HDXM	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0065	NA	PPTC_AZ37GWMQ	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0104	NA	PPTC_BCIUGV1N	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0101	NA	PPTC_BEMKRKC0	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0052	NA	PPTC_BKJSZ1YW	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0108	NA	PPTC_BNBI0FG6	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0144	NA	PPTC_BWAQ9HXA	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0207	NA	PPTC_BWTFG9LW	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0192	NA	PPTC_BXLWLMJA	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0040	NA	PPTC_BZX20MAE	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0006	NA	PPTC_C0ACLTSN	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0215	NA	PPTC_C12M43YZ	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0244	NA	PPTC_C1EQHFWZ	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0118	NA	PPTC_CH8SW6RG	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0112	NA	PPTC_CSSLGYP3	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0228	NA	PPTC_DACAZF9U	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0041	NA	PPTC_DDBBYGWH	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0050	NA	PPTC_DEPUNJXG	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0128	NA	PPTC_DJVXMH8Y	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0229	NA	PPTC_DSUKCA9R	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0031	NA	PPTC_DSYRWEPJ	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0200	NA	PPTC_DYJCRK3Y	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0019	NA	PPTC_EGZCFMAI	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0053	NA	PPTC_EGZTP80O	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0151	NA	PPTC_ELQJEDKZ	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0159	NA	PPTC_ERDJUF0W	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0227	NA	PPTC_ERDXFNHW	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0238	NA	PPTC_FIGBF02R	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0024	NA	PPTC_FILHJ9XN	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0172	NA	PPTC_FNIPDG3B	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0044	NA	PPTC_FTXY9GAD	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0233	NA	PPTC_GIBF1SH9	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0009	NA	PPTC_GM0AC2PL	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0206	NA	PPTC_GNWIL0D9	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0197	NA	PPTC_GRHEJMRI	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0082	NA	PPTC_HDGGBVIL	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0154	NA	PPTC_HI0CV2BJ	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0158	NA	PPTC_HJRRD10Z	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0203	NA	PPTC_HKMXTQZY	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0039	NA	PPTC_HLZYDQAW	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0067	NA	PPTC_HSR1JTCY	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0058	NA	PPTC_HXGWRDRT	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0219	NA	PPTC_I8X9KDAS	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0046	NA	PPTC_IC6OVTWE	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0057	NA	PPTC_IEMLLO4D	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0211	NA	PPTC_IETT37PV	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0190	NA	PPTC_IK3RVEDP	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0056	NA	PPTC_IMRDHMSK	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0224	NA	PPTC_IVBLKXJ3	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0165	NA	PPTC_IW87M9YQ	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0226	NA	PPTC_IZ9QKLHY	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0011	NA	PPTC_J48LOHZN	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0126	NA	PPTC_JBWQ9LAF	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0020	NA	PPTC_JMFJSC1Y	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0032	NA	PPTC_JNFS8CBR	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0012	NA	PPTC_JTUANN7H	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0103	NA	PPTC_JZFOEBAD	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0171	NA	PPTC_KB5T2UVM	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0133	NA	PPTC_KC0XYBEM	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0054	NA	PPTC_KDDSFOMR	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0218	NA	PPTC_KDN0K8HO	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0131	NA	PPTC_LA2TYUP9	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0201	NA	PPTC_LB3LVVGQ	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0176	NA	PPTC_LHFMWPGE	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0063	NA	PPTC_LOUMEHPY	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0072	NA	PPTC_LQ6Y7A1M	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0130	NA	PPTC_LQSTORKN	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0088	NA	PPTC_MJCGYUSF	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0124	NA	PPTC_MJCZO3SE	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0038	NA	PPTC_MTLVCDS8	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0110	NA	PPTC_MW31BSHL	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0091	NA	PPTC_N4YWHKLD	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0105	NA	PPTC_N5ZGB4MA	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0241	NA	PPTC_N7FNZTJW	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0156	NA	PPTC_NC59EOPS	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0138	NA	PPTC_NE0QYRMF	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0068	NA	PPTC_NEVTLBQX	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0191	NA	PPTC_NIJOHA1Q	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0017	NA	PPTC_NO95BRXR	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0179	NA	PPTC_NSWAXGTU	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0162	NA	PPTC_NWB4P5JD	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0136	NA	PPTC_NYOCUDRG	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0232	NA	PPTC_O4CDUZ7Q	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0141	NA	PPTC_OAAXTZSW	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0034	NA	PPTC_OBFZLKBH	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0013	NA	PPTC_OBLSWNF5	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0187	NA	PPTC_OBMYTSXZ	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0098	NA	PPTC_OM0JCZUP	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0111	NA	PPTC_OMTNBDYU	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0153	NA	PPTC_OMYYDNIE	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0208	NA	PPTC_ONIX2OUQ	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0081	NA	PPTC_OPN43SQN	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0096	NA	PPTC_P0ZLDYX1	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0076	NA	PPTC_PA8ZOTZO	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0033	NA	PPTC_PDZPNOQS	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0070	NA	PPTC_PROQBSZV	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0164	NA	PPTC_PWS4VOOF	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0149	NA	PPTC_PXATEUM3	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0222	NA	PPTC_PXIEGPDN	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0113	NA	PPTC_QEEFX28F	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0018	NA	PPTC_QL8WKPTN	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0077	NA	PPTC_QNLYDL7E	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0115	NA	PPTC_R9NRW0SB	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0029	NA	PPTC_RFBY14FU	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0090	NA	PPTC_RGDKCUY9	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0223	NA	PPTC_RKVE3BVH	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0097	NA	PPTC_ROYBCLFP	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0231	NA	PPTC_ROYQY6FA	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0095	NA	PPTC_RTTBHIGM	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0075	NA	PPTC_SL7X6FA8	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0049	NA	PPTC_SPCD6MEM	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0239	NA	PPTC_SPSAPLY7	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0155	NA	PPTC_STCKL0W6	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0212	NA	PPTC_SXJOYIFN	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0116	NA	PPTC_T4HUMP5O	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0122	NA	PPTC_T6XDCWG5	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0240	NA	PPTC_T9PZ1IEB	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0004	NA	PPTC_THNC7QJU	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0209	NA	PPTC_TM6SSY3A	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0078	NA	PPTC_TPFVVATE	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0242	NA	PPTC_TR2YZK4U	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0146	NA	PPTC_TSWFBHTQ	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0060	NA	PPTC_TVALFRGF	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0161	NA	PPTC_U2YXO1S3	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0047	NA	PPTC_U9VYDUIO	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0183	NA	PPTC_UCBE34K1	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0199	NA	PPTC_UCETYUGB	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0071	NA	PPTC_UKKD06QF	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0007	NA	PPTC_UMZQEWLR	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0140	NA	PPTC_US2HAP7Z	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0037	NA	PPTC_UVDGUNOE	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0142	NA	PPTC_VBQI3RMZ	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0121	NA	PPTC_VBSQ8QPM	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0235	NA	PPTC_VFEZCN4E	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0048	NA	PPTC_VGGB3IXB	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0198	NA	PPTC_VGSIMDQZ	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0061	NA	PPTC_VID4Q7JK	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0148	NA	PPTC_VPAEHQ6T	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0005	NA	PPTC_VPO2GVMT	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0163	NA	PPTC_VT41AM3Q	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0086	NA	PPTC_VVIZKDPE	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0035	NA	PPTC_W8HVDSZP	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0170	NA	PPTC_WB6OSRXV	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0064	NA	PPTC_WESCL9QP	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0129	NA	PPTC_WRUCBXTZ	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0181	NA	PPTC_WS87CENR	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0186	NA	PPTC_WTDE4P9T	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0045	NA	PPTC_WUKQBC96	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0173	NA	PPTC_WXDTSV0D	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0026	NA	PPTC_X1WMQHXD	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0030	NA	PPTC_XFEQHDGT	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0132	NA	PPTC_XGA6F4WX	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0080	NA	PPTC_XI4JM8IG	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0143	NA	PPTC_XTIO37FZ	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0213	NA	PPTC_Y1SHZMSW	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0135	NA	PPTC_Y5CIZ6MP	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0119	NA	PPTC_Y6TUHSFA	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0175	NA	PPTC_YC6U3SFY	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0023	NA	PPTC_YCDLFM9Z	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0157	NA	PPTC_YDPK5ISE	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0160	NA	PPTC_YUSQG6GC	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0087	NA	PPTC_Z6FKX3MA	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0210	NA	PPTC_Z6KSXVO5	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0066	NA	PPTC_Z83IPQ2P	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0028	NA	PPTC_ZCUNDF78	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0089	NA	PPTC_ZFGLUN4R	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0167	NA	PPTC_ZFRSXHVQ	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0100	NA	PPTC_ZJ1S3BGD	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0059	NA	PPTC_ZLVJRHPW	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.tsv	PPTC_P0079	NA	PPTC_ZVWIYKN9	NA	participant removed
 independent-specimens.rnaseqpanel.primary-plus.tsv	PANLIC	NA	TARGET-10-PANLIC-09A-01R	TARGET-10-PANLIC-09A-02R	RNA library
 independent-specimens.rnaseqpanel.primary-plus.tsv	PANRDC	NA	TARGET-10-PANRDC-03A-01R	TARGET-10-PANRDC-03A-02R	RNA library
 independent-specimens.rnaseqpanel.primary-plus.tsv	PANTSM	NA	TARGET-10-PANTSM-04A-02R	TARGET-10-PANTSM-09A-01R	timepoint
@@ -1170,7 +2042,7 @@ independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_062ZW10V	PBTA	B
 independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_JSFBMK5V	PBTA	BS_1A6MQ9ZA	BS_T3DGY9J9	timepoint
 independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_AQ0RFSVQ	DGD	BS_1QC2BZQT	BS_FTYVE4GG	timepoint
 independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_FN4GEEFR	PBTA	BS_1QXEC43H	BS_BPWEFR89	timepoint
-independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_0VS7CBZ1	PBTA	BS_1TQFKXNB	BS_2CT08QJ7	tie-break
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_0VS7CBZ1	PBTA	BS_1TQFKXNB	NA	participant removed
 independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_VREE80NP	PBTA	BS_1VVNM00A	BS_ZJZXDPTP	RNA library
 independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_62G82T6Q	PBTA	BS_1Z9AX9JS	BS_HQYGYPCV	timepoint
 independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_QX3ZH4NZ	DGD	BS_20BJXAPZ,BS_N95CZEYW,BS_XZTEQZSS	BS_20BJXAPZ,BS_98FZC5X9,BS_XZTEQZSS	tie-break
@@ -1216,8 +2088,8 @@ independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_FKCPVY7V	PBTA	B
 independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_Y9MZ7486	DGD	BS_9Y5XB5QM,BS_SVMQ9B7G	BS_9HFTNQXX,BS_9Y5XB5QM	tie-break
 independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_X8SK8120	PBTA	BS_A5FF7189	BS_DGTPWJ59	same event as DNA pick
 independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_PR4YBBH3	PBTA	BS_A7Q8G0Y1	BS_RXN5T5YT	timepoint
-independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_6ZENTV3N	PBTA	BS_AWKTZKGF	BS_V943K59V	tie-break
-independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_XX33CWA3	PBTA	BS_BE7KBY3Q	BS_E744QAAE	tie-break
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_6ZENTV3N	PBTA	BS_AWKTZKGF	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_XX33CWA3	PBTA	BS_BE7KBY3Q	BS_6VPPC681	tie-break
 independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_JXGMAHHN	PBTA	BS_BGRPWBNG,BS_HJR2QNGS	BS_C7A2TYAC,BS_HJR2QNGS	timepoint
 independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_19GCSK2S	PBTA	BS_BW0E1FW8,BS_HDHXX8Q7	BS_25KYGJ71,BS_BW0E1FW8	experimental_strategy
 independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_H6MHKR2J	PBTA	BS_C4MPKK2H	BS_V42WKCSW	tie-break
@@ -1251,9 +2123,9 @@ independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_EN4G7A9Z	PBTA	B
 independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_803AVNGK	DGD	BS_KC5J0RSK	BS_P4QZXRC6	tie-break
 independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_AQWDQW27	PBTA	BS_KR4MP5ET	BS_23M72ABG	timepoint
 independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_Q6CGR1G6	PBTA	BS_KT975AEF	BS_Z0E26P1R	same event as DNA pick
-independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_YJY2QXDM	PBTA	BS_KXRRNQ9C	BS_S8J3E922	tie-break
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_YJY2QXDM	PBTA	BS_KXRRNQ9C	NA	participant removed
 independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_6PP78VNE	PBTA	BS_M85CXHDV	BS_6VPKXXMR	tie-break
-independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_CGVPMMD8	PBTA	BS_M8VQDP1S	BS_289A7KD6	tie-break
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_CGVPMMD8	PBTA	BS_M8VQDP1S	BS_G3W0DTAX	tie-break
 independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_VAHFRMG5	PBTA	BS_MF2NVCZZ	BS_19XE7ZV0	tie-break
 independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_S1CYDVZW	PBTA	BS_MFDVC1P5	BS_5VQGQDD8	same event as DNA pick
 independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_S93A5H7T	PBTA	BS_MMD4NTS5	BS_MJS7XYJP	tie-break
@@ -1276,7 +2148,7 @@ independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_S00ZN7V3	PBTA	B
 independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_HXV713W6	PBTA	BS_RAQFEB0S	BS_VSSBS981	timepoint
 independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_E3Y5BBSF	PBTA	BS_RFMQ7T0T	BS_NVYZW8RR	timepoint
 independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_GWD2Z5AM	PBTA	BS_RHGGT9GR	BS_QQ19J2T7	same event as DNA pick
-independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_7HEDWKTM	PBTA	BS_RQ1G6WAK	BS_QX5KC0SM	tie-break
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_7HEDWKTM	PBTA	BS_RQ1G6WAK	NA	participant removed
 independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_DTP4MMRA	PBTA	BS_RR12T74P	BS_2HN96129	tie-break
 independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_S2SQJVGK	PBTA	BS_S458NMKH	BS_JFR750KD	same event as DNA pick
 independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_37B5JRP1	PBTA	BS_S6S7SK3P	BS_M0QYNVK8	timepoint
@@ -1297,7 +2169,7 @@ independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_84211MPY	DGD	BS
 independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_TRZ1N1HQ	PBTA	BS_VTYNWK05	BS_4XH092HE	timepoint
 independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_JV9G8MFD	PBTA	BS_VVP8QQX8	BS_9FHSNVS0	timepoint
 independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_2ECVKTTQ	PBTA	BS_W3R88RFP	BS_6P50QTPP	same event as DNA pick
-independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_EPW84DJW	PBTA	BS_W4FR71ZE	BS_JKCYCHJ8	tie-break
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_EPW84DJW	PBTA	BS_W4FR71ZE	NA	participant removed
 independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_R604JG6B	PBTA	BS_WRQM11XH	BS_ZJXEZ4R6	tie-break
 independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_RJ1TJ2KH	PBTA	BS_WWKNJSJ5	BS_4E1G7E3G	timepoint
 independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_DH8A0SNQ	PBTA	BS_WYG77VVP	BS_P0W5VJH4	same event as DNA pick
@@ -1305,6 +2177,7 @@ independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_B880VBNQ	PBTA	B
 independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_Z4BF2NSB	PBTA	BS_X0XXN9BK	BS_SHJA4MR0	RNA library
 independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_BZCJMEX8	PBTA	BS_XBSV4AX4	BS_FRWB8E4P	tie-break
 independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_9JA20YPN	PBTA	BS_XD20PN3M	BS_N9AJXBDQ	tie-break
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_MFF8XQES	PBTA	BS_XNGEZT9R	NA	participant removed
 independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_AZQ230WT	PBTA	BS_XQYHPBFS	BS_DHYXD9KN	timepoint
 independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_FWWRWTV2	PBTA	BS_XYVCMF4A	BS_KD8KG8G4	tie-break
 independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_GQHNA6RE	PBTA	BS_Y01A6PQC	BS_P30AAN97	tie-break
@@ -1315,12 +2188,241 @@ independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_VJZN69T9	PBTA	B
 independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_GKFQN9WV	PBTA	BS_YH69GFS2	BS_03D8KK86	same event as DNA pick
 independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_ZMKMKCFQ	PBTA	BS_YMAJC22S	BS_2R9TCR03	timepoint
 independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_88AT07F1	PBTA	BS_YYBFBNKM	BS_JWQ5R1YF	same event as DNA pick
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_YAF9B3CC	PBTA	BS_Z2FRDNFX	NA	participant removed
 independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_99S5BPE3	PBTA	BS_Z7890YNR	BS_MT15SGJN	timepoint
 independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_V5DQJ4D4	PBTA	BS_Z7YJ0XTZ	BS_GBBKANN2	tie-break
 independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_WP871F5S	PBTA	BS_ZA9XT151	BS_MD3DT41J	timepoint
 independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_E8XM8JFZ	PBTA	BS_ZN2P8BKH	BS_KVV7001W	timepoint
 independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PT_RGX23JFP	PBTA	BS_ZZWMD6FA	BS_PQ6QEVE8	same event as DNA pick
-independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0067	PPTC	PPTC_HSR1JTCY	PPTC_OKKFERDA	tie-break
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0107	PPTC	PPTC_0BTTJ3DO	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0150	PPTC	PPTC_0DFNR5QJ	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0174	PPTC	PPTC_0KKYMHWV	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0169	PPTC	PPTC_0OCOQKP9	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0182	PPTC	PPTC_0SEBOIRG	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0139	PPTC	PPTC_0VBLCA6F	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0002	PPTC	PPTC_1F2NQYNV	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0001	PPTC	PPTC_1LTWK45C	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0021	PPTC	PPTC_1TXKLGM7	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0055	PPTC	PPTC_1URX7AYH	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0134	PPTC	PPTC_1VBXKGEP	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0042	PPTC	PPTC_26SCKSNX	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0189	PPTC	PPTC_26XO9EOQ	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0127	PPTC	PPTC_2BGWJADT	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0043	PPTC	PPTC_2DDKX49M	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0003	PPTC	PPTC_2NJW0IZP	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0225	PPTC	PPTC_2UAFXTKR	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0016	PPTC	PPTC_31PW2ISO	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0180	PPTC	PPTC_3FOYJRWJ	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0236	PPTC	PPTC_3FSILWGW	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0195	PPTC	PPTC_3R0PZOIT	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0093	PPTC	PPTC_3U4IK52G	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0217	PPTC	PPTC_4HBFEXN7	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0010	PPTC	PPTC_4KN5QCCT	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0102	PPTC	PPTC_4UKUZZKD	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0178	PPTC	PPTC_4UX9ZCI1	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0027	PPTC	PPTC_4XWVMTQ5	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0025	PPTC	PPTC_4ZENVTY9	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0073	PPTC	PPTC_54DHIOQ8	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0205	PPTC	PPTC_5FBHWSVW	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0114	PPTC	PPTC_5GOEA2P1	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0166	PPTC	PPTC_5YRNDC30	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0230	PPTC	PPTC_5Z8LONMQ	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0015	PPTC	PPTC_6AR8MJNL	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0202	PPTC	PPTC_6HDZ2MEA	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0243	PPTC	PPTC_6NAVTLHB	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0220	PPTC	PPTC_7VN0EK3H	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0145	PPTC	PPTC_87TOUF5I	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0185	PPTC	PPTC_8CXZZTWL	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0051	PPTC	PPTC_8DJ76QEB	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0085	PPTC	PPTC_8FU92WLB	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0074	PPTC	PPTC_8IVKZKFF	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0117	PPTC	PPTC_8JSGEYVN	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0147	PPTC	PPTC_8QLFTMA5	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0193	PPTC	PPTC_9SVURK4M	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0237	PPTC	PPTC_A1M6GHH9	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0008	PPTC	PPTC_AAX6YVV4	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0094	PPTC	PPTC_ABPEMIQU	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0092	PPTC	PPTC_AHOJ9KAQ	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0216	PPTC	PPTC_AJXEUZR5	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0069	PPTC	PPTC_AMXOJX4R	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0036	PPTC	PPTC_ANP1TEQW	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0204	PPTC	PPTC_AODFYMNI	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0014	PPTC	PPTC_ARFZWNSG	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0062	PPTC	PPTC_ATC9QVCW	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0022	PPTC	PPTC_ATI2BNEM	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0234	PPTC	PPTC_ATKNYROR	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0083	PPTC	PPTC_AVD76PB4	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0188	PPTC	PPTC_AVNGCDXR	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0168	PPTC	PPTC_AWZ9HDXM	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0065	PPTC	PPTC_AZ37GWMQ	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0104	PPTC	PPTC_BCIUGV1N	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0101	PPTC	PPTC_BEMKRKC0	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0052	PPTC	PPTC_BKJSZ1YW	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0108	PPTC	PPTC_BNBI0FG6	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0144	PPTC	PPTC_BWAQ9HXA	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0207	PPTC	PPTC_BWTFG9LW	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0192	PPTC	PPTC_BXLWLMJA	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0040	PPTC	PPTC_BZX20MAE	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0006	PPTC	PPTC_C0ACLTSN	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0215	PPTC	PPTC_C12M43YZ	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0244	PPTC	PPTC_C1EQHFWZ	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0118	PPTC	PPTC_CH8SW6RG	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0112	PPTC	PPTC_CSSLGYP3	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0228	PPTC	PPTC_DACAZF9U	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0041	PPTC	PPTC_DDBBYGWH	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0050	PPTC	PPTC_DEPUNJXG	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0128	PPTC	PPTC_DJVXMH8Y	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0229	PPTC	PPTC_DSUKCA9R	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0031	PPTC	PPTC_DSYRWEPJ	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0200	PPTC	PPTC_DYJCRK3Y	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0019	PPTC	PPTC_EGZCFMAI	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0053	PPTC	PPTC_EGZTP80O	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0151	PPTC	PPTC_ELQJEDKZ	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0159	PPTC	PPTC_ERDJUF0W	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0227	PPTC	PPTC_ERDXFNHW	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0238	PPTC	PPTC_FIGBF02R	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0024	PPTC	PPTC_FILHJ9XN	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0172	PPTC	PPTC_FNIPDG3B	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0044	PPTC	PPTC_FTXY9GAD	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0233	PPTC	PPTC_GIBF1SH9	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0009	PPTC	PPTC_GM0AC2PL	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0206	PPTC	PPTC_GNWIL0D9	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0197	PPTC	PPTC_GRHEJMRI	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0082	PPTC	PPTC_HDGGBVIL	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0154	PPTC	PPTC_HI0CV2BJ	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0158	PPTC	PPTC_HJRRD10Z	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0203	PPTC	PPTC_HKMXTQZY	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0039	PPTC	PPTC_HLZYDQAW	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0067	PPTC	PPTC_HSR1JTCY	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0058	PPTC	PPTC_HXGWRDRT	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0219	PPTC	PPTC_I8X9KDAS	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0046	PPTC	PPTC_IC6OVTWE	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0057	PPTC	PPTC_IEMLLO4D	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0211	PPTC	PPTC_IETT37PV	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0190	PPTC	PPTC_IK3RVEDP	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0056	PPTC	PPTC_IMRDHMSK	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0224	PPTC	PPTC_IVBLKXJ3	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0165	PPTC	PPTC_IW87M9YQ	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0226	PPTC	PPTC_IZ9QKLHY	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0011	PPTC	PPTC_J48LOHZN	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0126	PPTC	PPTC_JBWQ9LAF	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0020	PPTC	PPTC_JMFJSC1Y	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0032	PPTC	PPTC_JNFS8CBR	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0012	PPTC	PPTC_JTUANN7H	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0103	PPTC	PPTC_JZFOEBAD	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0171	PPTC	PPTC_KB5T2UVM	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0133	PPTC	PPTC_KC0XYBEM	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0054	PPTC	PPTC_KDDSFOMR	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0218	PPTC	PPTC_KDN0K8HO	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0131	PPTC	PPTC_LA2TYUP9	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0201	PPTC	PPTC_LB3LVVGQ	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0176	PPTC	PPTC_LHFMWPGE	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0063	PPTC	PPTC_LOUMEHPY	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0072	PPTC	PPTC_LQ6Y7A1M	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0130	PPTC	PPTC_LQSTORKN	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0088	PPTC	PPTC_MJCGYUSF	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0124	PPTC	PPTC_MJCZO3SE	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0038	PPTC	PPTC_MTLVCDS8	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0110	PPTC	PPTC_MW31BSHL	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0091	PPTC	PPTC_N4YWHKLD	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0105	PPTC	PPTC_N5ZGB4MA	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0241	PPTC	PPTC_N7FNZTJW	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0156	PPTC	PPTC_NC59EOPS	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0138	PPTC	PPTC_NE0QYRMF	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0068	PPTC	PPTC_NEVTLBQX	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0191	PPTC	PPTC_NIJOHA1Q	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0017	PPTC	PPTC_NO95BRXR	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0179	PPTC	PPTC_NSWAXGTU	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0162	PPTC	PPTC_NWB4P5JD	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0136	PPTC	PPTC_NYOCUDRG	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0232	PPTC	PPTC_O4CDUZ7Q	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0141	PPTC	PPTC_OAAXTZSW	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0034	PPTC	PPTC_OBFZLKBH	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0013	PPTC	PPTC_OBLSWNF5	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0187	PPTC	PPTC_OBMYTSXZ	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0098	PPTC	PPTC_OM0JCZUP	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0111	PPTC	PPTC_OMTNBDYU	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0153	PPTC	PPTC_OMYYDNIE	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0208	PPTC	PPTC_ONIX2OUQ	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0081	PPTC	PPTC_OPN43SQN	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0096	PPTC	PPTC_P0ZLDYX1	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0076	PPTC	PPTC_PA8ZOTZO	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0033	PPTC	PPTC_PDZPNOQS	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0070	PPTC	PPTC_PROQBSZV	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0164	PPTC	PPTC_PWS4VOOF	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0149	PPTC	PPTC_PXATEUM3	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0222	PPTC	PPTC_PXIEGPDN	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0113	PPTC	PPTC_QEEFX28F	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0018	PPTC	PPTC_QL8WKPTN	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0077	PPTC	PPTC_QNLYDL7E	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0115	PPTC	PPTC_R9NRW0SB	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0029	PPTC	PPTC_RFBY14FU	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0090	PPTC	PPTC_RGDKCUY9	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0223	PPTC	PPTC_RKVE3BVH	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0097	PPTC	PPTC_ROYBCLFP	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0231	PPTC	PPTC_ROYQY6FA	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0095	PPTC	PPTC_RTTBHIGM	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0075	PPTC	PPTC_SL7X6FA8	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0049	PPTC	PPTC_SPCD6MEM	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0239	PPTC	PPTC_SPSAPLY7	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0155	PPTC	PPTC_STCKL0W6	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0212	PPTC	PPTC_SXJOYIFN	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0116	PPTC	PPTC_T4HUMP5O	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0122	PPTC	PPTC_T6XDCWG5	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0240	PPTC	PPTC_T9PZ1IEB	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0004	PPTC	PPTC_THNC7QJU	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0209	PPTC	PPTC_TM6SSY3A	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0078	PPTC	PPTC_TPFVVATE	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0242	PPTC	PPTC_TR2YZK4U	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0146	PPTC	PPTC_TSWFBHTQ	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0060	PPTC	PPTC_TVALFRGF	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0161	PPTC	PPTC_U2YXO1S3	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0047	PPTC	PPTC_U9VYDUIO	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0183	PPTC	PPTC_UCBE34K1	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0199	PPTC	PPTC_UCETYUGB	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0071	PPTC	PPTC_UKKD06QF	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0007	PPTC	PPTC_UMZQEWLR	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0140	PPTC	PPTC_US2HAP7Z	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0037	PPTC	PPTC_UVDGUNOE	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0142	PPTC	PPTC_VBQI3RMZ	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0121	PPTC	PPTC_VBSQ8QPM	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0235	PPTC	PPTC_VFEZCN4E	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0048	PPTC	PPTC_VGGB3IXB	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0198	PPTC	PPTC_VGSIMDQZ	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0061	PPTC	PPTC_VID4Q7JK	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0148	PPTC	PPTC_VPAEHQ6T	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0005	PPTC	PPTC_VPO2GVMT	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0163	PPTC	PPTC_VT41AM3Q	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0086	PPTC	PPTC_VVIZKDPE	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0035	PPTC	PPTC_W8HVDSZP	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0170	PPTC	PPTC_WB6OSRXV	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0064	PPTC	PPTC_WESCL9QP	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0129	PPTC	PPTC_WRUCBXTZ	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0181	PPTC	PPTC_WS87CENR	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0186	PPTC	PPTC_WTDE4P9T	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0045	PPTC	PPTC_WUKQBC96	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0173	PPTC	PPTC_WXDTSV0D	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0026	PPTC	PPTC_X1WMQHXD	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0030	PPTC	PPTC_XFEQHDGT	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0132	PPTC	PPTC_XGA6F4WX	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0080	PPTC	PPTC_XI4JM8IG	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0143	PPTC	PPTC_XTIO37FZ	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0213	PPTC	PPTC_Y1SHZMSW	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0135	PPTC	PPTC_Y5CIZ6MP	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0119	PPTC	PPTC_Y6TUHSFA	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0175	PPTC	PPTC_YC6U3SFY	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0023	PPTC	PPTC_YCDLFM9Z	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0157	PPTC	PPTC_YDPK5ISE	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0160	PPTC	PPTC_YUSQG6GC	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0087	PPTC	PPTC_Z6FKX3MA	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0210	PPTC	PPTC_Z6KSXVO5	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0066	PPTC	PPTC_Z83IPQ2P	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0028	PPTC	PPTC_ZCUNDF78	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0089	PPTC	PPTC_ZFGLUN4R	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0167	PPTC	PPTC_ZFRSXHVQ	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0100	PPTC	PPTC_ZJ1S3BGD	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0059	PPTC	PPTC_ZLVJRHPW	NA	participant removed
+independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PPTC_P0079	PPTC	PPTC_ZVWIYKN9	NA	participant removed
 independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PANLIC	TARGET	TARGET-10-PANLIC-09A-01R	TARGET-10-PANLIC-09A-02R	RNA library
 independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PANRDC	TARGET	TARGET-10-PANRDC-03A-01R	TARGET-10-PANRDC-03A-02R	RNA library
 independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv	PANTSM	TARGET	TARGET-10-PANTSM-04A-02R	TARGET-10-PANTSM-09A-01R	timepoint
@@ -1432,7 +2534,7 @@ independent-specimens.rnaseqpanel.relapse.tsv	PT_AQWDQW27	NA	BS_KR4MP5ET	BS_D9GE
 independent-specimens.rnaseqpanel.relapse.tsv	PT_Q6CGR1G6	NA	BS_KT975AEF	BS_Z0E26P1R	same event as DNA pick
 independent-specimens.rnaseqpanel.relapse.tsv	PT_HAK6TYRC	NA	BS_KTXWFTS3	BS_WKD7S669	tie-break
 independent-specimens.rnaseqpanel.relapse.tsv	PT_6PP78VNE	NA	BS_M85CXHDV	BS_6VPKXXMR	tie-break
-independent-specimens.rnaseqpanel.relapse.tsv	PT_CGVPMMD8	NA	BS_M8VQDP1S	BS_289A7KD6	tie-break
+independent-specimens.rnaseqpanel.relapse.tsv	PT_CGVPMMD8	NA	BS_M8VQDP1S	BS_G3W0DTAX	tie-break
 independent-specimens.rnaseqpanel.relapse.tsv	PT_RPC00TAJ	NA	BS_MN5XVP5A	BS_RCCN63K6	same event as DNA pick
 independent-specimens.rnaseqpanel.relapse.tsv	PT_KJJM3G90	NA	BS_N2Z9GTB3	BS_R5BC671C	tie-break
 independent-specimens.rnaseqpanel.relapse.tsv	PT_QX3ZH4NZ	NA	BS_N95CZEYW	BS_98FZC5X9	tie-break
@@ -1442,7 +2544,7 @@ independent-specimens.rnaseqpanel.relapse.tsv	PT_KJWMG0E0	NA	BS_PHAV6TRP	BS_4X77
 independent-specimens.rnaseqpanel.relapse.tsv	PT_ZZRBX5JT	NA	BS_PJ2S96H1	BS_HZ707C55	RNA library
 independent-specimens.rnaseqpanel.relapse.tsv	PT_YHJ3TP9X	NA	BS_PZAZJ0BZ	BS_KSEGGZYR	tie-break
 independent-specimens.rnaseqpanel.relapse.tsv	PT_B2KF59PQ	NA	BS_QYA4TQXX	BS_G97WTXW8	same event as DNA pick
-independent-specimens.rnaseqpanel.relapse.tsv	PT_7HEDWKTM	NA	BS_RQ1G6WAK	BS_QX5KC0SM	tie-break
+independent-specimens.rnaseqpanel.relapse.tsv	PT_7HEDWKTM	NA	BS_RQ1G6WAK	NA	participant removed
 independent-specimens.rnaseqpanel.relapse.tsv	PT_S2SQJVGK	NA	BS_S458NMKH	BS_JFR750KD	same event as DNA pick
 independent-specimens.rnaseqpanel.relapse.tsv	PT_HFQNKP5X	NA	BS_SC3JDTD9	BS_DBDXCXT5	RNA library
 independent-specimens.rnaseqpanel.relapse.tsv	PT_0DWRY9ZX	NA	BS_SD4SNCCX	BS_JQX8GXMG	tie-break
@@ -1450,15 +2552,88 @@ independent-specimens.rnaseqpanel.relapse.tsv	PT_DY2GNA83	NA	BS_SVAPR74G	BS_WKJZ
 independent-specimens.rnaseqpanel.relapse.tsv	PT_TP6GS00H	NA	BS_TCWW2GSK	BS_AWXQ0YP4	tie-break
 independent-specimens.rnaseqpanel.relapse.tsv	PT_BNARR0N6	NA	BS_V4D4YPV1	BS_6XNJ9TG0	tie-break
 independent-specimens.rnaseqpanel.relapse.tsv	PT_84211MPY	NA	BS_VBHXJ9M6	BS_173WDBFT	tie-break
-independent-specimens.rnaseqpanel.relapse.tsv	PT_EPW84DJW	NA	BS_W4FR71ZE	BS_JKCYCHJ8	tie-break
+independent-specimens.rnaseqpanel.relapse.tsv	PT_EPW84DJW	NA	BS_W4FR71ZE	NA	participant removed
 independent-specimens.rnaseqpanel.relapse.tsv	PT_R604JG6B	NA	BS_WRQM11XH	BS_ZJXEZ4R6	tie-break
 independent-specimens.rnaseqpanel.relapse.tsv	PT_DH8A0SNQ	NA	BS_WYG77VVP	BS_P0W5VJH4	same event as DNA pick
 independent-specimens.rnaseqpanel.relapse.tsv	PT_BZCJMEX8	NA	BS_XBSV4AX4	BS_FRWB8E4P	tie-break
 independent-specimens.rnaseqpanel.relapse.tsv	PT_9JA20YPN	NA	BS_XD20PN3M	BS_N9AJXBDQ	tie-break
 independent-specimens.rnaseqpanel.relapse.tsv	PT_GQHNA6RE	NA	BS_Y01A6PQC	BS_P30AAN97	tie-break
+independent-specimens.rnaseqpanel.relapse.tsv	PT_YAF9B3CC	NA	BS_Z2FRDNFX	NA	participant removed
 independent-specimens.rnaseqpanel.relapse.tsv	PT_RGX23JFP	NA	BS_ZZWMD6FA	BS_PQ6QEVE8	same event as DNA pick
-independent-specimens.rnaseqpanel.relapse.tsv	PPTC_P0067	NA	PPTC_HSR1JTCY	PPTC_OKKFERDA	tie-break
-independent-specimens.rnaseqpanel.relapse.tsv	PPTC_P0007	NA	PPTC_ZAURZYQU	PPTC_PPEIVLJA	tie-break
+independent-specimens.rnaseqpanel.relapse.tsv	PPTC_P0150	NA	PPTC_0DFNR5QJ	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.tsv	PPTC_P0169	NA	PPTC_0OCOQKP9	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.tsv	PPTC_P0001	NA	PPTC_1LTWK45C	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.tsv	PPTC_P0055	NA	PPTC_1URX7AYH	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.tsv	PPTC_P0016	NA	PPTC_31PW2ISO	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.tsv	PPTC_P0236	NA	PPTC_3FSILWGW	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.tsv	PPTC_P0102	NA	PPTC_4UKUZZKD	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.tsv	PPTC_P0114	NA	PPTC_5GOEA2P1	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.tsv	PPTC_P0243	NA	PPTC_6NAVTLHB	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.tsv	PPTC_P0017	NA	PPTC_6NERNXJS	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.tsv	PPTC_P0051	NA	PPTC_8DJ76QEB	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.tsv	PPTC_P0079	NA	PPTC_9LVWBU8B	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.tsv	PPTC_P0015	NA	PPTC_AGMRZC80	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.tsv	PPTC_P0062	NA	PPTC_ATC9QVCW	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.tsv	PPTC_P0083	NA	PPTC_AVD76PB4	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.tsv	PPTC_P0065	NA	PPTC_AZ37GWMQ	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.tsv	PPTC_P0052	NA	PPTC_BKJSZ1YW	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.tsv	PPTC_P0244	NA	PPTC_C1EQHFWZ	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.tsv	PPTC_P0050	NA	PPTC_DEPUNJXG	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.tsv	PPTC_P0128	NA	PPTC_DJVXMH8Y	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.tsv	PPTC_P0053	NA	PPTC_EGZTP80O	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.tsv	PPTC_P0047	NA	PPTC_GDKVO2AN	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.tsv	PPTC_P0197	NA	PPTC_GRHEJMRI	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.tsv	PPTC_P0082	NA	PPTC_HDGGBVIL	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.tsv	PPTC_P0203	NA	PPTC_HKMXTQZY	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.tsv	PPTC_P0067	NA	PPTC_HSR1JTCY	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.tsv	PPTC_P0190	NA	PPTC_IK3RVEDP	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.tsv	PPTC_P0056	NA	PPTC_IMRDHMSK	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.tsv	PPTC_P0165	NA	PPTC_IW87M9YQ	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.tsv	PPTC_P0020	NA	PPTC_JMFJSC1Y	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.tsv	PPTC_P0171	NA	PPTC_KB5T2UVM	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.tsv	PPTC_P0133	NA	PPTC_KC0XYBEM	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.tsv	PPTC_P0054	NA	PPTC_KDDSFOMR	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.tsv	PPTC_P0063	NA	PPTC_LOUMEHPY	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.tsv	PPTC_P0072	NA	PPTC_LQ6Y7A1M	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.tsv	PPTC_P0088	NA	PPTC_MJCGYUSF	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.tsv	PPTC_P0110	NA	PPTC_MW31BSHL	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.tsv	PPTC_P0241	NA	PPTC_N7FNZTJW	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.tsv	PPTC_P0068	NA	PPTC_NEVTLBQX	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.tsv	PPTC_P0141	NA	PPTC_OAAXTZSW	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.tsv	PPTC_P0081	NA	PPTC_OPN43SQN	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.tsv	PPTC_P0076	NA	PPTC_PA8ZOTZO	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.tsv	PPTC_P0164	NA	PPTC_PWS4VOOF	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.tsv	PPTC_P0113	NA	PPTC_QEEFX28F	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.tsv	PPTC_P0115	NA	PPTC_R9NRW0SB	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.tsv	PPTC_P0223	NA	PPTC_RKVE3BVH	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.tsv	PPTC_P0105	NA	PPTC_RMDVWORM	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.tsv	PPTC_P0075	NA	PPTC_SL7X6FA8	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.tsv	PPTC_P0049	NA	PPTC_SPCD6MEM	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.tsv	PPTC_P0239	NA	PPTC_SPSAPLY7	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.tsv	PPTC_P0240	NA	PPTC_T9PZ1IEB	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.tsv	PPTC_P0060	NA	PPTC_TVALFRGF	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.tsv	PPTC_P0071	NA	PPTC_UKKD06QF	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.tsv	PPTC_P0048	NA	PPTC_VGGB3IXB	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.tsv	PPTC_P0061	NA	PPTC_VID4Q7JK	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.tsv	PPTC_P0005	NA	PPTC_VPO2GVMT	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.tsv	PPTC_P0086	NA	PPTC_VVIZKDPE	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.tsv	PPTC_P0170	NA	PPTC_WB6OSRXV	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.tsv	PPTC_P0238	NA	PPTC_WRA8P69M	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.tsv	PPTC_P0045	NA	PPTC_WUKQBC96	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.tsv	PPTC_P0030	NA	PPTC_XFEQHDGT	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.tsv	PPTC_P0080	NA	PPTC_XI4JM8IG	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.tsv	PPTC_P0021	NA	PPTC_XMKBPMCK	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.tsv	PPTC_P0143	NA	PPTC_XTIO37FZ	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.tsv	PPTC_P0135	NA	PPTC_Y5CIZ6MP	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.tsv	PPTC_P0175	NA	PPTC_YC6U3SFY	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.tsv	PPTC_P0087	NA	PPTC_Z6FKX3MA	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.tsv	PPTC_P0066	NA	PPTC_Z83IPQ2P	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.tsv	PPTC_P0007	NA	PPTC_ZAURZYQU	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.tsv	PPTC_P0028	NA	PPTC_ZCUNDF78	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.tsv	PPTC_P0167	NA	PPTC_ZFRSXHVQ	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.tsv	PPTC_P0173	NA	PPTC_ZHNIEDVS	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.tsv	PPTC_P0100	NA	PPTC_ZJ1S3BGD	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.tsv	PPTC_P0046	NA	PPTC_ZLMSKRB5	NA	participant removed
 independent-specimens.rnaseqpanel.relapse.tsv	PAPSPG	NA	TARGET-10-PAPSPG-04A-01R	TARGET-10-PAPSPG-04A-02R	RNA library
 independent-specimens.rnaseqpanel.relapse.tsv	PASFXA	NA	TARGET-10-PASFXA-04A-01R	TARGET-10-PASFXA-04A-02R	RNA library
 independent-specimens.rnaseqpanel.relapse.tsv	AACA	NA	TCGA-DD-AACA-02B-11R-A41C-07	TCGA-DD-AACA-02A-11R-A41C-07	tie-break
@@ -1498,7 +2673,7 @@ independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PT_803AVNGK	DGD	BS_KC5J
 independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PT_AQWDQW27	PBTA	BS_KR4MP5ET	BS_D9GEXXHX	tie-break
 independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PT_Q6CGR1G6	PBTA	BS_KT975AEF	BS_Z0E26P1R	same event as DNA pick
 independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PT_6PP78VNE	PBTA	BS_M85CXHDV	BS_6VPKXXMR	tie-break
-independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PT_CGVPMMD8	PBTA	BS_M8VQDP1S	BS_289A7KD6	tie-break
+independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PT_CGVPMMD8	PBTA	BS_M8VQDP1S	BS_G3W0DTAX	tie-break
 independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PT_KJJM3G90	DGD	BS_N2Z9GTB3	BS_R5BC671C	tie-break
 independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PT_QX3ZH4NZ	DGD	BS_N95CZEYW	BS_98FZC5X9	tie-break
 independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PT_NTVQKQAV	DGD	BS_NGSFCAJ6	BS_YKFRC2Z1	tie-break
@@ -1506,7 +2681,7 @@ independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PT_KJWMG0E0	DGD	BS_PHAV
 independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PT_ZZRBX5JT	PBTA	BS_PJ2S96H1	BS_HZ707C55	RNA library
 independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PT_YHJ3TP9X	DGD	BS_PZAZJ0BZ	BS_KSEGGZYR	tie-break
 independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PT_B2KF59PQ	PBTA	BS_QYA4TQXX	BS_G97WTXW8	same event as DNA pick
-independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PT_7HEDWKTM	PBTA	BS_RQ1G6WAK	BS_QX5KC0SM	tie-break
+independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PT_7HEDWKTM	PBTA	BS_RQ1G6WAK	NA	participant removed
 independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PT_S2SQJVGK	PBTA	BS_S458NMKH	BS_JFR750KD	same event as DNA pick
 independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PT_HFQNKP5X	PBTA	BS_SC3JDTD9	BS_DBDXCXT5	RNA library
 independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PT_0DWRY9ZX	PBTA	BS_SD4SNCCX	BS_JQX8GXMG	tie-break
@@ -1514,15 +2689,88 @@ independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PT_DY2GNA83	PBTA	BS_SVA
 independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PT_TP6GS00H	PBTA	BS_TCWW2GSK	BS_AWXQ0YP4	tie-break
 independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PT_BNARR0N6	PBTA	BS_V4D4YPV1	BS_6XNJ9TG0	tie-break
 independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PT_84211MPY	DGD	BS_VBHXJ9M6	BS_173WDBFT	tie-break
-independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PT_EPW84DJW	PBTA	BS_W4FR71ZE	BS_JKCYCHJ8	tie-break
+independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PT_EPW84DJW	PBTA	BS_W4FR71ZE	NA	participant removed
 independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PT_R604JG6B	PBTA	BS_WRQM11XH	BS_ZJXEZ4R6	tie-break
 independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PT_DH8A0SNQ	PBTA	BS_WYG77VVP	BS_P0W5VJH4	same event as DNA pick
 independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PT_BZCJMEX8	PBTA	BS_XBSV4AX4	BS_FRWB8E4P	tie-break
 independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PT_9JA20YPN	PBTA	BS_XD20PN3M	BS_N9AJXBDQ	tie-break
 independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PT_GQHNA6RE	PBTA	BS_Y01A6PQC	BS_P30AAN97	tie-break
+independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PT_YAF9B3CC	PBTA	BS_Z2FRDNFX	NA	participant removed
 independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PT_RGX23JFP	PBTA	BS_ZZWMD6FA	BS_PQ6QEVE8	same event as DNA pick
-independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PPTC_P0067	PPTC	PPTC_HSR1JTCY	PPTC_OKKFERDA	tie-break
-independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PPTC_P0007	PPTC	PPTC_ZAURZYQU	PPTC_PPEIVLJA	tie-break
+independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PPTC_P0150	PPTC	PPTC_0DFNR5QJ	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PPTC_P0169	PPTC	PPTC_0OCOQKP9	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PPTC_P0001	PPTC	PPTC_1LTWK45C	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PPTC_P0055	PPTC	PPTC_1URX7AYH	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PPTC_P0016	PPTC	PPTC_31PW2ISO	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PPTC_P0236	PPTC	PPTC_3FSILWGW	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PPTC_P0102	PPTC	PPTC_4UKUZZKD	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PPTC_P0114	PPTC	PPTC_5GOEA2P1	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PPTC_P0243	PPTC	PPTC_6NAVTLHB	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PPTC_P0017	PPTC	PPTC_6NERNXJS	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PPTC_P0051	PPTC	PPTC_8DJ76QEB	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PPTC_P0079	PPTC	PPTC_9LVWBU8B	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PPTC_P0015	PPTC	PPTC_AGMRZC80	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PPTC_P0062	PPTC	PPTC_ATC9QVCW	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PPTC_P0083	PPTC	PPTC_AVD76PB4	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PPTC_P0065	PPTC	PPTC_AZ37GWMQ	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PPTC_P0052	PPTC	PPTC_BKJSZ1YW	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PPTC_P0244	PPTC	PPTC_C1EQHFWZ	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PPTC_P0050	PPTC	PPTC_DEPUNJXG	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PPTC_P0128	PPTC	PPTC_DJVXMH8Y	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PPTC_P0053	PPTC	PPTC_EGZTP80O	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PPTC_P0047	PPTC	PPTC_GDKVO2AN	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PPTC_P0197	PPTC	PPTC_GRHEJMRI	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PPTC_P0082	PPTC	PPTC_HDGGBVIL	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PPTC_P0203	PPTC	PPTC_HKMXTQZY	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PPTC_P0067	PPTC	PPTC_HSR1JTCY	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PPTC_P0190	PPTC	PPTC_IK3RVEDP	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PPTC_P0056	PPTC	PPTC_IMRDHMSK	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PPTC_P0165	PPTC	PPTC_IW87M9YQ	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PPTC_P0020	PPTC	PPTC_JMFJSC1Y	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PPTC_P0171	PPTC	PPTC_KB5T2UVM	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PPTC_P0133	PPTC	PPTC_KC0XYBEM	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PPTC_P0054	PPTC	PPTC_KDDSFOMR	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PPTC_P0063	PPTC	PPTC_LOUMEHPY	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PPTC_P0072	PPTC	PPTC_LQ6Y7A1M	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PPTC_P0088	PPTC	PPTC_MJCGYUSF	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PPTC_P0110	PPTC	PPTC_MW31BSHL	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PPTC_P0241	PPTC	PPTC_N7FNZTJW	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PPTC_P0068	PPTC	PPTC_NEVTLBQX	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PPTC_P0141	PPTC	PPTC_OAAXTZSW	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PPTC_P0081	PPTC	PPTC_OPN43SQN	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PPTC_P0076	PPTC	PPTC_PA8ZOTZO	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PPTC_P0164	PPTC	PPTC_PWS4VOOF	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PPTC_P0113	PPTC	PPTC_QEEFX28F	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PPTC_P0115	PPTC	PPTC_R9NRW0SB	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PPTC_P0223	PPTC	PPTC_RKVE3BVH	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PPTC_P0105	PPTC	PPTC_RMDVWORM	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PPTC_P0075	PPTC	PPTC_SL7X6FA8	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PPTC_P0049	PPTC	PPTC_SPCD6MEM	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PPTC_P0239	PPTC	PPTC_SPSAPLY7	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PPTC_P0240	PPTC	PPTC_T9PZ1IEB	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PPTC_P0060	PPTC	PPTC_TVALFRGF	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PPTC_P0071	PPTC	PPTC_UKKD06QF	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PPTC_P0048	PPTC	PPTC_VGGB3IXB	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PPTC_P0061	PPTC	PPTC_VID4Q7JK	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PPTC_P0005	PPTC	PPTC_VPO2GVMT	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PPTC_P0086	PPTC	PPTC_VVIZKDPE	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PPTC_P0170	PPTC	PPTC_WB6OSRXV	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PPTC_P0238	PPTC	PPTC_WRA8P69M	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PPTC_P0045	PPTC	PPTC_WUKQBC96	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PPTC_P0030	PPTC	PPTC_XFEQHDGT	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PPTC_P0080	PPTC	PPTC_XI4JM8IG	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PPTC_P0021	PPTC	PPTC_XMKBPMCK	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PPTC_P0143	PPTC	PPTC_XTIO37FZ	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PPTC_P0135	PPTC	PPTC_Y5CIZ6MP	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PPTC_P0175	PPTC	PPTC_YC6U3SFY	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PPTC_P0087	PPTC	PPTC_Z6FKX3MA	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PPTC_P0066	PPTC	PPTC_Z83IPQ2P	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PPTC_P0007	PPTC	PPTC_ZAURZYQU	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PPTC_P0028	PPTC	PPTC_ZCUNDF78	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PPTC_P0167	PPTC	PPTC_ZFRSXHVQ	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PPTC_P0173	PPTC	PPTC_ZHNIEDVS	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PPTC_P0100	PPTC	PPTC_ZJ1S3BGD	NA	participant removed
+independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PPTC_P0046	PPTC	PPTC_ZLMSKRB5	NA	participant removed
 independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PAPSPG	TARGET	TARGET-10-PAPSPG-04A-01R	TARGET-10-PAPSPG-04A-02R	RNA library
 independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	PASFXA	TARGET	TARGET-10-PASFXA-04A-01R	TARGET-10-PASFXA-04A-02R	RNA library
 independent-specimens.rnaseqpanel.relapse.eachcohort.tsv	AACA	TCGA	TCGA-DD-AACA-02B-11R-A41C-07	TCGA-DD-AACA-02A-11R-A41C-07	tie-break
