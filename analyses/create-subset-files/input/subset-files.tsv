@@ -23,4 +23,4 @@ fusion_summary_ewings_foi.tsv	Kids_First_Biospecimen_ID	FALSE
 fusion_summary_lgg_hgg_foi.tsv	Kids_First_Biospecimen_ID	FALSE			
 biospecimen_id_to_bed_map.tsv	Kids_First_Biospecimen_ID	FALSE			
 gene-expression-rsem-tpm-collapsed.rds	wide	TRUE	gene-expression-rsem-tpm-collapsed		
-independent-specimens.*.tsv	Kids_First_Biospecimen_ID	FALSE			every list of the release; the methyl lists are subset to the testing arrays
+independent-specimens.tsv.gz	Kids_First_Biospecimen_ID	FALSE			the independent-specimen table (every list); the methyl lists are subset to the testing arrays

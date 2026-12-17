@@ -25,11 +25,12 @@ RELEASE=${OPENPEDCAN_RELEASE:-v15a}
 cd "$(dirname "${BASH_SOURCE[0]}")/.."
 BASEDIR="$(pwd)"
 
-# v15: v15/parquet/ with md5sum-parquet.txt; testing and later releases: the
-# release folder and its md5sum.txt
+# v15 and the old testing release: <release>/parquet/ with md5sum-parquet.txt
+# (as opc_url() in scripts/utils/opc-data.R); v15a and later, and testing/<release>:
+# the release folder and its md5sum.txt
 case "$RELEASE" in
-  v15) SUB="parquet/"; MD5_FILE="md5sum-parquet.txt" ;;
-  *)   SUB="";         MD5_FILE="md5sum.txt" ;;
+  v15|testing) SUB="parquet/"; MD5_FILE="md5sum-parquet.txt" ;;
+  *)           SUB="";         MD5_FILE="md5sum.txt" ;;
 esac
 REMOTE="$URL/$RELEASE/$SUB"
 PARQUET_DIR="$BASEDIR/data/$RELEASE/${SUB%/}"
@@ -40,7 +41,12 @@ mkdir -p "$PARQUET_DIR" "$BASEDIR/data/parquet"
 curl -fsS --retry 3 "$REMOTE$MD5_FILE" -o "$PARQUET_DIR/$MD5_FILE"
 curl -fsS --retry 3 "$REMOTE""manifest.tsv" -o "$PARQUET_DIR/manifest.tsv"
 
-ALL_FILES=(`tr -s ' ' < "$PARQUET_DIR/$MD5_FILE" | cut -d ' ' -f 2 | grep '\.parquet$'`)
+ALL_FILES=(`tr -s ' ' < "$PARQUET_DIR/$MD5_FILE" | cut -d ' ' -f 2 | grep '\.parquet$' || true`)
+if [ "${#ALL_FILES[@]}" -eq 0 ]
+then
+  echo "No parquet files listed in $REMOTE$MD5_FILE for $RELEASE" >&2
+  exit 1
+fi
 
 if [ "$#" -gt 0 ]
 then

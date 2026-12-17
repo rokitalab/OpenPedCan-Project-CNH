@@ -20,18 +20,20 @@
 #   2. DGD double registration (#18): ET_DRG8ESCE has one fusion panel aliquot
 #      (ET_DRG8ESCE_DGD_FUSIP_64) registered under two participants, PT_BZ0KR7Q1
 #      (no sex, race or ethnicity) and PT_P6GA1ZBD. The PT_BZ0KR7Q1 row
-#      (BS_NC976TBP, no data in any release file) is dropped, from histologies, from
-#      the independent-specimen lists that have it and from the fusion-of-interest
-#      summaries (an all-zero row there). Three other DGD samples have
+#      (BS_NC976TBP, no data in any release file) is dropped, from histologies and
+#      from the fusion-of-interest summaries (an all-zero row there). Three other DGD samples have
 #      two fusion panel rows with different run numbers (repeat runs of one
 #      participant); they are kept.
 #
-# The independent-specimen lists and fusion-of-interest summaries of v15 are written
-# to data/v15a/ as well (the same files, without the dropped biospecimen).
+# The fusion-of-interest summaries of v15 are written to data/v15a/ as well (the
+# same files, without the dropped biospecimen). The independent-specimen lists are
+# not copied: analyses/independent-samples makes them from the v15a histologies
+# (independent-specimens.tsv.gz), so the relabelled panel tumors are picked as
+# Targeted Sequencing.
 #
 # Output: data/v15a/histologies-base.tsv, data/v15a/histologies.tsv, the
-# independent-specimen lists and data/v15a/histologies-v15a-changes.tsv (one row per
-# change, for the release notes).
+# fusion-of-interest summaries and data/v15a/histologies-v15a-changes.tsv (one row
+# per change, for the release notes).
 #
 # Usage: Rscript scripts/v15a-histologies.R
 ################################################################################
@@ -64,7 +66,10 @@ edit_field <- function(lines, column, ids, old, value) {
   id_col <- match("Kids_First_Biospecimen_ID", header)
   col <- match(column, header)
   stopifnot(!is.na(id_col), !is.na(col))
-  fields <- strsplit(lines[-1], "\t", fixed = TRUE)
+  # str_split() keeps a trailing empty field (strsplit() would drop it and write
+  # the row back one tab short)
+  fields <- str_split(lines[-1], fixed("\t"))
+  stopifnot(all(lengths(fields) == length(header)))
   row_ids <- vapply(fields, `[`, "", id_col)
   hit <- which(row_ids %in% ids)
   if (length(hit) != length(ids)) stop("Not all IDs are in the file: ", length(hit), " of ", length(ids))
@@ -124,9 +129,8 @@ for (file in c("histologies-base.tsv", "histologies.tsv")) {
           drop_id, " dropped")
 }
 
-# the independent-specimen lists and fusion-of-interest summaries, without the
-# dropped biospecimen
-for (file in list.files(in_dir, pattern = "^(independent-specimens\\..*|fusion_summary_.*_foi)\\.tsv$")) {
+# the fusion-of-interest summaries, without the dropped biospecimen
+for (file in list.files(in_dir, pattern = "^fusion_summary_.*_foi\\.tsv$")) {
   lines <- read_lines(file.path(in_dir, file))
   dropped <- drop_rows(lines, drop_id)
   writeLines(dropped$lines, file.path(out_dir, file), sep = "\n", useBytes = TRUE)

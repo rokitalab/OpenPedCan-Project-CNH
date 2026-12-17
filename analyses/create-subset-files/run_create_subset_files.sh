@@ -28,5 +28,6 @@ Rscript --vanilla 01-select-samples.R --release "$RELEASE" --fallback "$FALLBACK
 Rscript --vanilla 02-subset-files.R --release "$RELEASE" --fallback "$FALLBACK" \
   --output_dir "$OUTPUT_DIR"
 
-# Upload to the testing release (the user uploads; check the file list first):
-# aws s3 sync data/testing/v15a s3://bti-openaccess-us-east-1-prd-opc/testing/v15a --profile cnh
+# Upload to the testing release (the user uploads; check the file list with
+# --dryrun first, then run again without it). Use your own AWS profile.
+# aws s3 sync data/testing/v15a s3://bti-openaccess-us-east-1-prd-opc/testing/v15a --dryrun --profile <profile>

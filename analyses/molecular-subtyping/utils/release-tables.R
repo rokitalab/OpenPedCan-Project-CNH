@@ -6,7 +6,7 @@
 #' turns this off), else from the release TSV in data/. The beta values
 #' (methyl-beta-values, 15 GB) are not read remotely: steps 00, 08, 10 and 11 need most
 #' of the file, so they use data/parquet/ (the CI jobs use the small testing copy).
-source(file.path(module_dir, "..", "..", "scripts", "utils", "opc-data.R"))
+source(file.path(rprojroot::find_root(rprojroot::has_dir(".git")), "scripts", "utils", "opc-data.R"))
 remote_enabled <- opc_remote_enabled
 remote_parquet_url <- function(name) opc_url(name)
 remote_available <- opc_remote_available

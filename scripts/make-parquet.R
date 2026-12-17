@@ -336,7 +336,14 @@ manifest_df <- write_manifest()
 # the md5 lines, so the folder is not mistaken for a finished one
 mismatch <- manifest_df[!manifest_df$row_count_matches %in% TRUE, ]
 if (nrow(mismatch) > 0) {
-  if (legacy) unlink(md5_file)
+  if (legacy) {
+    unlink(md5_file)
+  } else if (file.exists(md5_file)) {
+    # remove the md5 lines of the mismatched tables, so no stale md5 is listed
+    md5_keep <- readLines(md5_file)
+    md5_keep <- md5_keep[!sub("^\\S+\\s+", "", md5_keep) %in% paste0(mismatch$table, ".parquet")]
+    writeLines(md5_keep, md5_file)
+  }
   dbDisconnect(con, shutdown = TRUE)
   stop("Row counts differ from the source for: ",
        paste(sprintf("%s (%s parquet vs %s source rows)", mismatch$table,

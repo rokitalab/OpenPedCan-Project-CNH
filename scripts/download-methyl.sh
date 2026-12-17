@@ -37,7 +37,16 @@ cd -
 # RDS, the probe annotation and the EPIC manifest). From v15a there is no such list: the
 # annotation and manifest are reference files (bucket reference/) and the matrices are
 # parquet tables of the release (downloaded at the end).
-if curl -fsS --retry 3 $URL/$RELEASE/methyl-md5sum.txt -o $BASEDIR/data/$RELEASE/methyl-md5sum.txt 2>/dev/null
+# Only a 403 or 404 (the file is not in the release) takes the v15a branch; any
+# other failure (network, 5xx) stops the script.
+METHYL_MD5_STATUS=$(curl -sS --retry 3 -o $BASEDIR/data/$RELEASE/methyl-md5sum.txt \
+  -w '%{http_code}' $URL/$RELEASE/methyl-md5sum.txt) || {
+  echo "Could not reach $URL/$RELEASE/methyl-md5sum.txt" >&2; exit 1; }
+case "$METHYL_MD5_STATUS" in
+  200|403|404) ;;
+  *) echo "methyl-md5sum.txt: HTTP $METHYL_MD5_STATUS from $URL/$RELEASE" >&2; exit 1 ;;
+esac
+if [ "$METHYL_MD5_STATUS" = "200" ]
 then
   FILES=(`tr -s ' ' < $BASEDIR/data/$RELEASE/methyl-md5sum.txt | cut -d ' ' -f 2` release-notes.md)
   for file in "${FILES[@]}"

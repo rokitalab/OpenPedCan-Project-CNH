@@ -295,8 +295,19 @@ methyl_pick <- bind_rows(
 )
 
 # top up each array type, from the independent-specimen methyl lists first
-methyl_lists <- list.files(dirs, pattern = "^independent-specimens\\.methyl\\..*\\.tsv$", full.names = TRUE)
-independent_arrays <- unique(unlist(map(methyl_lists, ~ read_tsv(.x, col_types = cols(.default = "c"))$Kids_First_Biospecimen_ID)))
+# (the table of the release, independent-specimens.tsv.gz, or the per-list files of
+# v15 and earlier)
+independent_table <- file.path(dirs, "independent-specimens.tsv.gz")
+independent_table <- independent_table[file.exists(independent_table)][1]
+if (!is.na(independent_table)) {
+  independent_arrays <- read_tsv(independent_table, col_types = cols(.default = "c")) %>%
+    filter(data_type == "methyl") %>%
+    pull(Kids_First_Biospecimen_ID) %>%
+    unique()
+} else {
+  methyl_lists <- list.files(dirs, pattern = "^independent-specimens\\.methyl\\..*\\.tsv$", full.names = TRUE)
+  independent_arrays <- unique(unlist(map(methyl_lists, ~ read_tsv(.x, col_types = cols(.default = "c"))$Kids_First_Biospecimen_ID)))
+}
 for (type in unique(array_types$array_type)) {
   of_type <- array_types$Kids_First_Biospecimen_ID[array_types$array_type == type]
   have <- intersect(unique(methyl_pick$Kids_First_Biospecimen_ID), of_type)
