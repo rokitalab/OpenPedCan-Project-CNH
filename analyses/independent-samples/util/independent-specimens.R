@@ -34,12 +34,12 @@ tie_break <- function(biospecimen_id, salt = "opc-independent-specimens") {
          algo = "md5", serialize = FALSE, USE.NAMES = FALSE)
 }
 
-# Tumor specimens that can be picked: no cell lines or PDX, no metastatic
+# Tumor specimens that can be picked: no cell lines or patient-derived xenografts, no metastatic
 # secondary tumors
 eligible_tumors <- function(histology_df) {
   histology_df %>%
     dplyr::filter(sample_type == "Tumor",
-                  !composition %in% c("Derived Cell Line", "PDX"),
+                  !composition %in% c("Derived Cell Line", "PDX", "Patient Derived Xenograft"),
                   !grepl("Metastatic secondary tumors", pathology_diagnosis,
                          fixed = TRUE)) %>%
     dplyr::mutate(tie = tie_break(Kids_First_Biospecimen_ID))
