@@ -61,6 +61,7 @@ The rows are the probes the subtyping reads: the G-CIMP probes (`analyses/molecu
 - Files with a parquet table get a parquet copy too, cut with the same filter; the TSV and the parquet copy must have the same number of rows, or the run stops.
 - The expression matrix is written as parquet only (no RDS, as in the release), so the CI jobs read it through `scripts/utils/opc-data.R` as they do on a release.
 
-Copied whole: `histologies.tsv`, `histologies-base.tsv`, the bed files, `efo-mondo-map.tsv`, `cnv-consensus-gistic.zip` and the release notes.
+Copied whole: `histologies.tsv`, `histologies-base.tsv`, `efo-mondo-map.tsv`, `cnv-consensus-gistic.zip` and the release notes.
+The bed files are not in the testing release: from v15a they are in the bucket `reference/` folder, and `scripts/download-general-testing-files.sh` fetches them from there (`fetch_beds` in `scripts/reference-files.sh`).
 
 Not in the testing release, since no CI job reads them: proteomics, miRNA, isoform, rMATS, TCGA and GTEx matrices, expected counts, M values and methylation copy number, the FOI summaries for embryonal tumors and ependymoma, `cnv-consensus-gistic-only.seg.gz`, the UBERON and gene mapping files. To add a file, add a line to `input/subset-files.tsv` (or to the copied files in `02-subset-files.R`).

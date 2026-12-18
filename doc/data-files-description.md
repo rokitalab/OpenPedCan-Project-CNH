@@ -23,7 +23,7 @@ From v15a the matrices are released as parquet tables only (`<table>.parquet` in
 |`efo-mondo-map.tsv` | Reference mapping file | Manual collation | Mapping of EFO and MONDO codes to cancer groups
 |`efo-mondo-map-prefill.tsv` | Modified reference mapping file | Analysis file generated in `molecular-subtyping-integrate` | Mapping of EFO and MONDO codes to cancer groups
 |`ensg-hugo-pmtl-mapping.tsv` | Reference mapping file | Manual curation of PMTLv1.1 by FNL; RNA-Seq pipeline GTF mapping | File which maps Hugo Symbols to ENSEMBL gene IDs an each ENSG to the RMTL curated by FNL
-|`*.bed` | Reference file | Manual collation | Bed files used for variant calling and are used for tmb calculation
+|`*.bed` | Reference file | Manual collation | Bed files used for variant calling and are used for tmb calculation. From v15a they are in the bucket `reference/` folder, not in the release; the download scripts fetch them into `data/`
 |`uberon-map-gtex-group.tsv` | Reference mapping file | Manual collation | Mapping of UBERON codes to tissue types in GTEx broad groups
 |`uberon-map-gtex-subgroup.tsv` | Reference mapping file | Manual collation | Mapping of UBERON codes to tissue types in GTEx subgroups
 |`methyl-beta-values.parquet` | Processed data file | methylation beta values | Methylation beta values

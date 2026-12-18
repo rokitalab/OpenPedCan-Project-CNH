@@ -23,6 +23,7 @@
         - `fusion-annoFuse.tsv.gz`: 1,522 rows in 669 groups that repeated a fusion call once per gene annotation are each collapsed to one row with the annotation terms joined (248,629 -> 247,776 rows; [#19](https://github.com/rokitalab/OpenPedCan-Project-CNH/issues/19)). Re-annotation with a current gene list is planned for v16 ([#204](https://github.com/rokitalab/OpenPedCan-Project-CNH/issues/204)).
         - `fusion-putative-oncogenic.tsv`: fusion filtering rerun on the fixed annoFuse file and the current histologies (81,348 -> 77,912 rows). The v15 file still had rows of 1,342 samples no longer in the histologies.
     - TMB (`snv-mutation-tmb-all.tsv`, `snv-mutation-tmb-coding.tsv`): the current results (4,498 and 4,495 tumors; v15 shipped 4,148 and 4,145 from before the 2024-03 fix), with the Mioncoseq panel tumors labelled `Targeted Sequencing`.
+    - Bed files: the 20 target and calling-region beds are in the bucket `reference/` folder (with the genome, GENCODE and cytobands, listed in `reference/md5sum.txt`), not in the release folder, as they are the same for every release. `download-data.sh` and the testing download fetch them into `data/` (`fetch_beds` in `scripts/reference-files.sh`), so modules read them where they did. `biospecimen_id_to_bed_map.tsv`, which changes with the samples, stays in the release.
     - Independent specimens: one table, `independent-specimens.tsv.gz`, replaces the 33 `independent-specimens.*.tsv` lists ([#206](https://github.com/rokitalab/OpenPedCan-Project-CNH/pull/206)). It is made from the v15a histologies, so the relabelled panel tumors are no longer picked as WXS. Read a list with `opc_independent()` (`scripts/utils/opc-independent.R`).
     - Files changed:
         - `histologies-base.tsv`, `histologies.tsv`
@@ -39,22 +40,11 @@
         - `splice-events-rmats.tsv.gz` (parquet only)
         - the 33 `independent-specimens.*.tsv` lists (now `independent-specimens.tsv.gz`)
         - `fusion_summary_{embryonal,ependymoma,ewings,lgg_hgg}_foi.tsv` (no active module reads them)
-        - beds mapped to no sample and read by no module: `WGS.hg38.lancet.300bp_padded.bed`, `WGS.hg38.lancet.unpadded.bed`, `WGS.hg38.vardict.100bp_padded.bed`, `intersect_cds_lancet_strelka_mutect_WGS.bed`, `intersect_strelka_mutect_WGS.bed`, `20038D-17Q6-01.regions.100bp_padded.bed`, `truseq-exome-targeted-regions-manifest-v1-2_hg38_100.bed`
+        - the 20 bed files, moved to the bucket `reference/` folder (see above)
+        - beds mapped to no sample and read by no module (not in `reference/` either): `WGS.hg38.lancet.300bp_padded.bed`, `WGS.hg38.lancet.unpadded.bed`, `WGS.hg38.vardict.100bp_padded.bed`, `intersect_cds_lancet_strelka_mutect_WGS.bed`, `intersect_strelka_mutect_WGS.bed`, `20038D-17Q6-01.regions.100bp_padded.bed`, `truseq-exome-targeted-regions-manifest-v1-2_hg38_100.bed`
 
 ```
 v15a
-├── S0274956_Padded_HG38.merged.bed
-├── S02972011_Covered_hg38_100.bed
-├── S04380110_Regions_hg38_100.bed
-├── S07604715_100bp_Padded.bed
-├── SeqCap_EZ_Exome_v2_Padded_HG38.merged.bed
-├── StrexomeLite_hg38_liftover_100bp_padded.bed
-├── Strexome_targets_intersect_sorted_padded100.GRCh38.bed
-├── TARGET_AML_NBL_WT_SeqVal79_attempt06_AllTracks_HG38_bed_expanded100.bed
-├── WGS.hg38.mutect2.vardict.unpadded.bed
-├── WGS.hg38.strelka2.unpadded.bed
-├── agilent-v4-targets-ucsc.100bp_padded.bed
-├── ashion_exome_v2_targets_hg38_padded100.bed
 ├── biospecimen_id_to_bed_map.tsv
 ├── cnv-cnvkit.seg.gz
 ├── cnv-consensus-gistic-only.seg.gz
@@ -97,7 +87,6 @@ v15a
 ├── gene-expression-rsem-tpm-collapsed.parquet
 ├── gtex-gene-counts-rsem-expected_count-collapsed.parquet
 ├── gtex-gene-expression-rsem-tpm-collapsed.parquet
-├── hg38_strelka.bed
 ├── histologies-base.tsv
 ├── histologies-v15a-changes.tsv
 ├── histologies.tsv
@@ -112,11 +101,6 @@ v15a
 ├── methyl-cn-values.parquet
 ├── methyl-m-values.parquet
 ├── mirna-expression-counts.parquet
-├── nexterarapidcapture_exome_targetedregions_v1.2_hg38_100.bed
-├── onco1500-v2-targets-ucsc.100bp_padded.bed
-├── onco1500-v4-targets-ucsc.100bp_padded.bed
-├── onco1500-v6-targets-ucsc.100bp_padded.bed
-├── onco1500-v6a-targets-ucsc.100bp_padded.bed
 ├── release-notes.md
 ├── rna-dna-qc-stats.tsv
 ├── rna-isoform-expression-rsem-tpm.parquet
@@ -133,8 +117,6 @@ v15a
 ├── tcga-gene-expression-rsem-tpm-collapsed.parquet
 ├── uberon-map-gtex-group.tsv
 ├── uberon-map-gtex-subgroup.tsv
-├── wgs_canonical_calling_regions.hg38.bed
-└── xgen-exome-research-panel-targets_hg38_ucsc_liftover.100bp_padded.sort.merged.bed
 ```
 
 ## previous release

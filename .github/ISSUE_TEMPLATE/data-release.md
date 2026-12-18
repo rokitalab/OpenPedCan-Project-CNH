@@ -61,28 +61,9 @@ assignees: ''
 [**Parquet tables**]
 - [ ] the `*.parquet` tables of `scripts/make-parquet.R` (the matrices are parquet only), and `manifest.tsv`
 
-[**Bed files and sample mapping**]
-- [ ] agilent-v4-targets-ucsc.100bp_padded.bed
-- [ ] ashion_exome_v2_targets_hg38_padded100.bed
+[**Bed file sample mapping**]
 - [ ] biospecimen_id_to_bed_map.tsv
-- [ ] hg38_strelka.bed
-- [ ] nexterarapidcapture_exome_targetedregions_v1.2_hg38_100.bed
-- [ ] onco1500-v2-targets-ucsc.100bp_padded.bed
-- [ ] onco1500-v4-targets-ucsc.100bp_padded.bed
-- [ ] onco1500-v6-targets-ucsc.100bp_padded.bed
-- [ ] onco1500-v6a-targets-ucsc.100bp_padded.bed
-- [ ] S0274956_Padded_HG38.merged.bed
-- [ ] S02972011_Covered_hg38_100.bed
-- [ ] S04380110_Regions_hg38_100.bed
-- [ ] S07604715_100bp_Padded.bed
-- [ ] SeqCap_EZ_Exome_v2_Padded_HG38.merged.bed
-- [ ] Strexome_targets_intersect_sorted_padded100.GRCh38.bed
-- [ ] StrexomeLite_hg38_liftover_100bp_padded.bed
-- [ ] TARGET_AML_NBL_WT_SeqVal79_attempt06_AllTracks_HG38_bed_expanded100.bed
-- [ ] WGS.hg38.mutect2.vardict.unpadded.bed
-- [ ] WGS.hg38.strelka2.unpadded.bed
-- [ ] wgs_canonical_calling_regions.hg38.bed
-- [ ] xgen-exome-research-panel-targets_hg38_ucsc_liftover.100bp_padded.sort.merged.bed
+- [ ] new bed files only: upload to the bucket `reference/` folder and add them to `reference/md5sum.txt` (the beds are not in the release folders from v15a; `fetch_beds` in `scripts/reference-files.sh` fetches every bed that list names)
 
 [**File descriptions and notes**]
 - [ ] data-files-description.md

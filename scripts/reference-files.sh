@@ -3,7 +3,7 @@
 #
 # Reference files that are the same for every release: the GENCODE annotations, the
 # reference genome, the hg19 to hg38 liftover chain, the hg38 UCSC cytobands and the
-# methylation probe annotation and EPIC manifest. They come from the data bucket
+# methylation probe annotation and EPIC manifest, and (from v15a) the bed files. They come from the data bucket
 # (reference/ next to the releases), so that the jobs do not depend on an outside server
 # (the EBI ftp server refuses connections now and then and failed whole CI jobs), and from
 # the public server (EBI, UCSC) only when the bucket does not have the file. A file that is
@@ -91,4 +91,18 @@ fetch_methyl_annotations() {
 # hg38.cytoBand.txt.gz (UCSC does not version the file; the bucket md5 pins the copy)
 fetch_cytoband() {
   fetch_reference "$1" hg38.cytoBand.txt.gz "$UCSC_CYTOBAND"
+}
+
+# fetch_beds <directory>: the target and calling-region bed files (biospecimen_id_to_bed_map.tsv
+# of the release names the one for each sample). From v15a they are in the bucket reference/
+# folder, not in each release: every *.bed that reference/md5sum.txt lists, the v15 release
+# copy as the fallback.
+fetch_beds() {
+  local bed data_url=${OPENPEDCAN_URL:-https://s3.amazonaws.com/bti-openaccess-us-east-1-prd-opc} beds
+  beds=$(curl --retry 3 --retry-delay 5 --retry-connrefused -fsS "$REFERENCE_URL/md5sum.txt" \
+           | tr -s ' ' | cut -d ' ' -f 2 | grep '\.bed$') || {
+    echo "No bed files listed in $REFERENCE_URL/md5sum.txt" >&2; return 1; }
+  for bed in $beds; do
+    fetch_reference "$1" "$bed" "$data_url/v15/$bed" || return 1
+  done
 }

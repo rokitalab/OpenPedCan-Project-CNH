@@ -11,8 +11,8 @@
 #   - methyl-beta-values.parquet: the selected arrays, and the probes the molecular
 #     subtyping reads (the G-CIMP probes of 08-score-gcimp.R and the 20,000 most
 #     variable probes of the medulloblastoma arrays, for 10-plot-mb-methylation.R)
-#   - files copied whole: histologies, beds, efo-mondo-map.tsv, the GISTIC zip and
-#     the release notes
+#   - files copied whole: histologies, efo-mondo-map.tsv, the GISTIC zip and the
+#     release notes (no beds: they are in the bucket reference/ folder from v15a)
 #   - md5sum.txt (every file but the release notes) and manifest.tsv (parquet tables)
 # From v15a the testing release has the layout of a release: parquet files sit next
 # to the other files and are listed in md5sum.txt.
@@ -188,12 +188,9 @@ message(sprintf("Files subset in %.0f s", as.numeric(difftime(Sys.time(), starte
 message("Copying files")
 whole <- c("histologies.tsv", "histologies-base.tsv", "efo-mondo-map.tsv",
            "cnv-consensus-gistic.zip", "release-notes.md")
-# the beds of the release folder only (a fallback release may still have beds
-# the release dropped); the fallback's only when the release folder has none
-beds <- list.files(dirs[1], pattern = "\\.bed$")
-if (length(beds) == 0) beds <- unique(unlist(map(dirs[-1], ~ list.files(.x, pattern = "\\.bed$"))))
-beds <- sort(beds)
-for (f in c(whole, beds)) file.copy(resolve_file(f, dirs), file.path(out_dir, f))
+# no beds: from v15a they are in the bucket reference/ folder, which the testing
+# download fetches them from too (scripts/reference-files.sh, fetch_beds)
+for (f in whole) file.copy(resolve_file(f, dirs), file.path(out_dir, f))
 
 #### md5sum.txt and manifest.tsv -------------------------------------------------
 

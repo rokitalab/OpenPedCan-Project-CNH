@@ -23,10 +23,11 @@ do
   curl --create-dirs $URL/$RELEASE/$file -o data/$RELEASE/$file -z data/$RELEASE/$file
 done
 
-# GENCODE annotations and the reference genome: from the data bucket (reference/), else from
-# EBI; not downloaded again when in data/ (see scripts/reference-files.sh)
+# GENCODE annotations, the reference genome and the bed files: from the data bucket (reference/),
+# else from EBI (the beds: from v15); not downloaded again when in data/ (see scripts/reference-files.sh)
 source "$(dirname "${BASH_SOURCE[0]}")/reference-files.sh"
 fetch_gencode_files data genome
+fetch_beds data
 
 # Check the md5s for everything we downloaded
 (cd data/$RELEASE && md5sum -c md5sum.txt)
