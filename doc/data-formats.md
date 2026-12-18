@@ -32,10 +32,10 @@ The _copy number_ annotated in the CNVkit SEG file is annotated with respect to 
 ### Gene Expression Data
 
 Gene expression estimates from the [applied software packages](https://alexslemonade.github.io/OpenPBTA-manuscript/#gene-expression-abundance-estimation) are provided as a feature (e.g., gene or transcript) by sample matrix.
-Gene expression are available in multiple forms in the following files:
+Gene expression are available in multiple forms in the following parquet tables (from v15a the matrices are released as parquet only):
 
-* `gene-counts-rsem-expected_count.rds`
-* `gene-expression-rsem-tpm.rds`
+* `gene-counts-rsem-expected_count-collapsed.parquet`
+* `gene-expression-rsem-tpm-collapsed.parquet`
 
 See [the data description file](data-description.md) for more information about the individual gene expression files.
 
@@ -46,7 +46,8 @@ If your analysis requires de-duplicated gene symbols as row names, please use th
 
 RNA splice events rmats file generated from the [established pipeline](https://github.com/d3b-center/pbta-splicing/blob/main/workflows/rmats_wf.cwl) is provided as:
 
-  * `splice-events-rmats.tsv.gz`
+* `splice-events-rmats.parquet` (parquet only from v15a)
+
 
 ### Derived Fusion Files
 
@@ -56,10 +57,6 @@ The filtered and prioritized fusion and downstream files are a product of the [`
 
 Binary matrices for the presence of tumor-specific fusions across all RNA biospecimens are the product of [`fusion-summary`](https://github.com/PediatricOpenTargets/OpenPedCan-analysis/tree/dev/analyses/fusion-summary).
 
-  * `fusion_summary_embryonal_foi.tsv` contains a binary matrix that denotes the presence or absence of a recurrent embryonal tumor fusions of interest per individual RNA-seq specimen.
-  * `fusion_summary_ependymoma_foi.tsv` contains a binary matrix that denotes the presence or absence of a recurrent ependymal tumor fusions of interest per individual RNA-seq specimen.
-  * `fusion_summary_ewings_foi.tsv` contains a binary matrix that denotes the presence or absence of a recurrent Ewing's sarcoma tumor fusions of interest per individual RNA-seq specimen.
-  * `fusion_summary_lgat_foi.tsv` contains a binary matrix that denotes the presence or absence of a recurrent LGAT tumor fusions of interest per individual RNA-seq specimen.
 
 
 ### Structural Variant Data
@@ -92,57 +89,7 @@ Whole cell proteomic and phosphorylation proteomic data from `project HOPE` and 
 
 ### Independent Sample Lists
 
-[Independent sample list](https://github.com/PediatricOpenTargets/OpenPedCan-analysis/tree/dev/analyses/independent-samples) are released as tab separated values in the following files. 
-`wgswxspanel` indicates it includes all experimental strategies for DNA sequencing, `rnaseqpanel` indicates it includes all experimental strategies for RNA sequencing.
-`eachcohort` indicates the selection is cohort-based. 
-Additionally, `.prefer.wxs` (or `.prefer.wgs`) indicates WXS (or WGS) samples were preferentially select when both WGS and WXS are available for a particular participant. 
-
-* `independent-specimens.methyl.primary-plus.tsv`
-* `independent-specimens.methyl.primary.tsv`
-* `independent-specimens.methyl.relapse.tsv`
-* `independent-specimens.rnaseq.primary-plus-pre-release.tsv`
-* `independent-specimens.rnaseq.primary-pre-release.tsv`
-* `independent-specimens.rnaseq.primary.eachcohort.tsv`
-* `independent-specimens.rnaseq.primary.tsv`
-* `independent-specimens.rnaseq.relapse-pre-release.tsv`
-* `independent-specimens.rnaseq.relapse.eachcohort.tsv`
-* `independent-specimens.rnaseq.relapse.tsv`
-* `independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv`
-* `independent-specimens.rnaseqpanel.primary-plus.pre-release.tsv`
-* `independent-specimens.rnaseqpanel.primary-plus.tsv`
-* `independent-specimens.rnaseqpanel.primary.eachcohort.tsv`
-* `independent-specimens.rnaseqpanel.primary.pre-release.tsv`
-* `independent-specimens.rnaseqpanel.primary.tsv`
-* `independent-specimens.rnaseqpanel.relapse.eachcohort.tsv`
-* `independent-specimens.rnaseqpanel.relapse.pre-release.tsv`
-* `independent-specimens.rnaseqpanel.relapse.tsv`
-* `independent-specimens.wgs.primary-plus.eachcohort.tsv`
-* `independent-specimens.wgs.primary-plus.tsv`
-* `independent-specimens.wgs.primary.eachcohort.tsv`
-* `independent-specimens.wgs.primary.tsv`
-* `independent-specimens.wgs.relapse.eachcohort.tsv`
-* `independent-specimens.wgs.relapse.tsv`
-* `independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wgs.tsv`
-* `independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wxs.tsv`
-* `independent-specimens.wgswxspanel.primary-plus.prefer.wgs.tsv`
-* `independent-specimens.wgswxspanel.primary-plus.prefer.wxs.tsv`
-* `independent-specimens.wgswxspanel.primary.eachcohort.prefer.wgs.tsv`
-* `independent-specimens.wgswxspanel.primary.eachcohort.prefer.wxs.tsv`
-* `independent-specimens.wgswxspanel.primary.eachcohort.tsv`
-* `independent-specimens.wgswxspanel.primary.prefer.wgs.tsv`
-* `independent-specimens.wgswxspanel.primary.prefer.wxs.tsv`
-* `independent-specimens.wgswxspanel.primary.tsv`
-* `independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wgs.tsv`
-* `independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wxs.tsv`
-* `independent-specimens.wgswxspanel.relapse.eachcohort.tsv`
-* `independent-specimens.wgswxspanel.relapse.prefer.wgs.tsv`
-* `independent-specimens.wgswxspanel.relapse.prefer.wxs.tsv`
-* `independent-specimens.wgswxspanel.relapse.tsv`
-
-## Analysis Files
-
-Analysis files are created by a script in `analyses/*`. 
-They can be viewed as _derivatives_ of Processed data files.
+[Independent specimen lists](https://github.com/rokitalab/OpenPedCan-Project-CNH/tree/dev/analyses/independent-samples) are released as one table, `independent-specimens.tsv.gz`, with one row per pick. Its columns say which list a pick belongs to: `data_type` (`dna`, `rna`, `methyl`), `timepoint` (`primary`, `primary-plus`, `relapse`), `scope` (`all-cohorts`, `each-cohort`), `preference` (e.g. WGS or WXS preferred when a participant has both) and `pre_release` (the lists made from `histologies-base.tsv` for subtyping). Up to v15 each list was a separate `independent-specimens.*.tsv` file. Read a list with `opc_independent()` in [`scripts/utils/opc-independent.R`](../scripts/utils/opc-independent.R).
 
 ### Collapsed Expression Matrices
 

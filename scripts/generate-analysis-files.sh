@@ -9,7 +9,7 @@ printf "Start generating pre-release files...\n\n"
 URL="s3://d3b-openaccess-us-east-1-prd-pbta/open-targets"
 # Release folder in data/ that the files are copied to (and the parquet copies
 # written in); same variable and default as download-data.sh
-RELEASE=${OPENPEDCAN_RELEASE:-v15}
+RELEASE=${OPENPEDCAN_RELEASE:-v15a}
 
 # Set the working directory to the directory of this file
 cd "$(dirname "${BASH_SOURCE[0]}")"

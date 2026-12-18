@@ -6,7 +6,6 @@ set -o pipefail
 # Use the OpenPedCan bucket as the default.
 URL=${OPENPEDCAN_URL:-https://s3.amazonaws.com/bti-openaccess-us-east-1-prd-opc}
 RELEASE=${OPENPEDCAN_RELEASE:-v15a}
-PREVIOUS=${OPENPEDCAN_RELEASE:-v14}
 
 # Retry the downloads: one refused connection (the EBI ftp server refuses some) or a 5xx
 # from the bucket should not fail a whole CI job. -f makes HTTP errors fail instead of

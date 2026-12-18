@@ -188,7 +188,11 @@ message(sprintf("Files subset in %.0f s", as.numeric(difftime(Sys.time(), starte
 message("Copying files")
 whole <- c("histologies.tsv", "histologies-base.tsv", "efo-mondo-map.tsv",
            "cnv-consensus-gistic.zip", "release-notes.md")
-beds <- sort(unique(unlist(map(dirs, ~ list.files(.x, pattern = "\\.bed$")))))
+# the beds of the release folder only (a fallback release may still have beds
+# the release dropped); the fallback's only when the release folder has none
+beds <- list.files(dirs[1], pattern = "\\.bed$")
+if (length(beds) == 0) beds <- unique(unlist(map(dirs[-1], ~ list.files(.x, pattern = "\\.bed$"))))
+beds <- sort(beds)
 for (f in c(whole, beds)) file.copy(resolve_file(f, dirs), file.path(out_dir, f))
 
 #### md5sum.txt and manifest.tsv -------------------------------------------------

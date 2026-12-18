@@ -8,7 +8,7 @@ set -o pipefail
 
 # RELEASE: folder in data/ to subset; FALLBACK: folder for files RELEASE lacks
 RELEASE=${RELEASE:-v15a}
-FALLBACK=${FALLBACK:-v15}
+FALLBACK=${FALLBACK:-}  # none: data/v15a is a complete release
 NUM_MATCHED=${NUM_MATCHED:-15}
 OUTPUT_DIR=${OUTPUT_DIR:-data/testing/$RELEASE}
 

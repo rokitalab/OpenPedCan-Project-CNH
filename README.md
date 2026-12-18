@@ -108,18 +108,18 @@ The maintainers have set up continuous integration software via GitHub Actions t
 
 The OpenPedCan dataset includes methylation array, mRNA gene expression, miRNA gene expression, fusion, whole cell proteomics, phospho-proteomics, as well as somatic mutation, copy number, structural and variant results. Tables are released as TSV and, for the large tables, parquet; from v15a the matrices (expression, isoform, miRNA, methylation) are released as parquet only.
 
-Below is a summary of biospecimens by sequencing strategy in the v15 release (the same as v14). v15a relabels 112 Mioncoseq panel tumors from WXS to Targeted Sequencing ([opc-histologies-qc#68](https://github.com/rokitalab/opc-histologies-qc/pull/68)):
+Below is a summary of biospecimens by sequencing strategy in the v15a release. Compared with v15, v15a relabels the 117 Mioncoseq onco1500 panel tumors and their 119 matched normals from WXS to Targeted Sequencing ([opc-histologies-qc#68](https://github.com/rokitalab/opc-histologies-qc/pull/68)) and drops one double-registered DGD fusion panel sample (BS_NC976TBP, #18):
 
 | Experimental Strategy | Normal | Tumor |
 | --------------------- | ------ | ----- |
 | Methylation           | 176    | 2606  |
 | miRNA-Seq             | 0      | 262   |
-| Targeted Sequencing   | 823    | 2261  |
+| Targeted Sequencing   | 942    | 2377  |
 | Phospho-Proteomics    | 0      | 407   |
 | Whole Cell Proteomics | 0      | 407   |
 | RNA-Seq               | 18115  | 13803 |
 | WGS                   | 3491   | 2936  |
-| WXS                   | 1288   | 1320  |
+| WXS                   | 1169   | 1203  |
 
 [Here](https://github.com/rokitalab/OpenPedCan-Project-CNH/blob/dev/analyses/molecular-subtyping-integrate/results/pediatric_cancer_groups.tsv) is a detailed table of pediatric cancer groups in the current release.
 
