@@ -23,20 +23,17 @@
 #   3. DGD double registration (#18): ET_DRG8ESCE has one fusion panel aliquot
 #      (ET_DRG8ESCE_DGD_FUSIP_64) registered under two participants, PT_BZ0KR7Q1
 #      (no sex, race or ethnicity) and PT_P6GA1ZBD. The PT_BZ0KR7Q1 row
-#      (BS_NC976TBP, no data in any release file) is dropped, from histologies and
-#      from the fusion-of-interest summaries (an all-zero row there). Three other DGD samples have
+#      (BS_NC976TBP, no data in any release file) is dropped from histologies. Three other DGD samples have
 #      two fusion panel rows with different run numbers (repeat runs of one
 #      participant); they are kept.
 #
-# The fusion-of-interest summaries of v15 are written to data/v15a/ as well (the
-# same files, without the dropped biospecimen). The independent-specimen lists are
-# not copied: analyses/independent-samples makes them from the v15a histologies
+# The fusion-of-interest summaries (fusion_summary_*_foi.tsv) are not in v15a: no
+# module reads them. The independent-specimen lists are not copied: analyses/independent-samples makes them from the v15a histologies
 # (independent-specimens.tsv.gz), so the relabelled panel tumors are picked as
 # Targeted Sequencing.
 #
-# Output: data/v15a/histologies-base.tsv, data/v15a/histologies.tsv, the
-# fusion-of-interest summaries and data/v15a/histologies-v15a-changes.tsv (one row
-# per change, for the release notes).
+# Output: data/v15a/histologies-base.tsv, data/v15a/histologies.tsv and
+# data/v15a/histologies-v15a-changes.tsv (one row per change, for the release notes).
 #
 # Usage: Rscript scripts/v15a-histologies.R
 ################################################################################
@@ -159,19 +156,6 @@ for (file in c("histologies-base.tsv", "histologies.tsv")) {
           length(exome_ids), " RNA_library exome_capture -> exome capture, ",
           length(stranded_ids), " stranded -> total RNA stranded, ",
           drop_id, " dropped")
-}
-
-# the fusion-of-interest summaries, without the dropped biospecimen
-for (file in list.files(in_dir, pattern = "^fusion_summary_.*_foi\\.tsv$")) {
-  lines <- read_lines(file.path(in_dir, file))
-  dropped <- drop_rows(lines, drop_id)
-  writeLines(dropped$lines, file.path(out_dir, file), sep = "\n", useBytes = TRUE)
-  if (dropped$n > 0) {
-    changes[[file]] <- tibble(file = file, Kids_First_Biospecimen_ID = drop_id, column = "row",
-                              v15 = "present", v15a = "dropped",
-                              reason = "DGD double registration of ET_DRG8ESCE under PT_BZ0KR7Q1 (#18)")
-    message(file, ": ", drop_id, " dropped")
-  }
 }
 
 bind_rows(changes) %>%

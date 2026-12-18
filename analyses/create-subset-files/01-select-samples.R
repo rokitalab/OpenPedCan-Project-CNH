@@ -119,7 +119,7 @@ walk2(spec$file, file_participants, ~ message(sprintf("  %-70s %6d participants"
 # are not selected; "with data" counts the data files, not the derived lists
 # (independent specimens, fusion summaries), which list samples of every cohort
 excluded <- unique(hist$Kids_First_Participant_ID[hist$cohort %in% exclude_cohorts])
-data_files <- spec$file[!str_detect(spec$file, "^independent-specimens|^fusion_summary")]
+data_files <- spec$file[!str_detect(spec$file, "^independent-specimens")]
 matched <- setdiff(reduce(file_participants[spec$file[spec$matched]], intersect), excluded)
 with_data <- setdiff(unique(unlist(file_participants[data_files])), excluded)
 message(length(matched), " participants with matched DNA and RNA data; ",
