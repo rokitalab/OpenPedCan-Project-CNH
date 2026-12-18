@@ -1,7 +1,7 @@
 # OpenPedCan-Project
 [![DOI](https://zenodo.org/badge/358689512.svg)](https://zenodo.org/badge/latestdoi/358689512)
 
-The Open Pediatric Cancer (OpenPedCan) project is an open analysis effort that harmonizes pediatric cancer data from multiple sources, performs downstream cancer analyses on these data and provides them on PedcBioPortal and the [NCI's Molecular Targets Platform (MTP)](https://moleculartargets.ccdi.cancer.gov/).
+The Open Pediatric Cancer (OpenPedCan) project is an open analysis effort that harmonizes pediatric cancer data from multiple sources, performs downstream cancer analyses on these data and provides them on [PedcBioPortal](https://pedcbioportal.kidsfirstdrc.org/) and through open data releases (parquet tables that can be queried in place; see [How to Obtain OpenPedCan Data](#how-to-obtain-openpedcan-data)). Earlier releases also fed the NCI's Molecular Targets Platform (MTP); its modules are archived in [`analyses/archive/mtp/`](analyses/archive/mtp/).
 This version of the project is maintained by the [Rokita Lab](https://rokitalab.com/) at [Children's National Hospital](https://www.childrensnational.org/).
 
 Original project maintainers included scientists at the Center for Data-Driven Discovery in Biomedicine and the Department of Biomedical and Health Informatics at CHOP.
@@ -51,7 +51,7 @@ It is a joint effort between NCI and the National Human Genome Research Institut
 OpenPedCan project includes 10,414 TCGA RNA-Seq samples (716 normal and 9698 tumor) from [33 cancer types](https://github.com/rokitalab/OpenPedCan-Project-CNH/blob/0a5c14705a385c99a6a16e34e932e94009b7a11c/analyses/molecular-subtyping-integrate/results/tcga_cancer_groups.tsv) in the release.
 
 DGD [(CHOP P30 Panel)](https://www.chop.edu/cancer-panels)
-CHOP's [Division of Genome Diagnostics](https://www.chop.edu/centers-programs/division-genomic-diagnostics) has partnered with CCDI to add somatic panel sequencing data to OpenPedCan and the Molecular Targets Platform.
+CHOP's [Division of Genome Diagnostics](https://www.chop.edu/centers-programs/division-genomic-diagnostics) partnered with CCDI to add somatic panel sequencing data to OpenPedCan.
 
 The OpenPedCan operates on a pull request model to accept contributions from community participants.
 The maintainers have set up continuous integration software via GitHub Actions to confirm the reproducibility of analyses within the project’s Docker container.
@@ -71,7 +71,7 @@ The maintainers have set up continuous integration software via GitHub Actions t
 - [Data Release Process](#data-release-process)
 - [How to Obtain OpenPedCan Data](#how-to-obtain-openpedcan-data)
   - [Data Access via Download Script](#data-access-via-download-script)
-  - [Parquet copies of the large tables (experimental)](#parquet-copies-of-the-large-tables-experimental)
+  - [Parquet tables and on-demand reads](#parquet-tables-and-on-demand-reads)
   - [Data Access via CAVATICA](#data-access-via-cavatica)
 - [How to Participate](#how-to-participate)
   - [Planned Analyses](#planned-analyses)
@@ -106,9 +106,9 @@ The maintainers have set up continuous integration software via GitHub Actions t
 
 ## Data Description
 
-The OpenPedCan dataset includes methylation array, mRNA gene expression, miRNA gene expression, fusion, whole cell proteomics, phospho-proteomics, as well as somatic mutation, copy number, structural and variant results in combined tsv or matrix format.
+The OpenPedCan dataset includes methylation array, mRNA gene expression, miRNA gene expression, fusion, whole cell proteomics, phospho-proteomics, as well as somatic mutation, copy number, structural and variant results. Tables are released as TSV and, for the large tables, parquet; from v15a the matrices (expression, isoform, miRNA, methylation) are released as parquet only.
 
-Below is a summary of biospecimens by sequencing strategy in v14 release:
+Below is a summary of biospecimens by sequencing strategy in the v15 release (the same as v14). v15a relabels 112 Mioncoseq panel tumors from WXS to Targeted Sequencing ([opc-histologies-qc#68](https://github.com/rokitalab/opc-histologies-qc/pull/68)):
 
 | Experimental Strategy | Normal | Tumor |
 | --------------------- | ------ | ----- |
@@ -130,7 +130,10 @@ Below is a summary of biospecimens by sequencing strategy in v14 release:
 The `histologies-base.tsv` file is utilized together with these matrices to run the [pre-release QC](https://github.com/rokitalab/OpenPedCan-Project-CNH/tree/dev/analyses/data-pre-release-qc) to ensure all samples from the histologies file are represented in the data files, if there is output.
 3. The [generate-analysis-files.sh](https://github.com/rokitalab/OpenPedCan-Project-CNH/blob/dev/scripts/generate-analysis-files.sh) script is run next; this module creates independent specimen lists and analysis output required for molecular subtyping. 
 4. The [run-for-subtyping.sh](https://github.com/rokitalab/OpenPedCan-Project-CNH/blob/dev/scripts/run-for-subtyping.sh) script is run to subtype all samples and add this information to a final `histologies.tsv` file used in the data release.
-5. Once all release files are generated, the [create-subset-files](https://github.com/rokitalab/OpenPedCan-Project-CNH/tree/dev/analyses/create-subset-files) module is run to create smaller subsets of the data release files for use in continuous integration.
+5. The parquet tables are built from the release files with [`scripts/make-parquet.R`](scripts/make-parquet.R) (row counts checked against the source files) and written to the release folder with `manifest.tsv` and their `md5sum.txt` lines (see [`scripts/README.md`](scripts/README.md)).
+6. Once all release files are generated, the [create-subset-files](https://github.com/rokitalab/OpenPedCan-Project-CNH/tree/dev/analyses/create-subset-files) module is run to create smaller subsets of the data release files for use in continuous integration.
+
+The release process is being simplified to one manifest and one staged driver for v16 ([#201](https://github.com/rokitalab/OpenPedCan-Project-CNH/issues/201)).
 
 |      Analysis Type     |                                                            Workflow Script                                                            |                                                                  Analysis Module                                                                 | Runtime on EC2 m6i.4xlarge (minutes) |                                                                 Comment                                                                 |
 |:----------------------:|:-------------------------------------------------------------------------------------------------------------------------------------:|:------------------------------------------------------------------------------------------------------------------------------------------------:|:------------------------------------:|:---------------------------------------------------------------------------------------------------------------------------------------:|
@@ -140,7 +143,6 @@ The `histologies-base.tsv` file is utilized together with these matrices to run 
 | Analysis pre-release   | [generate-analysis-files.sh](https://github.com/rokitalab/OpenPedCan-Project-CNH/blob/dev/scripts/generate-analysis-files.sh) | [fusion_filtering](https://github.com/rokitalab/OpenPedCan-Project-CNH/tree/dev/analyses/fusion_filtering)                               | 81.433                               |                                                                                                                                         |
 | Analysis pre-release   | [generate-analysis-files.sh](https://github.com/rokitalab/OpenPedCan-Project-CNH/blob/dev/scripts/generate-analysis-files.sh) | [run-gistic](https://github.com/rokitalab/OpenPedCan-Project-CNH/tree/dev/analyses/run-gistic)                                           | 56.950                               |                                                                                                                                         |
 | Analysis pre-release   | [generate-analysis-files.sh](https://github.com/rokitalab/OpenPedCan-Project-CNH/blob/dev/scripts/generate-analysis-files.sh) | [focal-cn-file-preparation](https://github.com/rokitalab/OpenPedCan-Project-CNH/tree/dev/analyses/focal-cn-file-preparation)             | 53.217                               |                                                                                                                                         |
-| Analysis pre-release   | [generate-analysis-files.sh](https://github.com/rokitalab/OpenPedCan-Project-CNH/blob/dev/scripts/generate-analysis-files.sh) | [fusion-summary](https://github.com/rokitalab/OpenPedCan-Project-CNH/tree/dev/analyses/fusion-summary)                                   | 00.233                               |                                                                                                                                         |
 | Analysis pre-release   | [generate-analysis-files.sh](https://github.com/rokitalab/OpenPedCan-Project-CNH/blob/dev/scripts/generate-analysis-files.sh) | [tmb-calculation](https://github.com/rokitalab/OpenPedCan-Project-CNH/tree/dev/analyses/tmb-calculation)                                 | 13.600                               |                                                                                                                                         |
 | Analysis pre-release   | [generate-analysis-files.sh](https://github.com/rokitalab/OpenPedCan-Project-CNH/blob/dev/scripts/generate-analysis-files.sh) | [gene-set-enrichment-analysis](https://github.com/rokitalab/OpenPedCan-Project-CNH/tree/dev/analyses/gene-set-enrichment-analysis)       | 8.533                                |                                                                                                                                         |
 | Analysis pre-release   | [generate-analysis-files.sh](https://github.com/rokitalab/OpenPedCan-Project-CNH/blob/dev/scripts/generate-analysis-files.sh) | [tp53_nf1_score](https://github.com/rokitalab/OpenPedCan-Project-CNH/tree/dev/analyses/tp53_nf1_score)                                   | 17.001                               |                                                                                                                                         |
@@ -169,24 +171,26 @@ _Note: the `download-data.sh` script now has the ability to skip downloads of un
 Once this has been done, run `bash download-data.sh` to acquire the latest release.
 This will create symlinks in `data/` to the latest files.
 It's safe to re-run `bash download-data.sh` to check that you have the most recent release of the data.
-For downloading DNA methylation-related data, run `bash download-methyl.sh`  in `scripts` folder. 
+For DNA methylation data, run `bash scripts/download-methyl.sh`: the probe annotation and EPIC manifest files and the liftover chain (from v15a reference files, from the bucket's `reference/` folder) and, from v15a, the beta, M and copy number parquet tables (about 54 GB; modules can instead read them on demand). 
 We will update the default release number whenever we produce a new release.
 
-### Parquet copies of the large tables (experimental)
+### Parquet tables and on-demand reads
 
-For the largest tables, parquet copies are provided under `<release>/parquet/` (currently v15). They are generated from the release TSV / RDS files by [`scripts/make-parquet.R`](scripts/make-parquet.R), which also checks that the row counts match, and they are **not** listed in `md5sum.txt`, so `download-data.sh` does not download them. Their checksums are in `md5sum-parquet.txt` and the tables, row counts and source files are in `manifest.tsv` in the same folder.
+From v15a the large tables are released as parquet in the release folder (`<release>/<table>.parquet`, next to the other release files), and the matrices only as parquet: the gene expression and counts matrices (pediatric, TCGA, GTEx), isoform expression, miRNA counts, the methylation matrices and rMATS splice events. [`scripts/make-parquet.R`](scripts/make-parquet.R) builds them and checks the row counts against the source files. They are listed in the release `md5sum.txt`, and the tables, row counts and source files are in the release `manifest.tsv`. `download-data.sh` skips them (64 GB) unless `OPENPEDCAN_PARQUET=1`; modules read them on demand. v15 kept its parquet copies in `v15/parquet/`.
 
-| Parquet table | Source |
-|---|---|
-| `snv-consensus-plus-hotspots`, `snv-mutect2-tumor-only-plus-hotspots` | SNV MAF files |
-| `consensus_wgs_plus_cnvkit_wxs_plus_freec_tumor_only`, `consensus_seg_with_status`, `cnvkit_with_status` | copy number |
-| `fusion-annoFuse`, `fusion-arriba`, `fusion-starfusion`, `fusion-dgd`, `fusion-putative-oncogenic` | fusions |
-| `sv-manta` | structural variants |
-| `gene-expression-rsem-tpm-collapsed`, `gene-counts-rsem-expected_count-collapsed` | expression, a `gene_symbol` column and one column per biospecimen |
+**Modules do not need them downloaded first.** They read release tables through [`scripts/utils/opc-data.R`](scripts/utils/opc-data.R), the seed of the planned `OpenPedCanData` package:
 
-Tables are sorted by gene (or position) with small row groups, so a gene lookup reads only the matching row groups. Column types are detected over the whole file, `NA` and empty strings are null, and the values are those of the source files with one exception: in v15 the consensus copy number `status` is lowercased (the Control-FREEC tumor-only input had `Gain` / `Loss` / `Neutral`; fixed upstream in `analyses/focal-cn-file-preparation/04-prepare-cn-file.R`). Histologies, methylation beta values, TCGA / GTEx expression, rMATS splice events and isoform expression are not provided as parquet.
+- `opc_source(name, tsv_file, root_dir)` is the FROM source of a duckdb query: `data/parquet/<name>.parquet` if you downloaded it; otherwise the file in the release bucket, read over HTTPS, so only the row groups and columns the query needs are fetched; otherwise the TSV in `data/`.
+- `read_matrix(name, root_dir, rows = , cols = )` returns a matrix as the release RDS held it (gene symbols as row names, one column per biospecimen). With `rows` or `cols`, only those are read, from the bucket if there is no local copy. Without them, the file is downloaded once into `data/<release>/`, checked against its md5 and linked in `data/parquet/`; later runs read that copy. If there is no local parquet copy, a release RDS in `data/` is used instead (the CI testing release, or a release before v15a). Rows come sorted by gene symbol, not in the old RDS order.
+- `matrix_samples()` and `matrix_genes()` return the biospecimen columns or the row IDs of a matrix, reading only the file footer or one column.
+
+`OPENPEDCAN_PARQUET_RELEASE` selects the release (default `v15a`) and `OPENPEDCAN_URL` the bucket. Set `OPENPEDCAN_REMOTE=false` to never read from the bucket, for example offline or on HPC after downloading the tables with `bash scripts/download-parquet.sh` (all tables, or the ones you name; checks the md5s and links the files in `data/parquet/`) or `OPENPEDCAN_PARQUET=1 bash download-data.sh`.
 
 ```r
+source("scripts/utils/opc-data.R")
+# TP53 and NF1 in every RNA-Seq biospecimen, about 2 s and no download
+tpm <- read_matrix("gene-expression-rsem-tpm-collapsed", root_dir = ".", rows = c("TP53", "NF1"))
+
 library(duckplyr)
 # all H3-3A variants, without reading the 2 GB MAF
 read_parquet_duckdb("data/parquet/snv-consensus-plus-hotspots.parquet") |>
@@ -194,9 +198,7 @@ read_parquet_duckdb("data/parquet/snv-consensus-plus-hotspots.parquet") |>
   collect()
 ```
 
-To download them, run `bash scripts/download-parquet.sh` (all tables) or name the tables you want (`bash scripts/download-parquet.sh snv-consensus-plus-hotspots fusion-annoFuse`). The script checks `md5sum-parquet.txt` and links the files in `data/parquet/`.
-
-With duckplyr frames use `summarise(.by = ...)`; `group_by()` followed by `summarise()` is not supported there. Remote files can be read with duckdb's `httpfs` extension. The TSV / RDS files remain the source of truth, and no analysis requires the parquet files.
+Tables are sorted by gene (or position) with small row groups, so a gene lookup reads only the matching row groups. Column types are detected over the whole file, and `NA` and empty strings are null. The values are those of the source files, with two exceptions: the consensus copy number `status` is lowercased (the Control-FREEC tumor-only input had `Gain` / `Loss` / `Neutral`; fixed upstream in `analyses/focal-cn-file-preparation/04-prepare-cn-file.R`); and in the isoform matrix, the 40 PAR transcripts that had two rows with the same `transcript_id` (their `_PAR_Y` suffix was lost upstream) have one row, with the larger value of each biospecimen. With duckplyr frames use `summarise(.by = ...)`; `group_by()` followed by `summarise()` is not supported there.
 
 ### Data Access via CAVATICA
 
@@ -263,6 +265,7 @@ Within the `analyses` directory, create a folder for your analysis.
 Choose a name that is unique from other analyses and somewhat detailed.
 For example, instead of `gene-expression`, choose `gene-expression-clustering` if you are clustering samples by their gene expression values.
 You should assume that any data files are in the `../../data` directory and that their file names match what the `download-data.sh` script produces.
+Read the large tables and matrices (parquet) through [`scripts/utils/opc-data.R`](scripts/utils/opc-data.R) (`opc_source()`, `read_matrix()`), which uses a local copy when there is one and otherwise reads only what is needed from the release bucket; see [Parquet tables and on-demand reads](#parquet-tables-and-on-demand-reads).
 These files should be read in at their relative path, so that we can re-run analyses if the underlying data change.
 Files that are primarily graphic should be placed in a `plots` subdirectory and should adhere to the [color palette guide](./figures/README.md#color-palettes).
 Files that are primarily tabular results files should be placed in a `results` subdirectory.
@@ -447,7 +450,8 @@ If you would like to work with the files used in GA locally, e.g., for debugging
 bash scripts/download-general-testing-files.sh
 ```
 
-Running this will change the symlinks in `data` to point to the files in `data/testing`.
+Running this will change the symlinks in `data` to point to the files in `data/testing/v15a` (the testing release of v15a; `OPENPEDCAN_TESTING_RELEASE` picks another), and link the testing parquet tables in `data/parquet/`.
+The CI jobs set `OPENPEDCAN_REMOTE=false`: a module that reads a release table the testing release does not have fails instead of reading the full table from the bucket. Set it locally too to reproduce a CI run.
 
 #### Adding Analyses to Github Actions workflow
 

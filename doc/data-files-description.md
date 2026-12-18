@@ -13,7 +13,9 @@ This document contains information about all data files associated with this pro
 + **File description**
 	+ A *brief* one sentence description of what the file contains (e.g., bed files contain coordinates for features XYZ).
 
-### current release (v14)
+### current release (v15a)
+
+From v15a the matrices are released as parquet tables only (`<table>.parquet` in the release folder; the RDS files are no longer released), and the rMATS splice events as parquet only. The SNV, copy number, fusion, SV and proteomics TSVs stay in the release and also have parquet copies with the same name and a `.parquet` extension. `manifest.tsv` lists every parquet table with its source file and row count. Read them on demand with [`scripts/utils/opc-data.R`](../scripts/utils/opc-data.R) or with duckdb / arrow.
 | **File name** |  **File Type** | **Origin** | **File Description** |
 |---------------|----------------|------------------------|-----------------------|
 |`histologies-base.tsv` | Data file | Cohort-specific data files and databases | Clinical and sequencing metadata for each biospecimen
@@ -26,9 +28,10 @@ This document contains information about all data files associated with this pro
 |`*.bed` | Reference file | Manual collation | Bed files used for variant calling and are used for tmb calculation
 |`uberon-map-gtex-group.tsv` | Reference mapping file | Manual collation | Mapping of UBERON codes to tissue types in GTEx broad groups
 |`uberon-map-gtex-subgroup.tsv` | Reference mapping file | Manual collation | Mapping of UBERON codes to tissue types in GTEx subgroups
-|`methyl-beta-values.rds` | Processed data file | methylation beta values | Methylation beta values
-|`methyl-m-values.rds` | Processed data file | methylation m values | Methylation m values
-|`rna-isoform-expression-rsem-tpm.rds` | Processed data file | RNA isoform TPM files | RNA isoform TPM files
+|`methyl-beta-values.parquet` | Processed data file | methylation beta values | Methylation beta values
+|`methyl-m-values.parquet` | Processed data file | methylation m values | Methylation m values
+|`methyl-cn-values.parquet` | Processed data file | methylation copy number values | Methylation-array copy number values
+|`rna-isoform-expression-rsem-tpm.parquet` | Processed data file | RNA isoform TPM files | RNA isoform TPM: `transcript_id`, `gene_symbol` (the transcript name, e.g. `DHRSX-201`), then one column per biospecimen. v15a: the 40 PAR transcripts that had repeated rows have one row, with the larger value per biospecimen
 |`fusion-dgd.tsv` | Processed data file | DGD merged fusion results | DGD merged fusion results
 |`fusion-arriba.tsv.gz` | Processed data file | [Gene fusion detection](https://github.com/AlexsLemonade/OpenPBTA-manuscript/blob/master/content/03.methods.md#gene-fusion-detection); [Workflow](https://github.com/kids-first/kf-rnaseq-workflow/blob/master/workflow/kfdrc_RNAseq_workflow.cwl) | Fusion - [Arriba TSV](https://github.com/AlexsLemonade/OpenPBTA-analysis/blob/master/doc/format/arriba-tsv-header.md), annotated with FusionAnnotator
 |`fusion-starfusion.tsv.gz` | Processed data file | [Gene fusion detection](https://github.com/AlexsLemonade/OpenPBTA-manuscript/blob/master/content/03.methods.md#gene-fusion-detection); [Workflow](https://github.com/kids-first/kf-rnaseq-workflow/blob/master/workflow/kfdrc_RNAseq_workflow.cwl) | Fusion - [STARFusion TSV](https://github.com/AlexsLemonade/OpenPBTA-analysis/blob/master/doc/format/starfusion-tsv-header.md)
@@ -38,12 +41,12 @@ This document contains information about all data files associated with this pro
 |`fusion_summary_ewings_foi.tsv` | Analysis file | [`fusion-summary`](ttps://github.com/d3b-center/OpenPedCan-analysis/tree/master/analyses/fusion-summary) | Summary file for presence of Ewing's sarcoma fusions of interest |
 |`fusion_summary_lgg_hgg_foi.tsv` | Analysis file | [`fusion-summary`](ttps://github.com/d3b-center/OpenPedCan-analysis/tree/master/analyses/fusion-summary) | Summary file for presence of LGG and HGG fusions of interest |
 |`fusion-putative-oncogenic.tsv` | Analysis file | [`fusion_filtering`](https://github.com/d3b-center/OpenPedCan-analysis/tree/master/analyses/fusion_filtering) | Filtered and prioritized fusions
-|`gene-counts-rsem-expected_count-collapsed.rds` | Analysis file | PBTA+GMKF+TARGET [`collapse-rnaseq`](https://github.com/d3b-center/OpenPedCan-analysis/tree/dev/analyses/collapse-rnaseq) | Gene expression - RSEM expected_count for each samples collapsed to gene symbol (gene-level)
-|`gene-expression-rsem-tpm-collapsed.rds` | Analysis file | PBTA+GMKF+TARGET [`collapse-rnaseq`](https://github.com/d3b-center/OpenPedCan-analysis/tree/dev/analyses/collapse-rnaseq) | Gene expression - RSEM TPM for each samples collapsed to gene symbol (gene-level)
-|`tcga_gene-counts-rsem-expected_count-collapsed.rds` | Modified reference file | TCGA samples lifted from GENCODE v27 to v39 | Gene expression - RSEM counts for each samples collapsed to gene symbol (gene-level)
-|`tcga_gene-expression-rsem-tpm-collapsed.rds` | Modified reference file | TCGA samples lifted from GENCODE v27 to v39 | Gene expression - RSEM TPM for each samples collapsed to gene symbol (gene-level)
-|`gtex_gene-expression-rsem-tpm-collapsed.rds` | Modified reference file | GTEX v8 release lifted to GENCODE v39 | Gene expression - RSEM TPM for each samples collapsed to gene symbol (gene-level)
-|`gtex_gene-counts-rsem-expected_count-collapsed.rds` | Modified reference file | GTEX v8 release lifted to GENCODE v39 | Gene expression - RSEM counts for each samples collapsed to gene symbol (gene-level)
+|`gene-counts-rsem-expected_count-collapsed.parquet` | Analysis file | PBTA+GMKF+TARGET [`collapse-rnaseq`](https://github.com/d3b-center/OpenPedCan-analysis/tree/dev/analyses/collapse-rnaseq) | Gene expression - RSEM expected_count for each samples collapsed to gene symbol (gene-level)
+|`gene-expression-rsem-tpm-collapsed.parquet` | Analysis file | PBTA+GMKF+TARGET [`collapse-rnaseq`](https://github.com/d3b-center/OpenPedCan-analysis/tree/dev/analyses/collapse-rnaseq) | Gene expression - RSEM TPM for each samples collapsed to gene symbol (gene-level)
+|`tcga-gene-counts-rsem-expected_count-collapsed.parquet` | Modified reference file | TCGA samples lifted from GENCODE v27 to v39 | Gene expression - RSEM counts for each samples collapsed to gene symbol (gene-level)
+|`tcga-gene-expression-rsem-tpm-collapsed.parquet` | Modified reference file | TCGA samples lifted from GENCODE v27 to v39 | Gene expression - RSEM TPM for each samples collapsed to gene symbol (gene-level)
+|`gtex-gene-expression-rsem-tpm-collapsed.parquet` | Modified reference file | GTEX v8 release lifted to GENCODE v39 | Gene expression - RSEM TPM for each samples collapsed to gene symbol (gene-level)
+|`gtex-gene-counts-rsem-expected_count-collapsed.parquet` | Modified reference file | GTEX v8 release lifted to GENCODE v39 | Gene expression - RSEM counts for each samples collapsed to gene symbol (gene-level)
 |`WGS.hg38.lancet.300bp_padded.bed` | Reference Target/Baits File | [SNV and INDEL calling](https://github.com/AlexsLemonade/OpenPBTA-manuscript/blob/master/content/03.methods.md#snv-and-indel-calling) | WGS.hg38.lancet.unpadded.bed file with each region padded by 300 bp
 |`WGS.hg38.lancet.unpadded.bed` | Reference Regions File | [SNV and INDEL calling](https://github.com/AlexsLemonade/OpenPBTA-manuscript/blob/master/content/03.methods.md#snv-and-indel-calling) |  hg38 WGS regions created using UTR, exome, and start/stop codon features of the GENCODE 31 reference, augmented with PASS variant calls from Strelka2 and Mutect2
 |`WGS.hg38.mutect2.vardict.unpadded.bed` | Reference Regions File  | [SNV and INDEL calling](https://github.com/AlexsLemonade/OpenPBTA-manuscript/blob/master/content/03.methods.md#snv-and-indel-calling) |  hg38 BROAD Institute interval calling list (restricted to Chr1-22,X,Y,M and non-N regions) used for Mutect2 and VarDict variant callers
@@ -64,7 +67,7 @@ This document contains information about all data files associated with this pro
 |`snv-mutation-tmb-all.tsv` | Processed data file | [`tmb-calculation`](https://github.com/d3b-center/OpenPedCan-analysis/tree/dev/analyses/tmb-calculation) | TSV file with sample names and their tumor mutation burden counting all variants
 |`snv-mutation-tmb-coding.tsv` | Processed data file | [`tmb-calculation`](https://github.com/d3b-center/OpenPedCan-analysis/tree/dev/analyses/tmb-calculation) | TSV file with sample names and their tumor mutation burden counting all variants in coding region only
 |`sv-manta.tsv.gz`| Processed data file | [Structural variant calling](https://github.com/AlexsLemonade/OpenPBTA-manuscript/blob/master/content/03.methods.md#somatic-structural-variant-calling); [Workflow](https://github.com/d3b-center/OpenPBTA-workflows/blob/master/cwl/kfdrc_strelka2_mutect2_manta_workflow.cwl) | Somatic Structural Variant - Manta output, annotated with AnnotSV (WGS samples only)
-|`splice-events-rmats.tsv.gz`| Processed data | [Kids First splice variant workflow](https://github.com/kids-first/kf-rnaseq-workflow/blob/master/workflow/kfdrc_RNAseq_workflow.cwl); [Workflow](https://github.com/kids-first/kf-rnaseq-workflow/blob/master/tools/rmats_both_bam.cwl) | rMATs single sample workflow
+|`splice-events-rmats.parquet`| Processed data | [Kids First splice variant workflow](https://github.com/kids-first/kf-rnaseq-workflow/blob/master/workflow/kfdrc_RNAseq_workflow.cwl); [Workflow](https://github.com/kids-first/kf-rnaseq-workflow/blob/master/tools/rmats_both_bam.cwl) | rMATs single sample workflow
 |`cptac-protein-imputed-phospho-expression-log2-ratio.tsv.gz`| Processed data | [CPTAC pediatric brain tumor phospho-proteomics expression](https://pubmed.ncbi.nlm.nih.gov/33242424/) | Imputed phospho-protein expression, log2 TMT ratio
 |`cptac-protein-imputed-prot-expression-abundance.tsv.gz`| Processed data | [CPTAC pediatric brain tumor protein expression](https://pubmed.ncbi.nlm.nih.gov/33242424/) | Imputed whole cell protein expression, total abundance
 |`cptac-protein-imputed-prot-expression-log2-ratio.tsv.gz`| Processed data | [CPTAC pediatric brain tumor protein expression](https://pubmed.ncbi.nlm.nih.gov/33242424/) | Imputed whole cell protein expression, log2 TMT ratio
@@ -73,7 +76,7 @@ This document contains information about all data files associated with this pro
 |`hope-protein-imputed-phospho-expression-abundance.tsv.gz`| Processed data | Adult and Young Adolescent (AYA) brain tumor phospho-proteomics expression (Project HOPE) | Imputed phospho-protein expression, total abundance
 |`hope-protein-imputed-prot-expression-abundance.tsv.gz`| Processed data | Adult and Young Adolescent (AYA) brain tumor protein expression (Project HOPE) | Imputed whole cell protein expression, total abundance
 |`rna-dna-qc-stats.tsv`| Reference QC file | Quality control metrics for WGS, WXS, DNA panel, and RNA-Seq samples | Used to filter samples for data release
-|`mirna-expression-counts.rds`| Processed data | miRNA expression counts | Generated from HTG-Seq
+|`mirna-expression-counts.parquet`| Processed data | miRNA expression counts | Generated from HTG-Seq
 `independent-specimens.methyl.primary.tsv` <br>
 `independent-specimens.methyl.relapse.tsv` <br>
 `independent-specimens.rnaseq.primary.eachcohort.tsv` <br>

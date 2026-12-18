@@ -39,6 +39,10 @@ library(optparse)
 library(msigdbr) ## Contains the hallmark data sets
 library(GSVA)    ## Performs GSEA analysis
 
+## the release reader: parquet on demand, or the RDS of the testing / older releases
+root_dir <- rprojroot::find_root(rprojroot::has_dir(".git"))
+source(file.path(root_dir, "scripts", "utils", "opc-data.R"))
+
 
 #### Set Up optparse --------------------------------------------------------------------
 
@@ -89,11 +93,10 @@ if (!dir.exists(output_dir)) {
 
 ## Ensure the input file exists in `data/` and specify input/output files
 expression_data_file <- opt$input_file
-if (!file.exists(expression_data_file)) stop("\n\nERROR: Provided input file does not exist.")
 scores_output_file <- file.path(output_dir, basename(opt$output_file))
 
 #### Load input files --------------------------------------------------------------------
-expression_data <- as.data.frame(readr::read_rds(expression_data_file))
+expression_data <- read_matrix_file(expression_data_file, root_dir)
 human_hallmark  <- msigdbr::msigdbr(species = "Homo sapiens", category = "H") ## human hallmark genes from `migsdbr` package. The loaded data is a tibble.
 
 histology_df <- readr::read_tsv(opt$histology, guess_max = 100000)
@@ -138,12 +141,13 @@ for(i in 1:length(rna_library_list)){
    }
   
     else if (opt$library == "stranded") {
-     rna_library = "stranded"
+     # stranded is "total RNA stranded" from v15a (the opc-histologies-qc name)
+     rna_library = c("stranded", "total RNA stranded")
     }
   
   # get bs id for one particular rna library type
   rna_library_type_bs_id <- histology_rna_df %>% 
-    dplyr::filter(RNA_library == rna_library) %>% 
+    dplyr::filter(RNA_library %in% rna_library) %>% 
     pull(Kids_First_Biospecimen_ID) %>%
     unique()
   

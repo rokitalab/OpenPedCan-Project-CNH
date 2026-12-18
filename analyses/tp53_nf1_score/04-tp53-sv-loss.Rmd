@@ -60,7 +60,10 @@ clinical_rna <- clinical %>%
 putative_onco_fusion <- read_tsv(file.path(data_dir, "fusion-putative-oncogenic.tsv"))
 manta_sv <- vroom(file.path(data_dir, "sv-manta.tsv.gz")) %>%
   filter(`Kids.First.Biospecimen.ID.Tumor` %in% clinical$Kids_First_Biospecimen_ID)
-rna_expr <- readRDS(file.path(data_dir, "gene-expression-rsem-tpm-collapsed.rds"))
+# only TP53 is used: read that row (the release parquet on demand, or an existing .rds)
+source(file.path(root_dir, "scripts", "utils", "opc-data.R"))
+rna_expr <- read_matrix_file(file.path(data_dir, "gene-expression-rsem-tpm-collapsed.rds"),
+                             root_dir, rows = "TP53")
 
 # high confidence cnv losses from `03-tp53-cnv-loss-domain.Rmd`
 cnv_tp53_loss <- read_tsv(file.path(results_dir, "loss_overlap_domains_tp53.tsv")) %>%

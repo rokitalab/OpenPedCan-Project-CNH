@@ -88,7 +88,6 @@ FAM131B--BRAF	Low-grade astrocytic tumor	4
 FBRSL1--NCOR2	Hematologic malignancy	6
 FBXO31--MAP1LC3B	Hematologic malignancy	4
 FGF12--CCDC50	Low-grade astrocytic tumor	4
-FGFR1--TACC1	Neuronal and mixed neuronal-glial tumor	4
 FGFRL1--CTBP1	Hematologic malignancy	9
 FOSB--PPM1N	Hematologic malignancy	4
 FOSB--UBC	Hematologic malignancy	5
@@ -133,7 +132,7 @@ MKNK2--DOT1L	Hematologic malignancy	13
 MKNK2--RNF126	Hematologic malignancy	10
 MLLT10--PICALM	Hematologic malignancy	10
 MLXIP--BCL7A	Hematologic malignancy	28
-MYB--QKI	Low-grade astrocytic tumor	4
+MYB--QKI	Low-grade astrocytic tumor	5
 N4BP2L1--ZMYM2	Hematologic malignancy	4
 NBAS--CYRIA	Embryonal tumor	6
 NBAS--DDX1	Embryonal tumor	8
@@ -174,7 +173,6 @@ PIM3--PTMA	Hematologic malignancy	4
 PIM3--SBF1	Hematologic malignancy	15
 PLPP5--NSD3	Embryonal tumor	5
 POU2F1--GNAS	Hematologic malignancy	6
-PPM1D--BCAS3	Embryonal tumor	6
 PPP1R16B--FAM83D	Hematologic malignancy	5
 PPP6R2--SAP25	Hematologic malignancy	8
 PPP6R2--SELENOO	Hematologic malignancy	5
@@ -212,10 +210,6 @@ SLC12A7--CLPTM1L	Hematologic malignancy	12
 SLC12A7--IRX2	Hematologic malignancy	9
 SLC19A1--SUMO3	Hematologic malignancy	15
 SLC43A2--PITPNA	Hematologic malignancy	4
-SLC45A3--ELK4	Diffuse astrocytic and oligodendroglial tumor	11
-SLC45A3--ELK4	Embryonal tumor	11
-SLC45A3--ELK4	Hematologic malignancy	37
-SLC45A3--ELK4	Low-grade astrocytic tumor	16
 SLC66A2--NFATC1	Hematologic malignancy	22
 SLC7A5--BANP	Hematologic malignancy	16
 SLC7A5--CBFA2T3	Hematologic malignancy	70
