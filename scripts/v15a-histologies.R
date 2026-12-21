@@ -26,6 +26,11 @@
 #      (BS_NC976TBP, no data in any release file) is dropped from histologies. Three other DGD samples have
 #      two fusion panel rows with different run numbers (repeat runs of one
 #      participant); they are kept.
+#   4. TGen Strexome exomes (#193, #207): the 31 TGen PBTA WXS tumors and their 31 TGen
+#      WXS matched normals (scripts/v15a-tgen-strexome-wxs.tsv) are dropped. Their
+#      variant and copy number calls were run with the IDT xGen beds on Strexome
+#      libraries; they come back after the rerun (#207). The other release files drop
+#      them with scripts/v15a-drop-tgen-wxs.sh.
 #
 # The fusion-of-interest summaries (fusion_summary_*_foi.tsv) are not in v15a: no
 # module reads them. The independent-specimen lists are not copied: analyses/independent-samples makes them from the v15a histologies
@@ -120,6 +125,12 @@ drop_rows <- function(lines, id, expected = NULL) {
   list(lines = if (length(hit)) lines[-(hit + 1)] else lines, n = length(hit))
 }
 
+# 4. the TGen Strexome exomes
+tgen <- read_tsv(file.path(root_dir, "scripts", "v15a-tgen-strexome-wxs.tsv"),
+                 col_types = cols(.default = "c"))
+stopifnot(nrow(tgen) == 62, sum(tgen$sample_type == "Tumor") == 31,
+          sum(tgen$sample_type == "Normal") == 31)
+
 changes <- list()
 for (file in c("histologies-base.tsv", "histologies.tsv")) {
   lines <- read_lines(file.path(in_dir, file))
@@ -138,6 +149,14 @@ for (file in c("histologies-base.tsv", "histologies.tsv")) {
   res$lines <- res_str$lines
   dropped <- drop_rows(res$lines, drop_id, drop_expected)
   stopifnot(dropped$n == 1)
+  for (i in seq_len(nrow(tgen))) {
+    d <- drop_rows(dropped$lines, tgen$Kids_First_Biospecimen_ID[i],
+                   c(experimental_strategy = "WXS", sample_type = tgen$sample_type[i],
+                     Kids_First_Participant_ID = tgen$Kids_First_Participant_ID[i],
+                     seq_center = "The Translational Genomics Research Institute"))
+    stopifnot(d$n == 1)
+    dropped$lines <- d$lines
+  }
   out_file <- file.path(out_dir, file)
   # write the lines back with the same line ending (\n) as v15
   writeLines(dropped$lines, out_file, sep = "\n", useBytes = TRUE)
@@ -145,17 +164,21 @@ for (file in c("histologies-base.tsv", "histologies.tsv")) {
   stopifnot(length(res$lines) == length(lines),
             sum(res$lines != lines) == length(panel_ids) + length(normal_ids) + length(exome_ids) +
               length(stranded_ids),
-            length(dropped$lines) == length(lines) - 1)
+            length(dropped$lines) == length(lines) - 1 - nrow(tgen))
   changes[[file]] <- bind_rows(
     res$changes,
     tibble(Kids_First_Biospecimen_ID = drop_id, column = "row", v15 = "present", v15a = "dropped",
-           reason = "DGD double registration of ET_DRG8ESCE under PT_BZ0KR7Q1 (#18)")) %>%
+           reason = "DGD double registration of ET_DRG8ESCE under PT_BZ0KR7Q1 (#18)"),
+    tibble(Kids_First_Biospecimen_ID = tgen$Kids_First_Biospecimen_ID, column = "row",
+           v15 = "present", v15a = "dropped",
+           reason = paste0("TGen Strexome WXS ", tolower(tgen$sample_type),
+                           ", called with xGen beds; back after the rerun (#193, #207)"))) %>%
     mutate(file = file, .before = 1)
   message(file, ": ", length(panel_ids), " tumors and ", length(normal_ids),
           " normals changed (experimental_strategy WXS -> Targeted Sequencing), ",
           length(exome_ids), " RNA_library exome_capture -> exome capture, ",
           length(stranded_ids), " stranded -> total RNA stranded, ",
-          drop_id, " dropped")
+          drop_id, " and ", nrow(tgen), " TGen Strexome exomes dropped")
 }
 
 bind_rows(changes) %>%
