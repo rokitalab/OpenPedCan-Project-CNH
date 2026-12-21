@@ -138,11 +138,14 @@ for(i in 1:length(rna_library_list)){
  
    if (opt$library == "rna_library") {
     rna_library = rna_library_list[i]
+    library_label = rna_library
    }
   
     else if (opt$library == "stranded") {
      # stranded is "total RNA stranded" from v15a (the opc-histologies-qc name)
      rna_library = c("stranded", "total RNA stranded")
+     # one data_type label for both names
+     library_label = "stranded"
     }
   
   # get bs id for one particular rna library type
@@ -181,15 +184,15 @@ for(i in 1:length(rna_library_list)){
   gsea_scores_each_df <- as.data.frame(gsea_scores_each) %>%
     rownames_to_column(var = "hallmark_name")
 
-  rna_library<-gsub(" ", "_", rna_library)
-  rna_library<-stringr::str_to_lower(gsub("-", "", rna_library))
+  library_label <- gsub(" ", "_", library_label)
+  library_label <- stringr::str_to_lower(gsub("-", "", library_label))
   
   gsea_scores_each_df_tidy <- gsea_scores_each_df %>%
     tidyr::pivot_longer(cols = -hallmark_name, 
                         names_to = "Kids_First_Biospecimen_ID", 
                         values_to = "gsea_score") %>%
     dplyr::select(Kids_First_Biospecimen_ID, hallmark_name, gsea_score) %>%
-    dplyr::mutate(data_type = rna_library)
+    dplyr::mutate(data_type = library_label)
   
   gsea_scores_df_tidy <-  bind_rows(gsea_scores_df_tidy, 
                                     gsea_scores_each_df_tidy)

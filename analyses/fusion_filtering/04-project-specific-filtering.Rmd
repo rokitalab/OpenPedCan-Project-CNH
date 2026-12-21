@@ -76,7 +76,10 @@ suppressPackageStartupMessages(library("reshape2"))
 suppressPackageStartupMessages(library("qdapRegex"))
 
 #read filtFusion files
-QCGeneFiltered_filtFusion<-read_tsv(file.path(root_dir, params$dataRNA))
+# the release annoFuse table (parquet from v15a): a missing data/fusion-annoFuse.tsv.gz
+# is read from its parquet table (scripts/utils/opc-data.R)
+source(file.path(root_dir, "scripts", "utils", "opc-data.R"))
+QCGeneFiltered_filtFusion <- read_table_file(file.path(root_dir, params$dataRNA), root_dir)
 
 # results folder
 outputfolder<-params$outputfolder
