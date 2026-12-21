@@ -19,6 +19,9 @@ suppressPackageStartupMessages(library("GenomicRanges"))
 # TODO: if a common util folder is established, use that instead
 root_dir <- rprojroot::find_root(rprojroot::has_dir(".git"))
 scratch_dir <- file.path(root_dir, "scratch")
+# release tables (parquet from v15a): a missing data/<table>.tsv.gz is read from its
+# parquet table
+source(file.path(root_dir, "scripts", "utils", "opc-data.R"))
 
 source(file.path(root_dir, 
                  "analyses", 
@@ -64,31 +67,21 @@ if(!dir.exists(outputFolder)){
 #### Generate files with TP53, NF1 mutations -----------------------------------
 
 # read in consensus SNV files
-consensus_snv <- data.table::fread(snvConsensusFile,
-                                   select = c("Chromosome",
-                                              "Start_Position",
-                                              "End_Position",
-                                              "Strand",
-                                              "Variant_Classification",
-                                              "Tumor_Sample_Barcode",
-                                              "Hugo_Symbol"),
-                                   data.table = FALSE)
+snv_cols <- c("Chromosome", "Start_Position", "End_Position", "Strand",
+              "Variant_Classification", "Tumor_Sample_Barcode", "Hugo_Symbol")
+consensus_snv <- as.data.frame(read_table_file(snvConsensusFile, root_dir,
+                                               columns = snv_cols))
 
-tumor_only_snv <- data.table::fread(snvTumorOnlyFile, 
-                                    select = c("Chromosome",
-                                               "Start_Position",
-                                               "End_Position",
-                                               "Strand",
-                                               "Variant_Classification",
-                                               "Tumor_Sample_Barcode",
-                                               "Hugo_Symbol"),
-                                    data.table = FALSE)
+tumor_only_snv <- as.data.frame(read_table_file(snvTumorOnlyFile, root_dir,
+                                                columns = snv_cols))
 
 consensus_snv <- consensus_snv %>% 
   bind_rows(tumor_only_snv)
 
 # read in consensus CNV file
-cnvConsensus <- data.table::fread(cnvConsensusFile) %>%
+cnvConsensus <- read_table_file(cnvConsensusFile, root_dir,
+                                columns = c("gene_symbol", "biospecimen_id", "status",
+                                            "cytoband")) %>%
   dplyr::filter(!grepl('X|Y', cytoband)) %>%
   dplyr::select(gene_symbol,
            biospecimen_id,

@@ -46,7 +46,7 @@ surveyed_wxs=${data_dir}/WXS.hg38.100bp_padded.bed
 ############################ Run setup data script #############################
 Rscript 00-setup-breakpoint-data.R \
   --cnv_seg ${data_dir}/pbta-cnv-consensus.seg.gz \
-  --sv ${data_dir}/pbta-sv-manta.tsv.gz \
+  --sv ${data_dir}/sv-manta.tsv.gz \
   --metadata ${data_dir}/pbta-histologies.tsv \
   --uncalled ${cn_consensus_dir}/results/uncalled_samples.tsv \
   --output breakpoint-data \

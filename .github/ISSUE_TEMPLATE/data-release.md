@@ -26,40 +26,20 @@ assignees: ''
 - [ ] cnv-controlfreec-tumor-only.tsv.gz
 - [ ] cnv-controlfreec.tsv.gz
 - [ ] cnv-gatk.seg.gz
-- [ ] cnvkit_with_status.tsv
-- [ ] consensus_seg_with_status.tsv
-- [ ] consensus_wgs_plus_cnvkit_wxs_plus_freec_tumor_only.tsv.gz
-- [ ] consensus_wgs_plus_cnvkit_wxs_plus_freec_tumor_only_autosomes.tsv.gz
-- [ ] consensus_wgs_plus_cnvkit_wxs_plus_freec_tumor_only_x_and_y.tsv.gz
-- [ ] cptac-protein-imputed-phospho-expression-log2-ratio.tsv.gz
-- [ ] cptac-protein-imputed-prot-expression-abundance.tsv.gz
-- [ ] cptac-protein-imputed-prot-expression-log2-ratio.tsv.gz
 - [ ] efo-mondo-map.tsv
 - [ ] ensg-hugo-pmtl-mapping.tsv
-- [ ] fusion-annoFuse.tsv.gz
-- [ ] fusion-arriba.tsv.gz
-- [ ] fusion-dgd.tsv.gz
-- [ ] fusion-putative-oncogenic.tsv
-- [ ] fusion-starfusion.tsv.gz
-- [ ] gbm-protein-imputed-phospho-expression-abundance.tsv.gz
-- [ ] gbm-protein-imputed-prot-expression-abundance.tsv.gz
 - [ ] histologies-base.tsv
 - [ ] histologies-v15a-changes.tsv
 - [ ] histologies.tsv
-- [ ] hope-protein-imputed-phospho-expression-abundance.tsv.gz
-- [ ] hope-protein-imputed-prot-expression-abundance.tsv.gz
 - [ ] independent-specimens.tsv.gz
 - [ ] rna-dna-qc-stats.tsv
-- [ ] snv-consensus-plus-hotspots.maf.tsv.gz
 - [ ] snv-mutation-tmb-all.tsv
 - [ ] snv-mutation-tmb-coding.tsv
-- [ ] snv-mutect2-tumor-only-plus-hotspots.maf.tsv.gz
-- [ ] sv-manta.tsv.gz
 - [ ] uberon-map-gtex-group.tsv
 - [ ] uberon-map-gtex-subgroup.tsv
 
 [**Parquet tables**]
-- [ ] the `*.parquet` tables of `scripts/make-parquet.R` (the matrices are parquet only), and `manifest.tsv`
+- [ ] the `*.parquet` tables of `scripts/make-parquet.R` and `manifest.tsv`: the release lists these as parquet only, not their source TSV / RDS (the MAFs, `sv-manta`, the fusion tables, `cnvkit_with_status`, `consensus_seg_with_status`, `consensus_wgs_plus_cnvkit_wxs_plus_freec_tumor_only`, the proteomics tables and the matrices)
 
 [**Bed file sample mapping**]
 - [ ] biospecimen_id_to_bed_map.tsv

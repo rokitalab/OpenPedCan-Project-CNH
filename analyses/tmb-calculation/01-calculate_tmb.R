@@ -63,6 +63,8 @@ input_dir <- file.path(module_dir, "input")
 # source functions splitting MNVs and computing TMB scores
 source(file.path(root_dir, "analyses", "tmb-calculation", 
                  "util", "split_mnv.R"))
+# release tables (parquet from v15a; scripts/utils/opc-data.R)
+source(file.path(root_dir, "scripts", "utils", "opc-data.R"))
 source(file.path(root_dir, "analyses", "tmb-calculation", 
                  "util", "tmb_functions.R"))
 
@@ -98,8 +100,8 @@ required_cols <- c(
 )
 
 # read consensus maf file
-consensus_maf_df <- readr::read_delim(consensus_maf_file, comment = "#", delim = "\t") %>%
-  select(required_cols) %>%
+consensus_maf_df <- read_table_file(consensus_maf_file, root_dir,
+                                    columns = required_cols) %>%
   dplyr::mutate(vaf = (t_alt_count / (t_ref_count + t_alt_count)))
 
 message("Spliting MNV calls and merging with SNV calls...\n")

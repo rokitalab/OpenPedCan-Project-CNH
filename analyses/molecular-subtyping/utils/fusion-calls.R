@@ -19,11 +19,12 @@ fusion_calls_of_interest <- function(root_dir) {
             "Gene2B", "Gene1A_anno", "Gene1B_anno", "reciprocal_exists",
             "DomainRetainedGene1A", "DomainRetainedGene1B")
 
+  # release tables: parquet from v15a (scripts/utils/opc-data.R); read as text
+  source(file.path(root_dir, "scripts", "utils", "opc-data.R"), local = TRUE)
+  as_text <- function(df) mutate(df, across(everything(), as.character))
   fusions <- bind_rows(
-    read_tsv(file.path(data_dir, "fusion-putative-oncogenic.tsv"),
-             show_col_types = FALSE, col_types = cols(.default = "c")),
-    read_tsv(file.path(data_dir, "fusion-dgd.tsv.gz"),
-             show_col_types = FALSE, col_types = cols(.default = "c"))
+    as_text(read_table("fusion-putative-oncogenic", root_dir)),
+    as_text(read_table("fusion-dgd", root_dir))
   ) %>%
     select(any_of(cols)) %>%
     distinct()

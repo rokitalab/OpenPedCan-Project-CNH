@@ -164,28 +164,18 @@ Removing Silent or Intron classified variants to capture only putative damaging 
 
 ```{r}
 
-tumor_only_snv <- data.table::fread(file.path(data_dir, "snv-mutect2-tumor-only-plus-hotspots.maf.tsv.gz"), 
-                                    select = c("Chromosome",
-                                              "Start_Position",
-                                              "End_Position",
-                                              "Strand",
-                                              "Variant_Classification",
-                                              "Tumor_Sample_Barcode",
-                                              "Hugo_Symbol",
-                                              "HGVSp_Short"),
-                                   data.table = FALSE)
+# release tables: parquet from v15a (scripts/utils/opc-data.R); TP53 rows only
+source(file.path(root_dir, "scripts", "utils", "opc-data.R"))
+snv_cols <- c("Chromosome", "Start_Position", "End_Position", "Strand",
+              "Variant_Classification", "Tumor_Sample_Barcode", "Hugo_Symbol",
+              "HGVSp_Short")
+tumor_only_snv <- as.data.frame(read_table("snv-mutect2-tumor-only-plus-hotspots",
+                                           root_dir, columns = snv_cols,
+                                           where = "Hugo_Symbol = 'TP53'"))
 
-consensus_tp53_snv_indel <- data.table::fread(
-  file.path(data_dir,"snv-consensus-plus-hotspots.maf.tsv.gz"),
-                                   select = c("Chromosome",
-                                              "Start_Position",
-                                              "End_Position",
-                                              "Strand",
-                                              "Variant_Classification",
-                                              "Tumor_Sample_Barcode",
-                                              "Hugo_Symbol",
-                                              "HGVSp_Short"),
-                                   data.table = FALSE) %>%
+consensus_tp53_snv_indel <- as.data.frame(read_table("snv-consensus-plus-hotspots",
+                                                     root_dir, columns = snv_cols,
+                                                     where = "Hugo_Symbol = 'TP53'")) %>%
   bind_rows(tumor_only_snv) %>% 
   dplyr::rename(Kids_First_Biospecimen_ID = Tumor_Sample_Barcode) %>%
   filter(Hugo_Symbol == "TP53") %>% 

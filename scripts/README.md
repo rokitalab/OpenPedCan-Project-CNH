@@ -32,7 +32,7 @@ Reads the TSV / RDS files in `data/v15a/` and writes, to the same folder (v15: `
 
 - one `<table>.parquet` per table,
 - `manifest.tsv` (table, source file, rows, source rows, columns, size, md5, and whether the row count matches the source),
-- the parquet lines of the release `md5sum.txt`, added or replaced; its other lines are kept (v15: `md5sum-parquet.txt`).
+- the parquet lines of the release `md5sum.txt`, added or replaced, and the lines of their source files removed (from v15a a table is released as parquet only); its other lines are kept (v15: `md5sum-parquet.txt`).
 
 It stops with an error if a table named in `PARQUET_TABLES` is unknown, if a source file is missing (set `PARQUET_TABLES` to convert only some tables), or if a parquet file has a different number of rows than its source. In the last case it keeps `manifest.tsv` to inspect and does not write the md5 lines.
 

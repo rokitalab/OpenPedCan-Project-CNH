@@ -121,17 +121,19 @@ subset_wide <- function(row) {
 message("Subsetting files")
 started <- Sys.time()
 spec <- read_spec(dirs)
-# TSVs: one awk process each, all started at once in the background, the largest
-# first (the run takes about as long as the largest file, sv-manta.tsv.gz); the parquet
-# copies, the expression matrix and the beta values are written meanwhile by duckdb
-tsv_spec <- spec %>% filter(id_column != "wide") %>% arrange(desc(file.size(source)))
+# A table with a parquet copy is written as parquet only, as the release lists it
+# (from v15a). The other TSVs: one awk process each, all started at once in the
+# background, the largest first; the parquet tables, the expression matrix and the beta
+# values are written meanwhile by duckdb
+tsv_spec <- spec %>% filter(id_column != "wide", is.na(parquet)) %>%
+  arrange(desc(file.size(source)))
 tsv_jobs <- map(seq_len(nrow(tsv_spec)), function(i) {
   parallel::mcparallel(subset_tsv(tsv_spec[i, ], file.path(out_dir, tsv_spec$file[i])))
 })
-parquet_rows <- rep(NA_integer_, nrow(tsv_spec))
-for (i in which(!is.na(tsv_spec$parquet))) {
-  parquet_rows[i] <- subset_parquet(tsv_spec[i, ], file.path(out_dir, paste0(tsv_spec$parquet[i], ".parquet")))
-}
+pq_spec <- spec %>% filter(id_column != "wide", !is.na(parquet))
+parquet_rows <- map_int(seq_len(nrow(pq_spec)), function(i) {
+  as.integer(subset_parquet(pq_spec[i, ], file.path(out_dir, paste0(pq_spec$parquet[i], ".parquet"))))
+})
 for (i in which(spec$id_column == "wide")) subset_wide(spec[i, ])
 
 #### Methylation beta values ---------------------------------------------------
@@ -170,14 +172,9 @@ message(sprintf("  methyl-beta-values.parquet: %d arrays (%d medulloblastoma), %
 tsv_rows <- parallel::mccollect(tsv_jobs)
 failed <- map_lgl(tsv_rows, ~ inherits(.x, "try-error") || !is.numeric(.x))
 if (any(failed)) stop("Failed: ", paste(tsv_spec$file[failed], collapse = ", "), "\n", tsv_rows[failed][[1]])
-counts <- tibble(file = tsv_spec$file, rows = unlist(tsv_rows), parquet_rows = parquet_rows)
-mismatch <- which(!is.na(counts$parquet_rows) & counts$parquet_rows != counts$rows)
-if (length(mismatch) > 0) {
-  stop("TSV and parquet rows differ: ", paste(sprintf("%s (%d vs %d)", counts$file[mismatch],
-       counts$rows[mismatch], counts$parquet_rows[mismatch]), collapse = ", "))
-}
-walk(seq_len(nrow(counts)), ~ message(sprintf("  %-70s %8d rows%s", counts$file[.x], counts$rows[.x],
-                                              if (is.na(counts$parquet_rows[.x])) "" else " (and parquet)")))
+counts <- bind_rows(tibble(file = tsv_spec$file, rows = unlist(tsv_rows)),
+                    tibble(file = paste0(pq_spec$parquet, ".parquet"), rows = parquet_rows))
+walk(seq_len(nrow(counts)), ~ message(sprintf("  %-70s %8d rows", counts$file[.x], counts$rows[.x])))
 empty <- counts$file[counts$rows == 0]
 if (length(empty) > 0) warning("No rows kept in: ", paste(empty, collapse = ", "))
 message(sprintf("Files subset in %.0f s", as.numeric(difftime(Sys.time(), started, units = "secs"))))

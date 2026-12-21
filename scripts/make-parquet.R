@@ -11,7 +11,10 @@
 #   data/<release>/<table>.parquet
 #   data/<release>/manifest.tsv   table, source file, rows, columns, size, md5
 #   data/<release>/md5sum.txt     the lines of the parquet files are added or
-#                                 replaced; the other lines are kept
+#                                 replaced, and the lines of their source files
+#                                 removed: from v15a a release lists a table as
+#                                 parquet only (the source TSV / RDS is not
+#                                 released); the other lines are kept
 # v15 keeps data/v15/parquet/ and md5sum-parquet.txt (the testing release is made by
 # analyses/create-subset-files).
 #
@@ -359,6 +362,8 @@ other_lines <- character()
 if (!legacy && file.exists(md5_file)) {
   other_lines <- readLines(md5_file)
   other_lines <- other_lines[!grepl("\\.parquet$", other_lines)]
+  # the release lists the parquet table, not its source file
+  other_lines <- other_lines[!sub("^\\S+\\s+", "", other_lines) %in% manifest_df$source]
 }
 md5_lines <- c(other_lines, parquet_lines)
 writeLines(md5_lines[order(sub("^\\S+\\s+", "", md5_lines))], md5_file)

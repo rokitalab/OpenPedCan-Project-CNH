@@ -45,7 +45,9 @@ bioid <- unique(independent_specimen_list$Kids_First_Biospecimen_ID)
 # read sv file
 # filter independent-specimens
 # filter "PASS" samples
-sv_analysis <- read_tsv(file.path(root_dir, "data","pbta-sv-manta.tsv.gz")) %>%
+# the release SV table (parquet from v15a; scripts/utils/opc-data.R)
+source(file.path(root_dir, "scripts", "utils", "opc-data.R"))
+sv_analysis <- read_table("sv-manta", root_dir) %>%
   filter((Kids.First.Biospecimen.ID.Tumor %in% bioid) & (FILTER == "PASS"))
 
 

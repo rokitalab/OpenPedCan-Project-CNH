@@ -650,7 +650,7 @@ print(count(compiled, subtype_review_flag, sort = TRUE))
 # the input files the results were made on, so that a rerun on other data is visible
 # (utils/check-subtyping.R compares them with the files that are there)
 provenance_files <- c("data/histologies-base.tsv", "data/histologies.tsv",
-                      "data/fusion-putative-oncogenic.tsv",
+                      "data/parquet/fusion-putative-oncogenic.parquet",
                       "analyses/molecular-subtyping/input/bti_methylation_classifications.tsv",
                       "analyses/molecular-subtyping/input/subtype_lesion_rules.tsv")
 provenance <- tibble(file = provenance_files,

@@ -8,6 +8,8 @@ output:
 The release notes for each release are provided in the `release-notes.md` file that accompanies the data files.
 A table with brief descriptions for each data file is provided in the `data-files-description.md` file included in the download.
 
+From v15a every table that has a parquet version is released as parquet only (`<table>.parquet`; the release `manifest.tsv` names the source file each was made from): the MAFs, the SV, fusion, copy number status, gene-level copy number and proteomics tables, and the matrices. Read them with `read_table()` / `read_matrix()` from `scripts/utils/opc-data.R`, or any parquet reader. Up to v15 they were TSV files of the names in parentheses below.
+
 ## Processed Data Files
 
 Processed data files are all files derived from samples (e.g., tumors, cell lines) that are processed upstream of this repository and are not the product of any analysis code in the `AlexsLemonade/OpenPBTA-analysis` or `PediatricOpenTargets/OpenPedCan-analysis` repository.
@@ -15,7 +17,7 @@ Processed data files are all files derived from samples (e.g., tumors, cell line
 ### Consensus Somatic Variant Data
 Somatic calls that are retained if they are supported by at least 2 callers OR marked as `HotSpotAllele` because they overlap SNV/INDELs considered as [Cancer Hotspots](https://www.cancerhotspots.org/#/download) OR are TERT promoter SNVs. Please find additional information [here](https://github.com/kids-first/kf-somatic-workflow/blob/master/docs/kfdrc-consensus-calling.md)
 
-* `snv-consensus-plus-hotspots.maf.tsv.gz`
+* `snv-consensus-plus-hotspots.parquet` (`snv-consensus-plus-hotspots.maf.tsv.gz` up to v15), and the tumor-only calls `snv-mutect2-tumor-only-plus-hotspots.parquet` (`snv-mutect2-tumor-only-plus-hotspots.maf.tsv.gz`)
 
 ### Somatic Copy Number Variant (CNV) Data
 
@@ -53,7 +55,7 @@ RNA splice events rmats file generated from the [established pipeline](https://g
 
 The filtered and prioritized fusion and downstream files are a product of the [`analyses/fusion_filtering`](https://github.com/PediatricOpenTargets/OpenPedCan-analysis/tree/dev/analyses/fusion_filtering) analysis module. 
 
-  * `fusion-putative-oncogenic.tsv` contains the filtered and prioritized fusions. 
+  * `fusion-putative-oncogenic.parquet` (`fusion-putative-oncogenic.tsv` up to v15) contains the filtered and prioritized fusions. 
 
 Binary matrices for the presence of tumor-specific fusions across all RNA biospecimens are the product of [`fusion-summary`](https://github.com/PediatricOpenTargets/OpenPedCan-analysis/tree/dev/analyses/fusion-summary).
 
@@ -64,7 +66,7 @@ Binary matrices for the presence of tumor-specific fusions across all RNA biospe
 Structural Variants data produced by the [`MANTA` package](https://github.com/Illumina/manta) is 
 provided as:
 
-* `sv-manta.tsv.gz`
+* `sv-manta.parquet` (`sv-manta.tsv.gz` up to v15)
 
 ### Proteomic data
 
@@ -72,13 +74,13 @@ Whole cell proteomic and phosphorylation proteomic data from `project HOPE` and 
 
 | File name | Data type | Data source | Data description |
 |---|---|---|---|
-|`cptac-protein-imputed-phospho-expression-log2-ratio.tsv.gz`| Processed data | [CPTAC pediatric brain tumor phospho-proteomics expression](https://pubmed.ncbi.nlm.nih.gov/33242424/) | Imputed phospho-protein expression, log2 abundance
-|`cptac-protein-imputed-prot-expression-abundance.tsv.gz`| Processed data | [CPTAC pediatric brain tumor protein expression](https://pubmed.ncbi.nlm.nih.gov/33242424/) | Imputed whole cell protein expression, total abundance
-|`cptac-protein-imputed-prot-expression-log2-ratio.tsv.gz`| Processed data | [CPTAC pediatric brain tumor protein expression](https://pubmed.ncbi.nlm.nih.gov/33242424/) | Imputed whole cell protein expression, log2 abundance
-|`gbm-protein-imputed-phospho-expression-abundance.tsv.gz`| Processed data | [CPTAC adult GBM brain tumor phospho-proteomics expression](https://www.sciencedirect.com/science/article/pii/S1535610821000507) | Imputed phospho-protein expression, total abundance
-|`gbm-protein-imputed-prot-expression-abundance.tsv.gz`| Processed data | [CPTAC adult GBM brain tumor protein expression](https://www.sciencedirect.com/science/article/pii/S1535610821000507) | Imputed whole cell expression, total abundance
-|`hope-protein-imputed-phospho-expression-abundance.tsv.gz`| Processed data | Adult and Young Adolescent (AYA) brain tumor phospho-proteomics expression (Project HOPE) | Imputed phospho-protein expression, total abundance
-|`hope-protein-imputed-prot-expression-abundance.tsv.gz`| Processed data | Adult and Young Adolescent (AYA) brain tumor protein expression (Project HOPE) | Imputed whole cell protein expression, total abundance
+|`cptac-protein-imputed-phospho-expression-log2-ratio.parquet`| Processed data | [CPTAC pediatric brain tumor phospho-proteomics expression](https://pubmed.ncbi.nlm.nih.gov/33242424/) | Imputed phospho-protein expression, log2 abundance
+|`cptac-protein-imputed-prot-expression-abundance.parquet`| Processed data | [CPTAC pediatric brain tumor protein expression](https://pubmed.ncbi.nlm.nih.gov/33242424/) | Imputed whole cell protein expression, total abundance
+|`cptac-protein-imputed-prot-expression-log2-ratio.parquet`| Processed data | [CPTAC pediatric brain tumor protein expression](https://pubmed.ncbi.nlm.nih.gov/33242424/) | Imputed whole cell protein expression, log2 abundance
+|`gbm-protein-imputed-phospho-expression-abundance.parquet`| Processed data | [CPTAC adult GBM brain tumor phospho-proteomics expression](https://www.sciencedirect.com/science/article/pii/S1535610821000507) | Imputed phospho-protein expression, total abundance
+|`gbm-protein-imputed-prot-expression-abundance.parquet`| Processed data | [CPTAC adult GBM brain tumor protein expression](https://www.sciencedirect.com/science/article/pii/S1535610821000507) | Imputed whole cell expression, total abundance
+|`hope-protein-imputed-phospho-expression-abundance.parquet`| Processed data | Adult and Young Adolescent (AYA) brain tumor phospho-proteomics expression (Project HOPE) | Imputed phospho-protein expression, total abundance
+|`hope-protein-imputed-prot-expression-abundance.parquet`| Processed data | Adult and Young Adolescent (AYA) brain tumor protein expression (Project HOPE) | Imputed whole cell protein expression, total abundance
 
 ### Harmonized Clinical Data
 
@@ -116,7 +118,7 @@ Copy number consensus calls from the copy number and structural variant callers 
 
 * `cnv-consensus.seg.gz` contains consensus segments and segment means (log R ratios) from two or more callers, as described in the [analysis README](https://github.com/PediatricOpenTargets/OpenPedCan-analysis/tree/dev/analyses/copy_number_consensus_call/README.md) - contains only WGS samples. 
 
-* `cnvkit_with_status.tsv` and `consensus_seg_with_status.tsv` contain CNVkit calls for WXS or CNV consensus calls for WGS with gain/loss status, respectively
+* `cnvkit_with_status.parquet` and `consensus_seg_with_status.parquet` (`.tsv` up to v15) contain CNVkit calls for WXS or CNV consensus calls for WGS with gain/loss status, respectively
 
 ##### Focal Copy Number Files
 
@@ -132,9 +134,5 @@ Note: these files contain biospecimens and genes with copy number changes.
   - `cnvkit_annotated_cn_wxs_autosomes.tsv.gz` contains focal gene copy number alterations for all autosomes.
   - `cnvkit_annotated_cn_wxs_x_and_y.tsv.gz` contains focal gene copy number alterations for the sex chromosomes.
   
-  Additionally, autosomes file and x_and_y file for either WGS or WXS to generate the two combined files as followed:
-  - `consensus_wgs_plus_cnvkit_wxs_plus_freec_tumor_only_autosomes.tsv.gz`
-  - `consensus_wgs_plus_cnvkit_wxs_plus_freec_tumor_only_x_and_y.tsv.gz`
-
-  And these two files are further merged to generate:
-  - `consensus_wgs_plus_cnvkit_wxs_plus_freec_tumor_only.tsv.gz`
+  The WGS consensus, WXS CNVkit and tumor-only Control-FREEC gene-level calls are merged into one table, released as:
+  - `consensus_wgs_plus_cnvkit_wxs_plus_freec_tumor_only.parquet` (`consensus_wgs_plus_cnvkit_wxs_plus_freec_tumor_only.tsv.gz` up to v15). Up to v15 the release also had its `_autosomes` and `_x_and_y` slices; filter the `cytoband` column (chromosome X and Y bands start with `X` / `Y`) for those.

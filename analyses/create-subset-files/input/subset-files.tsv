@@ -4,8 +4,6 @@ snv-mutect2-tumor-only-plus-hotspots.maf.tsv.gz	Tumor_Sample_Barcode	FALSE	snv-m
 snv-mutation-tmb-all.tsv	Tumor_Sample_Barcode	FALSE			
 snv-mutation-tmb-coding.tsv	Tumor_Sample_Barcode	FALSE			
 consensus_wgs_plus_cnvkit_wxs_plus_freec_tumor_only.tsv.gz	biospecimen_id	TRUE	consensus_wgs_plus_cnvkit_wxs_plus_freec_tumor_only		
-consensus_wgs_plus_cnvkit_wxs_plus_freec_tumor_only_autosomes.tsv.gz	biospecimen_id	FALSE			
-consensus_wgs_plus_cnvkit_wxs_plus_freec_tumor_only_x_and_y.tsv.gz	biospecimen_id	FALSE			
 consensus_seg_with_status.tsv	Kids_First_Biospecimen_ID	FALSE	consensus_seg_with_status		
 cnvkit_with_status.tsv	Kids_First_Biospecimen_ID	FALSE	cnvkit_with_status		
 cnv-consensus.seg.gz	ID	FALSE			

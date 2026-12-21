@@ -154,8 +154,11 @@ option_list <- list(
 opt <- parse_args(OptionParser(option_list = option_list))
 
 ########### Check that the files we need are in the paths specified ############
+# (the SV table is read with read_table_file(): parquet from v15a, so a missing
+# data/sv-manta.tsv.gz is not an error)
+source(file.path(root_dir, "scripts", "utils", "opc-data.R"))
 needed_files <- c(
-  opt$cnv_seg, opt$sv, opt$metadata, opt$surveyed_wgs, opt$surveyed_wxs, opt$uncalled
+  opt$cnv_seg, opt$metadata, opt$surveyed_wgs, opt$surveyed_wxs, opt$uncalled
 )
 
 # Get list of which files were found
@@ -214,7 +217,7 @@ cnv_filtered_df <- cnv_df %>%
 # Print progress message
 message("Setting up SV breakpoints...")
 
-sv_df <- data.table::fread(opt$sv, data.table = FALSE) %>%
+sv_df <- as.data.frame(read_table_file(opt$sv, root_dir)) %>%
   # Reformat the 23 and 24 chromosomes so they are X and Y and also factors
   dplyr::mutate(
     chrom = dplyr::recode(SV.chrom,

@@ -18,11 +18,15 @@ find data -type l -delete
 # The md5sum file provides our single point of truth for which files are in a release.
 curl $CURL_OPTS --create-dirs $URL/$RELEASE/md5sum.txt -o data/$RELEASE/md5sum.txt -z data/$RELEASE/md5sum.txt
 
-# Consider the filenames in the md5sum file and the release notes. From v15a the
-# parquet tables (64 GB) are in the release folder too; modules read them on demand
-# from the bucket (scripts/utils/opc-data.R), so they are skipped unless
-# OPENPEDCAN_PARQUET=1 (then scripts/download-parquet.sh fetches them, see below).
-FILES=(`tr -s ' ' < data/$RELEASE/md5sum.txt | cut -d ' ' -f 2 | grep -v '\.parquet$'` release-notes.md)
+# Consider the filenames in the md5sum file and the release notes. From v15a a release
+# lists its tables as parquet only (the MAFs, fusion, SV, copy number status and
+# proteomics tables, about 2 GB): they are downloaded and linked in data/parquet/,
+# where modules read them (scripts/utils/opc-data.R). The matrices (expression and
+# counts, TCGA, GTEx, isoforms, miRNA, methylation, rMATS: about 64 GB) are skipped
+# unless OPENPEDCAN_PARQUET=1 (then scripts/download-parquet.sh fetches them, see
+# below); modules read the parts they need on demand.
+MATRICES='(gene-expression-|gene-counts-|tcga-|gtex-|rna-isoform-|mirna-|methyl-|splice-events-rmats)'
+FILES=(`tr -s ' ' < data/$RELEASE/md5sum.txt | cut -d ' ' -f 2 | grep -vE "^${MATRICES}.*\.parquet$"` release-notes.md)
 
 # Download the items in FILES
 for file in "${FILES[@]}"
@@ -54,12 +58,17 @@ fi
 
 # Check the md5s for everything we downloaded except CHANGELOG.md
 echo "Checking MD5 hashes..."
-(cd data/$RELEASE && grep -v '\.parquet$' md5sum.txt | md5sum -c -)
+(cd data/$RELEASE && grep -vE "  ${MATRICES}.*\.parquet$" md5sum.txt | md5sum -c -)
 
 # Make symlinks in data/ to the files in the just downloaded release folder.
+# The parquet tables are linked in data/parquet/, where modules look for them.
+mkdir -p data/parquet
 for file in "${FILES[@]}"
 do
-  ln -sfn $RELEASE/$file data/$file
+  case "$file" in
+    *.parquet) ln -sfn ../$RELEASE/$file data/parquet/$file ;;
+    *)         ln -sfn $RELEASE/$file data/$file ;;
+  esac
 done
 
 # the parquet tables, when asked for (md5 checked, linked in data/parquet/)

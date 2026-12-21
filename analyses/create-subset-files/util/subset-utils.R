@@ -41,7 +41,12 @@ read_spec <- function(dirs) {
       sort(found)
     })) %>%
     unnest(file) %>%
-    mutate(source = map_chr(file, resolve_file, dirs = dirs),
+    # a table with a parquet copy is read (and released) as parquet only, so its TSV
+    # need not be there
+    mutate(source = map2_chr(file, parquet, function(f, p) {
+             if (!is.na(p)) return(NA_character_)
+             resolve_file(f, dirs)
+           }),
            parquet_source = map_chr(parquet, function(p) {
              if (is.na(p)) return(NA_character_)
              resolve_file(paste0(p, ".parquet"), dirs[1])

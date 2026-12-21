@@ -54,7 +54,9 @@ refsig_cns_matrix <- t( getOrganSignatures("CNS", version = 1) )
 
 # Perform extraction -------------------------------
 # Read in the MAF file
-maf <- data.table::fread(maf_file, data.table = FALSE)
+# release tables are parquet from v15a (scripts/utils/opc-data.R)
+source(file.path(proj_root_path, "scripts", "utils", "opc-data.R"))
+maf <- as.data.frame(read_table_file(maf_file, proj_root_path))
 
 # Read in histology file and filter for PBTA samples
 meta <- readr::read_tsv(meta_file, guess_max = 10000) %>%

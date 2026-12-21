@@ -13,6 +13,12 @@
 #'     data/parquet/<name>.parquet when it is there, else reads the file in the bucket
 #'     over HTTPS (duckdb httpfs fetches only the row groups and columns a query needs),
 #'     else the release TSV in data/.
+#'   * read_table(name) reads a release table (a MAF, the fusion, SV, copy number status
+#'     and proteomics tables) into a tibble, as read_tsv() did with the release TSV. From
+#'     v15a a release lists these tables as parquet only: data/parquet/<name>.parquet
+#'     (downloaded by download-data.sh), else the release TSV in data/ (older releases),
+#'     else the parquet file in the bucket. read_table_file(path) does the same for a
+#'     module option that names a release TSV (--maf data/<table>.maf.tsv.gz).
 #'   * read_matrix(name) reads a genes (or transcripts) x biospecimens matrix into the
 #'     data.frame the release RDS used to hold. With `rows` or `cols` it reads only those,
 #'     remotely if there is no local copy. Without them it needs the whole file, so the
@@ -146,6 +152,79 @@ opc_fetch <- function(name, root_dir) {
   local <- opc_local_parquet(name, root_dir)
   if (status != 0 || is.null(local)) stop("Download of ", name, ".parquet failed")
   local
+}
+
+#' Table name of a release file name: snv-consensus-plus-hotspots.maf.tsv.gz ->
+#' snv-consensus-plus-hotspots, fusion-putative-oncogenic.tsv -> fusion-putative-oncogenic
+opc_file_table <- function(file) {
+  sub("(\\.maf)?\\.(tsv|txt)(\\.gz)?$|\\.parquet$", "", basename(file))
+}
+
+#' Read a release table into a tibble
+#'
+#' @param name Table name, e.g. "snv-consensus-plus-hotspots" (a file name such as
+#'   "snv-consensus-plus-hotspots.maf.tsv.gz" works too).
+#' @param root_dir Repository root.
+#' @param columns Optional columns to read (all by default).
+#' @param where Optional SQL condition, e.g. "Hugo_Symbol IN ('TP53', 'NF1')".
+#' @return A tibble. Columns have the parquet types (detected over the whole file, NA
+#'   and empty fields are missing values); with the TSV fallback, read_tsv()'s guesses.
+read_table <- function(name, root_dir, columns = NULL, where = NULL) {
+  name <- opc_file_table(name)
+  local <- opc_local_parquet(name, root_dir)
+  src <- if (!is.null(local)) {
+    message("Reading ", name, " from data/parquet")
+    sprintf("read_parquet('%s')", local)
+  } else {
+    tsv <- list.files(file.path(root_dir, "data"),
+                      pattern = paste0("^", gsub("([.+])", "\\\\\\1", name),
+                                       "(\\.maf)?\\.tsv(\\.gz)?$"))
+    if (length(tsv)) return(read_table_tsv(file.path(root_dir, "data", tsv[1]), columns,
+                                           where))
+    p <- opc_parquet(name, root_dir)
+    if (is.null(p)) stop("No local or remote copy of ", name, ".parquet; run ",
+                         "bash download-data.sh")
+    p
+  }
+  query_table(src, columns, where)
+}
+
+#' Read a table given as a file path (a module option such as --maf)
+#'
+#' An existing file is read as it is: a .parquet file with duckdb, a TSV with read_tsv()
+#' (a module's own results, or a release TSV of an older release). A missing release
+#' TSV, for example data/snv-consensus-plus-hotspots.maf.tsv.gz in v15a, which lists the
+#' table as parquet only, is read with read_table() under its table name.
+read_table_file <- function(path, root_dir, columns = NULL, where = NULL) {
+  if (file.exists(path) && grepl("\\.parquet$", path)) {
+    message("Reading ", path)
+    return(query_table(sprintf("read_parquet('%s')", normalizePath(path)), columns, where))
+  }
+  if (file.exists(path)) return(read_table_tsv(path, columns, where))
+  read_table(opc_file_table(path), root_dir, columns = columns, where = where)
+}
+
+# a TSV with read_tsv() (where: applied with duckdb on the read rows)
+read_table_tsv <- function(path, columns = NULL, where = NULL) {
+  message("Reading ", path)
+  df <- readr::read_tsv(path, col_select = if (is.null(columns)) dplyr::everything()
+                                           else dplyr::all_of(columns),
+                        guess_max = 100000, show_col_types = FALSE, progress = FALSE)
+  if (is.null(where)) return(df)
+  con <- opc_connect()
+  on.exit(DBI::dbDisconnect(con, shutdown = TRUE), add = TRUE)
+  duckdb::duckdb_register(con, "tsv_rows", df)
+  tibble::as_tibble(DBI::dbGetQuery(con, paste("SELECT * FROM tsv_rows WHERE", where)))
+}
+
+# SELECT columns FROM src WHERE where, as a tibble
+query_table <- function(src, columns = NULL, where = NULL) {
+  con <- opc_connect()
+  on.exit(DBI::dbDisconnect(con, shutdown = TRUE), add = TRUE)
+  select <- if (is.null(columns)) "*" else paste(sql_ident(columns), collapse = ", ")
+  sql <- sprintf("SELECT %s FROM %s%s", select, src,
+                 if (is.null(where)) "" else paste(" WHERE", where))
+  tibble::as_tibble(DBI::dbGetQuery(con, sql))
 }
 
 sql_quote <- function(x) paste0("'", gsub("'", "''", x), "'")

@@ -121,15 +121,19 @@ keep_cols <-c("Hugo_Symbol",
               "Tumor_Sample_Barcode",
               "HGVSp_Short")
 
-maf_df <- data.table::fread(opt$maf_file, skip = 1) %>%
-  select(keep_cols)
+# release tables (parquet from v15a): a missing data/<table>.tsv.gz is read from its
+# parquet table (scripts/utils/opc-data.R)
+root_dir <- rprojroot::find_root(rprojroot::has_dir(".git"))
+source(file.path(root_dir, "scripts", "utils", "opc-data.R"))
+
+maf_df <- read_table_file(opt$maf_file, root_dir, columns = keep_cols)
 
 cnv_autosomes_df <- data.table::fread(opt$cnv_autosomes_file) %>%
   left_join(select(histologies_df, c("Kids_First_Biospecimen_ID","germline_sex_estimate")),
                    by = c("biospecimen_id"="Kids_First_Biospecimen_ID"))
 cnv_xy_df <- data.table::fread(opt$cnv_xy_file) 
 cnv_df <- rbind(cnv_autosomes_df, cnv_xy_df)
-fusion_df <- data.table::fread(opt$fusion_file)
+fusion_df <- read_table_file(opt$fusion_file, root_dir)
 
 #### Get rid of ambiguous and non-tumor samples --------------------------------
 
