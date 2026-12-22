@@ -196,7 +196,7 @@ read_parquet_duckdb("data/parquet/snv-consensus-plus-hotspots.parquet") |>
 
 To download them, run `bash scripts/download-parquet.sh` (all tables) or name the tables you want (`bash scripts/download-parquet.sh snv-consensus-plus-hotspots fusion-annoFuse`). The script checks `md5sum-parquet.txt` and links the files in `data/parquet/`.
 
-With duckplyr frames use `summarise(.by = ...)`; `group_by()` followed by `summarise()` is not supported there. Remote files can be read with duckdb's `httpfs` extension. The TSV / RDS files remain the source of truth, and no analysis requires the parquet files.
+With duckplyr frames use `summarise(.by = ...)`; `group_by()` followed by `summarise()` is not supported there. Remote files can be read with duckdb's `httpfs` extension. The gene-level copy number table (`consensus_wgs_plus_cnvkit_wxs_plus_freec_tumor_only`) is written as parquet only, and `tp53_nf1_score` requires it; `copy_number_consensus_call` requires `sv-manta.parquet`.
 
 ### Data Access via CAVATICA
 

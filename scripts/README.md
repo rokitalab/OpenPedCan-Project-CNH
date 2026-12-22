@@ -57,7 +57,7 @@ The methylation matrices are read whole by `readRDS()` (tens of GB in memory), s
 
 To run only some tables, set `PARQUET_TABLES` to a comma-separated list of table names; the manifest keeps the other rows. The conversion needs `duckdb` (and `dbplyr` 2.6.0 with `duckdb` 1.5.6, as in the Dockerfile) and about 10 GB of memory; larger-than-memory sorts spill to `scratch/parquet-duckdb-tmp/`.
 
-The parquet files are not listed in a release `md5sum.txt`, so `download-data.sh` does not download them; upload the folder to `<release>/parquet/` next to the release files, then users fetch them with `bash scripts/download-parquet.sh` (md5 check, links in `data/parquet/`). The TSV / RDS files stay the source of truth.
+The parquet files are not listed in a release `md5sum.txt`, so `download-data.sh` does not download them; upload the folder to `<release>/parquet/` next to the release files, then users fetch them with `bash scripts/download-parquet.sh` (md5 check, links in `data/parquet/`). The tables are made from the TSV / RDS files, except the gene-level copy number table, which its module writes as parquet only.
 
 Not converted: histologies, methylation beta values, TCGA and GTEx expression, rMATS splice events and isoform expression (to add for v16).
 

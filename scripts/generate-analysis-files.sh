@@ -30,7 +30,9 @@ scratch_dir="$BASEDIR/scratch"
 
 # Compile all the files that need to be included in the release in one place
 # in the scratch directory
+# (emptied first, so no file of an earlier run enters the release)
 release_dir="${scratch_dir}/analysis-files-pre-release"
+rm -rf "${release_dir}"
 mkdir -p ${release_dir}
 
 # Run step to generate cnv consensus file (GATK, or Manta for tumors without
@@ -108,6 +110,12 @@ if [ "$RUN_LOCAL" -lt "1" ]; then
   echo "Write parquet copies of the focal CN tables"
   PARQUET_TABLES=consensus_wgs_plus_cnvkit_wxs_plus_freec_tumor_only,consensus_seg_with_status,cnvkit_with_status \
     Rscript --vanilla ${BASEDIR}/scripts/make-parquet.R ${RELEASE}
+
+  # Link the other two tables as well: modules read data/parquet/ first, and
+  # must not read the new gene-level table with segments of an earlier release
+  for table in consensus_seg_with_status cnvkit_with_status; do
+    ln -sfn ../${RELEASE}/parquet/${table}.parquet ${BASEDIR}/data/parquet/${table}.parquet
+  done
 
 fi
 

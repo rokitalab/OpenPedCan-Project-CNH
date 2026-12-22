@@ -25,6 +25,7 @@ bash run_classifier.sh
 `consensus_seg_with_status.tsv` : created by `analyses/focal-cn-file-preparation/02-add-ploidy-consensus.Rmd` - available through data download
 `cnvkit_with_status.tsv`: created by `analyses/focal-cn-file-preparation/01-add-ploidy-cnvkit.Rmd` -available through data download
 `sv-manta.tsv.gz` : Structural Variants called by manta
+`parquet/consensus_wgs_plus_cnvkit_wxs_plus_freec_tumor_only.parquet`: gene-level copy number, created by `analyses/focal-cn-file-preparation/07-consensus-annotated-merge.R`. Released as parquet only: `bash scripts/download-parquet.sh consensus_wgs_plus_cnvkit_wxs_plus_freec_tumor_only`
 
 ### Order of analysis
 

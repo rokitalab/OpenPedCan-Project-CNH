@@ -3,9 +3,9 @@
 #
 # Write parquet copies of the large OpenPedCan release tables, for querying
 # with duckdb / duckplyr / arrow (locally or from S3) without reading the whole
-# TSV or RDS file. The TSV / RDS files stay the source of truth; the parquet
-# tables are generated from them and checked against them (row counts). The
-# script stops with an error if a source file is missing or a row count differs.
+# TSV or RDS file. The parquet tables are generated from the TSV / RDS files
+# and checked against them (row counts), except the tables that their module
+# writes as parquet (module_parquet below), which have no TSV. The script stops with an error if a source file is missing or a row count differs.
 #
 # Output: data/<release>/parquet/<table>.parquet, plus
 #   manifest.tsv         table, source file, rows, columns, size, md5
@@ -138,8 +138,17 @@ for (t in tsv_tables) {
   if (!keep(name)) next
   src <- file.path(data_dir, t[[2]])
   out <- file.path(out_dir, paste0(name, ".parquet"))
-  # written as parquet by its module: list it as is
-  if (name %in% module_parquet && file.exists(out)) {
+  # written as parquet by its module: list it as is, if it is the module's
+  # current file and not an older one downloaded to the same folder. Without a
+  # module file, the table is converted from the TSV (releases that have it)
+  module_file <- file.path(root_dir, "analyses", "focal-cn-file-preparation",
+                           "results", paste0(name, ".parquet"))
+  if (name %in% module_parquet && file.exists(module_file)) {
+    if (!file.exists(out) || tools::md5sum(out) != tools::md5sum(module_file)) {
+      stop(out, " is not the current file of its module, ", module_file,
+           "\nCopy the module file to the release folder, or remove it to ",
+           "convert the TSV")
+    }
     message("Listing ", name, " (written as parquet by its module)")
     record(name, basename(out), out, dbGetQuery(con, sprintf(
       "SELECT count(*) n FROM read_parquet('%s')", out))$n)
