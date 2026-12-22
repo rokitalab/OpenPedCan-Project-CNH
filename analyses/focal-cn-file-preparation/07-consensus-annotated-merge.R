@@ -1,6 +1,8 @@
-# This script converts merges consensus seg files with cnvkit WXS and freec tumor only annotated files 
-# for both autosomes and x_and_y. The autosomes and x_and_y files are then merged
-# to generate one single file
+# This script merges the annotated consensus (WGS), cnvkit or freec (WXS) and
+# freec tumor only files, for the autosomes and for x_and_y, into one single file:
+# consensus_wgs_plus_cnvkit_wxs_plus_freec_tumor_only.parquet (cnvkit WXS) or
+# consensus_wgs_plus_freec_wxs_plus_freec_tumor_only.tsv.gz (freec WXS). The
+# merged _autosomes and _x_and_y files are no longer written (not released from v15a)
 
 # #### Example Usage
 #
@@ -20,6 +22,28 @@
 
 # Get `magrittr` pipe
 `%>%` <- dplyr::`%>%`
+
+# Write a data frame as a parquet file with duckdb, sorted by `order_by` (SQL)
+write_parquet_table <- function(df, out_file, order_by, row_group_size = 100000) {
+  # duckdb >= 1.5.6 prints a note about its temporary extension directory
+  # unless shared_home is set; older versions do not have the argument
+  duckdb_args <- list(dbdir = ":memory:")
+  if ("shared_home" %in% names(formals(duckdb::duckdb))) {
+    duckdb_args$shared_home <- FALSE
+  }
+  con <- DBI::dbConnect(do.call(duckdb::duckdb, duckdb_args))
+  on.exit(DBI::dbDisconnect(con, shutdown = TRUE))
+  duckdb::duckdb_register(con, "tbl", as.data.frame(df))
+  invisible(DBI::dbExecute(con, sprintf(
+    "COPY (SELECT * FROM tbl ORDER BY %s)
+     TO '%s' (FORMAT parquet, COMPRESSION zstd, ROW_GROUP_SIZE %d)",
+    order_by, out_file, as.integer(row_group_size))))
+  n <- DBI::dbGetQuery(con, sprintf("SELECT count(*) AS n FROM read_parquet('%s')",
+                                    out_file))$n
+  if (n != nrow(df)) {
+    stop(out_file, " has ", n, " rows, expected ", nrow(df))
+  }
+}
 
 #### Start --------------------------------------------------------------------
 
@@ -104,21 +128,19 @@ if (cnvkitWXS){
   # merge WGS (consensus), WXS (cnvkit), tumor only (freec) for autosomes and x_and_y respectively
   merged_auto <- rbind(cnvkit_auto, consensus_auto, cnv_tumor_auto)
   merged_x_and_y <- rbind(cnvkit_x_and_y, consensus_x_and_y, cnv_tumor_x_and_y)
-  # write out the files
-  readr::write_tsv(merged_auto, 
-                   file.path(opt$outdir, "consensus_wgs_plus_cnvkit_wxs_plus_freec_tumor_only_autosomes.tsv.gz"))
-  
-  readr::write_tsv(merged_x_and_y, 
-                   file.path(opt$outdir, "consensus_wgs_plus_cnvkit_wxs_plus_freec_tumor_only_x_and_y.tsv.gz"))
-  
   # Merge autosomes with X and Y and output a combined file 
   # For the combined file, we do not need germline_sex_estimate from x_and_y
   merged_x_and_y <- merged_x_and_y %>% 
     dplyr::select(-germline_sex_estimate)
   combined <- rbind(merged_auto, merged_x_and_y)
-  
-  readr::write_tsv(combined, 
-                   file.path(opt$outdir, "consensus_wgs_plus_cnvkit_wxs_plus_freec_tumor_only.tsv.gz"))
+
+  # The combined table is released as parquet only, written as
+  # scripts/make-parquet.R writes the release tables: sorted by gene, then
+  # biospecimen, with zstd compression and row groups of 100,000 rows, so a
+  # gene lookup reads only the matching row groups
+  write_parquet_table(combined,
+                      file.path(opt$outdir, "consensus_wgs_plus_cnvkit_wxs_plus_freec_tumor_only.parquet"),
+                      order_by = "gene_symbol, biospecimen_id")
 } else {
   freec_auto <- data.table::fread(opt$freec_auto)
   freec_x_and_y <- data.table::fread(opt$freec_x_and_y)
@@ -127,13 +149,6 @@ if (cnvkitWXS){
   merged_auto <- rbind(freec_auto, consensus_auto, cnv_tumor_auto)
   merged_x_and_y <- rbind(freec_x_and_y, consensus_x_and_y, cnv_tumor_x_and_y)
 
-  # write out the files
-  readr::write_tsv(merged_auto, 
-                   file.path(opt$outdir, "consensus_wgs_plus_freec_wxs_plus_freec_tumor_only_autosomes.tsv.gz"))
-  
-  readr::write_tsv(merged_x_and_y, 
-                   file.path(opt$outdir, "consensus_wgs_plus_freec_wxs_plus_freec_tumor_only_x_and_y.tsv.gz"))
-  
   # Merge autosomes with X and Y and output a combined file 
   # For the combined file, we do not need germline_sex_estimate from x_and_y
   merged_x_and_y <- merged_x_and_y %>% 

@@ -61,6 +61,13 @@ tsv_tables <- list(
   list("sv-manta", "sv-manta.tsv.gz", "SV_chrom, SV_start", 100000)
 )
 
+# tables that their module writes as parquet (focal-cn-file-preparation
+# 07-consensus-annotated-merge.R, same sort and row groups as above; there is
+# no TSV of them from v16): the parquet file in the output folder is listed
+# (manifest.tsv, md5sum-parquet.txt), not converted. The TSV entry above is
+# only for releases that shipped the TSV (v15)
+module_parquet <- c("consensus_wgs_plus_cnvkit_wxs_plus_freec_tumor_only")
+
 # genes x biospecimens matrices: a gene_symbol column and one column per
 # biospecimen, sorted by gene, with small row groups
 rds_tables <- list(
@@ -131,6 +138,13 @@ for (t in tsv_tables) {
   if (!keep(name)) next
   src <- file.path(data_dir, t[[2]])
   out <- file.path(out_dir, paste0(name, ".parquet"))
+  # written as parquet by its module: list it as is
+  if (name %in% module_parquet && file.exists(out)) {
+    message("Listing ", name, " (written as parquet by its module)")
+    record(name, basename(out), out, dbGetQuery(con, sprintf(
+      "SELECT count(*) n FROM read_parquet('%s')", out))$n)
+    next
+  }
   check_source(name, src)
   message("Converting ", name)
   replace_sql <- if (length(t) >= 5) sprintf(" REPLACE (%s)", t[[5]]) else ""

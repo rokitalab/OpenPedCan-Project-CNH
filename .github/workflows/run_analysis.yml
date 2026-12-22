@@ -240,6 +240,16 @@ jobs:
           OPENPEDCAN_URL: https://s3.amazonaws.com/bti-openaccess-us-east-1-prd-opc
           OPENPEDCAN_RELEASE: v15
 
+      - name: Download the gene-level copy number parquet table of the TP53/NF1 scores (v15; no testing copy)
+        if: matrix.name == 'TP53/NF1 scores'
+        uses: docker://pgc-images.sbgenomics.com/rokita-lab/openpedcanverse:latest
+        with:
+          entrypoint: bash
+          args: scripts/download-parquet.sh consensus_wgs_plus_cnvkit_wxs_plus_freec_tumor_only
+        env:
+          OPENPEDCAN_URL: https://s3.amazonaws.com/bti-openaccess-us-east-1-prd-opc
+          OPENPEDCAN_RELEASE: v15
+
       - name: Download the Manta parquet table of the consensus CN (testing copy, from the testing sv-manta.tsv.gz)
         if: matrix.name == 'Consensus CN'
         uses: docker://pgc-images.sbgenomics.com/rokita-lab/openpedcanverse:latest

@@ -84,13 +84,15 @@ if [ "$RUN_LOCAL" -lt "1" ]; then
   cd ${analyses_dir}/focal-cn-file-preparation
   RUN_ORIGINAL=1 OPC_BASE_SUBTYPING=1 bash run-prepare-cn.sh
   
-  ## Copy over focal CN
-  cp ${analyses_dir}/focal-cn-file-preparation/results/consensus_wgs_plus_cnvkit_wxs_plus_freec_tumor_only_autosomes.tsv.gz ${release_dir}
-  cp ${analyses_dir}/focal-cn-file-preparation/results/consensus_wgs_plus_cnvkit_wxs_plus_freec_tumor_only_autosomes.tsv.gz ${data_dir}
-  cp ${analyses_dir}/focal-cn-file-preparation/results/consensus_wgs_plus_cnvkit_wxs_plus_freec_tumor_only_x_and_y.tsv.gz ${release_dir}
-  cp ${analyses_dir}/focal-cn-file-preparation/results/consensus_wgs_plus_cnvkit_wxs_plus_freec_tumor_only_x_and_y.tsv.gz ${data_dir}
-  cp ${analyses_dir}/focal-cn-file-preparation/results/consensus_wgs_plus_cnvkit_wxs_plus_freec_tumor_only.tsv.gz ${release_dir}
-  cp ${analyses_dir}/focal-cn-file-preparation/results/consensus_wgs_plus_cnvkit_wxs_plus_freec_tumor_only.tsv.gz ${data_dir}
+  ## Copy over focal CN (the full gene-level table only: from v15a the _autosomes and
+  ## _x_and_y slices are not released)
+  # the combined table is written as parquet by 07-consensus-annotated-merge.R:
+  # put it with the other parquet tables, linked in data/parquet/ so the modules
+  # below (tp53_nf1_score, molecular subtyping) read this copy
+  mkdir -p ${data_dir}/parquet ${BASEDIR}/data/parquet
+  cp ${analyses_dir}/focal-cn-file-preparation/results/consensus_wgs_plus_cnvkit_wxs_plus_freec_tumor_only.parquet ${data_dir}/parquet/
+  ln -sfn ../${RELEASE}/parquet/consensus_wgs_plus_cnvkit_wxs_plus_freec_tumor_only.parquet \
+    ${BASEDIR}/data/parquet/consensus_wgs_plus_cnvkit_wxs_plus_freec_tumor_only.parquet
 
   # Copy over the consensus with status file
   cp ${analyses_dir}/focal-cn-file-preparation/results/consensus_seg_with_status.tsv ${release_dir}
@@ -100,7 +102,9 @@ if [ "$RUN_LOCAL" -lt "1" ]; then
 
   # Parquet copies of the focal CN tables (scripts/make-parquet.R reads them
   # from data/$RELEASE/ and writes data/$RELEASE/parquet/; upload that folder
-  # to <release>/parquet/ next to the release files)
+  # to <release>/parquet/ next to the release files). The combined gene-level
+  # table is already parquet: make-parquet.R only lists it in manifest.tsv and
+  # md5sum-parquet.txt
   echo "Write parquet copies of the focal CN tables"
   PARQUET_TABLES=consensus_wgs_plus_cnvkit_wxs_plus_freec_tumor_only,consensus_seg_with_status,cnvkit_with_status \
     Rscript --vanilla ${BASEDIR}/scripts/make-parquet.R ${RELEASE}

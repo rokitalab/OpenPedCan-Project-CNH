@@ -183,9 +183,5 @@ Note: these files contain biospecimens and genes with copy number changes.
   - `cnvkit_annotated_cn_wxs_autosomes.tsv.gz` contains focal gene copy number alterations for all autosomes.
   - `cnvkit_annotated_cn_wxs_x_and_y.tsv.gz` contains focal gene copy number alterations for the sex chromosomes.
   
-  Additionally, autosomes file and x_and_y file for either WGS or WXS to generate the two combined files as followed:
-  - `consensus_wgs_plus_cnvkit_wxs_plus_freec_tumor_only_autosomes.tsv.gz`
-  - `consensus_wgs_plus_cnvkit_wxs_plus_freec_tumor_only_x_and_y.tsv.gz`
-
-  And these two files are further merged to generate:
-  - `consensus_wgs_plus_cnvkit_wxs_plus_freec_tumor_only.tsv.gz`
+  The autosomes and x_and_y files of WGS (consensus), WXS (CNVkit) and tumor only (Control-FREEC) samples are merged into one file (from v15a the merged autosomes and x_and_y files are not released):
+  - `consensus_wgs_plus_cnvkit_wxs_plus_freec_tumor_only.parquet` (parquet only, sorted by gene and biospecimen)
