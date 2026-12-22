@@ -87,7 +87,8 @@ Since there are 3 callers, there were 3 comparisons: `gatk-cnvkit`, `gatk-freec`
 15) The `results/cnv_consensus.tsv.gz` is translated into a `results/cnv-consensus.seg` file in the same format as `cnv-cnvkit.seg.gz`, including all samples where at least two callers passed quality filtering.
 When a consensus segment is derived from multiple source segments, we take the mean of the CNVkit `seg.mean` values from the source segments, weighted by segment length.
 If no CNVkit variant was included, the value for this column is NA.
-The `copy.num` column is the weighted median of Control-FREEC segment values where they exist, or CNVkit values in the absence of Control-FREEC data.
+The `copy.num` column is the weighted median of Control-FREEC segment values, or of CNVkit values when Control-FREEC has none, or when the Control-FREEC segments cover less than half of the consensus segment and the CNVkit segments cover more (`scripts/cn-source.R`).
+Before v15a Control-FREEC's value was used however little of the consensus segment it covered, so a few kb with 0 copies could make a loss of many Mb a deep deletion ([#211](https://github.com/rokitalab/OpenPedCan-Project-CNH/issues/211)).
 Because some software (notably GISTIC) requires all samples to have the same regions called, the copy number variants from `cnv_consensus.tsv.gz` are supplementented with "neutral" segments where no call was made.
 These include all non-variant regions present in `ref/cnv_callable.bed`
 The neutral regions are assigned NA.

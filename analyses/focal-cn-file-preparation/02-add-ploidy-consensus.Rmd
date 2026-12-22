@@ -14,7 +14,7 @@ The copy number information should be interpreted in the light of this informati
 This notebook adds ploidy information to the consensus SEG file and adds a status column that defines gain and loss broadly.
 **Note** that the neutral filler segments of the consensus SEG file have no copy number (see below).
 
-**Two copy number scales (#199).** The consensus copy number is Control-FREEC's, on the tumor's ploidy scale, or CNVkit's when Control-FREEC has no call for the segment (`bed_to_segfile.R` of `copy_number_consensus_call`). CNVkit's copy number is on a diploid scale whatever the tumor's ploidy (log2 0 is copy number 2). So the status of a segment whose copy number comes from CNVkit is tested against 2 on the autosomes and female chrX and against 1 on male chrX and chrY, as in `01-add-ploidy-cnvkit.Rmd`; Control-FREEC's against `tumor_ploidy` (half of it on male chrX and chrY), as before.
+**Two copy number scales (#199).** The consensus copy number is Control-FREEC's, on the tumor's ploidy scale, or CNVkit's when Control-FREEC has no call for the segment, or covers less than half of it and less than CNVkit does (`cn-source.R` of `copy_number_consensus_call`). CNVkit's copy number is on a diploid scale whatever the tumor's ploidy (log2 0 is copy number 2). So the status of a segment whose copy number comes from CNVkit is tested against 2 on the autosomes and female chrX and against 1 on male chrX and chrY, as in `01-add-ploidy-cnvkit.Rmd`; Control-FREEC's against `tumor_ploidy` (half of it on male chrX and chrY), as before.
 
 ## Usage
 
@@ -78,7 +78,7 @@ From the [consensus SEG file methods](https://github.com/AlexsLemonade/OpenPBTA-
 
 > The `copy.num` column is the weighted median of CNVkit segment values where they exist, or Control-FREEC values in the absence of CNVkit data.
 
-(This is the other way round in the code: `bed_to_segfile.R` uses Control-FREEC's copy number where Control-FREEC has a call and CNVkit's otherwise, see above. Because some software (notably GISTIC) requires all samples to have the same regions called, the copy number variants from `cnv_consensus.tsv.gz` are supplemented with "neutral" segments where no call was made. These include all non-variant regions present in `ref/cnv_callable.bed`. The neutral filler segments have no copy number (NA) on any chromosome.)
+(This is the other way round in the code: `bed_to_segfile.R` uses Control-FREEC's copy number where Control-FREEC has a call that covers enough of the segment and CNVkit's otherwise, see above. Because some software (notably GISTIC) requires all samples to have the same regions called, the copy number variants from `cnv_consensus.tsv.gz` are supplemented with "neutral" segments where no call was made. These include all non-variant regions present in `ref/cnv_callable.bed`. The neutral filler segments have no copy number (NA) on any chromosome.)
 
 For segments with missing `copy.num`, what chromosomes are they on?
 
@@ -110,9 +110,11 @@ add_ploidy_df <- consensus_seg_df %>%
 
 ### The caller of each copy number
 
-As in `bed_to_segfile.R`: the length-weighted median of the Control-FREEC copy numbers of the call, if it is finite, otherwise that of CNVkit.
+As in `bed_to_segfile.R`, with the same function (`cn-source.R`): the length-weighted median of the Control-FREEC copy numbers of the call, or that of CNVkit when Control-FREEC has none, or covers less than half of the call and less than CNVkit does.
 
 ```{r}
+source(file.path("..", "copy_number_consensus_call", "scripts", "cn-source.R"))
+
 # weighted median copy number of the segments of one caller
 # ("start:end:copies:segmean,..."; NULL when the caller has no segment)
 caller_cn <- function(segments) {
@@ -126,7 +128,8 @@ caller_cn <- function(segments) {
 }
 
 cn_source_df <- consensus_calls_df %>%
-  mutate(cn_from_cnvkit = !is.finite(caller_cn(freec_CNVs))) %>%
+  mutate(cn_from_cnvkit = cn_from_cnvkit(caller_cn(freec_CNVs), caller_cn(cnvkit_CNVs),
+                                         freec_CNVs, cnvkit_CNVs, start, end)) %>%
   select(ID = Biospecimen, chrom, loc.start = start, loc.end = end,
          cn_from_cnvkit)
 stopifnot(!anyDuplicated(select(cn_source_df, -cn_from_cnvkit)))
