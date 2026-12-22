@@ -228,10 +228,11 @@ jobs:
           # the parquet copies of the testing tables (and the testing beta values), linked in data/parquet/
           OPENPEDCAN_PARQUET: 1
 
-      # the project image has no pytest; the tested scripts only need pandas
+      # the project image has no pytest; the tested scripts need pandas and bedtools
       - name: Test the consensus CN scripts
         if: matrix.name == 'Consensus CN'
         run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq bedtools
           python3 -m venv "$RUNNER_TEMP/pytest-venv"
           "$RUNNER_TEMP/pytest-venv/bin/pip" install -q pytest pandas numpy
           "$RUNNER_TEMP/pytest-venv/bin/python" -m pytest analyses/copy_number_consensus_call/scripts

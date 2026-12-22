@@ -150,10 +150,10 @@ CALLER_FILTERS = {"freec": freec_filter, "cnvkit": cnvkit_filter,
 def filter_merge_restructure(sample, caller, dupdel):
     base = interim + sample + "." + caller + "." + dupdel
     ## filter_excluded: remove the calls that overlap the excluded regions by
-    ## 50% or more (an empty input gives an empty output)
-    sh("if [ -s " + base + ".bed ]; then "
-       "bedtools subtract -N -a " + base + ".bed -b ref/cnv_excluded_regions.bed -f 0.5 > " + base + ".filtered.bed; "
-       "else touch " + base + ".filtered.bed; fi")
+    ## 50% or more, but keep their pieces outside the immunoglobulin, T-cell
+    ## receptor and HLA regions
+    sh("bash " + os.path.join(scripts, "filter_excluded.sh") + " " + base + ".bed " +
+       base + ".filtered.bed " + SIZE_CUTOFF)
     ## first_merge: merge the calls within 10,000 bp, keeping columns 2 (start),
     ## 3 (end), 5 (copy number), 7 (seg.mean) and 8 (CNV type)
     sh("if [ -s " + base + ".filtered.bed ]; then "

@@ -63,3 +63,12 @@ def test_pairs_below_the_overlap_limits_give_no_call(tmp_path):
     out = compare(tmp_path, gatk=[(0, 10 * MB)], cnvkit=[(6 * MB, 16 * MB)], freec=[(10 * MB, 11 * MB)])
     assert out["gatk_cnvkit"] == []
     assert out["gatk_freec"] == []
+
+
+def test_contained_call_is_kept_when_its_neighbor_runs_far_beyond(tmp_path):
+    # the SMARCB1 region of BS_3V7ZNBTG: together the CNVkit calls are 25%
+    # covered, the first two alone completely; the third (6% of it) is not kept
+    inside = [(18949875, 21132049), (21564222, 23937288)]
+    rows = compare(tmp_path, gatk=[(16917764, 25244782)],
+                   cnvkit=inside + [(24015777, 42503218)])["gatk_cnvkit"]
+    assert intervals(rows) == inside
