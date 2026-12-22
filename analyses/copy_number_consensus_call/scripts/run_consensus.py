@@ -24,6 +24,7 @@
 
 import argparse
 import contextlib
+import gzip
 import multiprocessing
 import os
 import runpy
@@ -57,6 +58,17 @@ def sh(command):
     ## run a command as Snakemake did: bash in strict mode
     subprocess.run("set -euo pipefail; " + command, shell=True, check=True,
                    executable="/bin/bash")
+
+
+def check_two_callers(path):
+    ## every consensus call must have segments of two or more callers inside it
+    ## (columns 4-6: "NULL" or empty when a caller has none) (#211)
+    with gzip.open(path, "rt") as f:
+        next(f)
+        for line in f:
+            fields = line.rstrip("\n").split("\t")
+            if sum(calls not in ("", "NULL") for calls in fields[3:6]) < 2:
+                raise ValueError("Consensus call with fewer than two callers: " + line)
 
 
 def run_script(script, argv, stdout_file=None):
@@ -267,6 +279,7 @@ if __name__ == "__main__":
     ## clean_output
     sh("python3 " + os.path.join(scripts, "remove_dup_NULL_overlap_entries.py") +
        " --file " + combined + " | gzip -n > results/cnv_consensus.tsv.gz")
+    check_two_callers("results/cnv_consensus.tsv.gz")
 
     ## make_segfile
     sh("Rscript " + os.path.join(scripts, "bed_to_segfile.R") +

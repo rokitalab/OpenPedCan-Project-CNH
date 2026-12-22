@@ -228,6 +228,14 @@ jobs:
           # the parquet copies of the testing tables (and the testing beta values), linked in data/parquet/
           OPENPEDCAN_PARQUET: 1
 
+      # the project image has no pytest; the tested scripts only need pandas
+      - name: Test the consensus CN scripts
+        if: matrix.name == 'Consensus CN'
+        run: |
+          python3 -m venv "$RUNNER_TEMP/pytest-venv"
+          "$RUNNER_TEMP/pytest-venv/bin/pip" install -q pytest pandas numpy
+          "$RUNNER_TEMP/pytest-venv/bin/python" -m pytest analyses/copy_number_consensus_call/scripts
+
       - name: Run Analysis
         uses: docker://pgc-images.sbgenomics.com/rokita-lab/openpedcanverse:latest
         with:

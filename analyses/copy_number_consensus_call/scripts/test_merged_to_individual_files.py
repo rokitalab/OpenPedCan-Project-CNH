@@ -63,7 +63,7 @@ def run(tmp_path_factory):
         "T_2501": manta_rows("T_2501", "DEL", 1251) + manta_rows("T_2501", "DUP", 1250),
         # DUP:TANDEM counts as a duplication: 2,500 DEL + 1 DUP:TANDEM is dropped
         "T_TANDEM": manta_rows("T_TANDEM", "DEL", 2500) + manta_rows("T_TANDEM", "DUP:TANDEM", 1),
-        # BND only, over 2,500 rows: written, not uncalled
+        # BND only: rows but no DEL/DUP event, so uncalled
         "T_BND": manta_rows("T_BND", "BND", 3000),
         # no Manta rows: uncalled
         "T_NONE": [],
@@ -120,7 +120,7 @@ def manta_file_rows(run, tumor):
     return 0 if os.path.getsize(path) == 0 else len(pd.read_csv(path, sep="\t"))
 
 
-@pytest.mark.parametrize("tumor", ["T_SPLIT", "T_2500", "T_BND"])
+@pytest.mark.parametrize("tumor", ["T_SPLIT", "T_2500"])
 def test_kept_with_all_rows(run, tumor):
     assert (tumor, "manta") not in run["uncalled"]
     # all of the tumor's rows (every SV type, full and split) are written
@@ -133,8 +133,10 @@ def test_over_limit_dropped(run, tumor):
     assert manta_file_rows(run, tumor) == 0
 
 
-def test_no_rows_uncalled(run):
-    assert ("T_NONE", "manta") in run["uncalled"]
+@pytest.mark.parametrize("tumor", ["T_NONE", "T_BND"])
+def test_no_cnvs_uncalled(run, tumor):
+    assert (tumor, "manta") in run["uncalled"]
+    assert manta_file_rows(run, tumor) == 0
 
 
 def test_other_callers_counted_by_row(run):

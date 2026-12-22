@@ -79,10 +79,12 @@ consensus_snv <- consensus_snv %>%
   bind_rows(tumor_only_snv)
 
 # read in consensus CNV file (the release parquet table
-# consensus_wgs_plus_cnvkit_wxs_plus_freec_tumor_only.parquet)
+# consensus_wgs_plus_cnvkit_wxs_plus_freec_tumor_only.parquet); only the rows of
+# the two genes
 cnvConsensus <- read_table_file(cnvConsensusFile, root_dir,
                                 columns = c("gene_symbol", "biospecimen_id", "status",
-                                            "cytoband")) %>%
+                                            "cytoband"),
+                                where = "gene_symbol IN ('TP53', 'NF1')") %>%
   dplyr::filter(!grepl('X|Y', cytoband)) %>%
   dplyr::select(gene_symbol,
            biospecimen_id,

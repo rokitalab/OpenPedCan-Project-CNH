@@ -180,10 +180,12 @@ for chunk in pd.read_csv(
 caller_dfs["manta"] = pd.concat(manta_chunks)
 
 ## manta_filter of run_consensus.py reads the Manta columns by number (awk)
-manta_columns = {6: "SV_type", 12: "FILTER", 17: "Annotation_mode"}
+manta_columns = {2: "SV_chrom", 3: "SV_start", 4: "SV_end", 5: "SV_length",
+                 6: "SV_type", 12: "FILTER", 17: "Annotation_mode"}
+found_columns = dict(enumerate(caller_dfs["manta"].columns, start=1))
 for number, name in manta_columns.items():
-    assert caller_dfs["manta"].columns[number - 1] == name, (
-        f"Manta column {number} is {caller_dfs['manta'].columns[number - 1]}, "
+    assert found_columns.get(number) == name, (
+        f"Manta column {number} is {found_columns.get(number, 'missing')}, "
         f"not {name}, as manta_filter in run_consensus.py expects"
     )
 
@@ -244,13 +246,14 @@ for sample in WGS_all_samples_to_run:
         # find the sample's rows; an empty table (with the header) if none
         export = caller_groups[caller].get(sample, caller_dfs[caller].iloc[0:0])
 
-        ## Write all of the sample's rows if it has any and no more than
-        ## maxcnvs CNVs (for Manta, DEL/DUP events); otherwise an empty file,
-        ## and the pair goes in the bad_calls list
+        ## Write all of the sample's rows if it has at least one and no more
+        ## than maxcnvs CNVs (for Manta, DEL/DUP events: other SV types alone
+        ## are not CNV calls); otherwise an empty file, and the pair goes in
+        ## the bad_calls list
         with open(
             os.path.join(out_dirs[caller], sample + extensions[caller]), "w"
         ) as file_out:
-            if export.shape[0] > 0 and n_cnvs(caller, export) <= args.maxcnvs:
+            if 0 < n_cnvs(caller, export) <= args.maxcnvs:
                 export.to_csv(file_out, sep="\t", index=False)
             else:
                 bad_calls.append(sample + "\t" + caller + "\n")
