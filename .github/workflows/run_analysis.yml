@@ -269,6 +269,13 @@ jobs:
           "$RUNNER_TEMP/pytest-venv/bin/pip" install -q pytest pandas numpy
           "$RUNNER_TEMP/pytest-venv/bin/python" -m pytest analyses/copy_number_consensus_call/scripts
 
+      - name: Test the consensus CN copy number rule (in R)
+        if: matrix.name == 'Consensus CN'
+        uses: docker://pgc-images.sbgenomics.com/rokita-lab/openpedcanverse:latest
+        with:
+          entrypoint: bash
+          args: -c "cd analyses/copy_number_consensus_call && Rscript --vanilla scripts/test-cn-source.R"
+
       - name: Run Analysis
         uses: docker://pgc-images.sbgenomics.com/rokita-lab/openpedcanverse:latest
         with:
