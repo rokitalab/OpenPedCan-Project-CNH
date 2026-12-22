@@ -68,7 +68,7 @@ tp53_altered | Combined evidence, cancer predisposition and score based tp53 sta
 
 Because some of the classifier genes are not present in the OpenPedCan dataset, the scores should be interpreted as continuous values representing relative gene alterations and not as probabilities.
 
-ROC curve for TP53 classifier scores are saved in the results folder. We iterate through all possible RNA library types and print out the graphs accordingly. With TARGET samples, we have 3 RNA library types and 3 plots were generated:
+ROC curve for TP53 classifier scores are saved in the results folder. We iterate through all possible RNA library types and print out the graphs accordingly. With TARGET samples, we have 3 RNA library types and 3 plots were generated: The curves count a sample as altered when it has two TP53 hits, or one hit and Li-Fraumeni syndrome (stricter than `tp53_altered`). A library type with no such sample has no ROC curve and is skipped with a message (poly-A in v15a: 8 samples have a TP53 loss, each with one hit).
 `poly-A_TP53.png`
 `stranded_TP53.png`
 `exome_capture_TP53.png`
