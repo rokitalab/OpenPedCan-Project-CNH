@@ -37,7 +37,7 @@ option_list <- list(
   make_option(c("-t", "--snvTumorOnly"),type="character",
               help="SNV tumor only (.tsv) "),
   make_option(c("-c","--cnvConsensus"),type="character",
-               help="consensus cnv calls (.tsv) "),
+               help="consensus cnv calls (.parquet) "),
   make_option(c("-e","--expr"),type="character",
               help="rna expression tpm or fpkm (.rds) "),
   make_option(c("-h","--histologyFile"),type="character",
@@ -78,7 +78,8 @@ tumor_only_snv <- as.data.frame(read_table_file(snvTumorOnlyFile, root_dir,
 consensus_snv <- consensus_snv %>% 
   bind_rows(tumor_only_snv)
 
-# read in consensus CNV file
+# read in consensus CNV file (the release parquet table
+# consensus_wgs_plus_cnvkit_wxs_plus_freec_tumor_only.parquet)
 cnvConsensus <- read_table_file(cnvConsensusFile, root_dir,
                                 columns = c("gene_symbol", "biospecimen_id", "status",
                                             "cytoband")) %>%

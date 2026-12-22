@@ -2985,8 +2985,8 @@ consensus_seg_cytoband_status_df &lt;-
     callable_fraction
   )</code></pre>
 <!-- rnb-source-end -->
-<!-- rnb-message-begin eyJkYXRhIjoiUm93czogMjMzNjg4MiBDb2x1bW5zOiA5XG7ilIDilIAgQ29sdW1uIHNwZWNpZmljYXRpb24g4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSAXG5EZWxpbWl0ZXI6IFwiXFx0XCJcbmNociAoNSk6IEtpZHNfRmlyc3RfQmlvc3BlY2ltZW5fSUQsIGNociwgY3l0b2JhbmQsIGRvbWluYW50X3N0YXR1cywgY2hyb21vc28uLi5cbmRibCAoNCk6IGJhbmRfbGVuZ3RoLCBjYWxsYWJsZV9mcmFjdGlvbiwgZ2Fpbl9mcmFjdGlvbiwgbG9zc19mcmFjdGlvblxuXG7ihLkgVXNlIGBzcGVjKClgIHRvIHJldHJpZXZlIHRoZSBmdWxsIGNvbHVtbiBzcGVjaWZpY2F0aW9uIGZvciB0aGlzIGRhdGEuXG7ihLkgU3BlY2lmeSB0aGUgY29sdW1uIHR5cGVzIG9yIHNldCBgc2hvd19jb2xfdHlwZXMgPSBGQUxTRWAgdG8gcXVpZXQgdGhpcyBtZXNzYWdlLlxuIn0= -->
-<pre><code>Rows: 2336882 Columns: 9
+<!-- rnb-message-begin eyJkYXRhIjoiUm93czogMjM0MTE5MiBDb2x1bW5zOiA5XG7ilIDilIAgQ29sdW1uIHNwZWNpZmljYXRpb24g4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSAXG5EZWxpbWl0ZXI6IFwiXFx0XCJcbmNociAoNSk6IEtpZHNfRmlyc3RfQmlvc3BlY2ltZW5fSUQsIGNociwgY3l0b2JhbmQsIGRvbWluYW50X3N0YXR1cywgY2hyb21vc28uLi5cbmRibCAoNCk6IGJhbmRfbGVuZ3RoLCBjYWxsYWJsZV9mcmFjdGlvbiwgZ2Fpbl9mcmFjdGlvbiwgbG9zc19mcmFjdGlvblxuXG7ihLkgVXNlIGBzcGVjKClgIHRvIHJldHJpZXZlIHRoZSBmdWxsIGNvbHVtbiBzcGVjaWZpY2F0aW9uIGZvciB0aGlzIGRhdGEuXG7ihLkgU3BlY2lmeSB0aGUgY29sdW1uIHR5cGVzIG9yIHNldCBgc2hvd19jb2xfdHlwZXMgPSBGQUxTRWAgdG8gcXVpZXQgdGhpcyBtZXNzYWdlLlxuIn0= -->
+<pre><code>Rows: 2341192 Columns: 9
 ── Column specification ────────────────────────────────────────────────────────
 Delimiter: &quot;\t&quot;
 chr (5): Kids_First_Biospecimen_ID, chr, cytoband, dominant_status, chromoso...
@@ -3006,8 +3006,8 @@ consensus_seg_autosomes_df &lt;-
   read_tsv(file.path(results_dir, &quot;consensus_seg_annotated_cn_autosomes.tsv.gz&quot;)) %&gt;%
   mutate(chromosome_arm = gsub(&quot;(p|q).*&quot;, &quot;\\1&quot;, cytoband))</code></pre>
 <!-- rnb-source-end -->
-<!-- rnb-message-begin eyJkYXRhIjoiUm93czogOTA4NzYxNCBDb2x1bW5zOiA4XG7ilIDilIAgQ29sdW1uIHNwZWNpZmljYXRpb24g4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSAXG5EZWxpbWl0ZXI6IFwiXFx0XCJcbmNociAoNSk6IGJpb3NwZWNpbWVuX2lkLCBzdGF0dXMsIGVuc2VtYmwsIGdlbmVfc3ltYm9sLCBjeXRvYmFuZFxuZGJsICgzKTogY29weV9udW1iZXIsIHBsb2lkeSwgcGN0X292ZXJsYXBcblxu4oS5IFVzZSBgc3BlYygpYCB0byByZXRyaWV2ZSB0aGUgZnVsbCBjb2x1bW4gc3BlY2lmaWNhdGlvbiBmb3IgdGhpcyBkYXRhLlxu4oS5IFNwZWNpZnkgdGhlIGNvbHVtbiB0eXBlcyBvciBzZXQgYHNob3dfY29sX3R5cGVzID0gRkFMU0VgIHRvIHF1aWV0IHRoaXMgbWVzc2FnZS5cbiJ9 -->
-<pre><code>Rows: 9087614 Columns: 8
+<!-- rnb-message-begin eyJkYXRhIjoiUm93czogOTExMTk2NiBDb2x1bW5zOiA4XG7ilIDilIAgQ29sdW1uIHNwZWNpZmljYXRpb24g4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSAXG5EZWxpbWl0ZXI6IFwiXFx0XCJcbmNociAoNSk6IGJpb3NwZWNpbWVuX2lkLCBzdGF0dXMsIGVuc2VtYmwsIGdlbmVfc3ltYm9sLCBjeXRvYmFuZFxuZGJsICgzKTogY29weV9udW1iZXIsIHBsb2lkeSwgcGN0X292ZXJsYXBcblxu4oS5IFVzZSBgc3BlYygpYCB0byByZXRyaWV2ZSB0aGUgZnVsbCBjb2x1bW4gc3BlY2lmaWNhdGlvbiBmb3IgdGhpcyBkYXRhLlxu4oS5IFNwZWNpZnkgdGhlIGNvbHVtbiB0eXBlcyBvciBzZXQgYHNob3dfY29sX3R5cGVzID0gRkFMU0VgIHRvIHF1aWV0IHRoaXMgbWVzc2FnZS5cbiJ9 -->
+<pre><code>Rows: 9111966 Columns: 8
 ── Column specification ────────────────────────────────────────────────────────
 Delimiter: &quot;\t&quot;
 chr (5): biospecimen_id, status, ensembl, gene_symbol, cytoband

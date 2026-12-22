@@ -119,10 +119,13 @@ def gatk_filter(sample):
 def manta_filter(sample):
     ## column 6 is the SV type (DEL/DUP); keep the calls that PASS all filters
     ## (column 12) and are longer than SIZE_CUTOFF (column 5, the SV length);
-    ## NA for copy number, p-value and seg.mean; sort; tab-separate
+    ## NA for copy number, p-value and seg.mean; sort; tab-separate.
+    ## Only the "full" AnnotSV row of each SV (column 17, Annotation_mode): the
+    ## "split" rows, one per overlapped gene, repeat the SV (#208). The column
+    ## numbers are checked in merged_to_individual_files.py
     events = scratch_loc + "manta_manta/" + sample + str(config["manta_ext"])
     for cnv_type, dupdel in (("DEL", "del"), ("DUP", "dup")):
-        sh("awk '$6~/" + cnv_type + "/ {len=($5<0)?-$5:$5; if (len > " + SIZE_CUTOFF +
+        sh("awk -F'\\t' '$17 == \"full\" && $6~/" + cnv_type + "/ {len=($5<0)?-$5:$5; if (len > " + SIZE_CUTOFF +
            " && $12 == \"PASS\") {print \"chr\"$2,$3,$4,len,\"NA\",\"NA\",\"NA\",$6}}' " + events +
            " | sort -k1,1 -k2,2n "
            " | tr [:blank:] '\t' > " + interim + sample + ".manta." + dupdel + ".bed")
