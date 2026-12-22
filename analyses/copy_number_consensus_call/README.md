@@ -18,13 +18,13 @@ This analysis uses information from the following files
 
 The analysis produces the following output files
 
-* `results/cnv_consensus.tsv`:  A tab separated file of consensus copy number variants, including the original calls used for each consensus call.
+* `results/cnv_consensus.tsv.gz`:  A gzipped tab separated file of consensus copy number variants, including the original calls used for each consensus call.
   *Note: only samples that pass QC are included, see below*
 * `results/uncalled_samples.tsv`: A table of sample-caller pairs excluded from the consensus due to QC failure (usually too many CNV calls, see [Methods: Consensus CNV creation](#consensus-cnv-creation)) If a sample fails QC from two or more callers, it will not appear in downstream files.
 * `results/cnv_neutral.bed`: The callable regions of each sample without a consensus call
 * `results/cnv-consensus.seg.gz`: A `.seg` formatted file for downstream processing. *Only includes samples that pass QC*
 
-`cnv_consensus.tsv` and `cnv_neutral.bed` are written by a run but not committed (too large); `cnv-consensus.seg.gz` and `uncalled_samples.tsv` are committed.
+`cnv_neutral.bed` is written by a run but not committed (too large); `cnv_consensus.tsv.gz`, `cnv-consensus.seg.gz` and `uncalled_samples.tsv` are committed.
 
 * `ref/cnv_excluded_regions.bed`: A `.bed` file of error-prone regions that were filtered from copy number calls
 * `ref/cnv_callable.bed`: A `.bed` file of regions considered "callable" by the analysis pipeline
@@ -78,12 +78,12 @@ Since there are 3 callers, there were 3 comparisons: `gatk-cnvkit`, `gatk-freec`
 
 12) **Sort and merge** the CNVs from the comparison pairs ,`gatk-cnvkit` `gatk-freec` `cnvkit-freec`, together into 1 file
 13) Resolve overlapping segments where duplications are embedded within larger deletion segments, or deletions within duplications.
-14) After every samples' consensus CNVs were called, **combine all merged files** from step 13 and output to `results/cnv_consensus.tsv`
-15) The `results/cnv_consensus.tsv` is translated into a `results/cnv-consensus.seg` file in the same format as `cnv-cnvkit.seg.gz`, including all samples where at least two callers passed quality filtering.
+14) After every samples' consensus CNVs were called, **combine all merged files** from step 13 and output to `results/cnv_consensus.tsv.gz`
+15) The `results/cnv_consensus.tsv.gz` is translated into a `results/cnv-consensus.seg` file in the same format as `cnv-cnvkit.seg.gz`, including all samples where at least two callers passed quality filtering.
 When a consensus segment is derived from multiple source segments, we take the mean of the CNVkit `seg.mean` values from the source segments, weighted by segment length.
 If no CNVkit variant was included, the value for this column is NA.
 The `copy.num` column is the weighted median of Control-FREEC segment values where they exist, or CNVkit values in the absence of Control-FREEC data.
-Because some software (notably GISTIC) requires all samples to have the same regions called, the copy number variants from `cnv_consensus.tsv` are supplementented with "neutral" segments where no call was made.
+Because some software (notably GISTIC) requires all samples to have the same regions called, the copy number variants from `cnv_consensus.tsv.gz` are supplementented with "neutral" segments where no call was made.
 These include all non-variant regions present in `ref/cnv_callable.bed`
 The neutral regions are assigned NA.
 
