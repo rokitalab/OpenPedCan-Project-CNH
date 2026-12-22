@@ -18,23 +18,34 @@ SCRIPT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "merged_to_ind
 MAXCNVS = 2500
 
 
+## The first 17 columns of the release Manta table, in order (manta_filter of
+## run_consensus.py reads columns 2-6, 12 and 17 by number), then the tumor ID
+MANTA_COLUMNS = [
+    "AnnotSV_ID", "SV_chrom", "SV_start", "SV_end", "SV_length", "SV_type",
+    "Samples_ID", "ID", "REF", "ALT", "QUAL", "FILTER", "INFO", "FORMAT",
+    "Normal", "Tumor", "Annotation_mode", "Kids.First.Biospecimen.ID.Tumor",
+]
+
+
 def manta_rows(tumor, sv_type, n_events, split_per_event=0, start_id=0):
     ## n_events SVs of one type, each with one "full" row and split_per_event
     ## "split" rows (one per gene), as in the AnnotSV table
     rows = []
     for i in range(start_id, start_id + n_events):
         for mode in ["full"] + ["split"] * split_per_event:
-            rows.append({
-                "Kids.First.Biospecimen.ID.Tumor": tumor,
+            row = dict.fromkeys(MANTA_COLUMNS, ".")
+            row.update({
                 "AnnotSV_ID": f"{tumor}_{sv_type}_{i}",
                 "SV_chrom": "1",
                 "SV_start": str(10000 * i + 1),
                 "SV_end": str(10000 * i + 5001),
                 "SV_length": "5000",
                 "SV_type": sv_type,
-                "Annotation_mode": mode,
                 "FILTER": "PASS",
+                "Annotation_mode": mode,
+                "Kids.First.Biospecimen.ID.Tumor": tumor,
             })
+            rows.append(row)
     return rows
 
 
@@ -70,7 +81,7 @@ def run(tmp_path_factory):
     }).to_csv(d / "histologies.tsv", sep="\t", index=False)
 
     pd.DataFrame(
-        [r for rows in manta_tumors.values() for r in rows]
+        [r for rows in manta_tumors.values() for r in rows], columns=MANTA_COLUMNS
     ).to_csv(d / "manta.tsv", sep="\t", index=False)
 
     pd.DataFrame([

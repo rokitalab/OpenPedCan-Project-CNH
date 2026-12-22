@@ -24,6 +24,8 @@ The analysis produces the following output files
 * `results/cnv_neutral.bed`: The callable regions of each sample without a consensus call
 * `results/cnv-consensus.seg.gz`: A `.seg` formatted file for downstream processing. *Only includes samples that pass QC*
 
+`cnv_consensus.tsv` and `cnv_neutral.bed` are written by a run but not committed (too large); `cnv-consensus.seg.gz` and `uncalled_samples.tsv` are committed.
+
 * `ref/cnv_excluded_regions.bed`: A `.bed` file of error-prone regions that were filtered from copy number calls
 * `ref/cnv_callable.bed`: A `.bed` file of regions considered "callable" by the analysis pipeline
 
@@ -65,7 +67,7 @@ In addition, a file of the genomic regions that we deem "callable" is created at
 4) Run `scripts/run_consensus.py` to perform analysis **per sample**. 
 5) Filter for any CNVs that are over a certain **SIZE_CUTOFF** (default 3000 bp)
 6) Filter for any **significant** CNVs called by Freec (default pval = 0.01)
-7) Keep the Manta calls that PASS all filters (samples without GATK calls)
+7) Keep the Manta calls that PASS all filters (samples without GATK calls), one per SV: the `full` AnnotSV row, not the `split` rows (one per gene)
 8) Filter out any CNVs that overlap 50% or more with **Immunoglobulin, telomeric, centromeric, seg_dup regions** as found in the file `ref/cnv_excluded.bed`
 9) Merge any CNVs of the same sample and call method if they **overlap or within 10,000 bp** (We consider CNV calls within 10,000 bp the same CNV)
 10) Reformat the columns of the files (So the info are easier to read)

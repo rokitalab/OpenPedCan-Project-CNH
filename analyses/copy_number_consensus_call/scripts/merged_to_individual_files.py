@@ -179,6 +179,14 @@ for chunk in pd.read_csv(
     manta_chunks.append(chunk[chunk_ids.isin(manta_wanted)])
 caller_dfs["manta"] = pd.concat(manta_chunks)
 
+## manta_filter of run_consensus.py reads the Manta columns by number (awk)
+manta_columns = {6: "SV_type", 12: "FILTER", 17: "Annotation_mode"}
+for number, name in manta_columns.items():
+    assert caller_dfs["manta"].columns[number - 1] == name, (
+        f"Manta column {number} is {caller_dfs['manta'].columns[number - 1]}, "
+        f"not {name}, as manta_filter in run_consensus.py expects"
+    )
+
 ## Any sample with calls from any caller; a caller without calls for a sample
 ## gets an empty file for it
 all_samples = set().union(*samples.values())
