@@ -12,7 +12,10 @@
 
 # The principle for finding consensus CNVs is that if any two CNVs overlap at least 50% reciprocally,
 # OR any CNV in a caller overlaps 90% or more of a CNV region in another caller
-# we will take the common section of those overlapping CNVs as the new consensus CNV.
+# we will take the common sections of those overlapping CNVs as the new consensus CNVs:
+# one for each stretch that BOTH callers cover. The gaps between them, covered by one caller
+# only, are not part of any consensus CNV (#211; before, one CNV ran from the first to the last
+# common section, gaps included, so one long CNV could bridge many small ones).
 
 ################# Output format ###############
 
@@ -113,9 +116,7 @@ def generate_consensus(list1_name, list1, list2_name, list2):
             ## Assign variables to store information for list2
             list2_overlap_len = 0
             list2_total_len = 0
-            list2_start_list = []
-            list2_end_list = []
-            list2_chr_str_end = ""
+            common_sections = []
 
             ## For every of the CNV in list one, we look over ALL CNVs in list 2 and make comparisons
             if chr_list1 in list2:
@@ -155,12 +156,9 @@ def generate_consensus(list1_name, list1, list2_name, list2):
                             ## Add the total length to a list of total length
                             list2_total_len += end_list2 - start_list2 + 1
 
-                            ## Add start_pos and end_pos to a list to choose from later on
-                            list2_start_list += [start_list2]
-                            list2_end_list += [end_list2]
-
-                            ## Add the raw coordinates to a growing list that gets output later on to the final consensus file
-                            list2_chr_str_end += str(cnv_list2)
+                            ## Keep the common section, with the raw coordinates of the list2 CNV,
+                            ## to output later on to the final consensus file
+                            common_sections += [(start, end, str(cnv_list2))]
 
                 ## The coverage of list1 is already calculated as the "coverage_list1" variable
                 ## ASSUMING there is no overlaping segments within 1 method
@@ -182,64 +180,25 @@ def generate_consensus(list1_name, list1, list2_name, list2):
                 ):
                     ## if it is 50% reciprocally
                     ## OR any CNV overlaps 90% or more of CNV region in another caller
-                    ## we chose from the list2 starts and ends
-                    fin_start_list2 = min(list2_start_list)
-                    fin_end_list2 = max(list2_end_list)
+                    ## each common section is a consensus CNV. CNVs that only touch
+                    ## (a common section without length) give none
+                    for start, end, cnv_list2 in common_sections:
+                        if end <= start:
+                            continue
 
-                    ## Taking only the common region as the final segment.
-                    ## Compare between list2 vs list1 start and end - take the common segment
-                    chrom_start = max(fin_start_list2, start_list1)
-                    chrom_end = min(fin_end_list2, end_list1)
+                        ## Column 4 is gatk's raw coordinates
+                        ## Column 5 is cnvkit's raw coordinates
+                        ## Column 6 is freec's raw coordinates
+                        ## NULL for the caller that is not in this pair
+                        raw = {"gatk": "NULL", "cnvkit": "NULL", "freec": "NULL"}
+                        raw[list1_name] = str(cnv_list1).strip(",")
+                        raw[list2_name] = cnv_list2.strip(",")
 
-                    ## Format the output consensus CNV
-                    ## Column 4 is gatk's raw coordinates
-                    ## Column 5 is cnvkit's raw coordinates
-                    ## Column 6 is freec's raw coordinates
-
-                    ## if the files input are gatk and CNVKIT, put info in column 4 and 5, 6th column is null
-                    if (list1_name == "gatk" and list2_name == "cnvkit") or (
-                        list1_name == "cnvkit" and list2_name == "gatk"
-                    ):
-                        overlap_chrom = [
-                            chr_list1,
-                            str(chrom_start),
-                            str(chrom_end),
-                            str(cnv_list1).strip(","),
-                            list2_chr_str_end.strip(","),
-                            "NULL",
-                            m[-1],
-                        ]
-
-                    ## if the files input are gatk and FREEC, put info in column 4 and 6, 5th column is null
-                    elif (list1_name == "gatk" and list2_name == "freec") or (
-                        list1_name == "freec" and list2_name == "gatk"
-                    ):
-                        overlap_chrom = [
-                            chr_list1,
-                            str(chrom_start),
-                            str(chrom_end),
-                            str(cnv_list1).strip(","),
-                            "NULL",
-                            list2_chr_str_end.strip(","),
-                            m[-1],
-                        ]
-
-                    ## if the files input are CNVKIT and FREEC, put info in column 5 and 6, 4th column is null
-                    elif (list1_name == "cnvkit" and list2_name == "freec") or (
-                        list1_name == "freec" and list2_name == "cnvkit"
-                    ):
-                        overlap_chrom = [
-                            chr_list1,
-                            str(chrom_start),
-                            str(chrom_end),
-                            "NULL",
-                            str(cnv_list1).strip(","),
-                            list2_chr_str_end.strip(","),
-                            m[-1],
-                        ]
-
-                    ## Add the formatted consensus CNV into a growing list of consensus CNVs
-                    consensus_list = consensus_list + [overlap_chrom]
+                        ## Add the formatted consensus CNV into a growing list of consensus CNVs
+                        consensus_list.append(
+                            [chr_list1, str(start), str(end),
+                             raw["gatk"], raw["cnvkit"], raw["freec"], m[-1]]
+                        )
 
     return consensus_list
 

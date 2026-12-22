@@ -37,6 +37,8 @@ Go to OpenPedCan-analysis/analyses/copy_number_consensus_call and run `bash run_
 The Manta calls are read from the local parquet copy of `sv-manta` (`data/parquet/sv-manta.parquet`, from `bash scripts/download-parquet.sh sv-manta`), and only for the WGS tumors without GATK calls (`scripts/manta-without-gatk.R`, duckdb). The module stops if the file is missing; it does not read the table from the release bucket, so a corrected or pre-release Manta table on disk is always the one used.
 The samples run in parallel, one per core (`python3 scripts/run_consensus.py --cores N` to set the number).
 
+The tests of the caller limit and of the pair comparison run in CI, or with `python3 -m pytest scripts` (`pytest` is not in the project image).
+
 ## Methods
 
 ### Assayed Regions
@@ -62,7 +64,7 @@ In addition, a file of the genomic regions that we deem "callable" is created at
 2) Remove any sample/caller combination files with **more than 2500** CNVs called.
    We belive these to be noisy/poor quality samples (this came from what GISTIC uses as a cutoff for noisy samples).
    CNVkit, Control-FREEC and GATK are counted as rows. Manta is counted as DEL/DUP events: the distinct `AnnotSV_ID` whose `SV_type` contains `DEL` or `DUP`, before the PASS and length filters of step 7, since the Manta table has a row per SV and per gene it overlaps, and other SV types (#208).
-   A sample/caller combination with no calls is also removed. A kept file has all of the sample's rows.
+   A sample/caller combination with no calls (for Manta, no DEL/DUP event) is also removed. A kept file has all of the sample's rows.
 3) Create a `consensus_config.yaml` that contains all of the samples names, each with its third caller
 4) Run `scripts/run_consensus.py` to perform analysis **per sample**. 
 5) Filter for any CNVs that are over a certain **SIZE_CUTOFF** (default 3000 bp)
@@ -74,7 +76,8 @@ In addition, a file of the genomic regions that we deem "callable" is created at
 11) **Call consensus** by comparing CNVs from 2 call methods at a time. 
 
 Since there are 3 callers, there were 3 comparisons: `gatk-cnvkit`, `gatk-freec`, and `cnvkit-freec` (with Manta in place of GATK for samples without GATK calls). If a CNV from 1 caller **50% or more reciprocal overlaps** with at least 1 CNV from another caller,
-  **OR any CNV in 1** caller overlaps 90% or more in another to gather focal CNV calls; these common region of the overlapping CNV would be the new CONSENSUS CNV.
+  **OR any CNV in 1** caller overlaps 90% or more in another to gather focal CNV calls; the common regions of the overlapping CNVs are the new CONSENSUS CNVs.
+  Each region that **both** callers cover is its own consensus CNV; the gaps between them, covered by one caller only, are not called ([#211](https://github.com/rokitalab/OpenPedCan-Project-CNH/issues/211)). Before v15a one CNV ran from the first to the last common region, gaps included, so one long CNV (often a Manta event of tens of Mb) could join many small ones, or erase calls where a long deletion and a long duplication overlapped.
 
 12) **Sort and merge** the CNVs from the comparison pairs ,`gatk-cnvkit` `gatk-freec` `cnvkit-freec`, together into 1 file
 13) Resolve overlapping segments where duplications are embedded within larger deletion segments, or deletions within duplications.

@@ -260,6 +260,14 @@ jobs:
           OPENPEDCAN_URL: https://s3.amazonaws.com/bti-openaccess-us-east-1-prd-opc
           OPENPEDCAN_RELEASE: testing
 
+      # the project image has no pytest; the tested scripts only need pandas
+      - name: Test the consensus CN scripts
+        if: matrix.name == 'Consensus CN'
+        run: |
+          python3 -m venv "$RUNNER_TEMP/pytest-venv"
+          "$RUNNER_TEMP/pytest-venv/bin/pip" install -q pytest pandas numpy
+          "$RUNNER_TEMP/pytest-venv/bin/python" -m pytest analyses/copy_number_consensus_call/scripts
+
       - name: Run Analysis
         uses: docker://pgc-images.sbgenomics.com/rokita-lab/openpedcanverse:latest
         with:
