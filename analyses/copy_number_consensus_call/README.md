@@ -77,6 +77,7 @@ In addition, a file of the genomic regions that we deem "callable" is created at
 
 Since there are 3 callers, there were 3 comparisons: `gatk-cnvkit`, `gatk-freec`, and `cnvkit-freec` (with Manta in place of GATK for samples without GATK calls). If a CNV from 1 caller **50% or more reciprocal overlaps** with at least 1 CNV from another caller,
   **OR any CNV in 1** caller overlaps 90% or more in another to gather focal CNV calls; the common regions of the overlapping CNVs are the new CONSENSUS CNVs.
+  The overlap is tested for all the overlapping CNVs of the other caller together and, when that fails, for each of them alone, so a CNV inside the other caller's CNV is not lost because its neighbor runs far beyond it (such as the *SMARCB1* loss of the ATRT BS_3V7ZNBTG).
   Each region that **both** callers cover is its own consensus CNV; the gaps between them, covered by one caller only, are not called ([#211](https://github.com/rokitalab/OpenPedCan-Project-CNH/issues/211)). Before v15a one CNV ran from the first to the last common region, gaps included, so one long CNV (often a Manta event of tens of Mb) could join many small ones, or erase calls where a long deletion and a long duplication overlapped.
 
 12) **Sort and merge** the CNVs from the comparison pairs ,`gatk-cnvkit` `gatk-freec` `cnvkit-freec`, together into 1 file
