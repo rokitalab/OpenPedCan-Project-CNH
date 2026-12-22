@@ -37,7 +37,7 @@ Go to OpenPedCan-analysis/analyses/copy_number_consensus_call and run `bash run_
 The Manta calls are read from the local parquet copy of `sv-manta` (`data/parquet/sv-manta.parquet`, from `bash scripts/download-parquet.sh sv-manta`), and only for the WGS tumors without GATK calls (`scripts/manta-without-gatk.R`, duckdb). The module stops if the file is missing; it does not read the table from the release bucket, so a corrected or pre-release Manta table on disk is always the one used.
 The samples run in parallel, one per core (`python3 scripts/run_consensus.py --cores N` to set the number).
 
-The tests of the caller limit, of the excluded-region filter and of the pair comparison run in CI, or with `python3 -m pytest scripts` (`pytest` is not in the project image; the filter test needs `bedtools`).
+The tests of the caller limit, of the excluded-region filter and of the pair comparison run in CI, or with `python3 -m pytest scripts` (`pytest` is not in the project image; the filter test needs `bedtools`). The copy number rule is tested with `Rscript --vanilla scripts/test-cn-source.R`, also in CI.
 
 ## Methods
 
@@ -70,7 +70,7 @@ In addition, a file of the genomic regions that we deem "callable" is created at
 5) Filter for any CNVs that are over a certain **SIZE_CUTOFF** (default 3000 bp)
 6) Filter for any **significant** CNVs called by Freec (default pval = 0.01)
 7) Keep the Manta calls that PASS all filters (samples without GATK calls), one per SV: the `full` AnnotSV row, not the `split` rows (one per gene)
-8) Filter out any CNVs that overlap 50% or more with **Immunoglobulin, telomeric, centromeric, seg_dup regions** as found in the file `ref/cnv_excluded.bed`
+8) Filter out any CNVs that overlap 50% or more with **Immunoglobulin, telomeric, centromeric, seg_dup regions** as found in the file `ref/cnv_excluded_regions.bed`
    A CNV that is filtered out but reaches out of an immunoglobulin, T-cell receptor or HLA region (`ref/immunoglobulin_regions.bed`) is not lost as a whole: these regions are cut out of it, and the pieces over the size cutoff that overlap the excluded regions by less than 50% are kept (`scripts/filter_excluded.sh`). *SMARCB1* is 0.8 Mb from the immunoglobulin lambda region, and before v15a its losses were filtered out in some ATRTs ([#211](https://github.com/rokitalab/OpenPedCan-Project-CNH/issues/211)).
 9) Merge any CNVs of the same sample and call method if they **overlap or within 10,000 bp** (We consider CNV calls within 10,000 bp the same CNV)
 10) Reformat the columns of the files (So the info are easier to read)
