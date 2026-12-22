@@ -1,5 +1,7 @@
 # Copy Number Consensus Call
 
+**Updated by:** Jo Lynne Rokita ([@jharenza](https://github.com/jharenza))
+
 ## Overview
 
 The PedCan data set contains CNVs called from different callers, ie. GATK CNV, CNVkit, and ControlFREEC, and SVs called by Manta.
@@ -57,6 +59,8 @@ In addition, a file of the genomic regions that we deem "callable" is created at
 1) Parse through the input files and put CNVs of the **same caller and sample** in the same files: CNVkit, Control-FREEC, and the sample's third caller (GATK, or Manta for samples without GATK calls).
 2) Remove any sample/caller combination files with **more than 2500** CNVs called.
    We belive these to be noisy/poor quality samples (this came from what GISTIC uses as a cutoff for noisy samples).
+   CNVkit, Control-FREEC and GATK are counted as rows. Manta is counted as DEL/DUP events: the distinct `AnnotSV_ID` whose `SV_type` contains `DEL` or `DUP`, before the PASS and length filters of step 7, since the Manta table has a row per SV and per gene it overlaps, and other SV types (#208).
+   A sample/caller combination with no calls is also removed. A kept file has all of the sample's rows.
 3) Create a `consensus_config.yaml` that contains all of the samples names, each with its third caller
 4) Run `scripts/run_consensus.py` to perform analysis **per sample**. 
 5) Filter for any CNVs that are over a certain **SIZE_CUTOFF** (default 3000 bp)
