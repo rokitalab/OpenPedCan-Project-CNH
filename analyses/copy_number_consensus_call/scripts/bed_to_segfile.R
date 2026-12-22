@@ -11,7 +11,7 @@
 #
 # example invocation:
 # Rscript scripts/bed_to_segfile.R \
-#   -i results/cnv_consensus.tsv \
+#   -i results/cnv_consensus.tsv.gz \
 #   -o results/pbta-cnv-consensus.seg
 
 

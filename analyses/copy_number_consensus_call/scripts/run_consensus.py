@@ -14,7 +14,7 @@
 #     -> merge pairs (combine_merge_paired_cnv) -> resolve dups inside dels
 #     and vice versa (remove_inset_calls) -> neutral regions (neutral_regions)
 #   all samples: results/cnv_neutral.bed (merge_neutral),
-#     results/cnv_consensus.tsv (merge_all, clean_output) and
+#     results/cnv_consensus.tsv.gz (merge_all, clean_output) and
 #     results/cnv-consensus.seg.gz (make_segfile)
 # The intermediate files keep their names and places in the scratch directory.
 #
@@ -266,11 +266,11 @@ if __name__ == "__main__":
 
     ## clean_output
     sh("python3 " + os.path.join(scripts, "remove_dup_NULL_overlap_entries.py") +
-       " --file " + combined + " > results/cnv_consensus.tsv")
+       " --file " + combined + " | gzip -n > results/cnv_consensus.tsv.gz")
 
     ## make_segfile
     sh("Rscript " + os.path.join(scripts, "bed_to_segfile.R") +
-       " -i results/cnv_consensus.tsv"
+       " -i results/cnv_consensus.tsv.gz"
        " -n results/cnv_neutral.bed"
        " -u results/uncalled_samples.tsv"
        " -o results/cnv-consensus.seg.gz")
