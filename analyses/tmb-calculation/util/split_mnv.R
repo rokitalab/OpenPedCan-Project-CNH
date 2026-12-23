@@ -57,12 +57,10 @@ split_mnv <- function(mnv_tbl) {
       Reference_Allele != "",
       Allele != ""
     ) %>%
-    dplyr::group_by(mnv_id) %>%
     dplyr::mutate(
-      mnv_pos = dplyr::row_number(),
+      mnv_pos = data.table::rowid(mnv_id),
       Start_Position = Start_Position + mnv_pos - 1,
       End_Position = Start_Position
-    ) %>%
-    dplyr::ungroup()
+    )
   return(mnv_df)
 }
