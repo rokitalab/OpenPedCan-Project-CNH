@@ -48,7 +48,7 @@ The input files for this step are described in `scripts/prepare_blacklist_files.
 
 * `ref/centromeres.bed`
 * `ref/heterochromatin.bed`
-* `ref/immunoglobulin_regions.bed`
+* `ref/immunoglobulin_regions.bed`: immunoglobulin kappa, heavy and lambda, T-cell receptor alpha/delta, beta and gamma, and HLA. The first six rearrange in normal immune cells, so calls inside them are not tumor events. T-cell receptor beta and gamma and the distal kappa V genes were added for v15a ([#211](https://github.com/rokitalab/OpenPedCan-Project-CNH/issues/211)).
 * `ref/segmental_dups.bed`
 * `ref/telomeres.bed`
 

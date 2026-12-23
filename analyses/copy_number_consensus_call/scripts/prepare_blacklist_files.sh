@@ -13,7 +13,14 @@
 #          chr14:21214600-22095500 TCRalpha
 #          chr14:105046000-106368585 IgHeavy
 #          chr22:20675000-21620000 IgLambda
-#      These were converted to hg38 coordinates using LiftOver to generate the file `ref/immunoglobulin-regions.bed`
+#      These were converted to hg38 coordinates using LiftOver to generate the file `ref/immunoglobulin_regions.bed`
+#      Corrected for v15a (#211):
+#       - TCRbeta was missing from the hg38 file, and the labels of TCRalpha and IgHeavy were shifted by a row
+#       - IgKappa ended at 89330679, before its distal V genes; it now ends with the last one (IGKV3D-7, GENCODE v39)
+#       - TCRgamma was in neither list: the span of the TRG genes in GENCODE v39
+#      TCRalpha includes the TCRdelta genes.
+#      After a change to this file, delete `ref/cnv_excluded_regions.bed` and `ref/cnv_callable.bed`:
+#      `scripts/run_consensus.py` makes them again only when they are missing.
 #      These regions are slightly different from those defined on Kai Wang's website, but are mostly in agreement.
 #  b) Centromeric and heterochromatic regions are extracted from the following file at UCSC
 #     http://hgdownload.soe.ucsc.edu/goldenPath/hg38/database/cytoBand.txt.gz
