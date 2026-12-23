@@ -46,5 +46,24 @@ def test_calls_in_excluded_regions_are_removed(tmp_path):
                            ("chr22", 21151091, 21443089)) == []
 
 
+def test_every_immune_gene_region_is_excluded(tmp_path):
+    # calls inside T-cell receptor beta and gamma, the distal immunoglobulin kappa
+    # V genes, T-cell receptor alpha and immunoglobulin heavy
+    assert filter_excluded(tmp_path, ("chr7", 142300000, 142800000), ("chr7", 38250000, 38350000),
+                           ("chr2", 89400000, 90200000), ("chr14", 21700000, 22500000),
+                           ("chr14", 105600000, 106800000)) == []
+
+
+def test_region_files_agree():
+    # cnv_excluded_regions.bed is prebuilt: it has to cover every region that
+    # filter_excluded.sh cuts out
+    def read(name):
+        with open(os.path.join(MODULE, "ref", name)) as bed:
+            return [(f[0], int(f[1]), int(f[2])) for f in (line.split("\t") for line in bed)]
+    excluded = read("cnv_excluded_regions.bed")
+    for chrom, start, end in read("immunoglobulin_regions.bed"):
+        assert any(c == chrom and s <= start and e >= end for c, s, e in excluded)
+
+
 def test_no_calls(tmp_path):
     assert filter_excluded(tmp_path) == []
