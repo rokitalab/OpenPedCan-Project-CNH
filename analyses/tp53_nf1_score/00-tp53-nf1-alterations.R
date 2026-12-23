@@ -111,10 +111,10 @@ tp53_coding <- coding_consensus_snv %>%
   filter(Hugo_Symbol == "TP53") %>%
   filter(!(Variant_Classification %in% c("Silent", "Intron")))
 
-# subset to TP53 cnv loss and format to tp53_coding file format
+# subset to TP53 cnv loss (deep deletions included) and format to tp53_coding file format
 tp53_loss<-cnvConsensus %>% 
   filter(gene_symbol=="TP53",
-         status=="loss") %>%
+         status %in% c("loss", "deep deletion")) %>%
   rename("biospecimen_id"="Tumor_Sample_Barcode",
          "status"="Variant_Classification",
          "gene_symbol"="Hugo_Symbol")
@@ -129,10 +129,10 @@ nf1_coding <- coding_consensus_snv %>%
                                          "Intron",
                                          "Missense_Mutation")))
 
-# subset to NF1 loss and format to nf1_coding file format
+# subset to NF1 loss (deep deletions included) and format to nf1_coding file format
 nf1_loss<-cnvConsensus %>% 
   filter(gene_symbol=="NF1",
-         status=="loss") %>%
+         status %in% c("loss", "deep deletion")) %>%
   rename("biospecimen_id"="Tumor_Sample_Barcode",
          "status"="Variant_Classification",
          "gene_symbol"="Hugo_Symbol")

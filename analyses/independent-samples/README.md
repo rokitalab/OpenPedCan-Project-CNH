@@ -58,7 +58,7 @@ Rscript analyses/independent-samples/02-compare-previous-release.R data/v15
 Tumors only (`sample_type == "Tumor"`), without derived cell lines, patient-derived xenografts (`composition` Patient Derived Xenograft), or metastatic secondary tumors (`pathology_diagnosis`).
 
 - **Timepoint.** `primary`: `tumor_descriptor` "Initial CNS Tumor" or "Primary Tumor". `relapse`: "Recurrence", "Relapse", "Progressive", "Progressive Disease Post-Mortem" or "Deceased". `primary-plus`: primary tumors and, for participants with no primary tumor of that data type, their other tumors.
-- **Unit.** `all-cohorts` lists: one specimen per participant. `eachcohort` lists: one per participant, cohort and cancer group, except the `wgswxspanel` lists, which are one per participant and cohort (as in v15).
+- **Unit.** `all-cohorts` lists: one specimen per participant. `eachcohort` lists: one per participant and cohort. Up to v15 the each-cohort lists other than `wgswxspanel` were also split by cancer group; from v15a no pick depends on the cancer group or the subtype. The `cancer_group` column is only an annotation.
 
 ## Preferences, in order
 

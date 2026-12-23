@@ -109,11 +109,11 @@ if (!pre_release_only) {
     for (sc in scopes) {
       by_strategy %>%
         dplyr::filter(experimental_strategy == "WGS") %>%
-        pick_one(unit_of(sc, "wgs"), !event_has_rna) %>%
+        pick_one(unit_of(sc), !event_has_rna) %>%
         add_list("wgs", tp, sc)
       for (pref in names(strategy_rank)) {
         by_strategy %>%
-          pick_one(unit_of(sc, "wgswxspanel"),
+          pick_one(unit_of(sc),
                    strategy_rank[[pref]][experimental_strategy], !event_has_rna) %>%
           add_list("wgswxspanel", tp, sc, preference = pref)
       }
@@ -140,7 +140,7 @@ if (!pre_release_only) {
     for (tp in timepoints) {
       rna %>%
         matched_candidates(dplyr::filter(dna_picks, scope == sc), tp) %>%
-        pick_one(unit_of(sc, "rnaseqpanel"),
+        pick_one(unit_of(sc),
                  !same_event, !is_primary, rna_library_rank[RNA_library]) %>%
         add_list("rnaseqpanel", tp, sc, preference = "dna")
     }
@@ -151,7 +151,7 @@ if (!pre_release_only) {
     rna_tp <- timepoint_candidates(rna, tp)
     for (sc in scopes) {
       rna_tp %>%
-        pick_one(unit_of(sc, "rnaseqpanel"), !is_primary, rna_library_rank[RNA_library]) %>%
+        pick_one(unit_of(sc), !is_primary, rna_library_rank[RNA_library]) %>%
         add_list("rnaseqpanel", tp, sc, preference = "rna")
     }
   }
@@ -160,7 +160,7 @@ if (!pre_release_only) {
     for (tp in timepoints) {
       dna %>%
         matched_candidates(dplyr::filter(rna_first, scope == sc), tp) %>%
-        pick_one(unit_of(sc, "wgswxspanel"), !same_event, !is_primary,
+        pick_one(unit_of(sc), !same_event, !is_primary,
                  strategy_rank$wgs[experimental_strategy], !event_has_rna) %>%
         add_list("wgswxspanel", tp, sc, preference = "rna")
     }
@@ -179,7 +179,7 @@ if (!pre_release_only) {
       for (tp in timepoints) {
         methyl %>%
           matched_candidates(dplyr::filter(rna_picks, scope == sc), tp) %>%
-          pick_one(unit_of(sc, "methyl"), !same_event, !is_primary, control,
+          pick_one(unit_of(sc), !same_event, !is_primary, control,
                    dplyr::desc(dplyr::coalesce(dkfz_v12_methylation_subclass_score, -1))) %>%
           add_list("methyl", tp, sc, preference = pref)
       }

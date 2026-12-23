@@ -98,8 +98,8 @@ compare_list <- function(file) {
   old <- read_list(previous, file)
   if (is.null(old)) return(NULL)
   # all-cohorts lists: one pick per participant (it may move to another cohort);
-  # each-cohort lists: per participant and cohort (they can have one per cancer
-  # group too; compare the set of picks of the participant in the cohort)
+  # each-cohort lists: per participant and cohort (up to v15 they can have one
+  # per cancer group too; compare the set of picks of the participant in the cohort)
   key <- c("Kids_First_Participant_ID", "cohort")
   if (!grepl("eachcohort", file)) {
     old <- dplyr::mutate(old, cohort = NA_character_)
