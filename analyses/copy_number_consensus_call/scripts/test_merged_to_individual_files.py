@@ -13,6 +13,7 @@ import sys
 
 import pandas as pd
 import pytest
+import yaml
 
 SCRIPT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "merged_to_individual_files.py")
 MAXCNVS = 2500
@@ -78,6 +79,8 @@ def run(tmp_path_factory):
         "sample_type": "Tumor",
         "germline_sex_estimate": "Female",
         "reported_gender": "Female",
+        # none for the last tumor; "3.0" as written from a column with missing values
+        "tumor_ploidy": ["3.0"] + ["2"] * (len(tumors) - 2) + [""],
     }).to_csv(d / "histologies.tsv", sep="\t", index=False)
 
     pd.DataFrame(
@@ -112,6 +115,8 @@ def run(tmp_path_factory):
         "uncalled": set(zip(uncalled["sample"], uncalled["caller"])),
         "manta_dir": d / "scratch" / "manta_manta",
         "manta_tumors": manta_tumors,
+        "tumors": tumors,
+        "config": yaml.safe_load((d / "config.yaml").read_text()),
     }
 
 
@@ -142,3 +147,9 @@ def test_no_cnvs_uncalled(run, tumor):
 def test_other_callers_counted_by_row(run):
     assert ("G_OVER", "gatk") in run["uncalled"]
     assert ("G_OK", "gatk") not in run["uncalled"]
+
+
+def test_ploidy_in_the_config(run):
+    ploidy = run["config"]["ploidy"]
+    assert ploidy[run["tumors"][0]] == 3
+    assert set(run["tumors"]) - set(ploidy) == {run["tumors"][-1]}

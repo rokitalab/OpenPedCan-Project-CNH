@@ -37,7 +37,7 @@ Go to OpenPedCan-analysis/analyses/copy_number_consensus_call and run `bash run_
 The Manta calls are read from the local parquet copy of `sv-manta` (`data/parquet/sv-manta.parquet`, from `bash scripts/download-parquet.sh sv-manta`), and only for the WGS tumors without GATK calls (`scripts/manta-without-gatk.R`, duckdb). The module stops if the file is missing; it does not read the table from the release bucket, so a corrected or pre-release Manta table on disk is always the one used.
 The samples run in parallel, one per core (`python3 scripts/run_consensus.py --cores N` to set the number).
 
-The tests of the caller limit, of the excluded-region filter and of the pair comparison run in CI, or with `python3 -m pytest scripts` (`pytest` is not in the project image; the filter test needs `bedtools`). The copy number rule is tested with `Rscript --vanilla scripts/test-cn-source.R`, also in CI.
+The tests of the caller limit, of the excluded-region filter, of the pair comparison and of the focal split run in CI, or with `python3 -m pytest scripts` (`pytest` is not in the project image; the filter test needs `bedtools`). The copy number rule is tested with `Rscript --vanilla scripts/test-cn-source.R`, also in CI.
 
 ## Methods
 
@@ -84,7 +84,11 @@ Since there are 3 callers, there were 3 comparisons: `gatk-cnvkit`, `gatk-freec`
 12) **Sort and merge** the CNVs from the comparison pairs ,`gatk-cnvkit` `gatk-freec` `cnvkit-freec`, together into 1 file
 13) Resolve overlapping segments where duplications are embedded within larger deletion segments, or deletions within duplications.
 14) After every samples' consensus CNVs were called, **combine all merged files** from step 13 and output to `results/cnv_consensus.tsv.gz`
-15) The `results/cnv_consensus.tsv.gz` is translated into a `results/cnv-consensus.seg` file in the same format as `cnv-cnvkit.seg.gz`, including all samples where at least two callers passed quality filtering.
+15) **Split off focal amplifications and deep deletions** (`scripts/split_focal_cn.py`, [#211](https://github.com/rokitalab/OpenPedCan-Project-CNH/issues/211)). A call has one copy number, the median over its length, so before v15a a focal amplification inside a long gain (*MYCN*) or a homozygous deletion inside a long loss (*CDKN2A*) was reported as a gain or a loss.
+    Where CNVkit **and** Control-FREEC both have more than twice the normal copy number inside a DUP (CNVkit > 4, Control-FREEC > 2 x `tumor_ploidy`; autosomes only) or 0 copies inside a DEL (not on chrY), that part is its own call, and so is the rest of the call on each side. Parts up to 10,000 bp apart are one part, and a part has to be over the size cutoff.
+    The calls cover the same bases as before. In the rows of a split call the coordinates of the callers' segments are cut at the ends of the new call; in the other rows they are the raw coordinates.
+    Many of the small deep deletions (under 100 kb) are at common germline deletions, such as *LILRA3* and *APOBEC3B*, where the tumor lost the other copy: 0 copies is right there, but they are not somatic homozygous deletions.
+16) The `results/cnv_consensus.tsv.gz` is translated into a `results/cnv-consensus.seg` file in the same format as `cnv-cnvkit.seg.gz`, including all samples where at least two callers passed quality filtering.
 When a consensus segment is derived from multiple source segments, we take the mean of the CNVkit `seg.mean` values from the source segments, weighted by segment length.
 If no CNVkit variant was included, the value for this column is NA.
 The `copy.num` column is the weighted median of Control-FREEC segment values, or of CNVkit values when Control-FREEC has none, or when the Control-FREEC segments cover less than a quarter of the consensus segment and the CNVkit segments cover more (`scripts/cn-source.R`). The file does not say which of the two it is: Control-FREEC's copy number is on the tumor's ploidy scale and CNVkit's on a diploid one, so get the caller with `cn_from_cnvkit()`, as `02-add-ploidy-consensus.Rmd` of `focal-cn-file-preparation` does, before comparing `copy.num` with the ploidy.
