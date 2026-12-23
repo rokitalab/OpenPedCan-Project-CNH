@@ -12,8 +12,16 @@ number, that part of the call is split off:
 - DEL, not on chrY: 0 copies in both. chrY is left out: its 0 copy segments are
   mostly in its repeated regions
 
-GATK and Manta have no copy numbers, so a tumor without CNVkit or Control-FREEC
-calls keeps its calls as they are. Many deep deletions under 100 kb are at common
+GATK has the second vote when the tumor has no CNVkit or no Control-FREEC calls
+(--uncalled, mostly tumors over the --maxcnvs limit), never in place of a caller
+that the tumor has. It has no copy numbers, so its log2 ratio is used: above 1
+(more than twice the normal copy number) for an amplification, below -2 for a
+deep deletion, on the autosomes. Where a tumor has all three callers,
+Control-FREEC confirms 80% of the amplified parts of CNVkit and GATK, and CNVkit
+98% of those of Control-FREEC and GATK. Deep deletions agree less, hence the
+stricter limit. Manta has neither, so it has no vote.
+
+Many deep deletions under 100 kb are at common
 germline deletions, where the tumor lost the other copy (chr8:39.4 Mb, LILRA3,
 APOBEC3B); GATK does not show these.
 
@@ -30,7 +38,8 @@ part only. The other rows are not changed.
 Reads the consensus calls (remove_dup_NULL_overlap_entries.py) from standard
 input and writes them to standard output:
 
-    python3 scripts/split_focal_cn.py --config <consensus_config.yaml>
+    python3 scripts/split_focal_cn.py --config <consensus_config.yaml> \
+        --uncalled results/uncalled_samples.tsv
 """
 
 import argparse
@@ -40,6 +49,10 @@ import yaml
 
 MERGE_DISTANCE = 10000
 CNVKIT_AMPLIFIED = 4
+GATK_AMPLIFIED = 1
+GATK_DEEP_DELETION = -2
+## the columns of a segment (start:end:copies:segmean)
+COPIES, SEGMEAN = 2, 3
 
 
 def merge(regions, distance=0):
@@ -71,25 +84,36 @@ def cut_segments(cell, start, end):
     return segments
 
 
-def focal_parts(cnvkit, freec, start, end, is_focal_cnvkit, is_focal_freec, size_cutoff):
-    """the parts of a call where both callers have the extreme copy number"""
-    def focal(cell, is_focal):
+def focal_parts(votes, start, end, size_cutoff):
+    """the parts of a call where both callers have the extreme copy number
+    votes: for each of the two, its segments, the column to test and the test"""
+    def focal(cell, column, is_focal):
         return merge([s[0], s[1]] for s in cut_segments(cell, start, end)
-                     if s[2] not in ("NA", "") and is_focal(float(s[2])))
-    both = intersect(focal(cnvkit, is_focal_cnvkit), focal(freec, is_focal_freec))
+                     if s[column] not in ("NA", "") and is_focal(float(s[column])))
+    both = intersect(*(focal(*vote) for vote in votes))
     return [p for p in merge(both, MERGE_DISTANCE) if p[1] - p[0] > size_cutoff]
 
 
-def split_call(fields, ploidy, size_cutoff):
-    """the rows of one consensus call (a list of its columns)"""
+def split_call(fields, ploidy, size_cutoff, missing=(), third="gatk"):
+    """the rows of one consensus call (a list of its columns)
+    missing: the callers without calls for the tumor; third: its third caller"""
     chrom, start, end, cnv_type = fields[0], int(fields[1]), int(fields[2]), fields[6]
     if cnv_type == "DEL" and chrom != "chrY":
-        tests = (lambda cn: cn == 0,) * 2
+        votes = {"cnvkit": (fields[4], COPIES, lambda cn: cn == 0),
+                 "freec": (fields[5], COPIES, lambda cn: cn == 0),
+                 "gatk": (fields[3], SEGMEAN, lambda log2: log2 < GATK_DEEP_DELETION)}
     elif cnv_type == "DUP" and chrom not in ("chrX", "chrY") and ploidy is not None:
-        tests = (lambda cn: cn > CNVKIT_AMPLIFIED, lambda cn: cn > 2 * ploidy)
+        votes = {"cnvkit": (fields[4], COPIES, lambda cn: cn > CNVKIT_AMPLIFIED),
+                 "freec": (fields[5], COPIES, lambda cn: cn > 2 * ploidy),
+                 "gatk": (fields[3], SEGMEAN, lambda log2: log2 > GATK_AMPLIFIED)}
     else:
         return [fields]
-    parts = focal_parts(fields[4], fields[5], start, end, *tests, size_cutoff)
+    voters = [caller for caller in ("cnvkit", "freec") if caller not in missing]
+    if len(voters) == 1 and third == "gatk" and chrom != "chrX":
+        voters.append("gatk")
+    if len(voters) < 2:
+        return [fields]
+    parts = focal_parts([votes[caller] for caller in voters], start, end, size_cutoff)
     if not parts:
         return [fields]
 
@@ -124,15 +148,26 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     parser.add_argument("--config", required=True,
                         help="config file written by merged_to_individual_files.py")
+    parser.add_argument("--uncalled", required=True,
+                        help="sample and caller of the calls that were left out")
     args = parser.parse_args()
     with open(args.config) as f:
         config = yaml.safe_load(f)
+
+    missing = {}
+    with open(args.uncalled) as f:
+        next(f)
+        for line in f:
+            sample, caller = line.split()
+            missing.setdefault(sample, set()).add(caller)
 
     sys.stdout.write(sys.stdin.readline())
     n_split = 0
     for line in sys.stdin:
         fields = line.rstrip("\n").split("\t")
-        rows = split_call(fields, config["ploidy"].get(fields[7]), int(config["size_cutoff"]))
+        sample = fields[7]
+        rows = split_call(fields, config["ploidy"].get(sample), int(config["size_cutoff"]),
+                          missing.get(sample, ()), config["samples"][sample])
         n_split += len(rows) > 1
         for row in rows:
             sys.stdout.write("\t".join(row) + "\n")

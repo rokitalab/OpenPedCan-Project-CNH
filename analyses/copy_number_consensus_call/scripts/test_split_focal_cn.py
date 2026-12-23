@@ -13,11 +13,12 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from split_focal_cn import split_call  # noqa: E402
 
 
-def split(cnv_type, start, end, cnvkit, freec, chrom="chr2", ploidy=2, third=None):
+def split(cnv_type, start, end, cnvkit, freec, chrom="chr2", ploidy=2, third=None,
+          missing=(), third_caller="gatk"):
     """(start, end, CNVkit cell, Control-FREEC cell) of each row"""
     third = third or f"{start}:{end}:NA:0.5"
     fields = [chrom, str(start), str(end), third, cnvkit, freec, cnv_type, "BS_1"]
-    rows = split_call(fields, ploidy, 3000)
+    rows = split_call(fields, ploidy, 3000, missing, third_caller)
     assert all(r[0] == chrom and r[6:] == [cnv_type, "BS_1"] for r in rows)
     # the rows cover the call without gaps
     assert [r[1] for r in rows] + [str(end)] == [str(start)] + [r[2] for r in rows]
@@ -54,6 +55,29 @@ def test_both_callers_are_needed():
     assert len(split("DUP", 11751, 72531810, MYCN_CNVKIT, gain)) == 1
     assert len(split("DUP", 11751, 72531810, gain, MYCN_FREEC)) == 1
     assert len(split("DUP", 11751, 72531810, "NULL", MYCN_FREEC)) == 1
+
+
+def test_gatk_votes_only_for_a_missing_caller():
+    # MYCN in BS_2X9EVKZ0: 259 copies in CNVkit, no Control-FREEC calls (over the limit)
+    cnvkit = "13603660:15934700:3:0.5,15934701:16170739:259:7.01,16170740:16224551:137:6"
+    gatk = "13603660:15934423:NA:0.6,15934424:16006423:NA:7.01,16006424:16224551:NA:0.6"
+    call = ("DUP", 13603660, 16224551, cnvkit, "NULL")
+    assert regions(split(*call, ploidy=4, third=gatk, missing={"freec"})) == [
+        (13603660, 15934701), (15934701, 16006423), (16006423, 16224551)]
+    # Manta has no vote, nor GATK when the tumor has both other callers
+    assert len(split(*call, third=gatk, missing={"freec"}, third_caller="manta")) == 1
+    assert len(split(*call, third=gatk)) == 1
+    # GATK has a gain only
+    assert len(split(*call, missing={"freec"})) == 1
+    # one caller is left
+    assert len(split(*call, third=gatk, missing={"freec", "cnvkit"})) == 1
+
+
+def test_gatk_deep_deletion():
+    freec = "0:21000000:1:NA,21000000:23000000:0:NA,23000000:39000000:1:NA"
+    for log2, chrom, n in (("-3", "chr9", 3), ("-1.5", "chr9", 1), ("-3", "chrX", 1)):
+        gatk = f"0:21000000:NA:-0.8,21000000:23000000:NA:{log2},23000000:39000000:NA:-0.8"
+        assert len(split("DEL", 0, 39000000, "NULL", freec, chrom, third=gatk, missing={"cnvkit"})) == n
 
 
 def test_amplification_is_relative_to_the_ploidy():
