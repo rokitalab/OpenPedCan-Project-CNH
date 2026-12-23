@@ -240,10 +240,11 @@ OncogeneFusions <- geneListReferenceDataTab %>%
 # count number of fusions in putative oncogene annotated fused gene are in more than N (countBaseGroup) histology group
 FusionInNbh<-fusion_calls %>% dplyr::select(FusionName,group_base) %>% unique() %>% group_by(FusionName) %>% tally(name="count")
 
-# select fusions that will be filtered (found in more than 4 grouping variables for base histology and are not oncogenes)
+# select fusions that will be filtered: found in more than 4 grouping variables for base histology, and
+# neither gene is an oncogene (one is enough to keep a fusion: FGFR1--TACC1, TACC1 is not in the list)
 FusionInNbh <- FusionInNbh  %>%
   tidyr::separate(FusionName, c("GeneA", "GeneB"), sep = "--", remove = FALSE) %>%
-  dplyr::filter(count > countBaseGroup & (!GeneA %in% OncogeneFusions | !GeneB %in% OncogeneFusions)) %>%
+  dplyr::filter(count > countBaseGroup & !GeneA %in% OncogeneFusions & !GeneB %in% OncogeneFusions) %>%
   dplyr::select(-GeneA, -GeneB)
 FusionInNbh
 
