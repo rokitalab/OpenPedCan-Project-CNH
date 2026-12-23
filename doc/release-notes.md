@@ -2,7 +2,7 @@
 
 ## current release
 ### release-v15a
-- Release date: 2026-12-21
+- Release date: 2026-12-23
 - Status: available
 - Overview of changes:
     - v15a is v15 with bug fixes only: the same samples (one double registration and the 31 TGen Strexome exome pairs removed, see below), diagnoses, columns and molecular subtypes. Histology QC fixes, WHO CNS5 reclassification, new columns and new subtypes are planned for v16. Checklist: [#196](https://github.com/rokitalab/OpenPedCan-Project-CNH/issues/196).
@@ -23,7 +23,7 @@
         - Two-caller calls that the rules dropped are kept: an overlap is also tested alone, and the immunoglobulin, T-cell receptor and HLA regions are cut out of a call instead of removing the whole call. Four ATRTs get their *SMARCB1* loss from this (BS_3V7ZNBTG, BS_8WJR4AA3, BS_T3AXBKKY, and BS_R5G3QP11 with both copies lost).
         - The copy number of a consensus call is CNVkit's when Control-FREEC's segments cover less than half of the call and CNVkit's cover more. In v15 a Control-FREEC segment of a few kb could set the copy number of a call of many Mb, which gave false deep deletions and amplifications. **Recheck any deep deletion or amplification of a WGS tumor that was reported from v15.**
         - Results: `cnv-consensus.seg.gz` (580,122 -> 640,589 rows), `consensus_seg_with_status` (62,006 -> 91,020; more calls because long ones are split, with about 6% less called length than under the v15 rules), `cnvkit_with_status` (5,106,398 -> 5,059,499) and the gene-level `consensus_wgs_plus_cnvkit_wxs_plus_freec_tumor_only` (53,187,322 -> 47,046,138 rows; `status` is lowercase throughout), with the TGen exomes removed.
-        - GISTIC rerun on the v15a consensus calls (`cnv-consensus-gistic.zip`, `cnv-consensus-gistic-only.seg.gz`; 2,755 -> 2,760 tumors): 45 amplification and 28 deletion peaks (v15: 46 and 27), 1 of them on chrX (v15: 5, before the male chrX fix). The deletion peak at 22q11.23, next to *SMARCB1*, is no longer significant; *CDKN2A*, *TP53* and *RB1* still are in deletion peaks. The GISTIC script also failed silently before and shipped old results; it now stops on errors ([#196](https://github.com/rokitalab/OpenPedCan-Project-CNH/issues/196)).
+        - GISTIC rerun on the v15a consensus calls (`cnv-consensus-gistic.zip`, `cnv-consensus-gistic-only.seg.gz`; 2,755 -> 2,760 tumors): 46 amplification and 27 deletion peaks (v15: also 46 and 27), 1 of them on chrX (v15: 5, before the male chrX fix). The deletion peak at 22q11.23, next to *SMARCB1*, is no longer significant; *CDKN2A*, *TP53* and *RB1* still are in deletion peaks. The GISTIC script also failed silently before and shipped old results; it now stops on errors ([#196](https://github.com/rokitalab/OpenPedCan-Project-CNH/issues/196)).
     - Fusions:
         - `fusion-annoFuse`: 1,522 rows in 669 groups that repeated a fusion call once per gene annotation are each collapsed to one row with the annotation terms joined (248,629 -> 247,776 rows; [#19](https://github.com/rokitalab/OpenPedCan-Project-CNH/issues/19)). Re-annotation with a current gene list is planned for v16 ([#204](https://github.com/rokitalab/OpenPedCan-Project-CNH/issues/204)).
         - `fusion-putative-oncogenic`: fusion filtering rerun on the fixed annoFuse file and the current histologies (81,348 -> 77,912 rows). The v15 file still had rows of 1,342 samples no longer in the histologies.
