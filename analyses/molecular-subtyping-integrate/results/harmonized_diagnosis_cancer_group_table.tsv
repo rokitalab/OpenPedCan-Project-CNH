@@ -103,22 +103,19 @@ PBTA	Ganglioglioma, other MAPK	Ganglioglioma	Yes	No
 PBTA	Ganglioglioma, MYB/MYBL1	Ganglioglioma	Yes	No
 PBTA	Ganglioglioma, BRAF V600E	Ganglioglioma	Yes	No
 PBTA	Ganglioglioma, wildtype	Ganglioglioma	Yes	No
-PBTA	Ganglioglioma, RTK	Ganglioglioma	Yes	No
+PBTA	Ganglioglioma, MAPK	Ganglioglioma	Yes	No
 PBTA	Ganglioglioma, PA ST, KIAA1549-BRAF	Ganglioglioma	Yes	No
 PBTA	Ganglioglioma, BRAF V600E, CDKN2A/B	Ganglioglioma	Yes	No
 PBTA	Ganglioglioma, To be classified	Ganglioglioma	Yes	No
-PBTA	Ganglioglioma, MAPK	Ganglioglioma	Yes	No
 PBTA	Ganglioglioma, PA ST, other MAPK	Ganglioglioma	Yes	No
+PBTA	Ganglioglioma, RTK	Ganglioglioma	Yes	No
 PBTA	Ganglioglioma, KIAA1549-BRAF	Ganglioglioma	Yes	No
 PBTA	Ganglioglioma, NF1-somatic, BRAF V600E	Ganglioglioma	Yes	No
 PBTA	Ganglioglioma, PA ST, BRAF V600E	Ganglioglioma	Yes	No
 PBTA	Ganglioglioma, PA ST, other MAPK, IDH	Ganglioglioma	Yes	No
 PBTA	Ganglioglioma, FGFR	Ganglioglioma	Yes	No
 PBTA	Ganglioglioma, H3	Ganglioglioma	Yes	No
-PBTA	Ganglioglioma, RTK, BRAF V600E	Ganglioglioma	Yes	No
 PBTA	Ganglioglioma, PA ST, NF1-germline	Ganglioglioma	Yes	No
-PBTA	Ganglioglioma, PA ST, other MAPK, BRAF V600E	Ganglioglioma	Yes	No
-PBTA	Ganglioglioma, RTK, FGFR	Ganglioglioma	Yes	No
 PBTA	Ganglioneuroblastoma, MYCN non-amplified	Ganglioneuroblastoma	Yes	No
 GMKF	Ganglioneuroblastoma, MYCN non-amplified	Ganglioneuroblastoma	Yes	No
 GMKF	Ganglioneuroblastoma, MYCN-amplified	Ganglioneuroblastoma	Yes	No
@@ -193,10 +190,10 @@ PBTA	Low-grade glioma, To be classified	Low-grade glioma	Yes	No
 PBTA	Low-grade glioma, KIAA1549-BRAF	Low-grade glioma	Yes	No
 PBTA	Low-grade glioma, PA ST, other MAPK	Low-grade glioma	Yes	No
 PBTA	Low-grade glioma, NF1-somatic, NF1-germline	Low-grade glioma	Yes	No
-PBTA	Low-grade glioma, KIAA1549-BRAF, RTK	Low-grade glioma	Yes	No
 PBTA	Low-grade glioma, wildtype	Low-grade glioma	Yes	No
 PBTA	Low-grade glioma, NF1-germline	Low-grade glioma	Yes	No
 PBTA	Low-grade glioma, IDH	Low-grade glioma	Yes	No
+PBTA	Low-grade glioma, KIAA1549-BRAF, RTK	Low-grade glioma	Yes	No
 PBTA	Low-grade glioma, FGFR	Low-grade glioma	Yes	No
 PBTA	Low-grade glioma, RTK	Low-grade glioma	Yes	No
 PBTA	Low-grade glioma, NF1-somatic, FGFR	Low-grade glioma	Yes	No
@@ -204,7 +201,6 @@ PBTA	Low-grade glioma, other MAPK	Low-grade glioma	Yes	No
 PBTA	Low-grade glioma, BRAF/MAPK	Low-grade glioma	Yes	No
 PBTA	Low-grade glioma, BRAF V600E	Low-grade glioma	Yes	No
 PBTA	Low-grade glioma, KIAA1549-BRAF, other MAPK	Low-grade glioma	Yes	No
-PBTA	Low-grade glioma, KIAA1549-BRAF, FGFR	Low-grade glioma	Yes	No
 PBTA	Low-grade glioma, MAPK	Low-grade glioma	Yes	No
 PBTA	Low-grade glioma, MYB/MYBL1	Low-grade glioma	Yes	No
 PBTA	Low-grade glioma, PA ST, FGFR	Low-grade glioma	Yes	No
@@ -223,8 +219,6 @@ PBTA	Low-grade glioma, FGFR, NF1-germline	Low-grade glioma	Yes	No
 PBTA	Low-grade glioma, BRAF V600E, CDKN2A/B	Low-grade glioma	Yes	No
 PBTA	Low-grade glioma, RTK, CDKN2A/B	Low-grade glioma	Yes	No
 PBTA	Low-grade glioma, PA ST, KIAA1549-BRAF	Low-grade glioma	Yes	No
-PBTA	Low-grade glioma, PA ST, RTK, NF1-germline	Low-grade glioma	Yes	No
-PBTA	Low-grade glioma, RTK, BRAF V600E	Low-grade glioma	Yes	No
 PBTA	Low-grade glioma, NF1-germline, CDKN2A/B	Low-grade glioma	Yes	No
 PBTA	Low-grade glioma, PA ST	Low-grade glioma	Yes	No
 PBTA	Low-grade glioma, NF1-germline, FGFR	Low-grade glioma	Yes	No

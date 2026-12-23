@@ -1,6 +1,6 @@
 change_type	supported	supported, diagnosis uninformative	review	no change in meaning	total
-lost	1	8	0	0	9
+lost	1	11	0	0	12
 newly subtyped	865	90	29	0	984
-reclassified	92	34	4	0	130
-refined	230	44	6	0	280
-vocabulary	0	0	0	413	413
+reclassified	93	34	4	0	131
+refined	241	48	6	0	295
+vocabulary	0	0	0	411	411

@@ -50,26 +50,23 @@ Ependymoma	EPN, ST ZFTA	193
 Ependymoma	EPN, To be classified	178
 Ewing sarcoma	EWS	9
 Extraventricular neurocytoma	EVN	8
-Ganglioglioma	GNG, BRAF V600E	97
+Ganglioglioma	GNG, BRAF V600E	103
 Ganglioglioma	GNG, BRAF V600E, CDKN2A/B	6
-Ganglioglioma	GNG, FGFR	21
+Ganglioglioma	GNG, FGFR	20
 Ganglioglioma	GNG, H3	6
 Ganglioglioma	GNG, KIAA1549-BRAF	28
-Ganglioglioma	GNG, MAPK	39
+Ganglioglioma	GNG, MAPK	46
 Ganglioglioma	GNG, MYB/MYBL1	4
 Ganglioglioma	GNG, NF1-somatic, BRAF V600E	2
-Ganglioglioma	GNG, PA ST, BRAF V600E	10
+Ganglioglioma	GNG, PA ST, BRAF V600E	13
 Ganglioglioma	GNG, PA ST, KIAA1549-BRAF	12
 Ganglioglioma	GNG, PA ST, NF1-germline	3
 Ganglioglioma	GNG, PA ST, other MAPK	14
-Ganglioglioma	GNG, PA ST, other MAPK, BRAF V600E	3
 Ganglioglioma	GNG, PA ST, other MAPK, IDH	6
-Ganglioglioma	GNG, RTK	26
-Ganglioglioma	GNG, RTK, BRAF V600E	6
-Ganglioglioma	GNG, RTK, FGFR	3
+Ganglioglioma	GNG, RTK	19
 Ganglioglioma	GNG, To be classified	21
 Ganglioglioma	GNG, other MAPK	21
-Ganglioglioma	GNG, wildtype	53
+Ganglioglioma	GNG, wildtype	57
 Ganglioneuroblastoma	NBL, MYCN amplified	10
 Ganglioneuroblastoma	NBL, MYCN non-amplified	181
 Ganglioneuroma	NBL, MYCN non-amplified	6
@@ -92,7 +89,7 @@ Glial-neuronal tumor NOS	GNT, other MAPK	2
 Glial-neuronal tumor NOS	GNT, wildtype	11
 Hemangioblastoma	HMB	5
 High-grade astrocytoma with piloid features	HGG, HGAP	21
-High-grade glioma	HGG, H3 wildtype	374
+High-grade glioma	HGG, H3 wildtype	371
 High-grade glioma	HGG, HGNET	19
 High-grade glioma	HGG, IDH	54
 High-grade glioma	HGG, MES	28
@@ -102,13 +99,13 @@ High-grade glioma	HGG, To be classified	115
 High-grade glioma	HGG, chr6 CTX	32
 High-grade glioma	LGG, NF1-somatic, NF1-germline, CDKN2A/B	8
 Infant-type hemispheric glioma	HGG, IHG	9
-Infant-type hemispheric glioma	HGG, IHG, ALK-altered	6
+Infant-type hemispheric glioma	HGG, IHG, ALK-altered	9
 Infant-type hemispheric glioma	HGG, IHG, MET-altered	6
-Infant-type hemispheric glioma	HGG, IHG, NTRK-altered	33
-Infant-type hemispheric glioma	HGG, IHG, ROS1-altered	27
+Infant-type hemispheric glioma	HGG, IHG, NTRK-altered	25
+Infant-type hemispheric glioma	HGG, IHG, ROS1-altered	32
 Intraocular medulloepithelioma	MEPL, Intraocular medulloepithelioma	3
 Langerhans cell histiocytosis	LCH	3
-Low-grade glioma	LGG, BRAF V600E	110
+Low-grade glioma	LGG, BRAF V600E	116
 Low-grade glioma	LGG, BRAF V600E, CDKN2A/B	3
 Low-grade glioma	LGG, BRAF V600E, other MAPK	7
 Low-grade glioma	LGG, BRAF/MAPK	31
@@ -117,11 +114,10 @@ Low-grade glioma	LGG, FGFR	64
 Low-grade glioma	LGG, FGFR, NF1-germline	6
 Low-grade glioma	LGG, FGFR, NF1-somatic	4
 Low-grade glioma	LGG, IDH	62
-Low-grade glioma	LGG, KIAA1549-BRAF	848
+Low-grade glioma	LGG, KIAA1549-BRAF	878
 Low-grade glioma	LGG, KIAA1549-BRAF, BRAF V600E	5
 Low-grade glioma	LGG, KIAA1549-BRAF, CDKN2A/B	2
-Low-grade glioma	LGG, KIAA1549-BRAF, FGFR	6
-Low-grade glioma	LGG, KIAA1549-BRAF, RTK	27
+Low-grade glioma	LGG, KIAA1549-BRAF, RTK	3
 Low-grade glioma	LGG, KIAA1549-BRAF, other MAPK	19
 Low-grade glioma	LGG, MAPK	30
 Low-grade glioma	LGG, MYB/MYBL1	30
@@ -139,21 +135,19 @@ Low-grade glioma	LGG, NF1-somatic, NF1-germline, FGFR	3
 Low-grade glioma	LGG, NF1-somatic, RTK	1
 Low-grade glioma	LGG, PA ST	3
 Low-grade glioma	LGG, PA ST, BRAF V600E	22
-Low-grade glioma	LGG, PA ST, FGFR	8
+Low-grade glioma	LGG, PA ST, FGFR	11
 Low-grade glioma	LGG, PA ST, KIAA1549-BRAF	3
-Low-grade glioma	LGG, PA ST, NF1-germline	5
+Low-grade glioma	LGG, PA ST, NF1-germline	7
 Low-grade glioma	LGG, PA ST, NF1-germline, CDKN2A/B	3
 Low-grade glioma	LGG, PA ST, NF1-somatic	6
-Low-grade glioma	LGG, PA ST, RTK, NF1-germline	2
 Low-grade glioma	LGG, PA ST, other MAPK	12
 Low-grade glioma	LGG, RTK	65
-Low-grade glioma	LGG, RTK, BRAF V600E	6
 Low-grade glioma	LGG, RTK, CDKN2A/B	6
 Low-grade glioma	LGG, To be classified	147
-Low-grade glioma	LGG, other MAPK	80
+Low-grade glioma	LGG, other MAPK	78
 Low-grade glioma	LGG, other MAPK, CDKN2A/B	3
 Low-grade glioma	LGG, other MAPK, FGFR	3
-Low-grade glioma	LGG, wildtype	127
+Low-grade glioma	LGG, wildtype	129
 Malignant peripheral nerve sheath tumor	NST, MPNST spinal/atypical	9
 Malignant peripheral nerve sheath tumor	NST, MPNST typical	2
 Medulloblastoma	MB, Group3	239

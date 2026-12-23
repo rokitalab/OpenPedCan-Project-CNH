@@ -39,7 +39,7 @@ PT_Y572BRC1_7316-485_Solid Tissue_Progressive	LGG, KIAA1549-BRAF	LGG	7316-485	LG
 PT_VHS5RM2K_7316-364_Solid Tissue_Initial CNS Tumor	EWS	EWS	7316-364	Rare CNS, EWS	methylation	NA	TRUE	same (vocabulary)	NA	NA
 PT_QAX38GM7_7316-3570_Solid Tissue_Progressive	LGG, other MAPK	LGG	7316-3570	GNG, other MAPK	methylation	LGG, other MAPK	TRUE	same (lesion refinement)	NA	NA
 PT_MDWPRDBT_7316-895_Solid Tissue_Recurrence	HGG, H3 wildtype	HGG	7316-895	HGG, H3 wildtype	lesion negative	NA	FALSE	same	NA	NA
-PT_ATE3YRH5_7316-3308_Solid Tissue_Initial CNS Tumor	LGG, KIAA1549-BRAF, RTK	LGG	7316-3308	LGG, KIAA1549-BRAF, RTK	methylation	LGG, KIAA1549-BRAF, RTK	TRUE	same	NA	NA
+PT_ATE3YRH5_7316-3308_Solid Tissue_Initial CNS Tumor	LGG, KIAA1549-BRAF, RTK	LGG	7316-3308	LGG, KIAA1549-BRAF	methylation	LGG, KIAA1549-BRAF	TRUE	same (lesion refinement)	NA	NA
 PT_3SF3NQ43_7316-5288_Solid Tissue_Progressive	LGG, KIAA1549-BRAF	LGG	7316-5288	LGG, KIAA1549-BRAF	LGG lesion	LGG, KIAA1549-BRAF	TRUE	same	NA	NA
 PT_GHTSGFCT_7316-4678_Solid Tissue_Progressive	HGG, H3 wildtype	HGG	7316-4678	HGG, HGAP	methylation	NA	FALSE	newly assigned	NA	NA
 PT_NEB4WEAT_7316-3020_Solid Tissue_Initial CNS Tumor	CRANIO, ADAM	CRANIO	7316-3020	CRANIO, ADAM	methylation	NA	TRUE	same	NA	NA
@@ -212,7 +212,7 @@ PT_XHYBZKCX_7316-2972_Solid Tissue_Initial CNS Tumor	EPN, To be classified	EPN	7
 PATVKG_01_Solid Tissue_Primary Tumor	NBL, To be classified	NBL	01	NBL, MYCN non-amplified	clinical MYCN status	NA	FALSE	newly assigned	NA	NA
 PT_SRZ6S76Y_7316-7529_Solid Tissue_Initial CNS Tumor	LGG, KIAA1549-BRAF	LGG	7316-7529	LGG, KIAA1549-BRAF	LGG lesion	LGG, KIAA1549-BRAF	TRUE	same	NA	NA
 PT_V2F0865M_7316-642_Solid Tissue_Initial CNS Tumor	LGG, NF1-somatic, FGFR	LGG	7316-642	LGG, NF1-somatic, FGFR	methylation	LGG, NF1-somatic, FGFR	TRUE	same	NA	NA
-PT_2YT37G8P_7316-399_Solid Tissue_Progressive	LGG, KIAA1549-BRAF, FGFR	LGG	7316-399	LGG, KIAA1549-BRAF, FGFR	methylation	LGG, KIAA1549-BRAF, FGFR	TRUE	same	NA	NA
+PT_2YT37G8P_7316-399_Solid Tissue_Progressive	LGG, KIAA1549-BRAF, FGFR	LGG	7316-399	LGG, KIAA1549-BRAF	methylation	LGG, KIAA1549-BRAF	TRUE	different	NA	NA
 PT_YSWDNCVX_7316-9966_Solid Tissue_Initial CNS Tumor	LGG, IDH	LGG	7316-9966	LGG, IDH	lesion fallback	LGG, IDH	TRUE	same	NA	NA
 PT_Z4BF2NSB_7316-6477_Solid Tissue_Deceased	HGG, H3 wildtype	HGG	7316-6477	HGG, chr6 CTX	methylation	NA	FALSE	newly assigned	NA	NA
 PT_KKE7HAEH_7316-7066_Solid Tissue_Recurrence	CRANIO, ADAM	CRANIO	7316-7066	CRANIO, ADAM	lesion fallback	NA	TRUE	same	NA	NA
@@ -527,7 +527,7 @@ PT_JNEV57VK_7316-3058_Derived Cell Line_Progressive_Serum-free_0	DMG, H3 K28	DMG
 PT_5DSYGVT4_7316-3392_Solid Tissue_Initial CNS Tumor	HGG, PXA	HGG	7316-3392	HGG, PXA	methylation	NA	TRUE	same	NA	NA
 PT_FYPWZBH0_7316-1085_Solid Tissue_Initial CNS Tumor	DMG, H3 K28	DMG	7316-1085	DMG, H3 K28	methylation	NA	TRUE	same	NA	NA
 PAUPNR_01_Solid Tissue_Primary Tumor	NBL, MYCN amplified	NBL	01	NBL, MYCN non-amplified	clinical MYCN status	NA	TRUE	different	JLR	MYCN subtype from the clinical report
-PT_NTK39NNV_7316-3076_Solid Tissue_Progressive	LGG, KIAA1549-BRAF, RTK	LGG	7316-3076	LGG, KIAA1549-BRAF, RTK	methylation	LGG, KIAA1549-BRAF, RTK	TRUE	same	NA	NA
+PT_NTK39NNV_7316-3076_Solid Tissue_Progressive	LGG, KIAA1549-BRAF, RTK	LGG	7316-3076	LGG, KIAA1549-BRAF	methylation	LGG, KIAA1549-BRAF	TRUE	same (lesion refinement)	NA	NA
 PT_AWBPNFM5_7316-1854_Solid Tissue_Initial CNS Tumor	GNG, RTK	GNG	7316-1854	GNG, RTK	LGG lesion	GNG, RTK	TRUE	same	NA	NA
 PT_2ZTSD2GF_C4107462-Tumor_Solid Tissue_Initial CNS Tumor	DMG, H3 K28	DMG	C4107462-Tumor	DMG, H3 K28	lesion fallback	NA	TRUE	same	NA	NA
 PT_2MZPGZN1_7316-3167_Solid Tissue_Initial CNS Tumor	LGG, FGFR	LGG	7316-3167	LGG, FGFR	LGG lesion	LGG, FGFR	TRUE	same	NA	NA
@@ -977,7 +977,7 @@ PT_KSEKTZCT_7316-9724_Solid Tissue_Initial CNS Tumor	LGG, NF1-somatic, NF1-germl
 PT_RH59ET3M_7316-1655_Solid Tissue_Initial CNS Tumor	MB, Group4	MB	7316-1655	MB, Group4	methylation	NA	TRUE	same	NA	NA
 PT_NDVJE438_7316-2811_Solid Tissue_Initial CNS Tumor	MB, Group4	MB	7316-2811	MB, Group4	methylation	NA	TRUE	same	NA	NA
 PT_NWYSD53S_7316-4997_Solid Tissue_Initial CNS Tumor	DMG, H3 K28	DMG	7316-4997	DMG, H3 K28	lesion fallback	NA	TRUE	same	NA	NA
-PT_2WVW55DA_7316-2092_Solid Tissue_Progressive	HGG, IHG, NTRK-altered	HGG	7316-2092	HGG, IHG, NTRK-altered	methylation	NA	TRUE	same	NA	NA
+PT_2WVW55DA_7316-2092_Solid Tissue_Progressive	HGG, IHG, NTRK-altered	HGG	7316-2092	HGG, IHG, ROS1-altered	methylation	NA	TRUE	different	NA	NA
 PT_FF0NV7ZM_7316-716_Solid Tissue_Initial CNS Tumor	HGG, To be classified	HGG	7316-716	Rare CNS, PATZ1-fused	methylation	NA	FALSE	newly assigned	NA	NA
 PT_5C71QJWS_C4107831-Tumor_Solid Tissue_Recurrence	HGG, H3 wildtype	HGG	C4107831-Tumor	HGG, H3 wildtype	lesion negative	NA	FALSE	same	NA	NA
 PT_FCWMT41S_7316-7133_Solid Tissue_Initial CNS Tumor	DMG, H3 K28	DMG	7316-7133	DMG, H3 K28	methylation	NA	TRUE	same	NA	NA
@@ -1032,7 +1032,7 @@ PT_PN1YJD1M_7316-7567_Solid Tissue_Initial CNS Tumor	MB, Group3	MB	7316-7567	MB,
 PT_Z0JKP1GY_7316-3158_Solid Tissue_Initial CNS Tumor	DMG, H3 K28	DMG	7316-3158	DMG, H3 K28	lesion fallback	NA	TRUE	same	NA	NA
 PAUDEK_01_Solid Tissue_Primary Tumor	NBL, MYCN non-amplified	NBL	01	NBL, MYCN non-amplified	MYCN copy number	NA	TRUE	same	NA	NA
 PT_2KN2TFJP_7316-7680_Solid Tissue_Deceased	HGG, H3 wildtype	HGG	7316-7680	HGG, H3 wildtype	lesion negative	NA	FALSE	same	NA	NA
-PT_7YGZ526E_7316-1978_Solid Tissue_Initial CNS Tumor	LGG, KIAA1549-BRAF, RTK	LGG	7316-1978	LGG, KIAA1549-BRAF, RTK	methylation	LGG, KIAA1549-BRAF, RTK	TRUE	same	NA	NA
+PT_7YGZ526E_7316-1978_Solid Tissue_Initial CNS Tumor	LGG, KIAA1549-BRAF, RTK	LGG	7316-1978	LGG, KIAA1549-BRAF	methylation	LGG, KIAA1549-BRAF	TRUE	same (lesion refinement)	NA	NA
 PT_ZA95JQEB_7316-384_Solid Tissue_Initial CNS Tumor	EPN, PF A	EPN	7316-384	EPN, PF A	methylation	NA	TRUE	same	NA	NA
 PT_SGYF4CMN_7316-4551_Solid Tissue_Initial CNS Tumor	CRANIO, ADAM	CRANIO	7316-4551	CRANIO, ADAM	manual review	NA	TRUE	same	NA	NA
 PT_3FWKC70D_7316-2323_Solid Tissue_Recurrence	LGG, other MAPK, H3	LGG	7316-2323	DMG, H3 K28	methylation	NA	TRUE	different	JLR	suprasellar / hypothalamic mass, anaplastic pilocytic astrocytoma diagnosis; DMG_K27 methylation (0.84) with H3-3A K28M (VAF 0.58) and TP53 C277* (VAF 0.82), a midline H3 K27-altered DMG; the CAPZA2::BRAF fusion has 1-2 junction reads and no spanning reads (low confidence), no copy-number data for the WGS: DMG kept
@@ -1070,7 +1070,7 @@ PAUIHH_01_Solid Tissue_Primary Tumor	NBL, MYCN amplified	NBL	01	NBL, MYCN amplif
 PT_R10BSB9F_7316-1965_Solid Tissue_Initial CNS Tumor	GNG, wildtype	GNG	7316-1965	GNG, wildtype	no lesion (DNA and RNA)	NA	FALSE	same	NA	NA
 PT_PJFTMJ6H_7316-2150_Solid Tissue_Initial CNS Tumor	EWS	EWS	7316-2150	Rare CNS, EWS	methylation	NA	TRUE	same (vocabulary)	NA	NA
 PT_S8E3281G_7316-2138_Solid Tissue_Initial CNS Tumor	EPN, SP	EPN	7316-2138	EPN, SP	methylation	NA	TRUE	same	NA	NA
-PT_Q25V9Y6M_7316-1668_Solid Tissue_Initial CNS Tumor	LGG, KIAA1549-BRAF, FGFR	LGG	7316-1668	LGG, KIAA1549-BRAF, FGFR	methylation	LGG, KIAA1549-BRAF, FGFR	TRUE	same	NA	NA
+PT_Q25V9Y6M_7316-1668_Solid Tissue_Initial CNS Tumor	LGG, KIAA1549-BRAF, FGFR	LGG	7316-1668	LGG, KIAA1549-BRAF	methylation	LGG, KIAA1549-BRAF	TRUE	different	NA	NA
 PATRZM_01_Solid Tissue_Primary Tumor	NBL, MYCN non-amplified	NBL	01	NBL, MYCN non-amplified	MYCN copy number	NA	TRUE	same	NA	NA
 PT_VCD0W8HG_7316-2756_Solid Tissue_Initial CNS Tumor	DMG, H3 K28	DMG	7316-2756	DMG, H3 K28	methylation	NA	TRUE	same	NA	NA
 PT_QNMBRAKM_7316-4450_Solid Tissue_Initial CNS Tumor	GNG, BRAF V600E	GNG	7316-4450	GNG, BRAF V600E	LGG lesion	GNG, BRAF V600E	TRUE	same	NA	NA
@@ -1123,7 +1123,7 @@ PT_WH5PD8ZK_7316-6808_Solid Tissue_Initial CNS Tumor	MB, Group4	MB	7316-6808	MB,
 PT_YK7AD0KK_7316-6391_Solid Tissue_Recurrence	CRANIO, ADAM	CRANIO	7316-6391	CRANIO, ADAM	pathology free text	NA	TRUE	same	NA	NA
 PT_XHV730W9_7316-6791_Solid Tissue_Initial CNS Tumor	DMG, H3 K28	DMG	7316-6791	DMG, H3 K28	methylation	NA	TRUE	same	NA	NA
 PT_TP6GS00H_7316-7540_Solid Tissue_Progressive	EPN, ST ZFTA	EPN	7316-7540	EPN, ST ZFTA	methylation	NA	TRUE	same	NA	NA
-PT_SBE1B4CV_7316-6807_Solid Tissue_Initial CNS Tumor	HGG, H3 wildtype	HGG	7316-6807	HGG, H3 wildtype	no lesion (DNA and RNA)	NA	FALSE	same	NA	NA
+PT_SBE1B4CV_7316-6807_Solid Tissue_Initial CNS Tumor	HGG, H3 wildtype	HGG	7316-6807	LGG, PA ST, FGFR	manual review	NA	FALSE	newly assigned	NA	NA
 PT_EHXD392P_7316-7077_Solid Tissue_Recurrence	LGG, KIAA1549-BRAF, other MAPK	LGG	7316-7077	LGG, KIAA1549-BRAF, other MAPK	LGG lesion	LGG, KIAA1549-BRAF, other MAPK	TRUE	same	NA	NA
 PT_VAJN5QP8_7316-2176_Derived Cell Line_Initial CNS Tumor_Serum-based_3	HGG, H3 wildtype	HGG	7316-2176	HGG, H3 wildtype	lesion negative	NA	FALSE	same	NA	NA
 PT_W17NV5YG_7316-2106_Solid Tissue_Initial CNS Tumor	EPN, To be classified	EPN	7316-2106	GNG, MAPK	methylation	NA	FALSE	newly assigned	NA	NA
@@ -1244,7 +1244,7 @@ PT_DZ86YXN6_7316-4677_Solid Tissue_Initial CNS Tumor	LGG, KIAA1549-BRAF	LGG	7316
 PT_3JNXBSHR_7316-3931_Solid Tissue_Initial CNS Tumor	MB, Group4	MB	7316-3931	MB, Group4	methylation	NA	TRUE	same	NA	NA
 PT_RYMG3M91_A18777_Solid Tissue_Initial CNS Tumor	DMG, H3 K28	DMG	A18777	DMG, H3 K28	manual review	NA	TRUE	same	NA	NA
 PT_T4VN7ZRB_7316-5295_Solid Tissue_Progressive	EPN, PF A	EPN	7316-5295	EPN, PF A	methylation	NA	TRUE	same	NA	NA
-PT_JWW33RTB_7316-1793_Solid Tissue_Initial CNS Tumor	GNG, RTK, BRAF V600E	GNG	7316-1793	GNG, RTK, BRAF V600E	LGG lesion	GNG, RTK, BRAF V600E	TRUE	same	NA	NA
+PT_JWW33RTB_7316-1793_Solid Tissue_Initial CNS Tumor	GNG, RTK, BRAF V600E	GNG	7316-1793	GNG, BRAF V600E	LGG lesion	GNG, BRAF V600E	TRUE	different	NA	NA
 PT_0XN6EYXZ_7316-3512_Solid Tissue_Initial CNS Tumor	CRANIO, ADAM	CRANIO	7316-3512	CRANIO, ADAM	lesion fallback	NA	TRUE	same	NA	NA
 PASMUB_01_Solid Tissue_Primary Tumor	NBL, MYCN non-amplified	NBL	01	NBL, MYCN non-amplified	MYCN copy number	NA	TRUE	same	NA	NA
 PT_D46SNAQ7_7316-4108_Solid Tissue_Initial CNS Tumor	ATRT, TYR	ATRT	7316-4108	ATRT, TYR	methylation	NA	TRUE	same	NA	NA
@@ -1276,7 +1276,7 @@ PT_XTVQB9S4_7316-2186_Solid Tissue_Initial CNS Tumor	ATRT, TYR	ATRT	7316-2186	AT
 PT_HEVH2ZQ1_7316-6754_Solid Tissue_Deceased	HGG, H3 wildtype	HGG	7316-6754	HGG, MYCN	methylation	NA	FALSE	newly assigned	NA	NA
 PT_XZGWKXC5_7316-8831_Solid Tissue_Recurrence	LGG, To be classified	LGG	7316-8831	LGG, To be classified	incomplete evidence	NA	FALSE	same	NA	NA
 PT_BVYRTW4M_7316-5143_Solid Tissue_Initial CNS Tumor	HGG, H3 wildtype	HGG	7316-5143	HGG, RTK	methylation	NA	FALSE	newly assigned	NA	NA
-PT_1P436YMM_7316-3917_Solid Tissue_Progressive	GNG, FGFR	GNG	7316-3917	GNG, FGFR	methylation	GNG, FGFR	TRUE	same	NA	NA
+PT_1P436YMM_7316-3917_Solid Tissue_Progressive	GNG, FGFR	GNG	7316-3917	GNG, MAPK	methylation	NA	TRUE	same (lesion refinement)	NA	NA
 PT_6MWPJ96F_7316-1711_Solid Tissue_Initial CNS Tumor	LGG, KIAA1549-BRAF	LGG	7316-1711	LGG, KIAA1549-BRAF	methylation	LGG, KIAA1549-BRAF	TRUE	same	NA	NA
 PT_SNWTZ6NH_7316-7804_Solid Tissue_Initial CNS Tumor	HGG, To be classified	HGG	7316-7804	HGG, To be classified	incomplete evidence	NA	FALSE	same	NA	NA
 PT_FN57KS79_7316-9831_Solid Tissue_Deceased	DMG, H3 K28	DMG	7316-9831	DMG, H3 K28	methylation	NA	TRUE	same	NA	NA
@@ -1695,14 +1695,14 @@ PT_QN2XN0H6_7316-8745_Solid Tissue_Initial CNS Tumor	GNT, other MAPK	GNT	7316-87
 PT_K30AWQ8A_7316-393_Solid Tissue_Initial CNS Tumor	LGG, KIAA1549-BRAF	LGG	7316-393	LGG, KIAA1549-BRAF	methylation	LGG, KIAA1549-BRAF	TRUE	same	NA	NA
 PT_2SFE7WGQ_7316-9497_Solid Tissue_Initial CNS Tumor	HGG, H3 wildtype	HGG	7316-9497	HGG, H3 wildtype	lesion negative	NA	FALSE	same	NA	NA
 PT_M9WFABN6_7316-7134_Solid Tissue_Initial CNS Tumor	HGG, To be classified	HGG	7316-7134	EPN, ST YAP1	lesion fallback	NA	FALSE	newly assigned	NA	NA
-PT_P75ZXB1S_7316-692_Solid Tissue_Initial CNS Tumor	LGG, RTK	LGG	7316-692	LGG, PA ST, RTK, NF1-germline	methylation	LGG, RTK, NF1-germline	TRUE	same (lesion refinement)	NA	NA
+PT_P75ZXB1S_7316-692_Solid Tissue_Initial CNS Tumor	LGG, RTK	LGG	7316-692	LGG, PA ST, NF1-germline	methylation	LGG, NF1-germline	TRUE	same (lesion refinement)	NA	NA
 PT_YVG4H0F1_7316-3070_Solid Tissue_Initial CNS Tumor	CRANIO, ADAM	CRANIO	7316-3070	CRANIO, ADAM	lesion overrides methylation	NA	TRUE	same	NA	NA
-PT_EPFX7V9H_7316-2571_Solid Tissue_Initial CNS Tumor	GNG, other MAPK, BRAF V600E	GNG	7316-2571	GNG, PA ST, other MAPK, BRAF V600E	methylation	GNG, other MAPK, BRAF V600E	TRUE	same (lesion refinement)	NA	NA
+PT_EPFX7V9H_7316-2571_Solid Tissue_Initial CNS Tumor	GNG, other MAPK, BRAF V600E	GNG	7316-2571	GNG, PA ST, BRAF V600E	methylation	GNG, BRAF V600E	TRUE	different	NA	NA
 PASXRG_01_Solid Tissue_Primary Tumor	NBL, MYCN amplified	NBL	01	NBL, MYCN amplified	MYCN copy number	NA	TRUE	same	NA	NA
 PT_7MY0VJ44_7316-623_Solid Tissue_Initial CNS Tumor	DHG, H3 G35	DHG	7316-623	DHG, H3 G35	methylation	NA	TRUE	same	NA	NA
 PT_8RYR478R_7316-798_Solid Tissue_Initial CNS Tumor	ATRT, TYR	ATRT	7316-798	ATRT, TYR	methylation	NA	TRUE	same	NA	NA
 PT_KVFS3Z2Q_7316-1955_Solid Tissue_Initial CNS Tumor	EPN, MPE	EPN	7316-1955	EPN, MPE	methylation	NA	TRUE	same	NA	NA
-PT_MFNW2QEB_7316-9448_Solid Tissue_Initial CNS Tumor	LGG, KIAA1549-BRAF, RTK	LGG	7316-9448	LGG, KIAA1549-BRAF, RTK	LGG lesion	LGG, KIAA1549-BRAF, RTK	TRUE	same	NA	NA
+PT_MFNW2QEB_7316-9448_Solid Tissue_Initial CNS Tumor	LGG, KIAA1549-BRAF, RTK	LGG	7316-9448	LGG, KIAA1549-BRAF	LGG lesion	LGG, KIAA1549-BRAF	TRUE	same (lesion refinement)	NA	NA
 PT_773ZPTEB_7316-9438_Solid Tissue_Progressive	LGG, wildtype	LGG	7316-9438	LGG, wildtype	no lesion (DNA and RNA)	NA	FALSE	same	NA	NA
 PT_4EDBZRM2_7316-1952_Solid Tissue_Initial CNS Tumor	GNG, KIAA1549-BRAF	GNG	7316-1952	GNG, KIAA1549-BRAF	methylation	GNG, KIAA1549-BRAF	TRUE	same	NA	NA
 PT_6DZB4WYH_7316-7083_Solid Tissue_Initial CNS Tumor	LGG, BRAF V600E	LGG	7316-7083	LGG, BRAF V600E	LGG lesion	LGG, BRAF V600E	TRUE	same	NA	NA
@@ -1740,7 +1740,7 @@ PT_NWFDJQVK_C4124436-Tumor_Solid Tissue_Initial CNS Tumor	HGG, H3 wildtype	HGG	C
 PT_QT3MK7BZ_7316-1977_Solid Tissue_Initial CNS Tumor	SEGA, To be classified	SEGA	7316-1977	LGG, SEGA	methylation	NA	FALSE	newly assigned	NA	NA
 PT_C2D4JXS1_7316-1746_Derived Cell Line_Initial CNS Tumor_Serum-free_14	HGG, H3 wildtype	HGG	7316-1746	Rare CNS, DICER1 SARC	lesion fallback	NA	FALSE	newly assigned	NA	NA
 PT_1ZNX0TGK_7316-517_Solid Tissue_Initial CNS Tumor	LGG, To be classified	LGG	7316-517	LGG, To be classified	incomplete evidence	NA	FALSE	same	NA	NA
-PT_387VK1T9_7316-3625_Solid Tissue_Initial CNS Tumor	HGG, IHG, NTRK-altered	HGG	7316-3625	HGG, IHG, NTRK-altered	methylation	NA	TRUE	same	NA	NA
+PT_387VK1T9_7316-3625_Solid Tissue_Initial CNS Tumor	HGG, IHG, NTRK-altered	HGG	7316-3625	HGG, IHG, ALK-altered	methylation	NA	TRUE	different	NA	NA
 PAUCYI_01_Solid Tissue_Primary Tumor	NBL, To be classified	NBL	01	NBL, MYCN non-amplified	clinical MYCN status	NA	FALSE	newly assigned	NA	NA
 PT_4JG5KWE8_7316-50_Solid Tissue_Initial CNS Tumor	LGG, other MAPK	LGG	7316-50	LGG, other MAPK	methylation	LGG, other MAPK	TRUE	same	NA	NA
 PT_K0YFKQ6V_ET_A4K76DSF_Not Available_Initial CNS Tumor	NBL, To be classified	NBL	ET_A4K76DSF	NBL, To be classified	incomplete evidence	NA	FALSE	same	NA	NA
@@ -1794,7 +1794,7 @@ PT_6Q0NPVP3_7316-3131_Solid Tissue_Recurrence	GNG, H3	GNG	7316-3131	GNG, H3	LGG 
 PT_7WYPEC3Q_7316-5881_Solid Tissue_Progressive	MB, SHH	MB	7316-5881	MB, SHH	methylation	NA	TRUE	same	NA	NA
 PT_QAJRK2W9_7316-6254_Solid Tissue_Progressive	HGG, H3 wildtype	HGG	7316-6254	HGG, H3 wildtype	lesion negative	NA	FALSE	same	NA	NA
 PT_2WSNYKAC_7316-5320_Solid Tissue_Initial CNS Tumor	MB, SHH	MB	7316-5320	MB, SHH	methylation	NA	TRUE	same	NA	NA
-PT_N9CGVG02_7316-2197_Solid Tissue_Initial CNS Tumor	LGG, KIAA1549-BRAF, RTK	LGG	7316-2197	LGG, KIAA1549-BRAF, RTK	methylation	LGG, KIAA1549-BRAF, RTK	TRUE	same	NA	NA
+PT_N9CGVG02_7316-2197_Solid Tissue_Initial CNS Tumor	LGG, KIAA1549-BRAF, RTK	LGG	7316-2197	LGG, KIAA1549-BRAF	methylation	LGG, KIAA1549-BRAF	TRUE	same (lesion refinement)	NA	NA
 PT_ND34A6PR_7316-122_Solid Tissue_Initial CNS Tumor	ATRT, MYC	ATRT	7316-122	ATRT, MYC	methylation	NA	TRUE	same	NA	NA
 PT_VWZZTK38_7316-1844_Solid Tissue_Initial CNS Tumor	DMG, H3 K28	DMG	7316-1844	DMG, H3 K28	methylation	NA	TRUE	same	NA	NA
 PT_S2BEPYQ0_7316-3000_Solid Tissue_Deceased	HGG, H3 wildtype	HGG	7316-3000	HGG, H3 wildtype	lesion negative	NA	FALSE	same	NA	NA
@@ -1830,7 +1830,7 @@ PT_203SE2J7_ET_9KHW93V8_Not Available_Progressive	NBL, To be classified	NBL	ET_9
 PT_V4NJP4PW_ET_86A44PG0_Solid Tissue_Primary Tumor	LGG, KIAA1549-BRAF	LGG	ET_86A44PG0	LGG, KIAA1549-BRAF	LGG lesion	LGG, KIAA1549-BRAF	TRUE	same	NA	NA
 PT_CYBYN18G_7316-2567_Solid Tissue_Initial CNS Tumor	EPN, ST ZFTA	EPN	7316-2567	EPN, ST ZFTA	methylation	NA	TRUE	same	NA	NA
 PT_EWAYPB7J_7316-2613_Solid Tissue_Initial CNS Tumor	ATRT, To be classified	ATRT	7316-2613	Rare CNS, CRINET	methylation	NA	FALSE	newly assigned	NA	NA
-PT_3NM45TQ8_7316-1077_Solid Tissue_Initial CNS Tumor	GNG, RTK, FGFR	GNG	7316-1077	GNG, RTK, FGFR	methylation	GNG, RTK, FGFR	TRUE	same	NA	NA
+PT_3NM45TQ8_7316-1077_Solid Tissue_Initial CNS Tumor	GNG, RTK, FGFR	GNG	7316-1077	GNG, FGFR	methylation	GNG, FGFR	TRUE	different	NA	NA
 PT_46004Y53_7316-1979_Solid Tissue_Initial CNS Tumor	LGG, NF1-germline	LGG	7316-1979	LGG, NF1-germline	LGG lesion	LGG, NF1-germline	TRUE	same	NA	NA
 PT_VD2DHTMY_7316-2580_Solid Tissue_Recurrence	EPN, MPE	EPN	7316-2580	EPN, MPE	methylation	NA	TRUE	same	NA	NA
 PT_NH8CJ84W_7316-164_Solid Tissue_Progressive	CRANIO, To be classified	CRANIO	7316-164	CRANIO, To be classified	incomplete evidence	NA	FALSE	same	NA	NA
@@ -1861,7 +1861,7 @@ PT_N9W4GT6D_7316-174_Solid Tissue_Initial CNS Tumor	EPN, MPE	EPN	7316-174	EPN, M
 PT_A4Q2TSC5_C4105125-Tumor_Solid Tissue_Initial CNS Tumor	MB, Group4	MB	C4105125-Tumor	MB, Group4	expression classifier	NA	TRUE	same	NA	NA
 PT_S7WJ99PC_7316-677_Solid Tissue_Initial CNS Tumor	SEGA, wildtype	SEGA	7316-677	LGG, SEGA	methylation	NA	FALSE	newly assigned	NA	NA
 PT_JJ8QNAM8_7316-714_Solid Tissue_Deceased	HGG, H3 wildtype	HGG	7316-714	HGG, HGNET	methylation	NA	FALSE	newly assigned	NA	NA
-PT_X4PV4FBS_7316-9445_Solid Tissue_Initial CNS Tumor	LGG, KIAA1549-BRAF, RTK	LGG	7316-9445	LGG, KIAA1549-BRAF, RTK	LGG lesion	LGG, KIAA1549-BRAF, RTK	TRUE	same	NA	NA
+PT_X4PV4FBS_7316-9445_Solid Tissue_Initial CNS Tumor	LGG, KIAA1549-BRAF, RTK	LGG	7316-9445	LGG, KIAA1549-BRAF	LGG lesion	LGG, KIAA1549-BRAF	TRUE	same (lesion refinement)	NA	NA
 PT_V147WRJR_7316-3083_Solid Tissue_Initial CNS Tumor	LGG, To be classified	LGG	7316-3083	LGG, To be classified	incomplete evidence	NA	FALSE	same	NA	NA
 PT_E0QNEXZ8_7316-2160_Solid Tissue_Initial CNS Tumor	EPN, PF A	EPN	7316-2160	EPN, PF A	methylation	NA	TRUE	same	NA	NA
 PT_FRQDS43E_7316-1097_Solid Tissue_Progressive	LGG, BRAF V600E	LGG	7316-1097	LGG, BRAF V600E	LGG lesion	LGG, BRAF V600E	TRUE	same	NA	NA
@@ -1895,7 +1895,7 @@ PT_B1J3PZXF_C4117179-Tumor_Solid Tissue_Recurrence	EPN, To be classified	EPN	C41
 PT_7QKGGMKV_7316-347_Solid Tissue_Initial CNS Tumor	MB, Group4	MB	7316-347	MB, Group4	methylation	NA	TRUE	same	NA	NA
 PASDYT_01_Solid Tissue_Primary Tumor	NBL, MYCN amplified	NBL	01	NBL, MYCN non-amplified	clinical MYCN status	NA	TRUE	different	JLR	MYCN subtype from the clinical report
 PT_N673SYWW_7316-1751_Solid Tissue_Progressive	CRANIO, To be classified	CRANIO	7316-1751	CRANIO, To be classified	incomplete evidence	NA	FALSE	same	NA	NA
-PT_9XXGZHJV_7316-7743_Solid Tissue_Initial CNS Tumor	LGG, other MAPK	LGG	7316-7743	LGG, other MAPK	LGG lesion	LGG, other MAPK	TRUE	same	NA	NA
+PT_9XXGZHJV_7316-7743_Solid Tissue_Initial CNS Tumor	LGG, other MAPK	LGG	7316-7743	LGG, wildtype	no lesion (DNA and RNA)	NA	TRUE	same (lesion refinement)	NA	NA
 PT_1JP2ANQK_7316-4424_Solid Tissue_Progressive	EWS	EWS	7316-4424	Rare CNS, EWS	methylation	NA	TRUE	same (vocabulary)	NA	NA
 PT_CMB6TASJ_7316-505_Solid Tissue_Progressive	CNS Embryonal, NOS	CNS Embryonal	7316-505	EPN, ST ZFTA	methylation	NA	FALSE	newly assigned	NA	NA
 PT_0BSG3R3N_7316-7062_Solid Tissue_Initial CNS Tumor	CRANIO, ADAM	CRANIO	7316-7062	CRANIO, ADAM	lesion fallback	NA	TRUE	same	NA	NA
@@ -2059,7 +2059,7 @@ PT_HHCJEVBP_7316-4324_Solid Tissue_Initial CNS Tumor	EPN, PF A	EPN	7316-4324	EPN
 PT_D9HXS4CK_7316-6085_Solid Tissue_Initial CNS Tumor	LGG, KIAA1549-BRAF	LGG	7316-6085	LGG, KIAA1549-BRAF	LGG lesion	LGG, KIAA1549-BRAF	TRUE	same	NA	NA
 PASKZT_01_Solid Tissue_Primary Tumor	NBL, MYCN amplified	NBL	01	NBL, MYCN non-amplified	clinical MYCN status	NA	TRUE	different	JLR	MYCN subtype from the clinical report
 PT_8XZY6MM1_7316-957_Solid Tissue_Initial CNS Tumor	LGG, KIAA1549-BRAF, other MAPK	LGG	7316-957	LGG, KIAA1549-BRAF, other MAPK	methylation	LGG, KIAA1549-BRAF, other MAPK	TRUE	same	NA	NA
-PT_KMHGNCNR_7316-350_Solid Tissue_Initial CNS Tumor	LGG, RTK, BRAF V600E	LGG	7316-350	LGG, RTK, BRAF V600E	methylation	LGG, RTK, BRAF V600E	TRUE	same	NA	NA
+PT_KMHGNCNR_7316-350_Solid Tissue_Initial CNS Tumor	LGG, RTK, BRAF V600E	LGG	7316-350	LGG, BRAF V600E	methylation	LGG, BRAF V600E	TRUE	different	NA	NA
 PT_NZNS6DFG_7316-6305_Solid Tissue_Initial CNS Tumor	GNG, wildtype	GNG	7316-6305	GNG, wildtype	no lesion (DNA and RNA)	NA	FALSE	same	NA	NA
 PT_CXHQV5YC_7316-5301_Solid Tissue_Initial CNS Tumor	LGG, KIAA1549-BRAF	LGG	7316-5301	LGG, KIAA1549-BRAF	LGG lesion	LGG, KIAA1549-BRAF	TRUE	same	NA	NA
 PT_GHNF574X_7316-4354_Solid Tissue_Progressive	LGG, To be classified	LGG	7316-4354	LGG, To be classified	incomplete evidence	NA	FALSE	same	NA	NA
@@ -2270,7 +2270,7 @@ PT_3TQ8EBZE_7316-8910_Solid Tissue_Initial CNS Tumor	CRANIO, ADAM	CRANIO	7316-89
 PT_VTM2STE3_7316-2189_Derived Cell Line_Progressive_Serum-based_4	HGG, H3 wildtype	HGG	7316-2189	HGG, H3 wildtype	lesion negative	NA	FALSE	same	NA	NA
 PATJDG_01_Solid Tissue_Primary Tumor	NBL, MYCN non-amplified	NBL	01	NBL, MYCN non-amplified	clinical MYCN status	NA	TRUE	same	NA	NA
 PT_ZMV2RMK3_7316-9956_Solid Tissue_Initial CNS Tumor	LGG, KIAA1549-BRAF	LGG	7316-9956	LGG, KIAA1549-BRAF	LGG lesion	LGG, KIAA1549-BRAF	TRUE	same	NA	NA
-PT_WW0M48CT_7316-3671_Solid Tissue_Initial CNS Tumor	LGG, KIAA1549-BRAF, RTK	LGG	7316-3671	LGG, KIAA1549-BRAF, RTK	LGG lesion	LGG, KIAA1549-BRAF, RTK	TRUE	same	NA	NA
+PT_WW0M48CT_7316-3671_Solid Tissue_Initial CNS Tumor	LGG, KIAA1549-BRAF, RTK	LGG	7316-3671	LGG, KIAA1549-BRAF	LGG lesion	LGG, KIAA1549-BRAF	TRUE	same (lesion refinement)	NA	NA
 PAUAFH_01_Solid Tissue_Primary Tumor	NBL, To be classified	NBL	01	NBL, MYCN non-amplified	clinical MYCN status	NA	FALSE	newly assigned	NA	NA
 PT_ABMAQYY2_7316-842_Solid Tissue_Recurrence	MB, Group4	MB	7316-842	MB, Group4	methylation	NA	TRUE	same	NA	NA
 PAUEKP_01_Solid Tissue_Primary Tumor	NBL, To be classified	NBL	01	NBL, MYCN non-amplified	clinical MYCN status	NA	FALSE	newly assigned	NA	NA
@@ -2604,7 +2604,7 @@ PT_JPBMNESN_ET_C228BTEJ_Not Available_Primary Tumor	NBL, To be classified	NBL	ET
 PT_M46KNKV7_7316-9844_Solid Tissue_Deceased	LGG, CDKN2A/B	LGG	7316-9844	LGG, CDKN2A/B	LGG lesion	LGG, CDKN2A/B	TRUE	same	NA	NA
 PT_2NQPX1R2_7316-1116_Solid Tissue_Recurrence	CRANIO, ADAM	CRANIO	7316-1116	CRANIO, ADAM	methylation	NA	TRUE	same	NA	NA
 PT_81D172ZP_7316-7956_Solid Tissue_Initial CNS Tumor	LGG, CDKN2A/B	LGG	7316-7956	LGG, CDKN2A/B	LGG lesion	LGG, CDKN2A/B	TRUE	same	NA	NA
-PT_RNVACT1Q_7316-5105_Solid Tissue_Initial CNS Tumor	EPN, To be classified	EPN	7316-5105	LGG, MYB/MYBL1	methylation	LGG, other MAPK, MYB/MYBL1	FALSE	newly assigned	NA	NA
+PT_RNVACT1Q_7316-5105_Solid Tissue_Initial CNS Tumor	EPN, To be classified	EPN	7316-5105	LGG, MYB/MYBL1	methylation	LGG, MYB/MYBL1	FALSE	newly assigned	NA	NA
 PT_4NVTPQ65_7316-5274_Solid Tissue_Initial CNS Tumor	ATRT, To be classified	ATRT	7316-5274	ATRT, To be classified	incomplete evidence	NA	FALSE	same	NA	NA
 PT_FYFSRHH8_7316-7314_Solid Tissue_Progressive	HGG, IDH	HGG	7316-7314	HGG, IDH	methylation	NA	TRUE	same	NA	NA
 PT_WMWFCG6J_7316-8038_Solid Tissue_Initial CNS Tumor	HGG, H3 wildtype	HGG	7316-8038	HGG, H3 wildtype	lesion negative	NA	FALSE	same	NA	NA
@@ -2728,7 +2728,7 @@ PT_H45M7M2T_7316-4547_Solid Tissue_Recurrence	LGG, To be classified	LGG	7316-454
 PASFNY_01_Solid Tissue_Primary Tumor	NBL, MYCN amplified	NBL	01	NBL, MYCN amplified	MYCN copy number	NA	TRUE	same	NA	NA
 PT_T6GV8TBX_7316-3637_Solid Tissue_Initial CNS Tumor	LGG, RTK	LGG	7316-3637	LGG, RTK	LGG lesion	LGG, RTK	TRUE	same	NA	NA
 PT_CK0T9Y0Q_7316-6801_Solid Tissue_Initial CNS Tumor	GNG, To be classified	GNG	7316-6801	GNG, To be classified	incomplete evidence	NA	FALSE	same	NA	NA
-PT_6TY1F93J_7316-6385_Solid Tissue_Initial CNS Tumor	GNG, RTK	GNG	7316-6385	GNG, RTK	LGG lesion	GNG, RTK	TRUE	same	NA	NA
+PT_6TY1F93J_7316-6385_Solid Tissue_Initial CNS Tumor	GNG, RTK	GNG	7316-6385	GNG, wildtype	no lesion (DNA and RNA)	NA	TRUE	same (lesion refinement)	NA	NA
 PT_047YGDRW_7316-6811_Solid Tissue_Initial CNS Tumor	LGG, KIAA1549-BRAF	LGG	7316-6811	LGG, KIAA1549-BRAF	LGG lesion	LGG, KIAA1549-BRAF	TRUE	same	NA	NA
 PT_2V5GJG0F_7316-6077_Solid Tissue_Progressive	LGG, KIAA1549-BRAF	LGG	7316-6077	LGG, KIAA1549-BRAF	LGG lesion	LGG, KIAA1549-BRAF	TRUE	same	NA	NA
 PT_YPCR2XRS_7316-554_Solid Tissue_Initial CNS Tumor	LGG, other MAPK	LGG	7316-554	LGG, other MAPK	methylation	LGG, other MAPK	TRUE	same	NA	NA
@@ -2909,7 +2909,7 @@ PT_MDJXRAB5_7316-2679_Solid Tissue_Initial CNS Tumor	LGG, KIAA1549-BRAF	LGG	7316
 PT_HXRGX93V_7316-777_Solid Tissue_Progressive	EPN, To be classified	EPN	7316-777	EPN, PF A	methylation	NA	FALSE	newly assigned	NA	NA
 PT_BC6JG69J_7316-8418_Solid Tissue_Deceased	HGG, H3 wildtype	HGG	7316-8418	HGG, RTK	methylation	NA	FALSE	newly assigned	NA	NA
 PT_AX5NM47X_ET_0189D4F7_Solid Tissue_Progressive	LGG, To be classified	LGG	ET_0189D4F7	LGG, To be classified	incomplete evidence	NA	FALSE	same	NA	NA
-PT_JRA29R0N_C4119270-Tumor_Solid Tissue_Initial CNS Tumor	GNG, RTK	GNG	C4119270-Tumor	GNG, RTK	LGG lesion	GNG, RTK	TRUE	same	NA	NA
+PT_JRA29R0N_C4119270-Tumor_Solid Tissue_Initial CNS Tumor	GNG, RTK	GNG	C4119270-Tumor	GNG, wildtype	no lesion (DNA and RNA)	NA	TRUE	same (lesion refinement)	NA	NA
 PAUMFN_01_Solid Tissue_Primary Tumor	NBL, MYCN non-amplified	NBL	01	NBL, MYCN non-amplified	MYCN copy number	NA	TRUE	same	NA	NA
 PT_21SSYTYN_7316-4856_Solid Tissue_Initial CNS Tumor	MB, Group4	MB	7316-4856	MB, Group4	methylation	NA	TRUE	same	NA	NA
 PT_GWD2Z5AM_ET_AJS96Z1X_Solid Tissue_Primary Tumor	MB, To be classified	MB	ET_AJS96Z1X	MB, To be classified	incomplete evidence	NA	FALSE	same	NA	NA
@@ -4224,7 +4224,7 @@ PT_JSB21KPJ_7316-6810_Solid Tissue_Initial CNS Tumor	NA	NA	7316-6810	CPP, adult	
 PT_JT0JFDHA_7316-6374_Solid Tissue_Initial CNS Tumor	NA	NA	7316-6374	CPP, pediatric	methylation	NA	FALSE	new only	NA	NA
 PT_JVZ4T317_7316UP-3083_Solid Tissue_Recurrence	NA	NA	7316UP-3083	Oligo, IDH	lesion fallback	NA	FALSE	new only	NA	NA
 PT_JXSDFPNM_7316-2142_Solid Tissue_Second Malignancy	NA	NA	7316-2142	MNG, Benign	methylation	NA	FALSE	new only	NA	NA
-PT_K0C8VSD9_7316-3298_Solid Tissue_Initial CNS Tumor	NA	NA	7316-3298	GNG, RTK	methylation	LGG, RTK	FALSE	new only	NA	NA
+PT_K0C8VSD9_7316-3298_Solid Tissue_Initial CNS Tumor	NA	NA	7316-3298	GNG, MAPK	methylation	NA	FALSE	new only	NA	NA
 PT_K6CR9D53_7316-112_Solid Tissue_Initial CNS Tumor	NA	NA	7316-112	GNT, DNET	methylation	NA	FALSE	new only	NA	NA
 PT_K8ZV7APT_7316-10_Solid Tissue_Initial CNS Tumor	NA	NA	7316-10	NST, Plexiform neurofibroma	methylation	NA	FALSE	new only	NA	NA
 PT_K8ZV7APT_7316-2166_Solid Tissue_Progressive	NA	NA	7316-2166	NST, Plexiform neurofibroma	methylation	NA	FALSE	new only	NA	NA

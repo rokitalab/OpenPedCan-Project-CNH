@@ -27,8 +27,9 @@ newly subtyped	NA	CPP, adult	0	8	0	0	8
 refined	HGG, PXA	HGG, PXA BRAF V600E	2	6	0	0	8
 refined	NBL, MYCN non-amplified	NBL, MYCN amplified	4	4	0	0	8
 newly subtyped	HGG, To be classified	LGG, IDH	0	7	0	0	7
+newly subtyped	NA	GNG, MAPK	0	7	0	0	7
+refined	LGG, KIAA1549-BRAF, RTK	LGG, KIAA1549-BRAF	3	4	0	0	7
 newly subtyped	NA	GCT, Teratoma	0	6	0	0	6
-newly subtyped	NA	GNG, MAPK	0	6	0	0	6
 reclassified	LGG, BRAF V600E	LGG, PXA BRAF V600E	4	2	0	0	6
 newly subtyped	EPN, To be classified	EPN, ST ZFTA	1	2	2	0	5
 refined	HGG, H3 wildtype	HGG, MES	0	5	0	0	5
@@ -45,7 +46,6 @@ refined	LGG, BRAF V600E	LGG, PA ST, BRAF V600E	0	4	0	0	4
 refined	MB, Group3	MB, Group4	0	3	1	0	4
 vocabulary	CNS NB-FOXR2	Rare CNS, FOXR2 NBL	0	0	0	4	4
 vocabulary	DHG, H3 G35	DHG, H3 G35-mutant	0	0	0	4	4
-vocabulary	IHG, NTRK-altered	HGG, IHG, NTRK-altered	0	0	0	4	4
 newly subtyped	CHDM, To be classified	CHDM, poorly differentiated	3	0	0	0	3
 newly subtyped	EPN, To be classified	Rare CNS, BCOR ITD	0	3	0	0	3
 newly subtyped	MB, To be classified	MB, Group4	0	3	0	0	3
@@ -64,7 +64,9 @@ refined	GNG, BRAF V600E	GNG, PA ST, BRAF V600E	0	3	0	0	3
 refined	GNG, other MAPK	GNG, PA ST, other MAPK	0	3	0	0	3
 refined	HGG, H3 wildtype	HGG, HGNET	0	3	0	0	3
 refined	HGG, H3 wildtype, TP53	HGG, HGNET	0	3	0	0	3
+vocabulary	IHG, NTRK-altered	HGG, IHG, NTRK-altered	0	0	0	3	3
 vocabulary	IHG, ROS1-altered	HGG, IHG, ROS1-altered	0	0	0	3	3
+lost	GNG, RTK	GNG, wildtype	2	0	0	0	2
 lost	HGG, H3 wildtype	NA	2	0	0	0	2
 newly subtyped	ATRT, To be classified	ATRT, SHH	1	1	0	0	2
 newly subtyped	ATRT, To be classified	ATRT, TYR	0	2	0	0	2
@@ -92,6 +94,7 @@ reclassified	GNT, RTK	LGG, RTK	0	2	0	0	2
 reclassified	GNT, wildtype	LGG, wildtype	2	0	0	0	2
 reclassified	HGG, H3 wildtype	HGG, HGAP	0	2	0	0	2
 reclassified	HGG, H3 wildtype	HGG, IHG, MET-altered	1	1	0	0	2
+reclassified	HGG, H3 wildtype	LGG, PA ST, FGFR	0	2	0	0	2
 reclassified	HGG, H3 wildtype, TP53	DMG, H3 K28-altered, EGFR	2	0	0	0	2
 reclassified	HGG, H3 wildtype, TP53	DMG, H3 K28-altered, EGFR, EZHIP	1	1	0	0	2
 reclassified	HGG, H3 wildtype, TP53	HGG, HGAP	0	2	0	0	2
@@ -104,6 +107,7 @@ refined	GNT, other MAPK	GNT, PA ST, other MAPK	0	2	0	0	2
 refined	HGG, H3 wildtype	HGG, chr6 CTX	0	2	0	0	2
 refined	HGG, H3 wildtype, TP53	HGG, chr6 CTX	0	2	0	0	2
 refined	HGG, PXA, TP53	HGG, PXA BRAF V600E	2	0	0	0	2
+refined	LGG, KIAA1549-BRAF, FGFR	LGG, KIAA1549-BRAF	0	2	0	0	2
 refined	LGG, other MAPK	LGG, PA ST, other MAPK	0	2	0	0	2
 refined	MB, SHH	MB, Group3	0	2	0	0	2
 vocabulary	DMG, H3 K28, TP53	DMG, H3 K28	0	0	0	2	2
@@ -114,6 +118,7 @@ lost	EPN, PF A	EPN, To be classified	1	0	0	0	1
 lost	HGG, H3 wildtype	HGG, To be classified	1	0	0	0	1
 lost	HGG, H3 wildtype, TP53	HGG, To be classified	1	0	0	0	1
 lost	LGG, FGFR	LGG, To be classified	1	0	0	0	1
+lost	LGG, other MAPK	LGG, wildtype	1	0	0	0	1
 lost	MB, SHH	MB, To be classified	1	0	0	0	1
 newly subtyped	ATRT, To be classified	ATRT, MYC	1	0	0	0	1
 newly subtyped	ATRT, To be classified	CHDM	0	0	1	0	1
@@ -171,7 +176,6 @@ newly subtyped	NA	CSA, mesenchymal	0	1	0	0	1
 newly subtyped	NA	EPN, PF B	0	0	1	0	1
 newly subtyped	NA	EPN, ST YAP1	1	0	0	0	1
 newly subtyped	NA	ETMR, C19MC-altered	0	0	1	0	1
-newly subtyped	NA	GNG, RTK	0	1	0	0	1
 newly subtyped	NA	GNT, Myxoid	0	1	0	0	1
 newly subtyped	NA	GNT, PA ST	0	1	0	0	1
 newly subtyped	NA	GNT, PA ST, other MAPK	0	1	0	0	1
@@ -215,7 +219,6 @@ reclassified	HGG, H3 wildtype	HGG, IHG	0	1	0	0	1
 reclassified	HGG, H3 wildtype	LGG, FGFR	0	1	0	0	1
 reclassified	HGG, H3 wildtype	LGG, KIAA1549-BRAF	0	1	0	0	1
 reclassified	HGG, H3 wildtype	LGG, PA ST	0	1	0	0	1
-reclassified	HGG, H3 wildtype	LGG, PA ST, FGFR	0	1	0	0	1
 reclassified	HGG, H3 wildtype	LGG, RTK	0	1	0	0	1
 reclassified	HGG, H3 wildtype	MB, Group4	0	0	1	0	1
 reclassified	HGG, H3 wildtype	Rare CNS, BCOR ITD	0	1	0	0	1
@@ -250,12 +253,17 @@ reclassified	SEGA, RTK	LGG, PXA BRAF V600E negative	0	1	0	0	1
 reclassified	NA	GCT, Germinoma KIT wildtype	0	1	0	0	1
 refined	DMG, H3 K28	DMG, H3 K28-altered, EGFR, EZHIP	0	1	0	0	1
 refined	EPN, ST ZFTA	EPN, MPE	0	1	0	0	1
+refined	GNG, FGFR	GNG, MAPK	0	1	0	0	1
 refined	GNG, NF1-germline	GNG, PA ST, NF1-germline	0	1	0	0	1
-refined	GNG, other MAPK, BRAF V600E	GNG, PA ST, other MAPK, BRAF V600E	0	1	0	0	1
+refined	GNG, RTK, BRAF V600E	GNG, BRAF V600E	1	0	0	0	1
+refined	GNG, RTK, FGFR	GNG, FGFR	0	1	0	0	1
+refined	GNG, other MAPK, BRAF V600E	GNG, PA ST, BRAF V600E	0	1	0	0	1
 refined	GNG, other MAPK, IDH	GNG, PA ST, other MAPK, IDH	0	1	0	0	1
 refined	GNT, To be classified	GNT, NOS	0	1	0	0	1
 refined	HGG, H3 wildtype	LGG, NF1-somatic, NF1-germline, CDKN2A/B	0	1	0	0	1
 refined	HGG, H3 wildtype, TP53	HGG, MES	0	1	0	0	1
+refined	IHG, NTRK-altered	HGG, IHG, ALK-altered	0	1	0	0	1
+refined	IHG, NTRK-altered, TP53	HGG, IHG, ROS1-altered	0	1	0	0	1
 refined	LGG, BRAF/MAPK	LGG, NF1-germline	0	1	0	0	1
 refined	LGG, KIAA1549-BRAF	LGG, FGFR	0	0	1	0	1
 refined	LGG, KIAA1549-BRAF	LGG, PA ST, KIAA1549-BRAF	0	1	0	0	1
@@ -264,9 +272,9 @@ refined	LGG, NF1-germline, CDKN2A/B	LGG, PA ST, NF1-germline, CDKN2A/B	0	1	0	0	1
 refined	LGG, NF1-somatic	LGG, PA ST, NF1-somatic	0	1	0	0	1
 refined	LGG, NF1-somatic, IDH	LGG, IDH	1	0	0	0	1
 refined	LGG, NF1-somatic, NF1-germline, FGFR	LGG, NF1-somatic, NF1-germline	1	0	0	0	1
-refined	LGG, RTK	LGG, PA ST, RTK, NF1-germline	0	1	0	0	1
+refined	LGG, RTK	LGG, PA ST, NF1-germline	0	1	0	0	1
+refined	LGG, RTK, BRAF V600E	LGG, BRAF V600E	0	1	0	0	1
 refined	LGG, other MAPK, IDH	LGG, IDH	1	0	0	0	1
 refined	NBL, To be classified	NA	1	0	0	0	1
 vocabulary	HGG, To be classified, TP53	HGG, To be classified	0	0	0	1	1
-vocabulary	IHG, NTRK-altered, TP53	HGG, IHG, NTRK-altered	0	0	0	1	1
 vocabulary	IHG, ROS1-altered, TP53	HGG, IHG, ROS1-altered	0	0	0	1	1
