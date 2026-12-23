@@ -1,22 +1,22 @@
 Kids_First_Participant_ID	reason
 PT_DRRTC594	library: PBTA exome_capture
-PT_ZH3SBJPZ	library: PBTA exome_capture
+PT_5A01C4Z2	library: PBTA exome_capture
 PT_WFQNVJ4Z	library: PBTA poly-A stranded
-PT_JNEV57VK	library: PBTA poly-A stranded
-PT_HV6C0T34	library: PBTA stranded
-PT_3KM9W8S8	library: PBTA stranded
-PT_CYVVA9AB	library: PBTA stranded
-PT_0RN3VSXZ	library: PBTA stranded
-PT_EGGY1XC0	library: PBTA stranded
-PT_DPVW4M1W	library: PBTA stranded
-PT_X0FPPTMT	library: PBTA stranded
-PT_NTEKMKTX	library: PBTA stranded
-PT_JQ45JK94	library: PBTA stranded
-PT_B54PH840	library: PBTA stranded
-PT_NPETR8RY	library: PBTA stranded
-PT_26V72ZXB	library: PBTA stranded
-PT_7F3ZPZB7	library: PBTA stranded
-PT_Z4BF2NSB	library: PBTA stranded
+PT_TP6GS00H	library: PBTA poly-A stranded
+PT_F27SA15G	library: PBTA stranded
+PT_RX1EWBP9	library: PBTA stranded
+PT_ZN1F7RMP	library: PBTA stranded
+PT_XP8AM1CH	library: PBTA stranded
+PT_Q9VRRAR8	library: PBTA stranded
+PT_1N6ATKJS	library: PBTA stranded
+PT_3G8J8D4M	library: PBTA stranded
+PT_S0PBN4M7	library: PBTA stranded
+PT_XRQHMBHB	library: PBTA stranded
+PT_M1RYN7B0	library: PBTA stranded
+PT_FAPEH6R1	library: PBTA stranded
+PT_WWZ2Q14R	library: PBTA stranded
+PT_6BX46NVR	library: PBTA stranded
+PT_1FQFJ0V1	library: PBTA stranded
 PT_XN1P30ZC	library: DGD exome_capture
 PT_YDFPMXAR	library: DGD exome_capture
 PT_J0SZ1SX5	library: DGD exome_capture
@@ -72,36 +72,40 @@ PASHNK	library: TARGET stranded
 PT_XP8AM1CH	histology: Benign tumor
 PT_HFQNKP5X	histology: Chordoma
 PT_HN0AXSZ0	histology: Choroid plexus tumor
-PT_19GCSK2S	histology: Diffuse astrocytic and oligodendroglial tumor
-PT_23NZGSRJ	histology: Embryonal tumor
-PT_W17NV5YG	histology: Ependymal tumor
-PT_M6AHSC7C	histology: Germ cell tumor
-PAPLDL	histology: Hematologic malignancy
-PT_PKHG2YFW	histology: Histiocytic tumor
-PT_YZME6QCY	histology: Low-grade astrocytic tumor
+PT_XG4CJ0GM	histology: Cranial and paraspinal nerve tumor
+PT_6PJ126FF	histology: Diffuse astrocytic and oligodendroglial tumor
+PT_7HGY5W67	histology: Embryonal tumor
+PT_23K3YS1P	histology: Ependymal tumor
+PT_A4KA01ZH	histology: Germ cell tumor
+PT_BBHAD51D	histology: Glioneuronal and neuronal tumor
+PARUNX	histology: Hematologic malignancy
+PT_37WTWPZY	histology: Histiocytic tumor
+PT_HBNYKPM1	histology: Low-grade astrocytic tumor
 PT_7VSY72EK	histology: Lymphoma
 PT_1NN9AW39	histology: Melanocytic tumor
-PT_0QQ3S7RJ	histology: Meningioma
-PT_NME1D79F	histology: Mesenchymal non-meningothelial tumor
+PT_82MX6J77	histology: Meningioma
+PT_9A6RPJ97	histology: Mesenchymal non-meningothelial tumor
 PT_S9M3JJVB	histology: Metastatic tumors
+PT_Z4GS3ZQQ	histology: Mixed or indeterminate tumor
 PT_2E552BAR	histology: Mixed tumor
-PT_870BRQ8M	histology: Neuronal and mixed neuronal-glial tumor
-PT_EQ5C5TEA	histology: Non-tumor
-PT_C9AY9KQF	histology: Other tumor
-PT_J3B812DT	histology: Pre-cancerous lesion
-PT_650GZWJR	histology: Renal tumor
-PT_GV80KRK3	histology: Tumor of cranial and paraspinal nerves
-PT_4MQT24P4	histology: Tumor of pineal region
-PT_PRSP252Y	histology: Tumors of sellar region
+PT_0RN3VSXZ	histology: Non-tumor
+PT_WK1JR173	histology: Other tumor
+PARSBI	histology: Peripheral neuroblastic tumor
+PT_98QMQZY7	histology: Pineal tumor
+PT_CBAYDRF9	histology: Pre-cancerous lesion
+PAJPCM	histology: Renal tumor
+PT_2BTC5TEN	histology: Sellar region tumor
+PT_F3B9V4QY	histology: Spindle cell tumor
+PT_387VK1T9	file: snv-mutect2-tumor-only-plus-hotspots.maf.tsv.gz
 PT_X7HC5YCY	file: cnv-controlfreec-tumor-only.tsv.gz
-PT_KBDP8ZCR	file: cnv-controlfreec-tumor-only.tsv.gz
-PAUUGT	extra: not matched
-PPTC_P0114	extra: not matched
-PAJNCV	extra: not matched
-PAUTLP	extra: not matched
-PATKBK	extra: not matched
-PAPIGD	extra: not matched
-PPTC_P0022	extra: not matched
-PT_84Q11Z5X	extra: not matched
-PT_PW40917E	extra: not matched
-PT_2KB81GB1	extra: not matched
+PT_Y585X1BS	file: cnv-controlfreec-tumor-only.tsv.gz
+PAPHNM	extra: not matched
+PPTC_P0237	extra: not matched
+PT_CB1DN0V8	extra: not matched
+PT_4NPRED6Y	extra: not matched
+PT_YSWDNCVX	extra: not matched
+PARYRJ	extra: not matched
+PASJWU	extra: not matched
+PARIRN	extra: not matched
+PT_E24DN34J	extra: not matched
+PASWVE	extra: not matched
