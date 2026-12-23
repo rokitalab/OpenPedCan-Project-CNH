@@ -1,8 +1,8 @@
 molecular_subtype	tumors	rule	integrated_diagnosis	broad_histology	short_histology
-ATRT, MYC	26	family	Atypical Teratoid Rhabdoid Tumor, MYC	Embryonal tumor	ATRT
+ATRT, MYC	27	family	Atypical Teratoid Rhabdoid Tumor, MYC	Embryonal tumor	ATRT
 ATRT, SHH	32	family	Atypical Teratoid Rhabdoid Tumor, SHH	Embryonal tumor	ATRT
 ATRT, TYR	21	family	Atypical Teratoid Rhabdoid Tumor, TYR	Embryonal tumor	ATRT
-ATRT, To be classified	48	family	Atypical Teratoid Rhabdoid Tumor, To be classified	Embryonal tumor	ATRT
+ATRT, To be classified	47	family	Atypical Teratoid Rhabdoid Tumor, To be classified	Embryonal tumor	ATRT
 CHDM	1	override	Chordoma	Chordoma	Chordoma
 CHDM, To be classified	44	family	Chordoma, To be classified	Chordoma	Chordoma
 CHDM, conventional	2	override	Chordoma, conventional	Chordoma	Chordoma
@@ -24,10 +24,10 @@ DMG, H3 K28	69	override	Diffuse midline glioma, H3 K28-altered	Diffuse astrocyti
 DMG, H3 K28-altered, EGFR	5	override	Diffuse midline glioma, H3 K28-altered, EGFR-mutant	Diffuse astrocytic and oligodendroglial tumor	HGG
 DMG, H3 K28-altered, EGFR, EZHIP	3	override	Diffuse midline glioma, H3 K28-altered, EGFR-mutant, EZHIP-overexpressing	Diffuse astrocytic and oligodendroglial tumor	HGG
 DMG, H3 K28-altered, EZHIP	1	override	Diffuse midline glioma, H3 K28-altered, EZHIP-overexpressing	Diffuse astrocytic and oligodendroglial tumor	HGG
-DMG, H3 K28-mutant	268	override	Diffuse midline glioma, H3 K28-mutant	Diffuse astrocytic and oligodendroglial tumor	HGG
-DMG, H3 K28-mutant, EGFR	14	override	Diffuse midline glioma, H3 K28-mutant, EGFR-mutant	Diffuse astrocytic and oligodendroglial tumor	HGG
+DMG, H3 K28-mutant	263	override	Diffuse midline glioma, H3 K28-mutant	Diffuse astrocytic and oligodendroglial tumor	HGG
+DMG, H3 K28-mutant, EGFR	19	override	Diffuse midline glioma, H3 K28-mutant, EGFR-mutant	Diffuse astrocytic and oligodendroglial tumor	HGG
 DMG, H3 K28-mutant, EZHIP	2	override	Diffuse midline glioma, H3 K28-mutant, EZHIP-overexpressing	Diffuse astrocytic and oligodendroglial tumor	HGG
-DMG, H3 wildtype	8	family	Diffuse midline glioma, H3 wildtype	Diffuse astrocytic and oligodendroglial tumor	HGG
+DMG, H3 wildtype	7	family	Diffuse midline glioma, H3 wildtype	Diffuse astrocytic and oligodendroglial tumor	HGG
 DMG, To be classified	1	family	Diffuse midline glioma, To be classified	Diffuse astrocytic and oligodendroglial tumor	HGG
 EPN, MPE	17	override	Myxopapillary ependymoma	Ependymal tumor	Ependymoma
 EPN, PF A	122	override	Posterior fossa group A (PFA) ependymoma	Ependymal tumor	Ependymoma
@@ -166,9 +166,9 @@ MEPL, Intraocular medulloepithelioma	1	override	Intraocular medulloepithelioma	E
 MNG, Benign	38	override	Meningioma, benign	Meningioma	Meningioma
 MNG, Intermediate	12	override	Meningioma, intermediate	Meningioma	Meningioma
 MNG, SMARCE1-altered	3	override	Meningioma, SMARCE1-altered	Meningioma	Meningioma
-NBL, MYCN amplified	290	override	Neuroblastoma, MYCN-amplified	Peripheral neuroblastic tumor	Neuroblastoma
-NBL, MYCN non-amplified	848	override	Neuroblastoma, MYCN non-amplified	Peripheral neuroblastic tumor	Neuroblastoma
-NBL, To be classified	71	family	Neuroblastoma, To be classified	Peripheral neuroblastic tumor	Neuroblastoma
+NBL, MYCN amplified	294	override	Neuroblastoma, MYCN-amplified	Peripheral neuroblastic tumor	Neuroblastoma
+NBL, MYCN non-amplified	850	override	Neuroblastoma, MYCN non-amplified	Peripheral neuroblastic tumor	Neuroblastoma
+NBL, To be classified	65	family	Neuroblastoma, To be classified	Peripheral neuroblastic tumor	Neuroblastoma
 NST, MPNST spinal/atypical	4	override	Malignant peripheral nerve sheath tumor, spinal/atypical	Cranial and paraspinal nerve tumor	MPNST
 NST, MPNST typical	1	override	Malignant peripheral nerve sheath tumor, typical	Cranial and paraspinal nerve tumor	MPNST
 NST, Plexiform neurofibroma	15	override	Neurofibroma/Plexiform	Cranial and paraspinal nerve tumor	Neurofibroma

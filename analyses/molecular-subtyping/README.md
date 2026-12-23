@@ -73,7 +73,7 @@ Methylation sets the group (`MB, WNT`, `MB, SHH`, `MB, Group3`, `MB, Group4`), a
 
 ### Manual review
 
-`input/manual_subtype_review.tsv` holds subtypes set by a pathology report or clinical review, keyed on `sample_id`. They have the highest precedence (`subtype_source = manual review`). The automated call stays in `automated_subtype`, `manual_conflict` is TRUE when it differs from the reviewed subtype, and a reviewed tumor is no longer listed as needing review.
+`input/manual_subtype_review.tsv` holds subtypes set by a pathology report or clinical review, keyed on `sample_id` (and on `Kids_First_Participant_ID` where many participants share a `sample_id`, such as `01` in TARGET; empty otherwise). They have the highest precedence (`subtype_source = manual review`). The automated call stays in `automated_subtype`, `manual_conflict` is TRUE when it differs from the reviewed subtype, and a reviewed tumor is no longer listed as needing review.
 
 ### Craniopharyngioma and chordoma
 

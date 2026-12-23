@@ -64,7 +64,7 @@ smarcb1_con <- connect_duckdb()
 smarcb1_loss <- DBI::dbGetQuery(
   smarcb1_con,
   sprintf("SELECT DISTINCT biospecimen_id FROM %s
-           WHERE gene_symbol = 'SMARCB1' AND status = 'loss'",
+           WHERE gene_symbol = 'SMARCB1' AND status IN ('loss', 'deep deletion')",
           release_source("consensus_wgs_plus_cnvkit_wxs_plus_freec_tumor_only",
                          "consensus_wgs_plus_cnvkit_wxs_plus_freec_tumor_only.tsv.gz",
                          root_dir)))$biospecimen_id
@@ -287,7 +287,7 @@ compiled <- bind_rows(
     bind_rows(d, missing %>% select(match_id, Kids_First_Participant_ID, sample_id))
   }) %>%
   # manual review overrides the automated subtype
-  left_join(manual_review, by = "sample_id") %>%
+  attach_manual_review(manual_review) %>%
   mutate(
     automated_subtype = molecular_subtype,
     manual_conflict = !is.na(manual_subtype) & !is.na(automated_subtype) &

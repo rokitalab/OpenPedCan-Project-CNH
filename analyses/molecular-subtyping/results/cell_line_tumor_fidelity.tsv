@@ -26,7 +26,7 @@ PT_8MDE46MC_U-CH14-CL_Derived Cell Line_Primary Tumor	U-CH14-CL	CHDM, To be clas
 PT_9BZETM0M_7316-158_Derived Cell Line_Initial CNS Tumor_Serum-free_25	7316-158	DHG, H3 G35-mutant	lesion fallback	DHG, H3 G35-mutant	same	shared: H3-3A p.G35R
 PT_9BZETM0M_7316-5317_Derived Cell Line_Recurrence_Serum-free_11	7316-5317	DHG, H3 G35-mutant	lesion fallback	HGG, To be classified	different	shared: H3-3A p.G35R
 PT_9CQA1W10_7316-6349_Derived Cell Line_Deceased_Serum-free_7	7316-6349	DMG, H3 K28-mutant	lesion fallback	DMG, H3 K28-mutant	same	shared: H3-3A p.K28M
-PT_A06JR0E5_CNMC-1034_Derived Cell Line_Initial CNS Tumor_Serum-based_27	CNMC-1034	DMG, H3 K28-mutant	lesion fallback	DMG, H3 K28-mutant	same	not assessable (no RNA): ARHGAP42--YAP1; shared: H3-3A p.K28M
+PT_A06JR0E5_CNMC-1034_Derived Cell Line_Initial CNS Tumor_Serum-based_27	CNMC-1034	DMG, H3 K28-mutant	lesion fallback	DMG, H3 K28-mutant	same	shared: H3-3A p.K28M
 PT_A9CDRD3E_U-CH7-CL_Derived Cell Line_Primary Tumor	U-CH7-CL	CHDM, To be classified	incomplete evidence	NA	no subtype to compare	NA
 PT_AZAJRK9Z_7316-7958_Derived Cell Line_Initial CNS Tumor_Serum-based_8	7316-7958	LGG, wildtype	no lesion (DNA and RNA)	LGG, KIAA1549-BRAF	different	not found in line: KIAA1549--BRAF fusion
 PT_BAH54SVM_7316-7965_Derived Cell Line_Initial CNS Tumor_Serum-based_10	7316-7965	MB, Group3	manual review	MB, Group3	same	not found in line: IMPG2 overexpression (z 4.5)
@@ -115,8 +115,8 @@ PT_JXSTA5HB_7316-8128_Derived Cell Line_Recurrence_Serum-free_11	7316-8128	EPN, 
 PT_M1RYN7B0_7316-1781_Derived Cell Line_Initial CNS Tumor_Serum-based_9	7316-1781	ATRT, To be classified	incomplete evidence	ATRT, To be classified	same	NA
 PT_NAYJ2G2E_7316-8741_Derived Cell Line_Initial CNS Tumor_Serum-based_6	7316-8741	EPN, To be classified	incomplete evidence	EPN, ST YAP1	no subtype to compare	not assessable (no RNA): TRPC6--YAP1, YAP1--MAMLD1
 PT_P5HHJJPH_7316-870_Derived Cell Line_Progressive_Serum-based_7	7316-870	HGG, PXA BRAF V600E	lesion shared with tumor	HGG, PXA BRAF V600E	same	shared: BRAF p.V600E
-PT_WG2Z95B5_7316-2141_Derived Cell Line_Initial CNS Tumor_Serum-based_8	7316-2141	ATRT, To be classified	incomplete evidence	ATRT, MYC	no subtype to compare	NA
-PT_WG2Z95B5_7316-2141_Derived Cell Line_Initial CNS Tumor_Serum-free_9	7316-2141	ATRT, To be classified	incomplete evidence	ATRT, MYC	no subtype to compare	NA
+PT_WG2Z95B5_7316-2141_Derived Cell Line_Initial CNS Tumor_Serum-based_8	7316-2141	ATRT, To be classified	incomplete evidence	ATRT, MYC	no subtype to compare	not found in line: SMARCB1 deep deletion
+PT_WG2Z95B5_7316-2141_Derived Cell Line_Initial CNS Tumor_Serum-free_9	7316-2141	ATRT, MYC	lesion shared with tumor	ATRT, MYC	same	shared: SMARCB1 deep deletion
 PT_X7GTQR9N_7316-7959_Derived Cell Line_Initial CNS Tumor_Serum-based_7	7316-7959	EPN, To be classified	incomplete evidence	EPN, PF A	no subtype to compare	NA
 PT_XTVQB9S4_7316-2186_Derived Cell Line_Initial CNS Tumor_Serum-based_8	7316-2186	ATRT, To be classified	incomplete evidence	ATRT, TYR	no subtype to compare	not found in line: SMARCB1 loss
 PT_Z4BF2NSB_7316-5335_Derived Cell Line_Recurrence_Serum-free-1_7	7316-5335	HGG, H3 wildtype	no lesion (DNA and RNA)	HGG, chr6 CTX	different	NA

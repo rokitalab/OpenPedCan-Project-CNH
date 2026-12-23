@@ -79,9 +79,9 @@ Diffuse leptomeningeal glioneuronal tumor	Initial CNS Tumor	5
 Diffuse leptomeningeal glioneuronal tumor	Progressive	5
 Diffuse leptomeningeal glioneuronal tumor	NA	2
 Diffuse midline glioma	Deceased	316
-Diffuse midline glioma	Initial CNS Tumor	542
+Diffuse midline glioma	Initial CNS Tumor	514
 Diffuse midline glioma	Primary Tumor	7
-Diffuse midline glioma	Progressive	58
+Diffuse midline glioma	Progressive	56
 Diffuse midline glioma	Progressive Disease Post-Mortem	13
 Diffuse midline glioma	Recurrence	24
 Dysembryoplastic neuroepithelial tumor	Initial CNS Tumor	123
@@ -142,7 +142,7 @@ High-grade astrocytoma with piloid features	Deceased	8
 High-grade astrocytoma with piloid features	Initial CNS Tumor	4
 High-grade astrocytoma with piloid features	Progressive	9
 High-grade glioma	Deceased	151
-High-grade glioma	Initial CNS Tumor	375
+High-grade glioma	Initial CNS Tumor	374
 High-grade glioma	Primary Tumor	25
 High-grade glioma	Progressive	92
 High-grade glioma	Recurrence	108
@@ -241,7 +241,7 @@ Osteosarcoma	Relapse	3
 Osteosarcoma	Second Malignancy	1
 Osteosarcoma	Unknown	2
 Other tumor	Initial CNS Tumor	17
-Other tumor	Primary Tumor	40
+Other tumor	Primary Tumor	39
 Other tumor	Progressive	7
 Other tumor	Recurrence	8
 Other tumor	Second Malignancy	1

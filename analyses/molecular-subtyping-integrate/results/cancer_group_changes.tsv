@@ -16,10 +16,10 @@ High-grade glioma	Rare CNS tumor	High-grade glioma, IDH-wildtype and H3-wildtype
 NA	Non-germinomatous germ cell tumor	NA	NA	12
 Craniopharyngioma	Low-grade glioma	NA	Low-grade glioma, MAPK	11
 Diffuse intrinsic pontine glioma	High-grade glioma	NA	High-grade glioma, To be classified	11
-High-grade glioma	Diffuse midline glioma	High-grade glioma, IDH-wildtype and H3-wildtype	Diffuse midline glioma, H3 wildtype	11
 CNS neuroblastoma	Rare CNS tumor	CNS neuroblastoma	Rare CNS, FOXR2 NBL	10
 High-grade glioma	Low-grade glioma	High-grade glioma, IDH-mutant	Low-grade glioma, IDH	10
 Low-grade glioma	Glial-neuronal tumor NOS	Low-grade glioma, NF1-germline, FGFR	Glial-neuronal tumor, FGFR	10
+High-grade glioma	Diffuse midline glioma	High-grade glioma, IDH-wildtype and H3-wildtype	Diffuse midline glioma, H3 wildtype	9
 Neurofibroma/Plexiform	Schwannoma	NA	Schwannoma	9
 Ganglioglioma	Low-grade glioma	Ganglioglioma, IDH	Low-grade glioma, IDH	8
 Glial-neuronal tumor NOS	Rare CNS tumor	Glial-neuronal tumor,  RTK, CDKN2A/B	Rare CNS, ANTCON	8
@@ -192,8 +192,8 @@ High-grade glioma	Low-grade glioma	NA	Low-grade glioma, PA ST	1
 Low-grade glioma	Diffuse midline glioma	Low-grade glioma, NF1-germline	Diffuse midline glioma, H3 K28-altered	1
 Meningioma	Embryonal tumor with multilayer rosettes	NA	Embryonal tumor with multilayer rosettes, C19MC-altered	1
 Neuroblastoma	Ganglioneuroblastoma	Neuroblastoma, MYCN non-amplified	Ganglioneuroblastoma, MYCN non-amplified	1
-Other tumor	Diffuse leptomeningeal glioneuronal tumor	NA	Diffuse leptomeningeal glioneuronal tumor, wildtype	1
-Other tumor	Glial-neuronal tumor NOS	NA	Glial-neuronal tumor, wildtype	1
+Other tumor	Diffuse leptomeningeal glioneuronal tumor	NA	Diffuse leptomeningeal glioneuronal tumor, other MAPK	1
+Other tumor	Glial-neuronal tumor NOS	NA	Glial-neuronal tumor, NF1-somatic, NF1-germline	1
 Other tumor	Medulloblastoma	NA	Medulloblastoma, To be classified	1
 Other tumor	NA	NA	NA	1
 Pilocytic astrocytoma	Infant-type hemispheric glioma	NA	Infant-type hemispheric glioma	1

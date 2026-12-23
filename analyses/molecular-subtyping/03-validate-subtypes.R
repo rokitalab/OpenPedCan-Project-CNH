@@ -21,6 +21,7 @@ suppressPackageStartupMessages({
 
 root_dir <- rprojroot::find_root(rprojroot::has_dir(".git"))
 module_dir <- file.path(root_dir, "analyses", "molecular-subtyping")
+source(file.path(module_dir, "utils", "provenance.R"))
 source(file.path(module_dir, "utils", "duckdb-connect.R"))
 source(file.path(module_dir, "utils", "release-tables.R"))
 input_dir <- file.path(module_dir, "input")
@@ -101,10 +102,9 @@ dbDisconnect(con, shutdown = TRUE)
 tp53 <- read_tp53_annotation(root_dir)
 
 # manually reviewed subtypes decide which tumors the DMG annotations apply to
-manual_subtype <- read_tsv(file.path(input_dir, "manual_subtype_review.tsv"),
-                           show_col_types = FALSE) %>%
-  transmute(sample_id, annotation_subtype = molecular_subtype)
-with_manual <- function(df) left_join(df, manual_subtype, by = "sample_id")
+manual_subtype <- read_manual_review(module_dir) %>%
+  transmute(sample_id, manual_participant, annotation_subtype = manual_subtype)
+with_manual <- function(df) attach_manual_review(df, manual_subtype)
 annotation_genes <- read_tsv(file.path(input_dir, "annotation_genes.tsv"),
                              show_col_types = FALSE)
 expression_annotations <- read_tsv(

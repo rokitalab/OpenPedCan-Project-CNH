@@ -1,9 +1,9 @@
 cancer_group	molecular_subtype	n
 Adamantinomatous Craniopharyngioma	CRANIO, ADAM	281
-Atypical Teratoid Rhabdoid Tumor	ATRT, MYC	93
+Atypical Teratoid Rhabdoid Tumor	ATRT, MYC	95
 Atypical Teratoid Rhabdoid Tumor	ATRT, SHH	101
 Atypical Teratoid Rhabdoid Tumor	ATRT, TYR	55
-Atypical Teratoid Rhabdoid Tumor	ATRT, To be classified	96
+Atypical Teratoid Rhabdoid Tumor	ATRT, To be classified	94
 CNS Embryonal tumor	CNS Embryonal, NOS	30
 CNS lymphoma	CNS lymphoma, DLBCL	3
 CNS neuroblastoma	CNS NBL, NOS	3
@@ -30,10 +30,10 @@ Diffuse midline glioma	DMG, H3 K28	111
 Diffuse midline glioma	DMG, H3 K28-altered, EGFR	9
 Diffuse midline glioma	DMG, H3 K28-altered, EGFR, EZHIP	9
 Diffuse midline glioma	DMG, H3 K28-altered, EZHIP	2
-Diffuse midline glioma	DMG, H3 K28-mutant	765
-Diffuse midline glioma	DMG, H3 K28-mutant, EGFR	42
+Diffuse midline glioma	DMG, H3 K28-mutant	727
+Diffuse midline glioma	DMG, H3 K28-mutant, EGFR	52
 Diffuse midline glioma	DMG, H3 K28-mutant, EZHIP	9
-Diffuse midline glioma	DMG, H3 wildtype	11
+Diffuse midline glioma	DMG, H3 wildtype	9
 Diffuse midline glioma	DMG, To be classified	2
 Dysembryoplastic neuroepithelial tumor	GNT, DNET	88
 Embryonal tumor with multilayer rosettes	ETMR, C19MC-altered	20
@@ -70,8 +70,8 @@ Ganglioglioma	GNG, RTK, FGFR	3
 Ganglioglioma	GNG, To be classified	21
 Ganglioglioma	GNG, other MAPK	21
 Ganglioglioma	GNG, wildtype	53
-Ganglioneuroblastoma	NBL, MYCN amplified	11
-Ganglioneuroblastoma	NBL, MYCN non-amplified	180
+Ganglioneuroblastoma	NBL, MYCN amplified	10
+Ganglioneuroblastoma	NBL, MYCN non-amplified	181
 Ganglioneuroma	NBL, MYCN non-amplified	6
 Germinoma	GCT, Germinoma KIT mutant	12
 Germinoma	GCT, Germinoma KIT wildtype	3
@@ -94,7 +94,7 @@ Hemangioblastoma	HMB	5
 High-grade astrocytoma with piloid features	HGG, HGAP	21
 High-grade glioma	HGG, H3 wildtype	374
 High-grade glioma	HGG, HGNET	19
-High-grade glioma	HGG, IDH	55
+High-grade glioma	HGG, IDH	54
 High-grade glioma	HGG, MES	28
 High-grade glioma	HGG, MYCN	41
 High-grade glioma	HGG, RTK	120
@@ -167,9 +167,9 @@ Meningioma	MNG, Benign	111
 Meningioma	MNG, Intermediate	35
 Meningioma	MNG, SMARCE1-altered	7
 Myxoid glioneuronal tumor	GNT, Myxoid	3
-Neuroblastoma	NBL, MYCN amplified	391
-Neuroblastoma	NBL, MYCN non-amplified	1119
-Neuroblastoma	NBL, To be classified	81
+Neuroblastoma	NBL, MYCN amplified	398
+Neuroblastoma	NBL, MYCN non-amplified	1121
+Neuroblastoma	NBL, To be classified	72
 Neurofibroma/Plexiform	NST, Plexiform neurofibroma	41
 Oligodendroglioma	Oligo, IDH	103
 Papillary glioneuronal tumor	GNT, Papillary	7

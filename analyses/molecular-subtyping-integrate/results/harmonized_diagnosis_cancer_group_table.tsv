@@ -64,9 +64,9 @@ PBTA	Diffuse leptomeningeal glioneuronal tumor, To be classified	Diffuse leptome
 PBTA	Diffuse leptomeningeal glioneuronal tumor, KIAA1549-BRAF	Diffuse leptomeningeal glioneuronal tumor	Yes	No
 DGD	Diffuse leptomeningeal glioneuronal tumor, other MAPK	Diffuse leptomeningeal glioneuronal tumor	Yes	No
 PBTA	Diffuse midline glioma, H3 K28-mutant	Diffuse midline glioma	Yes	No
+PBTA	Diffuse midline glioma, H3 K28-mutant, EGFR-mutant	Diffuse midline glioma	Yes	No
 PBTA	Diffuse midline glioma, H3 K28-altered	Diffuse midline glioma	Yes	No
 PBTA	Diffuse midline glioma, H3 wildtype	Diffuse midline glioma	Yes	No
-PBTA	Diffuse midline glioma, H3 K28-mutant, EGFR-mutant	Diffuse midline glioma	Yes	No
 PBTA	Diffuse midline glioma, H3 K28-mutant, EZHIP-overexpressing	Diffuse midline glioma	Yes	No
 PBTA	Diffuse midline glioma, To be classified	Diffuse midline glioma	Yes	No
 PBTA	Diffuse midline glioma, H3 K28-altered, EGFR-mutant	Diffuse midline glioma	Yes	No
@@ -275,7 +275,6 @@ DGD	Neuroblastoma, To be classified	Neuroblastoma	Yes	No
 PBTA	Neuroblastoma, MYCN-amplified	Neuroblastoma	Yes	No
 PBTA	Neuroblastoma, MYCN non-amplified	Neuroblastoma	Yes	No
 PBTA	Neuroblastoma, To be classified	Neuroblastoma	Yes	No
-GMKF	Neuroblastoma, To be classified	Neuroblastoma	Yes	No
 Maris	Neuroblastoma, MYCN non-amplified	Neuroblastoma	Yes	No
 Maris	Neuroblastoma, MYCN-amplified	Neuroblastoma	Yes	No
 PPTC	Neuroblastoma, MYCN non-amplified	Neuroblastoma	Yes	No
