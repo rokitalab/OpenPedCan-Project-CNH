@@ -281,6 +281,7 @@ if __name__ == "__main__":
     sh("python3 " + os.path.join(scripts, "remove_dup_NULL_overlap_entries.py") +
        " --file " + combined +
        " | python3 " + os.path.join(scripts, "split_focal_cn.py") + " --config " + args.config +
+       " --uncalled results/uncalled_samples.tsv"
        " | gzip -n > results/cnv_consensus.tsv.gz")
     check_two_callers("results/cnv_consensus.tsv.gz")
 
