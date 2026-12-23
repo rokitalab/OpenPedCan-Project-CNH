@@ -63,8 +63,6 @@ lists <- list()
 add_list <- function(picks, data_type, timepoint, scope,
                      preference = "none", pre_release = FALSE) {
   stopifnot(!anyDuplicated(picks$Kids_First_Biospecimen_ID))
-  # histologies-base.tsv has no cancer_group (the pre-release lists)
-  if (!"cancer_group" %in% names(picks)) picks$cancer_group <- NA_character_
   lists[[length(lists) + 1]] <<- picks %>%
     dplyr::select(dplyr::all_of(list_columns)) %>%
     dplyr::mutate(data_type = data_type, timepoint = timepoint, scope = scope,

@@ -102,5 +102,4 @@ matched_candidates <- function(df, matched_to, timepoint) {
 }
 
 list_columns <- c("Kids_First_Participant_ID", "Kids_First_Biospecimen_ID",
-                  "cohort", "cancer_group", "experimental_strategy",
-                  "tumor_descriptor")
+                  "cohort", "experimental_strategy", "tumor_descriptor")

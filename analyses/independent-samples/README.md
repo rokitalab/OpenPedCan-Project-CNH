@@ -58,7 +58,7 @@ Rscript analyses/independent-samples/02-compare-previous-release.R data/v15
 Tumors only (`sample_type == "Tumor"`), without derived cell lines, patient-derived xenografts (`composition` Patient Derived Xenograft), or metastatic secondary tumors (`pathology_diagnosis`).
 
 - **Timepoint.** `primary`: `tumor_descriptor` "Initial CNS Tumor" or "Primary Tumor". `relapse`: "Recurrence", "Relapse", "Progressive", "Progressive Disease Post-Mortem" or "Deceased". `primary-plus`: primary tumors and, for participants with no primary tumor of that data type, their other tumors.
-- **Unit.** `all-cohorts` lists: one specimen per participant. `eachcohort` lists: one per participant and cohort. Up to v15 the each-cohort lists other than `wgswxspanel` were also split by cancer group; from v15a no pick depends on the cancer group or the subtype. The `cancer_group` column is only an annotation.
+- **Unit.** `all-cohorts` lists: one specimen per participant. `eachcohort` lists: one per participant and cohort. Up to v15 the each-cohort lists other than `wgswxspanel` were also split by cancer group; from v15a no pick depends on the cancer group or the subtype. The table has no cancer group column.
 
 ## Preferences, in order
 
@@ -87,7 +87,7 @@ Methylation arrays of one event with high-confidence (score ≥ 0.8) calls of di
 
 ## Outputs
 
-`results/independent-specimens.tsv.gz` has one row per biospecimen and list: `Kids_First_Participant_ID`, `Kids_First_Biospecimen_ID`, `cohort`, `cancer_group` (NA in the pre-release lists: `histologies-base.tsv` has none), `experimental_strategy`, `tumor_descriptor`, and the list:
+`results/independent-specimens.tsv.gz` has one row per biospecimen and list: `Kids_First_Participant_ID`, `Kids_First_Biospecimen_ID`, `cohort`, `experimental_strategy`, `tumor_descriptor`, and the list:
 
 | column | values |
 |---|---|
