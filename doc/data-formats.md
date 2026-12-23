@@ -146,7 +146,7 @@ They can be viewed as _derivatives_ of Processed data files.
 
 ### Collapsed Expression Matrices
 
-Collapsed expression matrices are products of the [`analyses/collapse-rnaseq`](https://github.com/PediatricOpenTargets/OpenPedCan-analysis/tree/dev/analyses/collapse-rnaseq) analysis module.
+Collapsed expression matrices are products of the [`analyses/archive/collapse-rnaseq`](https://github.com/rokitalab/OpenPedCan-Project-CNH/tree/dev/analyses/archive/collapse-rnaseq) analysis module.
 In cases where more than one Ensembl gene identifier maps to the same gene symbol, the instance of the gene symbol with the maximum mean FPKM in the RSEM FPKM file is retained to produce the following files:
 
 * `gene-counts-rsem-expected_count-collapsed.rds`  
