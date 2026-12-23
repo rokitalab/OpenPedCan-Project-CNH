@@ -4,9 +4,12 @@
 # focal-cn-file-preparation, which tests the copy number on that caller's scale.
 #
 # Control-FREEC, unless it has no copy number for the call, or its segments
-# cover less than half of the call and CNVkit's (with a copy number) cover more:
-# a 14 kb Control-FREEC segment with 0 copies made a 57 Mb loss a deep deletion
-# (#211).
+# cover less than a quarter of the call and CNVkit's (with a copy number) cover
+# more: a 14 kb Control-FREEC segment with 0 copies made a 57 Mb loss a deep
+# deletion (#211). The limit is not higher because Control-FREEC can have only the
+# amplified part of a call, and CNVkit's median then comes from its longer,
+# low-level part: ALK in BS_CQ40NN4X (Control-FREEC covers 44%) and MET in
+# BS_RWJ0571Q (30%) would become gains.
 
 # the part of each call that one caller's segments cover, 0 to 1
 # segments: "start:end:copies:segmean,..." of each call ("NULL" or NA for none);
@@ -28,5 +31,5 @@ cn_from_cnvkit <- function(freec_cn, cnvkit_cn, freec_CNVs, cnvkit_CNVs, start, 
   freec_part <- caller_coverage(freec_CNVs, start, end)
   cnvkit_part <- caller_coverage(cnvkit_CNVs, start, end)
   !is.finite(freec_cn) |
-    (is.finite(cnvkit_cn) & freec_part < 0.5 & cnvkit_part > freec_part)
+    (is.finite(cnvkit_cn) & freec_part < 0.25 & cnvkit_part > freec_part)
 }
