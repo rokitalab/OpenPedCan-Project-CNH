@@ -276,9 +276,12 @@ if __name__ == "__main__":
         f.write("chrom\tstart\tend\tgatk_or_manta_CNVs\tcnvkit_CNVs\tfreec_CNVs\tCNV_type\tBiospecimen\n")
     sh("xargs -a " + scratch_loc + "final_files.txt cut -f 1-8 >> " + combined)
 
-    ## clean_output
+    ## clean_output, then give the focal amplifications and deep deletions
+    ## inside a longer call their own call (#211)
     sh("python3 " + os.path.join(scripts, "remove_dup_NULL_overlap_entries.py") +
-       " --file " + combined + " | gzip -n > results/cnv_consensus.tsv.gz")
+       " --file " + combined +
+       " | python3 " + os.path.join(scripts, "split_focal_cn.py") + " --config " + args.config +
+       " | gzip -n > results/cnv_consensus.tsv.gz")
     check_two_callers("results/cnv_consensus.tsv.gz")
 
     ## make_segfile

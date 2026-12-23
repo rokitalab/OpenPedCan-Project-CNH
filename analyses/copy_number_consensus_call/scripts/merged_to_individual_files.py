@@ -272,6 +272,15 @@ with open(args.config, "w") as file:
         if sample in male_samples:
             file.write("  - " + str(sample) + "\n")
 
+    ## The tumor ploidy, for the amplifications of split_focal_cn.py
+    ploidy_of = histologies.drop_duplicates("Kids_First_Biospecimen_ID").set_index(
+        "Kids_First_Biospecimen_ID"
+    )["tumor_ploidy"]
+    file.write("ploidy:" + "\n")
+    for sample in WGS_all_samples_to_run:
+        if pd.notna(ploidy_of[sample]):
+            file.write("  " + str(sample) + ": " + str(int(float(ploidy_of[sample]))) + "\n")
+
     ## Define the extension for the config file
     for caller in extensions.keys():
         file.write(caller + "_ext: " + extensions[caller] + "\n")
