@@ -4,7 +4,7 @@ OpenPedCan is described in [Geng et al., _GigaScience_ (2025)](https://doi.org/1
 Anyone is welcome to contribute, whether by asking a question, reporting a data problem, proposing an analysis or submitting a pull request.
 
 Thank you for your interest in contributing to OpenPedCan.
-Please read the [README](./README.md) first, in particular the sections on the data release process and [How to Add an Analysis](./README.md#how-to-add-an-analysis).
+Please read the [README](./README.md) first, then the [release process](./doc/release-process.md) and [How to Add an Analysis](./doc/developer-guide.md#how-to-add-an-analysis).
 Data files and formats are described in [`doc/data-formats.md`](./doc/data-formats.md) and [`doc/data-files-description.md`](./doc/data-files-description.md).
 
 ## Issues
@@ -55,12 +55,12 @@ If you are unsure how to split one up, open a draft pull request and ask for fee
 ### Continuous integration
 
 Pull requests trigger GitHub Actions workflows ([`build.yml`](./.github/workflows/build.yml) and [`run_analysis.yml`](./.github/workflows/run_analysis.yml)) that build the project Docker image and run analysis modules on the CI subset files created by the [`create-subset-files`](./analyses/create-subset-files) module.
-Analyses must run in the project Docker container (see [Docker Image](./README.md#docker-image)).
+Analyses must run in the project Docker container (see [Docker Image](./doc/developer-guide.md#docker-image)).
 If you add a module that should be tested in CI, add it to the workflow and make sure its inputs are included in the subset files.
 
 ## Adding or changing an analysis
 
-Follow [How to Add an Analysis](./README.md#how-to-add-an-analysis) for the folder structure, documentation and script numbering.
+Follow [How to Add an Analysis](./doc/developer-guide.md#how-to-add-an-analysis) for the folder structure, documentation and script numbering.
 In short:
 
 - Put the module in its own folder in [`analyses/`](./analyses), with a `README.md` describing the purpose, methods, inputs, outputs and how to run it, and a `run-*.sh` script that runs it from start to finish.

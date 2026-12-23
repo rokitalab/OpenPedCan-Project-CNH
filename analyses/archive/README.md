@@ -24,3 +24,7 @@ Tumors added in a later release are not in these frozen tables, so they have no 
 ## Molecular Targets Platform modules
 
 The 14 MTP table modules are in [`mtp/`](mtp/), with their own README (#197).
+
+## collapse-rnaseq
+
+[`collapse-rnaseq`](collapse-rnaseq/) made the gene-symbol expression matrices (`gene-*-collapsed`). This is now done upstream, in the merge process (#202). The scripts were not changed, so the relative paths in `run-collapse-rnaseq.sh` need an edit to run from here.
