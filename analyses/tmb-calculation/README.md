@@ -80,7 +80,7 @@ Contains functions for calculating Tumor Mutation Burden (TMB).
 ## Analysis input file
 
 ### OpenPedCan data download files:
-- `../../data/snv-consensus-plus-hotspots.maf.tsv.gz`
+- `../../data/parquet/snv-consensus-plus-hotspots.parquet`, or `../../data/snv-consensus-plus-hotspots.maf.tsv.gz` when it is not there. When a tumor has the same call twice, the one with the higher depth counts.
 - `../../data/gencode.v39.primary_assembly.annotation.gtf.gz`
 - `../../data/histologies-base.tsv`
 

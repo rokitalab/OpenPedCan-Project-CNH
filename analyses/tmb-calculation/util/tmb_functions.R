@@ -93,56 +93,37 @@ snv_ranges_filter <- function(maf_df,
   return(filt_maf_df)
 }
 
-calculate_tmb <- function(tumor_sample_barcode = NULL,
-                          maf_df,
-                          bed_ranges) {
-  # Calculate Tumor Mutational Burden a given sample in `Tumor_Sample_Barcode`
-  # given a target region BED frame. This function uses `snv_ranges_filter` to
-  # filter out SNVs outside those target BED ranges and uses the total size in
-  # bp of those BED ranges for the TMB denominator.
+calculate_tmb <- function(maf_df, tumor_beds, bed_ranges_list) {
+  # Calculate the Tumor Mutational Burden of every tumor in `tumor_beds`, given its
+  # target region BED. The tumors that share a BED are done together:
+  # `snv_ranges_filter` drops their SNVs outside the BED ranges, and the total size
+  # in bp of those ranges is the TMB denominator.
   #
   # TMB = # variants / size of the genome or exome surveyed / Mb
   #
   # Args:
-  #   tumor_sample_barcode: A string corresponding to a sample
-  #                         id in the `Tumor_Sample_Barcode` MAF file in maf_df.
-  #   maf_df: maf data.frame that has been turned into a data.frame, has had
-  #           the experimental_stategy column added from the metadata (can be
-  #           done with the `set_up_maf` function) and has WXS mutations filtered
-  #           using `wxs_bed_filter` function (If the situation calls for it).
-  #   bed_ranges: A GenomicRanges made from the BED file of the target regions to use for TMB
-  #           calculations.
+  #   maf_df: maf data.frame with the experimental_strategy column added from the
+  #           metadata.
+  #   tumor_beds: data.frame with one row per tumor: `Tumor_Sample_Barcode` and
+  #           `target_bed`, a name of `bed_ranges_list`.
+  #   bed_ranges_list: named list of GenomicRanges made from the target BED files.
   #
   # Returns:
-  # A calculated total region size, and TMB for the given Tumor_Sample_Barcode, 
-  # returned as a single row data.frame.
-  # The `experimental_strategy` columns is carried along.
+  # A data.frame with a row per tumor, in the order of `tumor_beds`, with the
+  # experimental strategy, mutation count, region size and TMB. A tumor with no
+  # mutation in its regions has no row.
 
-  # Sum up genome sizes
-  bed_size <- as.numeric(sum(bed_ranges@ranges@width))
-
-  # Filter to only the sample's mutations
-  sample_maf_df <- maf_df %>%
-    dplyr::filter(Tumor_Sample_Barcode == tumor_sample_barcode)
-
-  # Filter out mutations that are outside of these coding regions.
-  filt_maf_df <- snv_ranges_filter(sample_maf_df, keep_ranges = bed_ranges)
-
-  # Make a genome size variable
-  tmb <- filt_maf_df %>%
-    dplyr::group_by(
-      #TODO: Make this column passing stuff more flexible with some tidyeval maybe
-      Tumor_Sample_Barcode = tumor_sample_barcode,
-      experimental_strategy
-    ) %>%
-    # Count number of mutations for that sample
-    dplyr::summarize(
-      mutation_count = dplyr::n(),
-      region_size = bed_size,
-      tmb = mutation_count / (region_size / 1000000)
-      ) %>%
-    suppressMessages()
-
-
-  return(tmb)
+  counts <- lapply(unique(tumor_beds$target_bed), function(bed) {
+    tumors <- tumor_beds$Tumor_Sample_Barcode[tumor_beds$target_bed == bed]
+    bed_ranges <- bed_ranges_list[[bed]]
+    maf_df %>%
+      dplyr::filter(Tumor_Sample_Barcode %in% tumors) %>%
+      snv_ranges_filter(keep_ranges = bed_ranges) %>%
+      dplyr::count(Tumor_Sample_Barcode, experimental_strategy,
+                   name = "mutation_count") %>%
+      dplyr::mutate(region_size = as.numeric(sum(bed_ranges@ranges@width)))
+  })
+  dplyr::bind_rows(counts) %>%
+    dplyr::mutate(tmb = mutation_count / (region_size / 1000000)) %>%
+    dplyr::arrange(match(Tumor_Sample_Barcode, tumor_beds$Tumor_Sample_Barcode))
 }
