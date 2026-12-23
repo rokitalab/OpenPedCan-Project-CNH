@@ -6,8 +6,10 @@
 # Ported from molecular-subtyping-NBL.
 #
 # MYCN evidence, in this order:
-#   1. copy number: the consensus gene-level call "amplification" on a DNA
-#      assay of the tumor decides (reviewer decision)
+#   1. copy number: a gene-level "amplification" with more than 3 x the ploidy
+#      (7 copies or more in a diploid tumor) on a DNA assay of the tumor decides
+#      (reviewer decision). The gene-level table calls more than 2 x the ploidy an
+#      amplification; tumors between the two count as "gain" here (#212)
 #   2. the clinically reported MYCN status (the free-text diagnosis, filled from
 #      the TARGET and GMKF clinical MYCN tables when it is missing), which
 #      outranks expression (reviewer decision, 7316 NLF cell line)
@@ -50,6 +52,11 @@ source(file.path(module_dir, "utils", "mismatch-arrays.R"))
 
 # MYCN TPM cutoff from the legacy molecular-subtyping-NBL module
 mycn_tpm_cutoff <- 140.83
+
+# MYCN copies per ploidy: against the clinical reports of 527 neuroblastoma DNA
+# samples, more than 3 x the ploidy has 1 false positive and more than 2 x has 4,
+# for 1 true positive less; most amplified tumors have 13 copies or more
+mycn_cn_cutoff <- 3
 
 ### Tumors -----------------------------------------------------------------------
 
@@ -134,7 +141,7 @@ on.exit(dbDisconnect(con, shutdown = TRUE), add = TRUE)
 id_list <- function(ids) paste0("'", ids, "'", collapse = ", ")
 
 cn <- dbGetQuery(con, sprintf(
-  "SELECT biospecimen_id AS id, status FROM %s
+  "SELECT biospecimen_id AS id, status, copy_number, ploidy FROM %s
    WHERE gene_symbol = 'MYCN' AND biospecimen_id IN (%s)",
   release_source("consensus_wgs_plus_cnvkit_wxs_plus_freec_tumor_only",
                  "consensus_wgs_plus_cnvkit_wxs_plus_freec_tumor_only.tsv.gz",
@@ -142,7 +149,10 @@ cn <- dbGetQuery(con, sprintf(
   id_list(dna_ids$id))) %>%
   as_tibble() %>%
   inner_join(dna_ids, by = "id") %>%
-  mutate(status = str_to_lower(status)) %>%
+  mutate(status = str_to_lower(status),
+         status = if_else(status %in% "amplification" &
+                            copy_number <= mycn_cn_cutoff * coalesce(as.numeric(ploidy), 2),
+                          "gain", status)) %>%
   group_by(match_id) %>%
   summarise(mycn_cn_status = if_else(any(status == "amplification"),
                                      "amplification",

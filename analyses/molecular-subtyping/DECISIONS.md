@@ -62,6 +62,7 @@ Decisions made while building this module, with the evidence and where they live
 
 | Sample | Decision | Basis |
 |---|---|---|
+| PAUTFT (BS_ZED6T1CT) | `NBL, MYCN amplified`: the copy number decides | The clinical report says non-amplified. All three callers have a focal MYCN amplification (26-30 copies, 0.14-0.23 Mb) and the TPM (86.79) is above the 95th percentile of the tumors reported non-amplified. The report or the sample may be wrong (a swap is possible, not shown: the recorded and genetic sex agree); to be checked with the source (2026-12-23) |
 | 7316-9042, -3652, -5220, -3533, -8972, -1748, -7514, -323, -4551 | `CRANIO, ADAM` | pathology: adamantinomatous (manual review) |
 | 7316-3070, 7316-6396 | `CRANIO, ADAM` by CTNNB1 | reports state craniopharyngioma only; not contradicted; not in the manual table |
 | 7316-9049 | `DMG, H3 K28-altered, EGFR` | report: H3 K27-altered DMG; EGFR p.A767_V769dup in DNA; no H3 variant |
@@ -186,6 +187,7 @@ The `fusion-summary` and `fusion_filtering` modules are archived. The LGG / HGG 
 
 ## Pending
 
+- MYCN amplification in neuroblastic tumors needs more than 3 x the ploidy, not the 2 x of the gene-level table (reviewer decision 2026-12-23, #212). It keeps BS_8DB19DYW and BS_4J8JK335 (5 copies) and TARGET PARVNT (6 copies) non-amplified, as reported; TARGET PARYXW (5 copies, reported amplified) is left without a subtype and flagged.
 - 7316-918 (ATRT diagnosis, free text `atrt`, skull, 345 days): methylation is chordoma by both classifiers (DKFZ v12.8 `CHORDM` 0.93; NIH v3.1 `CHORDM PD` poorly differentiated chordoma 0.98), so the label is `CHDM` and the review flag is `diagnosis discordant;classifier versions disagree` (subclass: conventional vs poorly differentiated). Evidence for chordoma: TBXT 86.6 TPM (ATRT median 0, chordoma median 148) and KRT19 563 TPM (ATRT median 1.2), and focal SMARCB1 loss (copy number 1, expression 3.5 TPM), which fits poorly differentiated chordoma. Needs pathology review; add the decision to `input/manual_subtype_review.tsv` (`CHDM` or `CHDM, poorly differentiated`) when it is made.
 - Remove the likely-mismatch arrays (`results/methylation_likely_mismatch.tsv`) from the cohort and re-run.
 - 7316-9842 (now a likely mismatch, see above) and the other tumors in `input/possible_methylation_mixups.tsv`: 7316-506, -5511, -5481, -1856, -1473, -5310 and 7 PA_MID craniopharyngioma-diagnosis tumors. The H3 K28M tumors with a control array (6) are subtyped now; `h3_variant_review.tsv` lists the 3 tumors with a non-DMG class (7316-506, -5511, -9842).
