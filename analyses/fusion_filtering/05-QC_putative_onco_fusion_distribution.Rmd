@@ -19,6 +19,10 @@ params:
     label: "Integer cutoff of fusion found in more than N grouping variables for histology"
     value: 4
     input: integer
+  minTwoCallerShare:
+    label: "Least share of tumors with both callers, to keep an oncogene fusion found in more than countBaseGroup groups"
+    value: 0.5
+    input: numeric
   outputfolder:
     label: "results folder for fusion-putative-oncogenic.tsv files"
     value: results
@@ -112,6 +116,9 @@ countGroup<-params$countGroup
 
 #### get count cutoff for grouping variable for base histology
 countBaseGroup<-params$countBaseGroup
+
+#### least share of a widespread fusion's tumors in which both callers found it
+minTwoCallerShare<-params$minTwoCallerShare
 ```
 
 ##### We want to review subset of filtering options for putative-driver-fusions 
@@ -237,14 +244,27 @@ OncogeneFusions <- geneListReferenceDataTab %>%
   dplyr::pull(Gene_Symbol) %>% 
   unique()
 
-# count number of fusions in putative oncogene annotated fused gene are in more than N (countBaseGroup) histology group
-FusionInNbh<-fusion_calls %>% dplyr::select(FusionName,group_base) %>% unique() %>% group_by(FusionName) %>% tally(name="count")
+# per fusion: the number of histology groups, and the share of its tumors in which
+# both callers (Arriba and STAR-Fusion) found it
+FusionInNbh <- fusion_calls %>%
+  dplyr::group_by(FusionName, Sample, !!as.name(group_base)) %>%
+  dplyr::summarise(two_callers = any(caller.count >= 2), .groups = "drop") %>%
+  dplyr::group_by(FusionName) %>%
+  dplyr::summarise(count = dplyr::n_distinct(!!as.name(group_base)),
+                   tumors = dplyr::n_distinct(Sample),
+                   two_caller_share = mean(two_callers), .groups = "drop")
 
-# select fusions that will be filtered (found in more than 4 grouping variables for base histology and are not oncogenes)
+# select fusions that will be filtered: found in more than 4 grouping variables for
+# base histology, unless one of the genes is an oncogene (annoFuseData) and
+#   - both callers found the fusion in at least half of its tumors, or
+#   - it is a break within that gene (FLT3--FLT3, FGFR1--FGFR1), which can be an
+#     internal duplication; only Arriba reports the widespread ones
 FusionInNbh <- FusionInNbh  %>%
   tidyr::separate(FusionName, c("GeneA", "GeneB"), sep = "--", remove = FALSE) %>%
-  dplyr::filter(count > countBaseGroup & (!GeneA %in% OncogeneFusions | !GeneB %in% OncogeneFusions)) %>%
-  dplyr::select(-GeneA, -GeneB)
+  dplyr::mutate(oncogene = GeneA %in% OncogeneFusions | GeneB %in% OncogeneFusions,
+                keep = oncogene & (two_caller_share >= minTwoCallerShare | GeneA == GeneB)) %>%
+  dplyr::filter(count > countBaseGroup & !keep) %>%
+  dplyr::select(-GeneA, -GeneB, -keep)
 FusionInNbh
 
 putative_driver_fusions<- fusion_calls %>% dplyr::filter(!FusionName %in% FusionInNbh$FusionName) %>%

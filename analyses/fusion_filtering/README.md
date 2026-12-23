@@ -72,10 +72,12 @@ bash run_fusion_merged.sh
 
 `04-project-specific-filtering.Rmd` : Performs project specific filtering. We prioritize the fusions as putative-oncogenic fusions if any fused gene in the fusion is annotated as kinases, oncogenes, tumor suppressors, curated transcription factors or present in COSMIC Cancer Gene Census list. We also annotated fusions if they are present in TCGA fusions list.
 All fusion calls have an additional column `reciprocal_exists` to specify if within the Sample a fusion GeneX--GeneY has a reciprocal GeneY--GeneX . `DomainRetainedGene1A` and `DomainRetainedGene1B` are added to identify kinase domain retention for Gene1A (5` Gene) and Gene1B (3` Gene).
-Oncogene annotated fusions do not need to be in both callers to be retained however if these fusions are found in more than 4 broad histologies we treat them as false calls and remove them (this filtering step happen in the next step).
+Oncogene annotated fusions do not need to be in both callers to be retained however if these fusions are found in more than 4 broad histologies we treat them as false calls and remove them, with the exceptions described for the next step, where this filter runs.
 To scavenge back non-oncogenic fusions that are recurrently found uniquely in a cancer group we kept fusions that were called by both callers and if >2 samples per cancer group called the fusion.
 We removed the non-oncogenic fusions with genes fused more than 5 times in a samples or found in more than 1 cancer group as potential artifact. 
 
-`05-QC_putative_onco_fusion_distribution.Rmd` : Plots fusions found in multiple (more than 4) cancer groups in scratch/fusion-putative-oncogenic-preQC.tsv from 04-project-specific-filtering.Rmd. For final filtering, fusion calls found in more than 4 broad_histology groups are removed as QC filtering.
+`05-QC_putative_onco_fusion_distribution.Rmd` : Plots fusions found in multiple (more than 4) cancer groups in scratch/fusion-putative-oncogenic-preQC.tsv from 04-project-specific-filtering.Rmd. For final filtering, fusion calls found in more than 4 broad_histology groups are removed, except those with an oncogene (`annoFuseData` gene list; one of the two genes is enough) where either
+- both callers found the fusion in at least half of its tumors (`minTwoCallerShare`), such as `FGFR1--TACC1`, or
+- the fusion is a break within that gene, such as `FLT3--FLT3`: it can be an internal duplication, and only Arriba reports the widespread ones.
 
 `06-recurrent-fusions-sample-group.R` : Identifies recurrent fusions and genes that are recurrently observed in fusions. We identified RNA-seq samples that can be used independently for each patient. After the selection of samples we identify which fusions and genes are recurrent (found in >3 participants per cancer group) in our `fusion-putative-oncogenic.tsv` dataset.
