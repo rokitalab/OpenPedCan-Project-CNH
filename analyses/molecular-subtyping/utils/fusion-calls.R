@@ -13,7 +13,10 @@
 #' Exceptions: KIAA1549--BRAF is always kept (the canonical fusion can be called
 #' without a frame), an in-frame fusion may retain part of the kinase domain
 #' ("Partial", as in FGFR2--SHTN1 and TPM3--NTRK1), and the DGD panel fusions are
-#' kept as they are, because the panel reports no frame or domain.
+#' kept as they are, because the panel reports no frame or domain. The internal
+#' duplication of the FGFR1 kinase domain (called FGFR1--FGFR1, with the domain on
+#' both sides of the junction) is kept whatever its frame: the breakpoints are
+#' genomic, often in introns, so the frame of the call is not informative.
 #'
 #' @param root_dir Repository root (data/ holds the fusion files).
 #' @return A list with `lgg_hgg` and `ewings`: one row per RNA / fusion panel
@@ -88,7 +91,9 @@ fusion_calls_of_interest <- function(root_dir) {
 
   # kept without the frame and domain checks
   unchecked <- all_fuse %>%
-    filter(Sample %in% dgd$Sample | FusionName == "KIAA1549--BRAF") %>%
+    filter(Sample %in% dgd$Sample | FusionName == "KIAA1549--BRAF" |
+             (FusionName == "FGFR1--FGFR1" & DomainRetainedGene1A == "Yes" &
+                DomainRetainedGene1B == "Yes")) %>%
     distinct(Sample, FusionName)
 
   # a 3' kinase, in-frame, kinase domain retained (whole or in part)
