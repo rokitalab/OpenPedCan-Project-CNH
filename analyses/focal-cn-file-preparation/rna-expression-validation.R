@@ -12,7 +12,7 @@
 #   --expression_file data/gene-expression-rsem-tpm-collapsed.rds \
 #   --independent_specimens_file <a list written by scripts/utils/opc-independent.R> \
 #   --metadata  data/histologies.tsv \
-#   --goi_list analyses/oncoprint-landscape/driver-lists/brain-goi-list-long.txt \
+#   --goi_list <a text file with one gene symbol per line> \
 #   --filename_lead "cnvkit_annotated_cn_autosomes"
 
 #### Set Up --------------------------------------------------------------------
@@ -108,7 +108,7 @@ source(
 
 #### Get rid of ambiguous and non-tumor samples --------------------------------
 
-# Below code is adapted from: analyses/oncoprint-landscape/00-map-to-sample_id.R
+# Below code is adapted from the oncoprint-landscape module (removed, #202)
 # An ambiguous sample_id will have more than 2 rows associated with it in the
 # histologies file when looking at tumor samples -- that means we won't be able
 # to determine when an WGS/WXS assay maps to an RNA-seq assay for the purpose of
@@ -147,7 +147,7 @@ cn_df <- cn_df %>%
 
 #### Determine independent specimens -------------------------------------------
 
-# Below code is adapted from: analyses/oncoprint-landscape/00-map-to-sample_id.R
+# Below code is adapted from the oncoprint-landscape module (removed, #202)
 # Read in the primary indepedent specimens file
 ind_biospecimen <-
   readr::read_tsv(opt$independent_specimens_file) %>%
