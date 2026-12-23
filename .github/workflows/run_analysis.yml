@@ -181,9 +181,6 @@ jobs:
           - name: Immune Deconvolution
             entrypoint: immune-deconv/run-immune-deconv.sh
 
-          #- name: RNA-Seq batch correction
-          #  entrypoint: rnaseq-batch-correct/run_ruvseq.sh
-
     steps:
       # molecular-subtyping-integrate reads the private opc-histologies-qc submodule
       - name: Create GitHub App token for the submodule
