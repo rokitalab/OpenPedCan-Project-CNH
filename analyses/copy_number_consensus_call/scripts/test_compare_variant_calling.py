@@ -72,3 +72,16 @@ def test_contained_call_is_kept_when_its_neighbor_runs_far_beyond(tmp_path):
     rows = compare(tmp_path, gatk=[(16917764, 25244782)],
                    cnvkit=inside + [(24015777, 42503218)])["gatk_cnvkit"]
     assert intervals(rows) == inside
+
+
+def test_event_split_by_either_caller_is_kept(tmp_path):
+    # the SMARCB1 region of BS_NK9XQ95W: GATK has two calls, CNVkit one
+    split = [(16527764, 23970733), (24002734, 48940861)]
+    whole = [(21395673, 50807507)]
+    expected = [(21395673, 23970733), (24002734, 48940861)]
+    rows = compare(tmp_path, gatk=split, cnvkit=whole)["gatk_cnvkit"]
+    assert sorted(intervals(rows)) == expected
+    # each region once, with the callers in their own columns
+    assert all(r[3].startswith(("16527764:", "24002734:")) and r[4].startswith("21395673:") for r in rows)
+    rows = compare(tmp_path, gatk=whole, cnvkit=split)["gatk_cnvkit"]
+    assert sorted(intervals(rows)) == expected

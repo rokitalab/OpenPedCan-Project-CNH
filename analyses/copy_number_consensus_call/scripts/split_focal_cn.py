@@ -31,9 +31,11 @@ side is a call too, unless it is not longer than the size cutoff or has fewer
 than two callers: then it stays with the focal part next to it. The calls cover
 the same bases as before.
 
-In the rows of a call that is split, the segments of the callers are cut at the
-ends of the new call, so that its copy number and segment mean come from that
-part only. The other rows are not changed.
+In the rows of a call with a focal part, the segments of the callers are cut at
+the ends of the new call, so that its copy number and segment mean come from that
+part only. This includes a call that is one focal part from end to end: it is not
+split, but a long segment that only touches its end no longer sets its copy
+number (CDKN2A in BS_A79S84KJ). The other rows are not changed.
 
 Reads the consensus calls (remove_dup_NULL_overlap_entries.py) from standard
 input and writes them to standard output:
@@ -133,8 +135,6 @@ def split_call(fields, ploidy, size_cutoff, missing=(), third="gatk"):
         if i < len(parts):
             pieces.append(list(part))
         position = part[1]
-    if len(pieces) == 1:
-        return [fields]
 
     rows = []
     for region in pieces:
@@ -162,13 +162,15 @@ if __name__ == "__main__":
             missing.setdefault(sample, set()).add(caller)
 
     sys.stdout.write(sys.stdin.readline())
-    n_split = 0
+    n_split = n_cut = 0
     for line in sys.stdin:
         fields = line.rstrip("\n").split("\t")
         sample = fields[7]
         rows = split_call(fields, config["ploidy"].get(sample), int(config["size_cutoff"]),
                           missing.get(sample, ()), config["samples"][sample])
         n_split += len(rows) > 1
+        n_cut += len(rows) == 1 and rows[0] != fields
         for row in rows:
             sys.stdout.write("\t".join(row) + "\n")
-    print(f"Focal amplifications and deep deletions: {n_split} calls split", file=sys.stderr)
+    print(f"Focal amplifications and deep deletions: {n_split} calls split, "
+          f"{n_cut} focal as a whole with their segments cut", file=sys.stderr)
