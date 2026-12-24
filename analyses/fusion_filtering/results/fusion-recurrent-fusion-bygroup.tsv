@@ -54,7 +54,7 @@ CTDP1--NFATC1	Hematologic malignancy	32
 CTDP1--SLC66A2	Hematologic malignancy	29
 CUL5--ACAT1	Hematologic malignancy	5
 CXCR4--PTMA	Hematologic malignancy	93
-DDX1--NBAS	Embryonal tumor	6
+DDX1--NBAS	Peripheral neuroblastic tumor	5
 DDX3X--MLLT10	Hematologic malignancy	4
 DDX5--ZNF511	Hematologic malignancy	7
 DENND3--AGO2	Hematologic malignancy	6
@@ -85,12 +85,12 @@ ENSG00000285976--SYNCRIP	Hematologic malignancy	9
 EP300--ZNF384	Hematologic malignancy	10
 EPS15L1--KLF2	Hematologic malignancy	8
 ETV6--RUNX1	Hematologic malignancy	15
-EWSR1--FLI1	Mesenchymal non-meningothelial tumor	8
+EWSR1--FLI1	Mixed or indeterminate tumor	8
 FAM131B--BRAF	Low-grade astrocytic tumor	4
 FBRSL1--NCOR2	Hematologic malignancy	6
 FBXO31--MAP1LC3B	Hematologic malignancy	4
 FGF12--CCDC50	Low-grade astrocytic tumor	4
-FGFR1--TACC1	Neuronal and mixed neuronal-glial tumor	4
+FGFR1--TACC1	Glioneuronal and neuronal tumor	5
 FGFRL1--CTBP1	Hematologic malignancy	9
 FOSB--PPM1N	Hematologic malignancy	4
 FOSB--UBC	Hematologic malignancy	6
@@ -109,7 +109,7 @@ INPP5A--PPP2R2D	Hematologic malignancy	4
 ITM2C--PTMA	Hematologic malignancy	23
 JARID2--ENSG00000285976	Hematologic malignancy	6
 KDM4B--ZBTB7A	Hematologic malignancy	5
-KIAA1549--BRAF	Low-grade astrocytic tumor	185
+KIAA1549--BRAF	Low-grade astrocytic tumor	187
 KLF10--PTMA	Hematologic malignancy	6
 KMT2A--AFDN	Hematologic malignancy	6
 KMT2A--AFF1	Hematologic malignancy	9
@@ -136,8 +136,8 @@ MKNK2--RNF126	Hematologic malignancy	10
 MLLT10--PICALM	Hematologic malignancy	10
 MLXIP--BCL7A	Hematologic malignancy	26
 MYB--QKI	Low-grade astrocytic tumor	5
-NBAS--CYRIA	Embryonal tumor	6
-NBAS--DDX1	Embryonal tumor	7
+NBAS--CYRIA	Peripheral neuroblastic tumor	6
+NBAS--DDX1	Peripheral neuroblastic tumor	7
 NCOR2--BCL7A	Hematologic malignancy	6
 NCOR2--CDK2AP1	Hematologic malignancy	34
 NCOR2--FBRSL1	Hematologic malignancy	8
@@ -173,7 +173,6 @@ PIM3--BRD1	Hematologic malignancy	59
 PIM3--PLXNB2	Hematologic malignancy	5
 PIM3--PTMA	Hematologic malignancy	4
 PIM3--SBF1	Hematologic malignancy	16
-PLPP5--NSD3	Embryonal tumor	5
 POU2F1--GNAS	Hematologic malignancy	5
 PPP1R16B--FAM83D	Hematologic malignancy	5
 PPP6R2--SAP25	Hematologic malignancy	8
@@ -199,7 +198,7 @@ RBM38--TAF4	Hematologic malignancy	16
 REV3L--FYN	Diffuse astrocytic and oligodendroglial tumor	4
 REV3L--FYN	Low-grade astrocytic tumor	5
 RIC8A--PSMD13	Hematologic malignancy	7
-RIMBP2--CHMP1A	Embryonal tumor	5
+RIMBP2--CHMP1A	Peripheral neuroblastic tumor	5
 RUNX1--ETV6	Hematologic malignancy	7
 RUNX1--RUNX1T1	Hematologic malignancy	23
 RUNX1T1--RUNX1	Hematologic malignancy	8
@@ -226,7 +225,6 @@ SS18L1--TAF4	Hematologic malignancy	6
 SSBP2--GNAS	Hematologic malignancy	8
 STIP1--GPR137	Hematologic malignancy	5
 SUMO3--PTTG1IP	Hematologic malignancy	4
-SVOP--SSH1	Embryonal tumor	4
 TAFA5--BRD1	Hematologic malignancy	5
 TBC1D22A--BRD1	Hematologic malignancy	4
 TBCD--METRNL	Hematologic malignancy	4
@@ -253,7 +251,8 @@ YWHAE--GNAS	Hematologic malignancy	4
 ZC3H3--AGO2	Hematologic malignancy	10
 ZFPM1--CBFA2T3	Hematologic malignancy	11
 ZFPM1--SLC7A5	Hematologic malignancy	16
-ZFTA--RELA	Ependymal tumor	28
+ZFTA--RELA	Ependymal tumor	31
+ZFYVE28--MXD4	Low-grade astrocytic tumor	4
 ZNF292--ENSG00000271793	Hematologic malignancy	28
 ZNF292--PNRC1	Hematologic malignancy	6
 ZNF292--SYNCRIP	Hematologic malignancy	28

@@ -1694,7 +1694,7 @@ results_dir &lt;- &quot;results&quot;
 ## Metadata file (histologies/clinical data)
 metadata_file &lt;- file.path(data_dir, &quot;histologies.tsv&quot;)
 
-## GSEA scores
+## GSVA scores
 scores_file &lt;- file.path(results_dir, &quot;gsva_scores.tsv&quot;)
 
 ######## Load input files
@@ -1743,7 +1743,7 @@ associated posthoc Tukey test) for each hallmark as,
 <code>hallmark ~ grouping</code>. Users can specify the grouping
 variable.</p>
 <p>First, prepare the data for modeling:</p>
-<pre class="r"><code>### Merge histology metadata with each set of gsea scores
+<pre class="r"><code>### Merge histology metadata with each set of GSVA scores
 
 metadata_with_gsva &lt;- metadata %&gt;%
   inner_join(scores_file, by = &quot;Kids_First_Biospecimen_ID&quot;) </code></pre>
@@ -1797,36 +1797,36 @@ metadata_with_gsva &lt;- metadata %&gt;%
 ## # A tibble: 50 × 5
 ##    hallmark_name          anova_f_statistic anova_p_value anova_p_value_bonfer…¹
 ##    &lt;chr&gt;                              &lt;dbl&gt;         &lt;dbl&gt;                  &lt;dbl&gt;
-##  1 HALLMARK_ADIPOGENESIS               1.55    0.0641                   1       
-##  2 HALLMARK_ALLOGRAFT_RE…              2.41    0.000858                 0.0429  
-##  3 HALLMARK_ANDROGEN_RES…              1.72    0.0284                   1       
-##  4 HALLMARK_ANGIOGENESIS               1.22    0.234                    1       
-##  5 HALLMARK_APICAL_JUNCT…              1.95    0.00940                  0.470   
-##  6 HALLMARK_APICAL_SURFA…              2.66    0.000227                 0.0114  
-##  7 HALLMARK_APOPTOSIS                  1.67    0.0360                   1       
-##  8 HALLMARK_BILE_ACID_ME…              3.23    0.00000990               0.000495
-##  9 HALLMARK_CHOLESTEROL_…              3.14    0.0000160                0.000799
-## 10 HALLMARK_COAGULATION                3.15    0.0000155                0.000776
+##  1 HALLMARK_ADIPOGENESIS               1.69    0.0344                  1        
+##  2 HALLMARK_ALLOGRAFT_RE…              2.33    0.00145                 0.0724   
+##  3 HALLMARK_ANDROGEN_RES…              1.98    0.00897                 0.448    
+##  4 HALLMARK_ANGIOGENESIS               1.24    0.226                   1        
+##  5 HALLMARK_APICAL_JUNCT…              2.10    0.00472                 0.236    
+##  6 HALLMARK_APICAL_SURFA…              2.74    0.000165                0.00827  
+##  7 HALLMARK_APOPTOSIS                  1.71    0.0322                  1        
+##  8 HALLMARK_BILE_ACID_ME…              3.49    0.00000299              0.000149 
+##  9 HALLMARK_CHOLESTEROL_…              3.58    0.00000182              0.0000908
+## 10 HALLMARK_COAGULATION                3.33    0.00000683              0.000341 
 ## # ℹ 40 more rows
 ## # ℹ abbreviated name: ¹​anova_p_value_bonferroni
 ## # ℹ 1 more variable: significant_anova &lt;lgl&gt;
 ## 
 ## $tukey
-## # A tibble: 15,000 × 7
+## # A tibble: 13,800 × 7
 ## # Groups:   hallmark_name [50]
 ##    hallmark_name contrast pathway_score_differ…¹ tukey_p_value bonferroni_pvalue
 ##    &lt;chr&gt;         &lt;chr&gt;                     &lt;dbl&gt;         &lt;dbl&gt;             &lt;dbl&gt;
-##  1 HALLMARK_ADI… Adamant…                -0.0899          1                    1
-##  2 HALLMARK_ADI… Atypica…                -0.0334          1                    1
-##  3 HALLMARK_ADI… Central…                -0.148           1                    1
-##  4 HALLMARK_ADI… Choroid…                 0.159           1                    1
-##  5 HALLMARK_ADI… CNS Emb…                -0.144           1                    1
-##  6 HALLMARK_ADI… CNS neu…                -0.292           1.00                 1
-##  7 HALLMARK_ADI… Diffuse…                -0.243           1.00                 1
-##  8 HALLMARK_ADI… Diffuse…                -0.268           1.00                 1
-##  9 HALLMARK_ADI… Diffuse…                -0.281           1.00                 1
-## 10 HALLMARK_ADI… Diffuse…                 0.102           1                    1
-## # ℹ 14,990 more rows
+##  1 HALLMARK_ADI… Adamant…                 0.227          1.000                 1
+##  2 HALLMARK_ADI… Atypica…                 0.285          1.000                 1
+##  3 HALLMARK_ADI… Central…                 0.192          1                     1
+##  4 HALLMARK_ADI… Choroid…                 0.468          0.999                 1
+##  5 HALLMARK_ADI… Diffuse…                 0.0642         1                     1
+##  6 HALLMARK_ADI… Diffuse…                 0.0355         1                     1
+##  7 HALLMARK_ADI… Diffuse…                 0.396          1.000                 1
+##  8 HALLMARK_ADI… Embryon…                 0.289          1.000                 1
+##  9 HALLMARK_ADI… Ependym…                 0.347          1.000                 1
+## 10 HALLMARK_ADI… Ganglio…                 0.552          1.000                 1
+## # ℹ 13,790 more rows
 ## # ℹ abbreviated name: ¹​pathway_score_difference
 ## # ℹ 2 more variables: significant_tukey &lt;lgl&gt;, significant_tukey_bonf &lt;lgl&gt;
 ## 
@@ -1838,16 +1838,16 @@ metadata_with_gsva &lt;- metadata %&gt;%
 ## # A tibble: 50 × 5
 ##    hallmark_name          anova_f_statistic anova_p_value anova_p_value_bonfer…¹
 ##    &lt;chr&gt;                              &lt;dbl&gt;         &lt;dbl&gt;                  &lt;dbl&gt;
-##  1 HALLMARK_ADIPOGENESIS               2.27    0.00964                  0.482   
-##  2 HALLMARK_ALLOGRAFT_RE…              3.39    0.000146                 0.00728 
-##  3 HALLMARK_ANDROGEN_RES…              2.39    0.00625                  0.312   
-##  4 HALLMARK_ANGIOGENESIS               1.33    0.201                    1       
-##  5 HALLMARK_APICAL_JUNCT…              2.77    0.00151                  0.0756  
-##  6 HALLMARK_APICAL_SURFA…              2.76    0.00156                  0.0779  
-##  7 HALLMARK_APOPTOSIS                  2.49    0.00425                  0.213   
-##  8 HALLMARK_BILE_ACID_ME…              4.34    0.00000393               0.000197
-##  9 HALLMARK_CHOLESTEROL_…              4.29    0.00000469               0.000235
-## 10 HALLMARK_COAGULATION                4.35    0.00000376               0.000188
+##  1 HALLMARK_ADIPOGENESIS               2.45   0.00499                  0.250    
+##  2 HALLMARK_ALLOGRAFT_RE…              3.13   0.000388                 0.0194   
+##  3 HALLMARK_ANDROGEN_RES…              2.64   0.00252                  0.126    
+##  4 HALLMARK_ANGIOGENESIS               1.36   0.186                    1        
+##  5 HALLMARK_APICAL_JUNCT…              2.80   0.00135                  0.0676   
+##  6 HALLMARK_APICAL_SURFA…              2.88   0.00102                  0.0511   
+##  7 HALLMARK_APOPTOSIS                  2.55   0.00345                  0.172    
+##  8 HALLMARK_BILE_ACID_ME…              4.41   0.00000300               0.000150 
+##  9 HALLMARK_CHOLESTEROL_…              4.71   0.000000958              0.0000479
+## 10 HALLMARK_COAGULATION                4.45   0.00000257               0.000129 
 ## # ℹ 40 more rows
 ## # ℹ abbreviated name: ¹​anova_p_value_bonferroni
 ## # ℹ 1 more variable: significant_anova &lt;lgl&gt;
@@ -1857,16 +1857,16 @@ metadata_with_gsva &lt;- metadata %&gt;%
 ## # Groups:   hallmark_name [50]
 ##    hallmark_name contrast pathway_score_differ…¹ tukey_p_value bonferroni_pvalue
 ##    &lt;chr&gt;         &lt;chr&gt;                     &lt;dbl&gt;         &lt;dbl&gt;             &lt;dbl&gt;
-##  1 HALLMARK_ADI… Diffuse…               -0.101           1.00                  1
-##  2 HALLMARK_ADI… Embryon…               -0.319           0.722                 1
-##  3 HALLMARK_ADI… Ependym…               -0.0283          1                     1
-##  4 HALLMARK_ADI… Germ ce…               -0.456           0.716                 1
-##  5 HALLMARK_ADI… Hematol…               -0.420           0.917                 1
-##  6 HALLMARK_ADI… Low-gra…                0.0357          1.00                  1
-##  7 HALLMARK_ADI… Meningi…                0.00444         1                     1
-##  8 HALLMARK_ADI… Mesench…               -0.229           1.00                  1
-##  9 HALLMARK_ADI… Neurona…               -0.391           0.811                 1
-## 10 HALLMARK_ADI… Other t…               -0.127           1.00                  1
+##  1 HALLMARK_ADI… Diffuse…               -0.101           1.000                 1
+##  2 HALLMARK_ADI… Embryon…               -0.315           0.733                 1
+##  3 HALLMARK_ADI… Ependym…               -0.122           1.000                 1
+##  4 HALLMARK_ADI… Germ ce…               -0.461           0.692                 1
+##  5 HALLMARK_ADI… Glioneu…               -0.383           0.826                 1
+##  6 HALLMARK_ADI… Hematol…               -0.569           0.560                 1
+##  7 HALLMARK_ADI… Low-gra…                0.0389          1.000                 1
+##  8 HALLMARK_ADI… Meningi…                0.00147         1                     1
+##  9 HALLMARK_ADI… Mesench…               -0.383           0.956                 1
+## 10 HALLMARK_ADI… Other t…               -0.334           0.986                 1
 ## # ℹ 4,540 more rows
 ## # ℹ abbreviated name: ¹​pathway_score_difference
 ## # ℹ 2 more variables: significant_tukey &lt;lgl&gt;, significant_tukey_bonf &lt;lgl&gt;
@@ -1879,36 +1879,36 @@ metadata_with_gsva &lt;- metadata %&gt;%
 ## # A tibble: 50 × 5
 ##    hallmark_name          anova_f_statistic anova_p_value anova_p_value_bonfer…¹
 ##    &lt;chr&gt;                              &lt;dbl&gt;         &lt;dbl&gt;                  &lt;dbl&gt;
-##  1 HALLMARK_ADIPOGENESIS               61.3     0                      0        
-##  2 HALLMARK_ALLOGRAFT_RE…              46.5     2.27e-298              1.14e-296
-##  3 HALLMARK_ANDROGEN_RES…              25.2     4.98e-180              2.49e-178
-##  4 HALLMARK_ANGIOGENESIS              106.      0                      0        
-##  5 HALLMARK_APICAL_JUNCT…              83.4     0                      0        
-##  6 HALLMARK_APICAL_SURFA…              42.8     6.93e-280              3.46e-278
-##  7 HALLMARK_APOPTOSIS                  35.7     1.21e-242              6.03e-241
-##  8 HALLMARK_BILE_ACID_ME…             171.      0                      0        
-##  9 HALLMARK_CHOLESTEROL_…              70.4     0                      0        
-## 10 HALLMARK_COAGULATION                94.9     0                      0        
+##  1 HALLMARK_ADIPOGENESIS               55.9     0                      0        
+##  2 HALLMARK_ALLOGRAFT_RE…              42.2     5.20e-290              2.60e-288
+##  3 HALLMARK_ANDROGEN_RES…              23.1     1.55e-175              7.75e-174
+##  4 HALLMARK_ANGIOGENESIS              103.      0                      0        
+##  5 HALLMARK_APICAL_JUNCT…              78.5     0                      0        
+##  6 HALLMARK_APICAL_SURFA…              41.0     1.74e-283              8.68e-282
+##  7 HALLMARK_APOPTOSIS                  32.8     2.86e-237              1.43e-235
+##  8 HALLMARK_BILE_ACID_ME…             157.      0                      0        
+##  9 HALLMARK_CHOLESTEROL_…              64.5     0                      0        
+## 10 HALLMARK_COAGULATION                90.5     0                      0        
 ## # ℹ 40 more rows
 ## # ℹ abbreviated name: ¹​anova_p_value_bonferroni
 ## # ℹ 1 more variable: significant_anova &lt;lgl&gt;
 ## 
 ## $tukey
-## # A tibble: 74,250 × 7
+## # A tibble: 85,550 × 7
 ## # Groups:   hallmark_name [50]
 ##    hallmark_name contrast pathway_score_differ…¹ tukey_p_value bonferroni_pvalue
 ##    &lt;chr&gt;         &lt;chr&gt;                     &lt;dbl&gt;         &lt;dbl&gt;             &lt;dbl&gt;
-##  1 HALLMARK_ADI… Acute M…                 0.0579      3.40e- 1          1   e+ 0
-##  2 HALLMARK_ADI… Adamant…                 0.561       1.28e-11          6.41e-10
-##  3 HALLMARK_ADI… Alveola…                 0.735       1.78e- 4          8.90e- 3
-##  4 HALLMARK_ADI… Astrobl…                 0.704       2.06e- 1          1   e+ 0
-##  5 HALLMARK_ADI… Atypica…                 0.474       1.28e-11          6.41e-10
-##  6 HALLMARK_ADI… Central…                 0.477       9.74e- 1          1   e+ 0
-##  7 HALLMARK_ADI… Chordom…                 0.525       1.47e- 4          7.33e- 3
-##  8 HALLMARK_ADI… Choroid…                 0.564       1.32e-11          6.62e-10
-##  9 HALLMARK_ADI… Clear c…                 0.750       1.04e- 1          1   e+ 0
-## 10 HALLMARK_ADI… CNS Emb…                 0.374       1.42e- 7          7.11e- 6
-## # ℹ 74,240 more rows
+##  1 HALLMARK_ADI… Acute M…                 0.0579      3.89e- 1          1   e+ 0
+##  2 HALLMARK_ADI… Adamant…                 0.563       1.28e-11          6.41e-10
+##  3 HALLMARK_ADI… Alveola…                 0.735       2.51e- 4          1.26e- 2
+##  4 HALLMARK_ADI… Atypica…                 0.469       1.28e-11          6.41e-10
+##  5 HALLMARK_ADI… Central…                 0.477       9.84e- 1          1   e+ 0
+##  6 HALLMARK_ADI… Chondro…                 0.432       9.98e- 1          1   e+ 0
+##  7 HALLMARK_ADI… Chordom…                 0.525       2.08e- 4          1.04e- 2
+##  8 HALLMARK_ADI… Choroid…                 0.564       1.33e-11          6.66e-10
+##  9 HALLMARK_ADI… Clear c…                 0.750       1.26e- 1          1   e+ 0
+## 10 HALLMARK_ADI… CNS Emb…                 0.370       1.43e- 3          7.17e- 2
+## # ℹ 85,540 more rows
 ## # ℹ abbreviated name: ¹​pathway_score_difference
 ## # ℹ 2 more variables: significant_tukey &lt;lgl&gt;, significant_tukey_bonf &lt;lgl&gt;
 ## 
@@ -1920,36 +1920,36 @@ metadata_with_gsva &lt;- metadata %&gt;%
 ## # A tibble: 50 × 5
 ##    hallmark_name          anova_f_statistic anova_p_value anova_p_value_bonfer…¹
 ##    &lt;chr&gt;                              &lt;dbl&gt;         &lt;dbl&gt;                  &lt;dbl&gt;
-##  1 HALLMARK_ADIPOGENESIS              131.      0                      0        
-##  2 HALLMARK_ALLOGRAFT_RE…              73.6     6.43e-234              3.21e-232
-##  3 HALLMARK_ANDROGEN_RES…              50.9     2.79e-172              1.39e-170
-##  4 HALLMARK_ANGIOGENESIS              178.      0                      0        
-##  5 HALLMARK_APICAL_JUNCT…             154.      0                      0        
-##  6 HALLMARK_APICAL_SURFA…              80.2     2.33e-250              1.16e-248
-##  7 HALLMARK_APOPTOSIS                  57.6     1.96e-191              9.82e-190
-##  8 HALLMARK_BILE_ACID_ME…             325.      0                      0        
-##  9 HALLMARK_CHOLESTEROL_…             140.      0                      0        
-## 10 HALLMARK_COAGULATION               140.      0                      0        
+##  1 HALLMARK_ADIPOGENESIS              115.      0                      0        
+##  2 HALLMARK_ALLOGRAFT_RE…              64.0     2.66e-229              1.33e-227
+##  3 HALLMARK_ANDROGEN_RES…              43.5     8.15e-166              4.07e-164
+##  4 HALLMARK_ANGIOGENESIS              171.      0                      0        
+##  5 HALLMARK_APICAL_JUNCT…             142.      0                      0        
+##  6 HALLMARK_APICAL_SURFA…              73.0     1.77e-254              8.84e-253
+##  7 HALLMARK_APOPTOSIS                  50.6     1.02e-188              5.08e-187
+##  8 HALLMARK_BILE_ACID_ME…             308.      0                      0        
+##  9 HALLMARK_CHOLESTEROL_…             122.      0                      0        
+## 10 HALLMARK_COAGULATION               133.      0                      0        
 ## # ℹ 40 more rows
 ## # ℹ abbreviated name: ¹​anova_p_value_bonferroni
 ## # ℹ 1 more variable: significant_anova &lt;lgl&gt;
 ## 
 ## $tukey
-## # A tibble: 12,650 × 7
+## # A tibble: 16,250 × 7
 ## # Groups:   hallmark_name [50]
 ##    hallmark_name contrast pathway_score_differ…¹ tukey_p_value bonferroni_pvalue
 ##    &lt;chr&gt;         &lt;chr&gt;                     &lt;dbl&gt;         &lt;dbl&gt;             &lt;dbl&gt;
-##  1 HALLMARK_ADI… Carcino…                0.0124       1   e+ 0     1            
-##  2 HALLMARK_ADI… Chordom…                0.0370       1   e+ 0     1            
-##  3 HALLMARK_ADI… Choroid…                0.0762       1.00e+ 0     1            
-##  4 HALLMARK_ADI… Diffuse…                0.0730       9.99e- 1     1            
-##  5 HALLMARK_ADI… Embryon…               -0.131        6.04e- 1     1            
-##  6 HALLMARK_ADI… Ependym…                0.130        7.24e- 1     1            
-##  7 HALLMARK_ADI… Germ ce…               -0.00793      1   e+ 0     1            
-##  8 HALLMARK_ADI… Hematol…               -0.466        2.07e-11     0.00000000104
-##  9 HALLMARK_ADI… Histioc…               -0.0805       1.00e+ 0     1            
-## 10 HALLMARK_ADI… Low-gra…                0.246        4.51e- 4     0.0226       
-## # ℹ 12,640 more rows
+##  1 HALLMARK_ADI… Carcino…                 0.0124     1    e+ 0     1            
+##  2 HALLMARK_ADI… Chordom…                 0.0370     1    e+ 0     1            
+##  3 HALLMARK_ADI… Choroid…                 0.0762     1.000e+ 0     1            
+##  4 HALLMARK_ADI… Cranial…                 0.214      1.58 e- 1     1            
+##  5 HALLMARK_ADI… Diffuse…                 0.0673     1.000e+ 0     1            
+##  6 HALLMARK_ADI… Embryon…                -0.115      8.82 e- 1     1            
+##  7 HALLMARK_ADI… Ependym…                 0.133      7.47 e- 1     1            
+##  8 HALLMARK_ADI… Germ ce…                 0.0154     1    e+ 0     1            
+##  9 HALLMARK_ADI… Glioneu…                 0.132      9.49 e- 1     1            
+## 10 HALLMARK_ADI… Hematol…                -0.466      2.06 e-11     0.00000000103
+## # ℹ 16,240 more rows
 ## # ℹ abbreviated name: ¹​pathway_score_difference
 ## # ℹ 2 more variables: significant_tukey &lt;lgl&gt;, significant_tukey_bonf &lt;lgl&gt;
 ## 
@@ -1961,36 +1961,36 @@ metadata_with_gsva &lt;- metadata %&gt;%
 ## # A tibble: 50 × 5
 ##    hallmark_name          anova_f_statistic anova_p_value anova_p_value_bonfer…¹
 ##    &lt;chr&gt;                              &lt;dbl&gt;         &lt;dbl&gt;                  &lt;dbl&gt;
-##  1 HALLMARK_ADIPOGENESIS               29.1     3.71e-197              1.86e-195
-##  2 HALLMARK_ALLOGRAFT_RE…              35.6     7.82e-234              3.91e-232
-##  3 HALLMARK_ANDROGEN_RES…              17.8     3.93e-125              1.97e-123
-##  4 HALLMARK_ANGIOGENESIS               67.9     0                      0        
-##  5 HALLMARK_APICAL_JUNCT…              60.4     0                      0        
-##  6 HALLMARK_APICAL_SURFA…              45.5     2.12e-283              1.06e-281
-##  7 HALLMARK_APOPTOSIS                  22.1     3.07e-154              1.53e-152
-##  8 HALLMARK_BILE_ACID_ME…              51.6     7.28e-311              3.64e-309
-##  9 HALLMARK_CHOLESTEROL_…              33.8     8.78e-224              4.39e-222
-## 10 HALLMARK_COAGULATION                69.6     0                      0        
+##  1 HALLMARK_ADIPOGENESIS               27.2     8.36e-194              4.18e-192
+##  2 HALLMARK_ALLOGRAFT_RE…              34.4     5.71e-236              2.85e-234
+##  3 HALLMARK_ANDROGEN_RES…              17.0     1.87e-124              9.33e-123
+##  4 HALLMARK_ANGIOGENESIS               65.6     0                      0        
+##  5 HALLMARK_APICAL_JUNCT…              57.5     0                      0        
+##  6 HALLMARK_APICAL_SURFA…              43.8     0                      0        
+##  7 HALLMARK_APOPTOSIS                  21.5     1.36e-156              6.80e-155
+##  8 HALLMARK_BILE_ACID_ME…              47.7     0                      0        
+##  9 HALLMARK_CHOLESTEROL_…              32.1     8.34e-223              4.17e-221
+## 10 HALLMARK_COAGULATION                66.9     0                      0        
 ## # ℹ 40 more rows
 ## # ℹ abbreviated name: ¹​anova_p_value_bonferroni
 ## # ℹ 1 more variable: significant_anova &lt;lgl&gt;
 ## 
 ## $tukey
-## # A tibble: 68,900 × 7
+## # A tibble: 77,000 × 7
 ## # Groups:   hallmark_name [50]
 ##    hallmark_name contrast pathway_score_differ…¹ tukey_p_value bonferroni_pvalue
 ##    &lt;chr&gt;         &lt;chr&gt;                     &lt;dbl&gt;         &lt;dbl&gt;             &lt;dbl&gt;
-##  1 HALLMARK_ADI… Adamant…                  0.446      6.43e-12          3.22e-10
-##  2 HALLMARK_ADI… Atypica…                  0.291      1.18e- 7          5.91e- 6
-##  3 HALLMARK_ADI… Central…                  0.474      7.84e- 1          1   e+ 0
-##  4 HALLMARK_ADI… Chordom…                  0.491      5.96e-12          2.98e-10
-##  5 HALLMARK_ADI… Choroid…                  0.315      3.81e- 6          1.91e- 4
-##  6 HALLMARK_ADI… Clear c…                  0.188      7.86e- 1          1   e+ 0
-##  7 HALLMARK_ADI… CNS Bur…                  0.171      1   e+ 0          1   e+ 0
-##  8 HALLMARK_ADI… CNS Emb…                  0.343      1.62e- 2          8.10e- 1
-##  9 HALLMARK_ADI… CNS neu…                  0.132      1   e+ 0          1   e+ 0
-## 10 HALLMARK_ADI… Craniop…                  0.388      2.72e- 5          1.36e- 3
-## # ℹ 68,890 more rows
+##  1 HALLMARK_ADI… Adamant…                 0.446       7.02e-12          3.51e-10
+##  2 HALLMARK_ADI… Atypica…                 0.295       1.84e- 7          9.21e- 6
+##  3 HALLMARK_ADI… Central…                 0.474       8.14e- 1          1   e+ 0
+##  4 HALLMARK_ADI… Chondro…                 0.0629      1   e+ 0          1   e+ 0
+##  5 HALLMARK_ADI… Chordom…                 0.489       6.51e-12          3.25e-10
+##  6 HALLMARK_ADI… Choroid…                 0.333       1.45e- 6          7.26e- 5
+##  7 HALLMARK_ADI… Clear c…                 0.188       8.15e- 1          1   e+ 0
+##  8 HALLMARK_ADI… CNS Emb…                 0.383       2.04e- 1          1   e+ 0
+##  9 HALLMARK_ADI… CNS lym…                 0.171       1   e+ 0          1   e+ 0
+## 10 HALLMARK_ADI… Craniop…                 0.378       8.59e- 4          4.30e- 2
+## # ℹ 76,990 more rows
 ## # ℹ abbreviated name: ¹​pathway_score_difference
 ## # ℹ 2 more variables: significant_tukey &lt;lgl&gt;, significant_tukey_bonf &lt;lgl&gt;
 ## 
@@ -2002,36 +2002,36 @@ metadata_with_gsva &lt;- metadata %&gt;%
 ## # A tibble: 50 × 5
 ##    hallmark_name          anova_f_statistic anova_p_value anova_p_value_bonfer…¹
 ##    &lt;chr&gt;                              &lt;dbl&gt;         &lt;dbl&gt;                  &lt;dbl&gt;
-##  1 HALLMARK_ADIPOGENESIS               50.0     1.34e-168              6.70e-167
-##  2 HALLMARK_ALLOGRAFT_RE…              52.2     6.01e-175              3.00e-173
-##  3 HALLMARK_ANDROGEN_RES…              15.4     4.30e- 53              2.15e- 51
-##  4 HALLMARK_ANGIOGENESIS              121.      0                      0        
-##  5 HALLMARK_APICAL_JUNCT…              96.4     1.97e-285              9.85e-284
-##  6 HALLMARK_APICAL_SURFA…              65.1     1.70e-210              8.52e-209
-##  7 HALLMARK_APOPTOSIS                  24.2     1.65e- 85              8.24e- 84
-##  8 HALLMARK_BILE_ACID_ME…              91.7     6.20e-275              3.10e-273
-##  9 HALLMARK_CHOLESTEROL_…              51.1     7.13e-172              3.57e-170
-## 10 HALLMARK_COAGULATION               121.      0                      0        
+##  1 HALLMARK_ADIPOGENESIS               52.8     1.48e-188              7.41e-187
+##  2 HALLMARK_ALLOGRAFT_RE…              63.8     2.34e-220              1.17e-218
+##  3 HALLMARK_ANDROGEN_RES…              32.0     1.97e-120              9.86e-119
+##  4 HALLMARK_ANGIOGENESIS              114.      0                      0        
+##  5 HALLMARK_APICAL_JUNCT…             104.      3.17e-318              1.59e-316
+##  6 HALLMARK_APICAL_SURFA…              78.3     4.86e-259              2.43e-257
+##  7 HALLMARK_APOPTOSIS                  31.9     4.22e-120              2.11e-118
+##  8 HALLMARK_BILE_ACID_ME…              94.6     3.03e-298              1.52e-296
+##  9 HALLMARK_CHOLESTEROL_…              58.4     3.60e-205              1.80e-203
+## 10 HALLMARK_COAGULATION               120.      0                      0        
 ## # ℹ 40 more rows
 ## # ℹ abbreviated name: ¹​anova_p_value_bonferroni
 ## # ℹ 1 more variable: significant_anova &lt;lgl&gt;
 ## 
 ## $tukey
-## # A tibble: 12,650 × 7
+## # A tibble: 15,000 × 7
 ## # Groups:   hallmark_name [50]
 ##    hallmark_name contrast pathway_score_differ…¹ tukey_p_value bonferroni_pvalue
 ##    &lt;chr&gt;         &lt;chr&gt;                     &lt;dbl&gt;         &lt;dbl&gt;             &lt;dbl&gt;
-##  1 HALLMARK_ADI… Chordom…                -0.0467      1.00e+ 0     1            
-##  2 HALLMARK_ADI… Choroid…                -0.223       6.41e- 1     1            
-##  3 HALLMARK_ADI… Diffuse…                -0.121       9.90e- 1     1            
-##  4 HALLMARK_ADI… Embryon…                -0.245       8.06e- 2     1            
-##  5 HALLMARK_ADI… Ependym…                -0.155       9.08e- 1     1            
-##  6 HALLMARK_ADI… Germ ce…                -0.320       1.50e- 1     1            
-##  7 HALLMARK_ADI… Hematol…                -0.538       2.54e-11     0.00000000127
-##  8 HALLMARK_ADI… Histioc…                -0.374       2.64e- 1     1            
-##  9 HALLMARK_ADI… Low-gra…                 0.0451      1.00e+ 0     1            
-## 10 HALLMARK_ADI… Lymphom…                -0.366       9.99e- 1     1            
-## # ℹ 12,640 more rows
+##  1 HALLMARK_ADI… Chordom…                -0.0489     1.000e+ 0          1   e+ 0
+##  2 HALLMARK_ADI… Choroid…                -0.205      7.97 e- 1          1   e+ 0
+##  3 HALLMARK_ADI… Cranial…                -0.189      7.19 e- 1          1   e+ 0
+##  4 HALLMARK_ADI… Diffuse…                -0.126      9.85 e- 1          1   e+ 0
+##  5 HALLMARK_ADI… Embryon…                -0.406      2.50 e- 6          1.25e- 4
+##  6 HALLMARK_ADI… Ependym…                -0.163      8.51 e- 1          1   e+ 0
+##  7 HALLMARK_ADI… Germ ce…                -0.320      1.32 e- 1          1   e+ 0
+##  8 HALLMARK_ADI… Glioneu…                -0.127      9.97 e- 1          1   e+ 0
+##  9 HALLMARK_ADI… Hematol…                -0.538      1.57 e-11          7.85e-10
+## 10 HALLMARK_ADI… Histioc…                -0.374      2.42 e- 1          1   e+ 0
+## # ℹ 14,990 more rows
 ## # ℹ abbreviated name: ¹​pathway_score_difference
 ## # ℹ 2 more variables: significant_tukey &lt;lgl&gt;, significant_tukey_bonf &lt;lgl&gt;
 ## 
@@ -2043,16 +2043,16 @@ metadata_with_gsva &lt;- metadata %&gt;%
 ## # A tibble: 50 × 5
 ##    hallmark_name          anova_f_statistic anova_p_value anova_p_value_bonfer…¹
 ##    &lt;chr&gt;                              &lt;dbl&gt;         &lt;dbl&gt;                  &lt;dbl&gt;
-##  1 HALLMARK_ADIPOGENESIS              55.0       4.54e-32               2.27e-30
-##  2 HALLMARK_ALLOGRAFT_RE…              2.91      2.25e- 2               1   e+ 0
-##  3 HALLMARK_ANDROGEN_RES…             21.5       6.03e-15               3.02e-13
-##  4 HALLMARK_ANGIOGENESIS              24.0       1.83e-16               9.16e-15
-##  5 HALLMARK_APICAL_JUNCT…             37.6       6.17e-24               3.09e-22
-##  6 HALLMARK_APICAL_SURFA…             24.1       1.57e-16               7.85e-15
-##  7 HALLMARK_APOPTOSIS                  9.08      8.41e- 7               4.20e- 5
-##  8 HALLMARK_BILE_ACID_ME…             60.0       3.72e-34               1.86e-32
-##  9 HALLMARK_CHOLESTEROL_…             46.1       4.50e-28               2.25e-26
-## 10 HALLMARK_COAGULATION               23.4       3.95e-16               1.98e-14
+##  1 HALLMARK_ADIPOGENESIS              55.1       4.13e-32               2.07e-30
+##  2 HALLMARK_ALLOGRAFT_RE…              3.02      1.89e- 2               9.47e- 1
+##  3 HALLMARK_ANDROGEN_RES…             21.5       5.89e-15               2.94e-13
+##  4 HALLMARK_ANGIOGENESIS              24.0       1.67e-16               8.35e-15
+##  5 HALLMARK_APICAL_JUNCT…             37.6       6.51e-24               3.25e-22
+##  6 HALLMARK_APICAL_SURFA…             24.4       9.75e-17               4.87e-15
+##  7 HALLMARK_APOPTOSIS                  9.26      6.21e- 7               3.11e- 5
+##  8 HALLMARK_BILE_ACID_ME…             59.8       4.63e-34               2.32e-32
+##  9 HALLMARK_CHOLESTEROL_…             45.8       6.12e-28               3.06e-26
+## 10 HALLMARK_COAGULATION               23.6       3.28e-16               1.64e-14
 ## # ℹ 40 more rows
 ## # ℹ abbreviated name: ¹​anova_p_value_bonferroni
 ## # ℹ 1 more variable: significant_anova &lt;lgl&gt;
@@ -2063,15 +2063,15 @@ metadata_with_gsva &lt;- metadata %&gt;%
 ##    hallmark_name contrast pathway_score_differ…¹ tukey_p_value bonferroni_pvalue
 ##    &lt;chr&gt;         &lt;chr&gt;                     &lt;dbl&gt;         &lt;dbl&gt;             &lt;dbl&gt;
 ##  1 HALLMARK_ADI… Diffuse…                 0.760       0                 0       
-##  2 HALLMARK_ADI… Ganglio…                 0.498       5.05e-13          2.53e-11
-##  3 HALLMARK_ADI… High-gr…                 0.730       1.05e- 6          5.24e- 5
+##  2 HALLMARK_ADI… Ganglio…                 0.498       4.94e-13          2.47e-11
+##  3 HALLMARK_ADI… High-gr…                 0.651       3.21e- 2          1   e+ 0
 ##  4 HALLMARK_ADI… Neurobl…                 0.520       0                 0       
-##  5 HALLMARK_ADI… Ganglio…                -0.261       6.10e- 4          3.05e- 2
-##  6 HALLMARK_ADI… High-gr…                -0.0296      9.99e- 1          1   e+ 0
-##  7 HALLMARK_ADI… Neurobl…                -0.240       2.52e- 6          1.26e- 4
-##  8 HALLMARK_ADI… High-gr…                 0.232       4.38e- 1          1   e+ 0
+##  5 HALLMARK_ADI… Ganglio…                -0.262       4.69e- 4          2.34e- 2
+##  6 HALLMARK_ADI… High-gr…                -0.109       9.89e- 1          1   e+ 0
+##  7 HALLMARK_ADI… Neurobl…                -0.241       1.13e- 6          5.63e- 5
+##  8 HALLMARK_ADI… High-gr…                 0.153       9.61e- 1          1   e+ 0
 ##  9 HALLMARK_ADI… Neurobl…                 0.0214      9.94e- 1          1   e+ 0
-## 10 HALLMARK_ADI… Neurobl…                -0.210       4.77e- 1          1   e+ 0
+## 10 HALLMARK_ADI… Neurobl…                -0.132       9.76e- 1          1   e+ 0
 ## # ℹ 490 more rows
 ## # ℹ abbreviated name: ¹​pathway_score_difference
 ## # ℹ 2 more variables: significant_tukey &lt;lgl&gt;, significant_tukey_bonf &lt;lgl&gt;
@@ -2103,16 +2103,16 @@ metadata_with_gsva &lt;- metadata %&gt;%
 ## # Groups:   hallmark_name [50]
 ##    hallmark_name contrast pathway_score_differ…¹ tukey_p_value bonferroni_pvalue
 ##    &lt;chr&gt;         &lt;chr&gt;                     &lt;dbl&gt;         &lt;dbl&gt;             &lt;dbl&gt;
-##  1 HALLMARK_ADI… Embryon…               -0.240        1.64e- 7          8.18e- 6
-##  2 HALLMARK_ADI… Hematol…               -0.757        3.65e-14          1.83e-12
-##  3 HALLMARK_ADI… Hematol…               -0.517        3.67e-14          1.84e-12
-##  4 HALLMARK_ALL… Embryon…               -0.00784      9.63e- 1          1   e+ 0
-##  5 HALLMARK_ALL… Hematol…                0.0894       4.96e- 2          1   e+ 0
-##  6 HALLMARK_ALL… Hematol…                0.0972       2.61e- 3          1.30e- 1
-##  7 HALLMARK_AND… Embryon…               -0.256        5.67e- 7          2.84e- 5
-##  8 HALLMARK_AND… Hematol…               -0.547        6.48e-14          3.24e-12
-##  9 HALLMARK_AND… Hematol…               -0.292        3.15e- 9          1.57e- 7
-## 10 HALLMARK_ANG… Embryon…                0.0721       4.92e- 1          1   e+ 0
+##  1 HALLMARK_ADI… Hematol…               -0.757        3.65e-14          1.83e-12
+##  2 HALLMARK_ADI… Periphe…               -0.240        1.64e- 7          8.18e- 6
+##  3 HALLMARK_ADI… Periphe…                0.517        3.67e-14          1.84e-12
+##  4 HALLMARK_ALL… Hematol…                0.0894       4.96e- 2          1   e+ 0
+##  5 HALLMARK_ALL… Periphe…               -0.00785      9.63e- 1          1   e+ 0
+##  6 HALLMARK_ALL… Periphe…               -0.0972       2.61e- 3          1.30e- 1
+##  7 HALLMARK_AND… Hematol…               -0.547        6.48e-14          3.24e-12
+##  8 HALLMARK_AND… Periphe…               -0.256        5.67e- 7          2.84e- 5
+##  9 HALLMARK_AND… Periphe…                0.292        3.15e- 9          1.57e- 7
+## 10 HALLMARK_ANG… Hematol…               -0.518        1.69e- 9          8.44e- 8
 ## # ℹ 140 more rows
 ## # ℹ abbreviated name: ¹​pathway_score_difference
 ## # ℹ 2 more variables: significant_tukey &lt;lgl&gt;, significant_tukey_bonf &lt;lgl&gt;</code></pre>
@@ -2174,7 +2174,7 @@ across hallmark pathways, for each library?</strong></p>
  }</code></pre>
 <div data-pagedtable="false">
 <script data-pagedtable-source type="application/json">
-{"columns":[{"label":["significant_anova"],"name":[1],"type":["lgl"],"align":["right"]},{"label":["n"],"name":[2],"type":["int"],"align":["right"]}],"data":[{"1":"FALSE","2":"8"},{"1":"TRUE","2":"42"}],"options":{"columns":{"min":{},"max":[10]},"rows":{"min":[10],"max":[10]},"pages":{}}}
+{"columns":[{"label":["significant_anova"],"name":[1],"type":["lgl"],"align":["right"]},{"label":["n"],"name":[2],"type":["int"],"align":["right"]}],"data":[{"1":"FALSE","2":"7"},{"1":"TRUE","2":"43"}],"options":{"columns":{"min":{},"max":[10]},"rows":{"min":[10],"max":[10]},"pages":{}}}
   </script>
 </div>
 <blockquote>

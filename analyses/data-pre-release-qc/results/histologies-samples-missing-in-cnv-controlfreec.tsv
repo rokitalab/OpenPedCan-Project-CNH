@@ -1,0 +1,1754 @@
+Kids_First_Biospecimen_ID	Kids_First_Participant_ID	experimental_strategy	sample_type	RNA_library	cohort	sub_cohort
+BS_00N2T38Z	PT_WJY6K9H9	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_00QHV893	PT_P8SRH6R7	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_00T2SGYT	PT_EP0SR2YB	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_0144QS2V	PT_714QF82Q	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_026TDAF1	PT_GX2EXVPV	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_02JZJRYD	PT_4J766Q6K	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_033HVWG8	PT_JVCZXNA8	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_03D8KK86	PT_GKFQN9WV	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_03HN86PW	PT_RAWTAK5M	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_03XEXKME	PT_AQ0RFSVQ	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_04T3953H	PT_AQ40XY04	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_061395E1	PT_7K25M5TQ	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_06F75MZ7	PT_65B5CGQG	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_07CYFB5K	PT_BCQA23ME	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_0828VTVY	PT_8127P12D	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_08QFCDXB	PT_71SDXD2V	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_09983DA9	PT_G6H7DC0C	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_09WRAJ1Y	PT_7THNHCPN	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_0A73E7KV	PT_9C2G356W	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_0AF1XY2M	PT_203ZQ296	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_0BQVWM7X	PT_8J4EYY40	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_0BX1NP7H	PT_8J4EYY40	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_0CS6EWRM	PT_0AGB3GAN	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_0DAAQ75Z	PT_WN1B80HN	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_0DD7BQ8Z	PT_9A6RPJ97	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_0E390R1S	PT_GBN55D2P	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_0FRQNAGA	PT_C7SX8FRX	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_0GF99J0D	PT_H7WRRTGQ	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_0GPKZTHH	PT_14Z5353Q	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_0GWCGK6N	PT_MXVNR2GC	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_0J6REQXF	PT_S9ZZSZHR	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_0N13G21A	PT_MWDQ3RA1	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_0NAF95HM	PT_GK4GVW7A	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_0P6SEVSD	PT_7KWJZ0DV	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_0PHW7PMV	PT_67R1AF5R	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_0Q2RXF59	PT_F4DBSRRC	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_0R7JPP8R	PT_42KS3NMS	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_0RHBY7EM	PT_K2PD4VT2	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_0RKZ9XGE	PT_D5W98C9T	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_0TN4ABA8	PT_C6NDFST5	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_0VE38HQN	PT_GTQN90DF	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_0VZDNWC9	PT_DZ0X4KM1	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_0W0G7PYS	PT_MMMAKJJH	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_0YEAAP2M	PT_YSWDNCVX	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_0YEGAGC6	PT_GFERC3PT	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_0YTVP2BR	PT_KKE7HAEH	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_0ZPC12J7	PT_67JEDH01	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_10Z4QJA8	PT_9CCEQ57K	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_11HRA2CM	PT_41WETNRC	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_11R35BE1	PT_JGDY0YAC	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_11WW8HG3	PT_48WWMAAG	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_11YW00NJ	PT_ZJBPJRY5	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_13BNRAMP	PT_V027RN3R	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_13R9K78V	PT_8V24HZHA	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_14XW1MD5	PT_13EKJZTH	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_15G1CAT6	PT_B5KXHZ6Q	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_15V8WPXB	PT_90KQ434Y	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_19H5QP18	PT_YSEPNM92	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_19W1VTJT	PT_67YK2KYD	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_19XE7ZV0	PT_VAHFRMG5	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_1A2TGJB7	PT_R6JT89KD	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_1APK09C2	PT_P1F0AHMT	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_1AW39A3S	PT_FVSWA46N	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_1C2KSWN1	PT_3Z8ABX6B	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_1C71D5CH	PT_WQ2EJVF5	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_1CJZTVWX	PT_RGD1YNMS	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_1CZPR6EJ	PT_PQ6C5RYR	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_1DS14010	PT_Q96BQXMW	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_1E4KZ2BG	PT_2ECVKTTQ	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_1EE36A3Q	PT_CWXSP19D	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_1F58T7MG	PT_6SC3MY4H	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_1GEVH8SJ	PT_5JMNQAY8	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_1J2DKQCB	PT_H9QTD79G	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_1JAZV5AJ	PT_QTDY0Y9A	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_1K6RA109	PT_XAR3V6N6	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_1KKF4KEB	PT_8ZDR3H4J	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_1MG2BRXM	PT_XPS6EJCM	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_1QGYKHSB	PT_G4HD4QTK	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_1QPHKED1	PT_9MCA9HKD	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_1S76GY4Z	PT_KBBR6MNP	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_1S8N84TQ	PT_4NVTPQ65	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_1TEPWTZA	PT_SAKTG21V	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_1V3K7G2B	PT_Q8QBKBTX	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_1VJM3GM1	PT_12F67WNN	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_1WMB11MH	PT_NTYAXPY3	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_1XT92Z85	PT_CWVNNBPH	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_1YMB70S6	PT_1JP2ANQK	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_1ZX8B4H6	PT_C3CKECKT	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_223NCNYJ	PT_ZSHEMD0K	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_247AX2Z7	PT_MTF6CC3F	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_255DVEYK	PT_VTG1S395	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_25M57JQ6	PT_27W8WJVR	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_25ZA6DP6	PT_H0PXZWJ6	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_2737R1TC	PT_BBKWAVZX	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_27572VKC	PT_773ZPTEB	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_280J0NJT	PT_2CA7Z445	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_28WY6BR3	PT_M3KVTTX2	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_290G7EAF	PT_WVPM84TF	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_29HZMA99	PT_6Y4TE8Z4	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_2DHW0JVG	PT_TN2KF4SA	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_2DTMDD2C	PT_78BDCX2C	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_2EE76KEF	PT_FSR10RSN	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_2EP9CDHM	PT_T80DHEVF	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_2F4BJR0W	PT_GK725SCY	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_2FNFDCNB	PT_T95NCZMM	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_2FRSBDVX	PT_PZNX0ZVQ	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_2G4JSPR5	PT_SAKTG21V	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_2G80RN3V	PT_DBPKVB5P	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_2HE0SGCP	PT_EA50EF17	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_2HV0P7TF	PT_4E3H4SBP	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_2JAEME06	PT_DRRTC594	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_2JJ6CRWK	PT_PX27JCMS	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_2JY962VX	PT_E2TAE6HT	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_2MHHEMZ4	PT_XN1P30ZC	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_2MMZYY2R	PT_DJ106XYS	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_2MZ3YAAQ	PT_KJ8DYES9	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_2P3PBZBW	PT_Q38AT6JY	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_2PEY9Y3X	PT_N4563ERM	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_2RGFY8JF	PT_XBCBJBTN	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_2SEZ777Z	PT_K2PD4VT2	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_2SZXYX72	PT_2YT37G8P	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_2TN75G7Z	PT_54NFS78W	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_2TNHM62P	PT_MD79JY4Z	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_2TYZ16DE	PT_MBM8765W	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_2W1D018F	PT_PX713NB8	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_2WEA24FV	PT_DJG9RV4E	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_2Y791F32	PT_11DZQ3HH	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_2ZPGN4AS	PT_89MDQM4A	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_30HQ910T	PT_CPYZVCN8	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_33FDZ9QY	PT_DR94DMTG	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_34VJXXC2	PT_9BZETM0M	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_34ZKGTEH	PT_S4J0JZAA	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_376YPT68	PT_M9WKP8RF	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_37P1RE8J	PT_BNME8PG4	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_37XTWG7A	PT_EQX0VT4F	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_37ZDDPGS	PT_N8VZWF99	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_38FJ0SBV	PT_QK1GTVW1	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_39JWYN4D	PT_J4GESC9A	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_3A3E8GK7	PT_ZGBBCPCP	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_3CE6YBKV	PT_GCXNHZ24	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_3CW6E0W8	PT_GKPGR452	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_3DE052QS	PT_JXSTA5HB	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_3EB4Y5FA	PT_4P5Y70YW	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_3FMM6P58	PT_T6VPPYVY	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_3H1CMP5W	PT_EJ8TKG2Z	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_3HBCBH9P	PT_4ZSR5DY8	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_3HBKWQAB	PT_WN1B80HN	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_3JNJA91B	PT_QX3ZH4NZ	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_3KHY7S7N	PT_GGZVT7NJ	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_3MP03QK2	PT_VT6QDTP4	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_3NR4RZWA	PT_01SH4F1X	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_3QYMT8HE	PT_AEWCDSC4	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_3QYNX3V4	PT_Z31BW9E5	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_3RNPMRT5	PT_GAKHC0Y2	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_3RWMC6WD	PT_TP6GS00H	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_3S0K08MC	PT_EYQS4J99	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_3SS0GYDQ	PT_1K7R8GB1	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_3T0ACGNS	PT_GHTSGFCT	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_3THDMYQP	PT_BHJT2M99	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_3VCMT5YH	PT_BPV7SF10	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_3VQFEN39	PT_XRQHMBHB	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_3X0C3B98	PT_VY5A2ECP	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_3X60PBC1	PT_AXMVG8QE	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_3XDN7XT2	PT_C9AY9KQF	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_3XW9SPME	PT_XWFW59VV	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_3XYRBCH7	PT_YJVYZM0H	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_3YJB85S7	PT_G65ZS4RM	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_3ZGAK2TC	PT_DJ39ZXZX	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_40VWRF7M	PT_8HBWG092	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_41C7HP6N	PT_NFCRT9D3	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_41NJB2WJ	PT_962TCBVR	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_41PQRD6K	PT_KVMF5TFW	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_41Q1D6PV	PT_SABX4PZ2	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_41T0ENK2	PT_WXP9ZWJ0	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_42RM9E3E	PT_5XV23PWB	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_42VATCMK	PT_V9ZD1PGJ	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_43S4ZB8M	PT_1DY6G8CB	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_46RNYY75	PT_V41TGECC	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_473TYSNE	PT_CCG84G7M	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_474T9KBS	PT_XTVQB9S4	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_47YCTZ24	PT_ZZRBX5JT	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_4882NV0Q	PT_9685DQ65	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_4902SNNH	PT_9PDE9KSB	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_49CCRRXX	PT_BK06Z2Q1	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_4A1SN8MC	PT_E6PKG16J	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_4A29MG9R	PT_GS68Z9B6	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_4A55PHAE	PT_T1Q4HQYE	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_4BXXQCSX	PT_333GHVG7	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_4C0CKSW5	PT_XC15JMBJ	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_4C0GGV4E	PT_9BZETM0M	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_4CADZHM6	PT_QVWCRKZM	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_4CGJYHHN	PT_KM0RP0DF	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_4CTMDJ6X	PT_VBJ02EY1	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_4EWR819M	PT_JGTXEKNV	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_4EY5V954	PT_CJ3ECVWX	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_4F99M1QC	PT_D6AJHDST	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_4FW94SKB	PT_64JHC2BH	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_4H49GA1F	PT_S9YT3GSS	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_4JN5WWX9	PT_0D0YGGBW	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_4M36DXCV	PT_JYZQ2J21	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_4M3GVE64	PT_ZT8CPFGE	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_4MKC992W	PT_AW99VNWM	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_4PCDR2HC	PT_KSEKTZCT	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_4QABSGSJ	PT_WJY6K9H9	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_4QRKHCEA	PT_W95TYXPM	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_4RSK3QT9	PT_NME1D79F	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_4WW9KMJ2	PT_1FP0ZWQB	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_4X56Z9YJ	PT_WF4Q4SF2	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_4XK24YWX	PT_6QXP9GQT	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_4XX4YX6D	PT_G9XKWA3N	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_4YS8T6J9	PT_BC0B16HC	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_4ZTSJ7GD	PT_V12EAF2V	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_524FBX8Q	PT_NME1D79F	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_525F961Y	PT_197JDVDB	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_53QYW5ZT	PT_8SRYHAAW	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_54E2NYWM	PT_TTQ3KXDH	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_551ZQZN4	PT_WEY5N1C5	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_557R1AGJ	PT_SZHQTDKK	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_565NXM7G	PT_N4563ERM	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_58YMP2KN	PT_01SH4F1X	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_5A9HAW3H	PT_HV6C0T34	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_5BJGH6HC	PT_PAPEQ0T0	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_5D3WB371	PT_DDMD7JFV	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_5DAD9R8K	PT_1H2REHT2	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_5DMGK9N3	PT_Y7HKMCN0	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_5G9R3W7D	PT_EHXD392P	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_5GSFVQ98	PT_ZH3SBJPZ	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_5JA6Z5PJ	PT_44FPNNS3	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_5K4ZBESS	PT_KZ6ATQV2	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_5KZVQFJ7	PT_VW2PNHFD	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_5MVW2ZCC	PT_82MX6J77	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_5NGHMKC9	PT_8FP2770K	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_5NPSXM2M	PT_PXQN10A8	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_5PEZXA2D	PT_CNCJZ4JD	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_5PY7T16M	PT_FC0EF5ZT	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_5Q7FJSTX	PT_PYEA9WXV	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_5RK4RKXD	PT_GWX2XSM0	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_5TFK442P	PT_767CKM83	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_5TRW664P	PT_1N6ATKJS	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_5TZ77K7G	PT_ZR8MQRVG	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_5VHHVY4J	PT_0NF0FA68	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_5VQGQDD8	PT_S1CYDVZW	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_5VZZE003	PT_67HW00BS	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_5W49P11G	PT_64C7QNBP	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_5W71ERWP	PT_G5MWV2WW	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_5X44RHQS	PT_59FJRPVX	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_5XZ990JG	PT_WWR7NB5Q	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_5Y5KMKCJ	PT_23NZGSRJ	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_5Y90194J	PT_9RACP1ZZ	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_5YN3WK5H	PT_X7GTQR9N	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_5ZHS4RR4	PT_NGS10JPC	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_60Q1NK7T	PT_JY06MJGW	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_614SHB8R	PT_AZAJRK9Z	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_61M6HSRE	PT_X82W2SGQ	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_63ZNGX1J	PT_BM2HARTG	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_64YKSKVF	PT_R86EY5TZ	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_6613MXGQ	PT_5S0XH1B0	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_663DHBTW	PT_59FJRPVX	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_66G5NWZ7	PT_WPQF0B3M	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_66TDG10F	PT_1JP2ANQK	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_68DEBNDG	PT_3JNXBSHR	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_6ARFP61F	PT_SYSCTVT8	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_6B26FVXC	PT_JY06MJGW	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_6B5QA2AK	PT_C41JYFF4	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_6CKTRR1X	PT_ZGJTEMMT	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_6D6GFGHQ	PT_32CD03EE	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_6DJP343F	PT_83F2MT1S	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_6DKA9M3K	PT_DZH5NZXG	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_6ERCW6P5	PT_AH6VGDWV	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_6EZMCP04	PT_V12EAF2V	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_6FJ2HHEE	PT_WJY6K9H9	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_6HDG2GR2	PT_RDWE18AC	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_6HQ3FNBX	PT_0J07HTRF	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_6J9HGSSB	PT_K1YK24PP	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_6N0SQ4KA	PT_AZNBS4EK	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_6N1WX5S7	PT_R3MXG7SY	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_6NC0C4M4	PT_4Y6DS6E7	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_6NE6CHCF	PT_YVY56QHA	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_6PZZJPXJ	PT_PF04R0BH	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_6QTM8577	PT_08M919BH	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_6R551QPW	PT_2YT37G8P	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_6R82ZY4Q	PT_NC9F8AB7	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_6TJFW960	PT_04V47WFC	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_6TR1TNS7	PT_6QPZ4NP2	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_6VG0F0XE	PT_QRWAYJBN	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_6W5NPPK8	PT_MVSWHXSR	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_6WEX9QB3	PT_EVJS8VYH	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_71M3ZGM6	PT_ZZRBX5JT	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_71SFYT8Z	PT_Q576ZJH5	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_73JZWD6C	PT_D5KKHPAE	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_73MG25Q3	PT_WJY6K9H9	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_7576V83X	PT_ZZRBX5JT	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_75BBX7JP	PT_HT73W2JA	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_76PS0HZG	PT_3A4ZR5FY	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_76WB4ZWZ	PT_Q8QBKBTX	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_78NX7K5D	PT_S00ZN7V3	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_790WPA1C	PT_DVBVMBRP	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_7BPH8CEB	PT_K28M7003	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_7D14RYWW	PT_F4DBSRRC	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_7E1MJHK8	PT_KZ6ATQV2	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_7E791WM8	PT_0ER3Y4Z3	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_7E838QJP	PT_BX4BBRRM	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_7EH7GF6S	PT_7JZ1W69S	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_7F9538E7	PT_42KS3NMS	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_7FTE5B5N	PT_5DWPXQ3F	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_7GRF8GMW	PT_44FPNNS3	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_7K0S0P7N	PT_41WETNRC	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_7KR13R3P	PT_V1HNAC2Q	Targeted Sequencing	Tumor	NA	PBTA	PNOC
+BS_7NCP9X8X	PT_SY00NFNF	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_7NDCEZ0C	PT_Z9BN2V4W	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_7NHDQH68	PT_3SSDXJFC	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_7PF27EEG	PT_T95TBJEW	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_7QRNCF3M	PT_D5C09HMR	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_7S75DDS5	PT_X9HAT268	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_7TJ8222T	PT_PXQN10A8	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_7TMW58WR	PT_E8XM8JFZ	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_7TWH3XMA	PT_5W9NYEN4	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_7VDQK3K5	PT_48WWMAAG	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_7VN1N26Y	PT_GKN1EAW9	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_7WTRP8V3	PT_HEVH2ZQ1	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_7WYZKSAS	PT_AQ40XY04	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_82E3E49E	PT_YQJN9T4G	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_83WQK53W	PT_P571HTNK	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_848SAXQW	PT_HE8FBFNA	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_84PHE4JV	PT_Y7VBQFRC	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_85BXRPAB	PT_QEP13FH4	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_85EWSYGV	PT_DBKC0M6Z	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_86SKTG9Y	PT_N17MK63X	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_87HS6R4E	PT_XVB5Z3FC	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_87NNX24A	PT_ZX2SJMFJ	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_88GET7GV	PT_2ZTSD2GF	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_88V70PJ2	PT_2VSDT9CK	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_89C07SJ2	PT_27YHK492	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_89ERJYT3	PT_Z52Y8097	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_8AKQ9XZH	PT_7DVYFX8F	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_8AP8XV05	PT_2GTHCPXB	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_8D14ACZ2	PT_AKN1JS6W	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_8F3BVKEQ	PT_VXZJDVCQ	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_8FHRXF5Z	PT_EV33K8AN	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_8G87RFQE	PT_8SDJXNFR	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_8HGSXXK9	PT_CWXSP19D	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_8HHP57Q0	PT_67R1AF5R	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_8JBAJFB4	PT_HDPAZPNA	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_8JHNJ7P9	PT_ZEQ3NS7K	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_8KEV8HDE	PT_2HA8XN0T	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_8KGBM5EC	PT_ZS2WCK6W	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_8MDN8KCP	PT_8FBR94AD	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_8MZVD1AG	PT_M3KVTTX2	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_8NEJP1Y3	PT_1DE7WVW3	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_8PKNSM80	PT_NYBH025T	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_8QR5CHV7	PT_3AR6AW9N	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_8QS7G327	PT_FDQHEKJB	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_8RWG2640	PT_82MX6J77	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_8T33CVMZ	PT_ZQE1ZSB9	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_8TRY74ED	PT_99R55MP0	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_8WGYZCCX	PT_6Q2KVATC	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_8WKDAXEF	PT_93X64HCA	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_8WWATME2	PT_WG2Z95B5	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_8XPJA0PY	PT_SPFM48EJ	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_8Z7MRJAW	PT_D5W98C9T	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_8ZVNFTXD	PT_A3N82JTH	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_902WNHT2	PT_PMEXVDFJ	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_90NXV63H	PT_CPYZVCN8	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_91NSXESW	PT_6H0WGQ6E	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_91V7FC29	PT_T2QGGYXC	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_92KE2TZT	PT_6E8JYRXM	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_92Q7SB0C	PT_T58EGJRX	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_92WQ54NE	PT_D9CXDEH8	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_93PB8G76	PT_04V47WFC	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_93ZSCBD1	PT_9MCA9HKD	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_95AXJ1YP	PT_ACB7ST1F	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_981ME2R1	PT_HXF3X28C	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_99SZG5H0	PT_FV2TNKY5	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_9AS384N9	PT_ZT8CPFGE	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_9BS7N3YD	PT_9BZETM0M	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_9CV76DXE	PT_26V72ZXB	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_9E3E34A4	PT_EK4VZ6AY	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_9EAMV73M	PT_8ZDR3H4J	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_9EFHG5PZ	PT_WKGQZNFV	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_9GRNY82E	PT_QN2XN0H6	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_9HDY5EF0	PT_N8W26H19	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_9HEF3KE9	PT_FH0TJ5P2	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_9K560B41	PT_5DWPXQ3F	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_9K8PGQET	PT_KKE7HAEH	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_9KKCWQGX	PT_MFNW2QEB	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_9MPFGWJV	PT_6DZB4WYH	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_9N1MJ2DW	PT_AXMVG8QE	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_9N1V6VN2	PT_VKR1MT9D	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_9N3DMZKB	PT_VTG1S395	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_9NETJ5FK	PT_VJXDBEKN	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_9P08S0VV	PT_EN67STXE	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_9PEXXJMK	PT_HCD9DP9H	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_9Q8M3B20	PT_M1PAR2KC	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_9QJE5XMG	PT_773ZPTEB	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_9S10XFGA	PT_W9ZYNS8Y	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_9W5Z20J3	PT_3A4ZR5FY	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_9X5AABEM	PT_NWFDJQVK	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_9XKTEW1Y	PT_242A6C4M	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_9Z7S15VB	PT_1RP7V36W	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_9ZJB6NKX	PT_B4NYKS5V	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_A0N4WJB6	PT_S8FRH9FA	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_A0R18CS1	PT_S0GT3XD3	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_A304AZW7	PT_1P436YMM	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_A44V6VSK	PT_XK7P4PAC	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_A4Z0ADK2	PT_3X871YSB	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_A6E869SH	PT_017WC8PS	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_A86723CK	PT_36RMVR05	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_ACAT7V1P	PT_V1TH0XSK	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_ADMV7AV5	PT_DZ0EF6T4	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_AEPFMP61	PT_XZGWKXC5	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_AEQWS56Y	PT_4DZ9B62P	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_AFG2EN7D	PT_W6BNECSP	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_AGRX3DSA	PT_JXGMAHHN	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_AHWW9HCT	PT_G4HD4QTK	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_AJWRJG64	PT_WVPM84TF	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_AK9X52AY	PT_V4NJP4PW	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_AKS869FD	PT_H9QTD79G	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_AM3NM05Y	PT_HV10JGD2	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_AM6XSB6V	PT_5YK63VX9	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_ANRGV1D3	PT_04V47WFC	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_ANSVC5T8	PT_EQX0VT4F	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_APKVNXJC	PT_GS68Z9B6	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_AQ0J7VRD	PT_B8MQ72RJ	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_AQJY11H2	PT_C9AY9KQF	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_AS9XV7XG	PT_D6AJHDST	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_ASEFBGZ1	PT_B8TQ192C	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_AT709G19	PT_SNJ1YR1R	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_ATV0GBCH	PT_Q67XP004	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_AV72WZJH	PT_HKA4TX9W	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_AW59EVGQ	PT_94BFYTVZ	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_AWJYECT8	PT_YVY56QHA	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_AWYGHXYR	PT_39V0DG4H	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_AY532VYT	PT_HBNYKPM1	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_AYDXB2NA	PT_7H3HK9WJ	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_AZ7C646B	PT_AWY62V1T	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_AZJ4ED6K	PT_G6FP5J9Y	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_B05V3JN7	PT_SD4RJ57T	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_B1BSCY3G	PT_MBM8765W	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_B1TWDV2N	PT_Q4GD8TFQ	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_B1Y3T2TS	PT_PZAXT2BJ	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_B64J2XCQ	PT_B1J3PZXF	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_B6ZYES58	PT_GTQN90DF	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_B78E81YZ	PT_FSR10RSN	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_B7AXVY9S	PT_0BSG3R3N	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_B90015XS	PT_3QPZQXGZ	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_B97EM78B	PT_8GN3QXAG	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_BAD2CHGE	PT_97DBD8YS	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_BAGS4H5P	PT_EVQZ62SE	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_BAVHT9C7	PT_8EX2R1RB	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_BBKMSWX1	PT_2N8H5ZH0	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_BBKQVYTE	PT_CYVVA9AB	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_BCWFRX8D	PT_EGGE4SGY	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_BD8RSRW9	PT_YDFPMXAR	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_BFXA99CS	PT_P8SRH6R7	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_BGM6XN3S	PT_J8C3VPNF	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_BGMFE63Q	PT_6H0WGQ6E	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_BHEH4VK8	PT_TVTG8E8N	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_BJ6GHH0W	PT_4WX3MW90	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_BJRSFPSG	PT_TP6GS00H	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_BJW6371E	PT_HY664Q1B	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_BM4AWHQ2	PT_XD66MEPC	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_BNK71154	PT_7TD59X9Q	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_BQK1JF37	PT_FN57KS79	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_BQP85RPA	PT_7F4TBYYQ	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_BSVHTYJY	PT_RVRAG1ED	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_BV0WJ83P	PT_QD35M3XB	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_BVS8J5TA	PT_EHXD392P	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_BW0E1FW8	PT_19GCSK2S	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_BW70YHPR	PT_65H9H75F	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_BXMNQQF7	PT_G16J1RA8	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_BXVK2QW0	PT_S0MNB0AD	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_BYNSJV50	PT_M1PAR2KC	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_BYXPP48M	PT_335D5F73	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_BZXFZKPE	PT_M7B5AK7P	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_C04GDZD9	PT_G6FP5J9Y	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_C2NP5VC1	PT_FMS4AXKD	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_C33FVEMC	PT_WFQNVJ4Z	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_C3NW0KFE	PT_DBNV494P	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_C472KBRC	PT_2189ZWKX	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_C4MPKK2H	PT_H6MHKR2J	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_C6346GQH	PT_AZAJRK9Z	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_C6P7FYM9	PT_AW99VNWM	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_C7NABWVW	PT_JJKK6YFQ	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_C8CT6EXQ	PT_GHNF574X	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_C8VFXBWH	PT_HMZS0FHM	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_C9HRZ7MC	PT_EK4VZ6AY	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_CA3QVWME	PT_APCZ05PP	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_CA670CZB	PT_HJMP6PH2	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_CASVG3A2	PT_XA8ASFJK	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_CBG2W8NM	PT_D5C09HMR	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_CC4T81DD	PT_7E4Z3HME	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_CD4E3WMS	PT_BDZ9D5AH	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_CE0QDFMF	PT_Y0XPQ1SZ	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_CEEHD1BQ	PT_6RX3FNT4	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_CEGTQZTY	PT_27W8WJVR	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_CEW05QGD	PT_FVHNJ901	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_CGHZD6VP	PT_B4NYKS5V	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_CJ4T5HFT	PT_TP6GS00H	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_CJGYWH74	PT_NZNS6DFG	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_CJTW4TTJ	PT_6Q2KVATC	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_CJZXDF4Z	PT_4TFTQXJ8	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_CK7YAZC0	PT_QN2XN0H6	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_CM2MDESG	PT_CXHQV5YC	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_CMRZA1EW	PT_GHNF574X	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_CNBP5W3S	PT_65B5CGQG	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_CPABRKN2	PT_NZNS6DFG	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_CT6SWVVA	PT_WF4Q4SF2	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_CTJFHT0J	PT_MFRBR09K	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_CVCR0QTK	PT_FKTKKTMM	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_CW567XAP	PT_WFQNVJ4Z	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_CWJF9PDC	PT_EQ0BRG88	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_CX0Y08K2	PT_BAH54SVM	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_D0QNVE94	PT_ZX5RFT4S	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_D0T0JZD2	PT_5YK63VX9	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_D1SEBRD9	PT_GJGB2TCX	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_D311D34X	PT_DMHFS0HX	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_D76NYH8H	PT_56SWR1FM	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_D7Y5CM96	PT_P1F0AHMT	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_D8AE7DC2	PT_HY4QQHN4	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_D96V0JH4	PT_Z4BF2NSB	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_D96WXWH9	PT_VTG1S395	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_D9JNS2E3	PT_D3KVBV7D	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_DB658ARW	PT_SS62DEH5	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_DC3HR1QT	PT_06KKN5MF	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_DDM623X8	PT_F0N89D15	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_DE3B5AWG	PT_0H8VY9HP	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_DG0N7EEY	PT_SA4RZST0	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_DHYTGNET	PT_GRQ6CHFK	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_DJ05Y3P6	PT_870BRQ8M	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_DK2TDJYC	PT_G1EVC9DA	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_DK5Y0J72	PT_EN4G7A9Z	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_DKA0JVE5	PT_4JRBFE1N	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_DMGJ2T0G	PT_6SC3MY4H	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_DN6PQZ6H	PT_B8MQ72RJ	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_DNASX49R	PT_2NH8AXVB	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_DPNDFWYX	PT_G9XKWA3N	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_DPW5XME3	PT_JNEV57VK	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_DSAGRKDR	PT_JDS5171S	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_DVPGAFPS	PT_PNSS3V4S	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_DW8DBD9X	PT_8SRYHAAW	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_DX353NJ0	PT_6F0R9T61	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_DX959JE1	PT_YSWDNCVX	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_DYGKM8DY	PT_D4PT2V4V	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_DYJ15YDP	PT_R3MXG7SY	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_DZEX0DD0	PT_XXZHRPNM	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_E0D3S20V	PT_HBNYKPM1	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_E14EWFAJ	PT_D9CXDEH8	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_E2849BJR	PT_5R8KC1A1	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_E2VFCQF7	PT_EN4G7A9Z	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_E3924DKP	PT_KBBR6MNP	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_E4B9N4K8	PT_Z5510QJR	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_E6RGTGE7	PT_X0HF87KC	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_E6V9F7GA	PT_CR2ADBZE	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_E6XR77FS	PT_KSEKTZCT	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_E7K6ZHCY	PT_17H2AASA	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_E80PWNYD	PT_G16J1RA8	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_E87XNSE5	PT_JGDY0YAC	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_E8EFACMN	PT_XBSCF601	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_E9CF9YSP	PT_PPPQFTDV	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_E9FGP6JM	PT_CDC4A70C	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_EAP8YZK3	PT_4P5Y70YW	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_EBPF8GTD	PT_PE0SAKT4	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_ECWDN0AS	PT_K28M7003	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_ECYZV3SV	PT_J8C3VPNF	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_EDQRDQJT	PT_HB0C0FWQ	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_EDSPP3XC	PT_BAH54SVM	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_EFJ7JWGY	PT_TEBD1SES	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_EFZKGQ8V	PT_C37ATQ8H	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_EGWF2H4X	PT_HMY997GX	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_EJM7GD08	PT_PY4QFHHV	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_EKY6EYY6	PT_SRZ6S76Y	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_EM3N5EPR	PT_JGHYFZ35	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_ENEKEXR1	PT_66MXQQJG	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_ENJZQ5F6	PT_NHJWA8XZ	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_ENP5SS80	PT_0NMQYN1W	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_EP46NMWH	PT_CWXSP19D	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_EQ218WS6	PT_D6W7HYAS	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_ERQEFR9J	PT_32H0CD1P	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_ES1R3BYE	PT_B8J44J08	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_ESRNDFYA	PT_E8XM8JFZ	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_EV2TNYDQ	PT_Q0N3AG4D	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_EVCEEA3J	PT_ZMV2RMK3	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_EW9QPBWT	PT_6EH4EZBH	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_EXZ4ZMMH	PT_4J766Q6K	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_EZTYHBEW	PT_CPZ0A4WC	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_F01Y8VYV	PT_MGZXMQD8	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_F3811J1J	PT_2E552BAR	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_F46Z4Q50	PT_GXKSGA3Y	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_F5Y3JWJ7	PT_5KP2E0DS	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_F6EM5AA2	PT_448FAWFM	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_F7QTPCTC	PT_EQ5C5TEA	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_F92E1CKT	PT_75HRTX4S	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_F95H15HC	PT_VZ32W7M8	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_F99NM4BF	PT_64JHC2BH	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_FADCN5S8	PT_R50DPWF5	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_FCRHWY3P	PT_EGGE4SGY	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_FCT5A36Z	PT_R50DPWF5	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_FFS3Z67G	PT_A0V7V4N0	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_FFZGMSMQ	PT_QBAA2E23	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_FG5EW50D	PT_MFRBR09K	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_FGW8SD9T	PT_91PDAFH0	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_FHR7ZFY3	PT_YDX86YCT	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_FK8T7PV8	PT_SYSCTVT8	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_FKJB6XAY	PT_28TM5WBD	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_FKVCJA09	PT_2ECVKTTQ	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_FNTFT0X8	PT_2HA8XN0T	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_FPCN2HC8	PT_MXASQ2GW	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_FPK69QN9	PT_DBPKVB5P	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_FPS9WN53	PT_DDMD7JFV	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_FQ28Q58A	PT_3FBE56XT	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_FQAYSED4	PT_SCZYPN5C	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_FQB6HSBQ	PT_9RACP1ZZ	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_FRQYQA4Q	PT_P4NBN7KG	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_FRWB8E4P	PT_BZCJMEX8	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_FT7Y6JV6	PT_CTC9ZDNY	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_FVE1G7YB	PT_5HSJZPJ3	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_FWGN79WB	PT_1JP2ANQK	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_FWP19HZG	PT_C73C5BBZ	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_FWPAXPJM	PT_B8TQ192C	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_FWVSVP0T	PT_YND59052	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_FXN93PD2	PT_4JRBFE1N	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_FXP5373Q	PT_DJ39ZXZX	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_FXREY76F	PT_VTK4R2BC	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_FYQBWN2W	PT_BBKWAVZX	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_FZJB74XA	PT_1DE7WVW3	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_FZJYF57K	PT_84WA83VT	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_G1WKH7F8	PT_Z1JD96RW	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_G3N1PZCT	PT_5V2GEART	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_G4VAG1SX	PT_GR02DP0Q	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_G5MQ7C03	PT_ZKGZPH3J	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_G6W2T7CV	PT_M0A3C69H	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_G7C88C1T	PT_ZEQ3NS7K	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_G7MH3910	PT_GS68Z9B6	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_G8SW88C8	PT_17H2AASA	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_G9189QJR	PT_RDV04WME	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_G96H8DZ3	PT_RC1THQGJ	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_GA5SZKDK	PT_FVHNJ901	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_GA87ZNQ0	PT_06KKN5MF	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_GBBKANN2	PT_V5DQJ4D4	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_GBCW6RC4	PT_RWZMQ4KH	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_GDG8QFZE	PT_PX27JCMS	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_GDXG1JHH	PT_F27Y48H0	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_GE5Y7FW7	PT_0AVBHZ3K	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_GES5HGN3	PT_RGD1YNMS	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_GFD2W59G	PT_Y7HKMCN0	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_GFGFVK6Y	PT_AXMVG8QE	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_GJ6Y8055	PT_5WGFT98H	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_GJEBYP1N	PT_8127P12D	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_GJGG6T3D	PT_NCF47KJM	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_GJQBD0NY	PT_W9ZYNS8Y	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_GM6HZ8F2	PT_DDQCAZJG	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_GN7RYJB8	PT_G65ZS4RM	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_GP8GGTDV	PT_5QZHEMD6	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_GPR8ZV36	PT_0Q13NSP5	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_GQN8GB9K	PT_0W8VDFGD	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_GS6P77Y7	PT_KJ4PGWSS	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_GSRDGK5W	PT_GAKHC0Y2	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_GVZPVW85	PT_QKXDPDTZ	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_GW0J1049	PT_5R8KC1A1	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_GWT6ZHPK	PT_N4563ERM	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_GYG9YRZ0	PT_E6BGSP51	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_GZJADN7T	PT_KMXP184J	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_H08N0JGG	PT_FFCD5XD7	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_H21YQR4B	PT_GMQ1TQAF	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_H25DQMAW	PT_0BSG3R3N	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_H2JBAZNV	PT_A3N82JTH	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_H2KQ9N7E	PT_VBJ02EY1	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_H4CQWSWE	PT_7T2HQNR7	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_H4P8P54E	PT_X7GTQR9N	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_H7AWWS55	PT_BABHMV9E	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_H7E7G24R	PT_8ET4G9QN	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_H7QPBDS9	PT_6WZ8RVRQ	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_H7S4N6QN	PT_9DN55H64	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_H80M4MJA	PT_M1X9HETP	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_H8FFJT49	PT_1F67VQ9M	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_HBG9C3PY	PT_0WTX4CBR	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_HBPS5E2A	PT_PZAXT2BJ	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_HC74K582	PT_A0V7V4N0	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_HDDK62FX	PT_T4VN7ZRB	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_HESTWHEA	PT_XGAGKG7T	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_HHE1TMSW	PT_VW2PNHFD	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_HJ25AR0W	PT_6RX3FNT4	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_HJ6VZZ6H	PT_12F67WNN	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_HJR2QNGS	PT_JXGMAHHN	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_HKK76Z6J	PT_QVCXSYEJ	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_HKQ7XV30	PT_W2K9HSDH	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_HKZRRFR9	PT_BCN28SW9	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_HNGGB6JX	PT_7JVFXTXN	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_HPB9YY8G	PT_XK7P4PAC	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_HPNT6X53	PT_1VCHZ5P4	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_HQ7C5E3D	PT_KYZB57ED	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_HRAPJC76	PT_MSWWCWZP	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_HS6CS68B	PT_G24FN04H	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_HV87NW1Z	PT_41WETNRC	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_HWCMYANE	PT_TN2KF4SA	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_HWQSP79N	PT_Z52Y8097	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_HWT4F4Z1	PT_WPM8Y4QX	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_HX7P9SJ5	PT_ZABG0DZ2	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_HYK03K2A	PT_82MX6J77	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_J03TR6FY	PT_GH4R9CKM	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_J07WEFVC	PT_E6PKG16J	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_J187MVMG	PT_5VQE208D	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_J1Y56KM8	PT_0324HWD5	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_J276DA87	PT_D4JJMH7V	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_J2G30JNW	PT_548918FZ	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_J5QVVEK6	PT_5FPQXNAM	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_J7160EQ5	PT_1TQA3ZS2	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_J7AE52X1	PT_N8VZWF99	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_J7M0GMKH	PT_GD2XQW0A	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_J83AMQW1	PT_MDWPRDBT	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_J8CDEQ26	PT_SRYX7094	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_J9EM3Y93	PT_76EDFWWS	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_JA92F5YT	PT_ATE3YRH5	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_JAM5Q7Y8	PT_59FJRPVX	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_JAX6SZY3	PT_BC6JG69J	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_JBWZ6P4C	PT_EQ5C5TEA	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_JCPTM7KZ	PT_4E9H2BG6	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_JD5CV0ZY	PT_FXD4BKRF	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_JDZD619N	PT_EQ0BRG88	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_JE0K8286	PT_GCXNHZ24	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_JEE020F8	PT_RC1THQGJ	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_JEJB3AQZ	PT_DF8P04Y1	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_JERG88MQ	PT_TTQ3KXDH	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_JFKESZ0A	PT_67JEDH01	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_JGBJTPDA	PT_2WSNYKAC	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_JHD2EC5T	PT_7TEHW6VQ	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_JJ317NK5	PT_122C6GBA	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_JJM4V0C5	PT_ZMHB5SVQ	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_JJW31DYN	PT_6D6DQ610	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_JK0C3366	PT_XA98HG1C	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_JKGT66BP	PT_JDAGM28V	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_JKZMKCMB	PT_333GHVG7	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_JPCC1B0Q	PT_7PWX8MC2	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_JPVWK5X3	PT_MQHST8YC	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_JQ6BNEWY	PT_82MX6J77	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_JQB590V4	PT_NQX618CD	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_JR0BT8A5	PT_8NRH7W3N	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_JRA090H1	PT_ME0JMDEB	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_JRAF42SQ	PT_HXV713W6	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_JRB59NJ9	PT_ZMKMKCFQ	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_JRDC52R1	PT_FV2TNKY5	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_JRP74F84	PT_VTK4R2BC	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_JRS05CGY	PT_KYZB57ED	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_JRVJ99K9	PT_75HRTX4S	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_JRY5R8VB	PT_19GCSK2S	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_JSE08750	PT_6Y4TE8Z4	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_JTR1ARNW	PT_AEWCDSC4	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_JV0VW2GK	PT_BPV7SF10	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_JVM99RZA	PT_WXP9ZWJ0	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_JWQ5R1YF	PT_88AT07F1	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_JXDSMPV3	PT_FFCD5XD7	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_JY5B7CXZ	PT_76EDFWWS	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_JZPMQKKS	PT_CTC9ZDNY	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_K06DNY81	PT_NFCRT9D3	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_K0R697GP	PT_GK4GVW7A	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_K113F90F	PT_BVA0H9T9	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_K1R6MJPB	PT_GDZXK2AG	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_K236CQ11	PT_GCKT4FJX	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_K36TV7AZ	PT_6F0R9T61	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_K3A257ZF	PT_GPCYHVMG	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_K3HXKSVA	PT_6EH4EZBH	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_K4M88G0Y	PT_EN4G7A9Z	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_K59BPPX3	PT_V92V7WHQ	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_K5V7Z76Z	PT_S0MNB0AD	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_K62F9BCS	PT_XF1BVHZ9	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_K7HBDY7X	PT_11DZQ3HH	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_K815X0M8	PT_QJ2WY4DY	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_K8A5BWSX	PT_1VCHZ5P4	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_K8T7J2JC	PT_PMDHR92B	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_K9C434A6	PT_EP0SR2YB	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_K9KJXKEE	PT_K7NAC0JG	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_KADGB2GY	PT_YDFPMXAR	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_KAFZ6X4K	PT_9CCEQ57K	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_KATEB4XD	PT_9BX51ECP	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_KB08774J	PT_QH9H491G	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_KBBEP6GP	PT_E99F32RF	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_KBEWFFRG	PT_XC15JMBJ	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_KBJCEDBQ	PT_R4YXMY0S	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_KC1VE0B7	PT_97VXEK6Y	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_KDZQH1X9	PT_P69FZ5A6	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_KEYJTDM1	PT_TRZ1N1HQ	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_KF7X1WDR	PT_WWRB8KDQ	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_KG54BRRN	PT_NAYJ2G2E	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_KJ75106P	PT_0QQ3S7RJ	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_KJDP8WZC	PT_WQ2EJVF5	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_KJZ590EJ	PT_1RYJXGCY	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_KN6D1XV7	PT_HVXYKN8E	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_KNWVWP0D	PT_RAWTAK5M	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_KNX0M54V	PT_ER9J5A9E	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_KPBM3JDC	PT_Z4BF2NSB	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_KQM96PHV	PT_4M81AYHH	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_KQW02E55	PT_767CKM83	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_KS2HY842	PT_14Z5353Q	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_KS8V7N4V	PT_Y8GBEEJZ	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_KT3X5H1W	PT_VCD0W8HG	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_KV1MZWSR	PT_VXZJDVCQ	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_KW22DGF4	PT_X4PV4FBS	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_KWPH2QPC	PT_PZNX0ZVQ	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_KWXJ584D	PT_9MT2G8NE	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_KXT2JPE2	PT_R86EY5TZ	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_KY0N6ZCY	PT_TE4DP9BW	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_KY1CYFFK	PT_ER9J5A9E	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_KY22QHV4	PT_8HBWG092	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_KYFP9DYB	PT_XWFW59VV	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_KZ615HBJ	PT_8EX2R1RB	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_KZDSC91R	PT_J5510ETN	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_M1XR5A0B	PT_83F2MT1S	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_M3KA4SSE	PT_A0STSHYB	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_M5PXTPWP	PT_E7VA6E07	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_M626X1AR	PT_ZX2SJMFJ	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_M6CR0T96	PT_4ADZ9F53	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_M6DSW0H0	PT_QEP13FH4	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_M6RA0XGK	PT_3X871YSB	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_M6YM1JYX	PT_ACB7ST1F	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_M8PE6VH0	PT_DF8P04Y1	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_M95G5K8A	PT_C1C1F8RC	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_MBPV04D6	PT_4NVTPQ65	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_MC8QBK61	PT_VZ32W7M8	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_MCB9QYD6	PT_1YCS5K9Q	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_MEG9FT17	PT_CHHBDNNJ	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_MF0AZF2A	PT_EN4G7A9Z	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_MF1YWFMX	PT_CWXSP19D	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_MF2NVCZZ	PT_VAHFRMG5	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_MFDVC1P5	PT_S1CYDVZW	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_MG7N6DB7	PT_8CX1AT08	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_MHGS0DQG	PT_AH6VGDWV	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_MJ9103TN	PT_22B55WYR	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_MJR80B4M	PT_5HSJZPJ3	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_MJS7XYJP	PT_S93A5H7T	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_MK7T7TV5	PT_714QF82Q	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_MMCQQX19	PT_7K321REE	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_MMD4NTS5	PT_S93A5H7T	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_MMFXD8Y5	PT_NWC0P29C	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_MMG1YNWH	PT_SKXVTDKK	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_MQX5HR9K	PT_6FYZ0GSV	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_MS9XKGGN	PT_A8YMD5T6	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_MSHJ4ZC3	PT_DJBQ17XR	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_MX6A841K	PT_AX5NM47X	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_MXQXS2SB	PT_X4PV4FBS	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_MXW6VAMQ	PT_9BZETM0M	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_MY9S5QET	PT_4DZ9B62P	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_N1E2DCBH	PT_3D74J8RZ	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_N86KSYD5	PT_KMT7C0HX	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_N8J405FM	PT_V41TGECC	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_N9AJXBDQ	PT_9JA20YPN	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_N9MHYWDZ	PT_YZD8NRDP	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_N9ZSB4B7	PT_HFQNKP5X	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_NA6G0XWT	PT_9JXFZWCF	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_NA6SPY6X	PT_4TFTQXJ8	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_NBW2EEMA	PT_Q36SCWF3	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_NCJYG4YJ	PT_CHHBDNNJ	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_NE1PVXJD	PT_65H9H75F	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_NE3NREVN	PT_CWXSP19D	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_NF4VA82T	PT_E99F32RF	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_NFFXTCR6	PT_6XT5HH0S	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_NGD6D403	PT_JDAGM28V	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_NJHFT1MQ	PT_KJ8DYES9	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_NJN6TRZD	PT_H7WRRTGQ	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_NJXQHTVV	PT_DSV92628	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_NKKBC9RZ	PT_CWXSP19D	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_NNVEG5GX	PT_9BZETM0M	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_NPPJC2G1	PT_Z1JD96RW	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_NQ41MEBX	PT_QHJSYTWJ	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_NQ97XYXC	PT_5VMBPWYG	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_NS8ZAYFN	PT_D5W98C9T	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_NVB25WVY	PT_827M0E97	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_NW8WV3D1	PT_E6BGSP51	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_NXDCQRZJ	PT_DAKPNP7K	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_NZ3V41PF	PT_3SF3NQ43	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_NZJ76A1G	PT_C1C1F8RC	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_NZRB2V32	PT_82KZB1MR	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_NZX1S9QT	PT_PQNX91R7	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_P0FMD14Y	PT_YDFPMXAR	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_P0R0AKHF	PT_1F67VQ9M	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_P133Z0C2	PT_W6H1Q54P	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_P1HT8NHP	PT_HE8FBFNA	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_P54F85E9	PT_T80DHEVF	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_P56EWRWP	PT_ARBPVCGH	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_P65W011T	PT_8T7FTYV6	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_P6DDTGM9	PT_1GPWWDY5	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_P6WVTBVM	PT_NG0AT7VG	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_P7Z9RE2V	PT_FMS4AXKD	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_P8T4JW93	PT_04V47WFC	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_P9CHXAPR	PT_4TASAQKA	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_PAY25BJS	PT_9CGBDPVV	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_PC8NM4G4	PT_8CX1AT08	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_PDD77KMJ	PT_ZZTQQVCT	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_PF5JDJJV	PT_101VYN5T	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_PFADK7HP	PT_Z9BN2V4W	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_PFVZS287	PT_XPS6EJCM	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_PGNT9HBC	PT_XB59JD00	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_PHVX4NQ6	PT_8DY03F6V	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_PJ95BE63	PT_01SH4F1X	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_PK682VBW	PT_ZBFGMNXT	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_PPC82HCS	PT_33DV5RT4	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_PPG3MHAM	PT_Q576ZJH5	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_PPVW1VVG	PT_P5N77DTV	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_PQAD7B77	PT_5SWFTE95	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_PR6Q0EEQ	PT_54NFS78W	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_PR9JVJSD	PT_ZZRBX5JT	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_PRSB0X9N	PT_S6TMQPG6	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_PTXCTHRM	PT_YJGJS19Q	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_PVV8T13E	PT_MFNW2QEB	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_PWDTGRV4	PT_AAZ38138	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_PWFH1N9W	PT_NS1F6DT8	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_PWG8GF2F	PT_X82W2SGQ	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_PXCVAA4S	PT_0QABV2YR	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_PXES4SXS	PT_91PDAFH0	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_PYR12WA6	PT_BHPBJNCP	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_Q09JJY5Y	PT_ZS2WCK6W	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_Q18M2SR6	PT_KNJDVV4K	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_Q2QPXFFE	PT_67YK2KYD	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_Q2R56X78	PT_E9J8FNW5	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_Q35NMDBH	PT_S4J0JZAA	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_Q3SJSECW	PT_DZ86YXN6	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_Q4HNX65R	PT_PXDBW61W	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_Q5HWV7DN	PT_01SH4F1X	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_Q5QWEKVP	PT_TRZ1N1HQ	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_Q6ZYXAS5	PT_V8PT0YGV	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_Q7362658	PT_VTG1S395	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_Q7N1SPC2	PT_VY5A2ECP	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_Q8ANN2A9	PT_ZABG0DZ2	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_Q8PRWQZQ	PT_C9AY9KQF	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_Q9CRYQSS	PT_97VXEK6Y	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_Q9MMJ9H4	PT_H7X4M9CC	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_QD2AZRR0	PT_W5Z2VB5Z	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_QDMBBV53	PT_Q67XP004	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_QGQ400XX	PT_EYQS4J99	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_QJQX8AJB	PT_1DY6G8CB	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_QK85RWGK	PT_GSS468PJ	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_QK96S7ZD	PT_EQ5C5TEA	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_QMTB62GT	PT_HXV713W6	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_QPEM4R0A	PT_Y572BRC1	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_QQ19J2T7	PT_GWD2Z5AM	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_QSRYX26M	PT_KBBR6MNP	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_QSS96VAM	PT_0324HWD5	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_QV4CMD21	PT_NZNS6DFG	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_QV60J6XZ	PT_FS1GKF9Y	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_QWRKADEJ	PT_3BCCR1WZ	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_QY48KHDX	PT_NAYJ2G2E	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_QZGFP18K	PT_MD79JY4Z	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_QZN5C0DS	PT_P69FZ5A6	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_R0G2S8WH	PT_PTTBTPS6	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_R1YSS0S2	PT_S00ZN7V3	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_R3NQ3P9S	PT_JVCZXNA8	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_R5ENH1BB	PT_PAPEQ0T0	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_R7XS5MN3	PT_M9WKP8RF	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_RAENXFNV	PT_2HWA1TA9	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_RAH3GTCQ	PT_M7B5AK7P	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_RB6E2DP5	PT_XB59JD00	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_RBSQNHXB	PT_QZN7FZER	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_RC33JRWA	PT_NHX9RARA	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_RCT28MT9	PT_S8FRH9FA	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_RD36DJPF	PT_1RP7V36W	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_RE1QHXVD	PT_AX5NM47X	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_RES3E00R	PT_JRA29R0N	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_RHGGT9GR	PT_GWD2Z5AM	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_RHP4DGQH	PT_G5MWV2WW	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_RHPB630Q	PT_H0PXZWJ6	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_RJJVQ53E	PT_1PTGJDXD	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_RJMFFMSK	PT_CDC4A70C	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_RJX52BBE	PT_QH9H491G	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_RK6YX3RE	PT_8AA50C9Y	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_RK9JREE7	PT_FRHVM7G9	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_RKBEHAFD	PT_EVQZ62SE	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_RKKEPMBN	PT_AYV78KT9	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_RMJ30TGM	PT_QZAFH8KX	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_RPKDTJKP	PT_EQX0VT4F	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_RPRNKMCQ	PT_TATAHET9	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_RQ4TNF1G	PT_N17MK63X	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_RQV24SXY	PT_TVB2PAPK	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_RR4N5HYZ	PT_EAG38QHB	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_RR8G904G	PT_ZGBBCPCP	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_RRFV4R8C	PT_GH6SJ3PS	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_RRN8YDWK	PT_0HCQEFYE	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_RSFJ8S66	PT_3D74J8RZ	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_RSQJANXC	PT_MZPW2BAD	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_RTAKYBW5	PT_YD68JETJ	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_RTCK8BGN	PT_4W0BP7F3	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_RX4JBBA3	PT_NBY8PZR9	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_RYKSW03T	PT_1RYJXGCY	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_S0BRSWYT	PT_PTTBTPS6	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_S0GBKFH7	PT_DRRTC594	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_S0X4JYFJ	PT_CCZRN7A3	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_S1BHHF33	PT_FKJCVYJW	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_S21QTJGH	PT_JXGMAHHN	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_S2QQMS5S	PT_98W7YNZ7	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_S2XGY5RN	PT_PAPEQ0T0	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_S50ARG81	PT_DDQCAZJG	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_S5NYQFVS	PT_81D172ZP	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_S5ZN74VN	PT_PF9EC93Q	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_S6PZ8R4A	PT_2CA7Z445	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_S72FEKRK	PT_RDV04WME	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_S8Q50YS3	PT_2AR4JX4X	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_S9D0S598	PT_6N825561	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_SA57VTWJ	PT_Q0M0E142	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_SAEMBCPN	PT_TP6GS00H	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_SCFGSMB2	PT_S9ZZSZHR	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_SCYJA84Z	PT_ME0JMDEB	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_SDE5H3JC	PT_W6H1Q54P	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_SDKP0388	PT_1608FN5A	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_SEB2ENHE	PT_5HNCDHCC	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_SEFYKVEW	PT_XPGJ239Y	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_SF1DFJEQ	PT_AYV78KT9	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_SFA8WXGH	PT_YDX86YCT	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_SHD57D96	PT_P571HTNK	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_SHN87MQW	PT_G24FN04H	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_SJ8KB4Z2	PT_XWVQW6JX	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_SMXXV0F1	PT_1JP2ANQK	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_SMYNJQ6X	PT_G7YHHH4J	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_SN2V78VG	PT_7JVFXTXN	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_SNPDF68H	PT_QMR7WBJY	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_SNYFA134	PT_ZSNKTE47	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_SQ2FFGA1	PT_0NHK26KP	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_SQ44H40F	PT_22B55WYR	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_SQW4VY3F	PT_9Z1C5K9Z	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_SS6Q0QM5	PT_6D6DQ610	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_SS8GCTH3	PT_QC4M7SGJ	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_SS8KGYFF	PT_67JEDH01	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_SSS6G3XG	PT_TVTG8E8N	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_SWV00GV9	PT_66MXQQJG	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_SXR87VVV	PT_TRZ1N1HQ	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_SY60ZGJY	PT_GD0TGXM3	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_SYQ1GRJA	PT_PSJV28KG	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_SZQCN11K	PT_QT9PS43V	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_T1NQGNEX	PT_CRTJW8WQ	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_T1Y9ENB5	PT_RWZMQ4KH	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_T2ASQ6ZF	PT_BT43XECV	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_T2DG8VFJ	PT_G6ZR8BCV	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_T4CM0KWX	PT_78BDCX2C	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_T7A0SJ3C	PT_1GPWWDY5	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_TAQ6HBJH	PT_7Z0FF6A2	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_TB5Q92A1	PT_W5PW7QVB	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_TBZ0WF0M	PT_4NVTPQ65	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_TC2V3JWK	PT_2189ZWKX	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_TCKB3MAA	PT_5JGZ9DZK	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_TE7Q5QWK	PT_BCZAK6Y7	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_TENME1PT	PT_QCPMMY3Y	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_TF603ZGD	PT_Y9JQ3VPX	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_THJNRGK6	PT_9DN55H64	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_TJ3PZX1C	PT_Q0N3AG4D	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_TK60BN7Q	PT_NBY8PZR9	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_TKDQG179	PT_TH18S0JQ	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_TKQHKBJ1	PT_KMT7C0HX	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_TNDMV4Z5	PT_7Z0FF6A2	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_TNK7YQQ2	PT_0D0YGGBW	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_TPEY8YYD	PT_0Q2T0YRJ	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_TQNN3YWQ	PT_NHX9RARA	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_TRGW0XPY	PT_8SDJXNFR	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_TRRKCR9K	PT_5HNCDHCC	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_TSCE1B96	PT_86YTXPJ9	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_TSCFX6JB	PT_J5510ETN	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_TW4ZGQ3E	PT_3E11RE96	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_TX45VMN4	PT_4SD4YXPR	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_TXJ6YDHH	PT_FXPXV0CZ	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_TXWKF5BN	PT_7M2PGCBV	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_TYJ3YME9	PT_VAW7C1MR	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_TYRGTXAT	PT_YSEPNM92	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_TYT9RGC3	PT_81D172ZP	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_TZ09ZHDF	PT_BK92NM09	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_V0AZA4QX	PT_GXKSGA3Y	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_V0G7QM74	PT_EN4G7A9Z	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_V0JZNNJK	PT_MGZXMQD8	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_V17TP9SY	PT_9TPW6850	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_V19ZKG08	PT_3D74J8RZ	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_V1B42JPX	PT_BX4BBRRM	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_V1BNA817	PT_6B7ZN2M9	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_V1Q5A9B1	PT_5ZPPR06P	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_V1WWA3S9	PT_6DZB4WYH	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_V420NR90	PT_YJVYZM0H	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_V429AAT3	PT_B5KXHZ6Q	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_V42WKCSW	PT_H6MHKR2J	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_V54KSGNF	PT_5C71QJWS	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_V5BCKA1V	PT_BDZ9D5AH	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_V5WZEF9H	PT_1M94P9BT	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_V6HRP1B9	PT_E7VA6E07	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_V7QGW64V	PT_QEP13FH4	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_V9TJFBDC	PT_D5C09HMR	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_VAGFAS9X	PT_6FYZ0GSV	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_VB1VPZ94	PT_84WA83VT	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_VB7DN9NF	PT_GBDYKSPY	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_VCKWSMTA	PT_CCZRN7A3	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_VCNW1ZWK	PT_7DVYFX8F	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_VEK54PE0	PT_RFJNB0TH	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_VF45KTZ6	PT_RGWRMYQ8	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_VFXS93PX	PT_30EX0QAT	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_VGTP4Z43	PT_9WSN93D0	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_VGX6GXBG	PT_WF2DPWKV	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_VH68VD09	PT_AJXE05XM	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_VHAFNTWP	PT_AE52FZ41	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_VHNS70J4	PT_PRRN0X5S	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_VJ2KZMW2	PT_67R1AF5R	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_VJPVD63T	PT_FMF4Z93G	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_VM548G8F	PT_C6NDFST5	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_VNHS2KAW	PT_8GN3QXAG	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_VNWG6GV4	PT_GG0D31DC	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_VP012W8M	PT_C9AY9KQF	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_VP1W70ZV	PT_548918FZ	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_VPFMBZ07	PT_Z31BW9E5	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_VPK8HKGV	PT_BXXZE0CQ	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_VQJSP9JS	PT_HY664Q1B	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_VQTNJ40N	PT_W5PW7QVB	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_VV6ZP0KQ	PT_EQX0VT4F	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_VW095SRR	PT_3RTY57SF	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_VXE04S6C	PT_RZN44FHP	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_VXQSQP29	PT_WJCD2NS0	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_VYMVSK60	PT_XC15JMBJ	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_W05T2AJN	PT_DBNV494P	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_W1CJDP52	PT_X9HAT268	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_W1KD76HS	PT_1TQA3ZS2	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_W2DMN1QX	PT_AZQ230WT	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_W3AK2Q14	PT_XXGDDTZ4	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_W434VYPN	PT_3T3VGWC6	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_W4K462V7	PT_H0Q5FCYW	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_W4ZSWT4H	PT_YANM4078	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_W6KTNJBM	PT_YYKHGYV8	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_W6PEC47S	PT_BXXZE0CQ	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_W7GFZQ7W	PT_QZAFH8KX	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_W8W4213F	PT_S4YNE17X	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_WC096WYV	PT_XDV8W16W	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_WCFGW07E	PT_ZZRBX5JT	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_WCFW3RZK	PT_9BZETM0M	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_WD1B2QCS	PT_9CGBDPVV	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_WDC88K6G	PT_1352J18C	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_WEXSE5WC	PT_XXZHRPNM	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_WF6XD83K	PT_4E3H4SBP	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_WHAAS7Z9	PT_Z35DMGNV	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_WHBBXSCJ	PT_KJ4PGWSS	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_WHNYFSKJ	PT_WEY5N1C5	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_WJJ83GN7	PT_2Z4RZEGJ	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_WMJYMYAW	PT_1GPWWDY5	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_WP3P7YVH	PT_BDPH0Z9G	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_WP4ZQCRP	PT_NME1D79F	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_WPBXFVXP	PT_D5C09HMR	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_WQ3JTB20	PT_T4JW8WDZ	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_WQN6CS9Q	PT_NF6R6YHR	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_WR416T9M	PT_GRNZAWM0	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_WSGA8ZYV	PT_ZG4J0EK0	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_WV0GH7EN	PT_EZX4WCAD	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_WV83SRMD	PT_8J4EYY40	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_WVE68QCW	PT_2HWA1TA9	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_WX4SB77F	PT_FMDSEFXH	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_WYQWMQJ1	PT_R4YXMY0S	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_WZG6Y476	PT_B880VBNQ	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_WZNC4625	PT_W5Z2VB5Z	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_X2Y23F74	PT_MKHMYH21	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_X3B9SRQJ	PT_TFCNV42Z	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_X45NYFHE	PT_HB8BC8TB	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_X605CM9Q	PT_NME1D79F	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_X6Q1VKBP	PT_CJ1M7YTY	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_X87EYPPC	PT_448FAWFM	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_X8ACJ6M6	PT_V4MF99XB	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_XA22ZVF2	PT_CKQZT20G	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_XAG04XJ6	PT_A8YMD5T6	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_XBQDMMB3	PT_QHJSYTWJ	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_XBSV4AX4	PT_BZCJMEX8	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_XD20PN3M	PT_9JA20YPN	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_XE7YZD41	PT_JGCYHNGJ	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_XEEXF9TQ	PT_XZGWKXC5	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_XEZZ3H8M	PT_36RMVR05	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_XFA9ENRK	PT_9P7P6YAQ	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_XFFBRB3D	PT_2Z4RZEGJ	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_XFGAHTBE	PT_JGHYFZ35	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_XFH8MPJ0	PT_B880VBNQ	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_XG884XKB	PT_98W7YNZ7	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_XK1KYHH4	PT_48WWMAAG	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_XNJ29A92	PT_ARBPVCGH	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_XQ415YA0	PT_JXSTA5HB	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_XQ5KEXAH	PT_5VQE208D	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_XQT6SBYV	PT_9PDE9KSB	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_XRG02YK8	PT_PZDDBHHP	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_XSPB2XTH	PT_3BCCR1WZ	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_XTKSCGA9	PT_G65ZS4RM	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_XVMYD065	PT_SRZ6S76Y	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_XX9T3T3A	PT_B8TQ192C	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_XXRDAN4R	PT_BM2HARTG	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_Y08D8NDH	PT_3TN9R00B	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_Y0R2M7K6	PT_EE2E1AXD	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_Y28EM001	PT_4SD4YXPR	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_Y2KBZN1Q	PT_CPZ0A4WC	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_Y2NE0C59	PT_4Y6DS6E7	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_Y3W5D0GK	PT_PFFQ4M1W	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_Y5122ARN	PT_QRWAYJBN	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_Y533Z93R	PT_KBBR6MNP	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_Y5F08V7Z	PT_M9KRWVTD	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_Y646737X	PT_6XT5HH0S	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_Y8SJAKNH	PT_FXPXV0CZ	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_YCTF7WP4	PT_AR55452N	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_YDEBSX12	PT_B5TJ8Q6D	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_YDGJ114H	PT_FXD4BKRF	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_YDZ4J968	PT_9MT2G8NE	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_YEA4FXYW	PT_MTF6CC3F	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_YECQ1JDN	PT_KHQGBBDN	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_YFC95H8P	PT_J1S28HCE	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_YGP6G58T	PT_F27Y48H0	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_YGRKHP32	PT_XBSCF601	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_YH69GFS2	PT_GKFQN9WV	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_YHEAB6AA	PT_HQSVFBPH	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_YHK3B601	PT_QMR7WBJY	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_YJV2V8ZH	PT_DJBQ17XR	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_YKEK4YWT	PT_JXSTA5HB	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_YM2P6JCX	PT_RDV2AKG2	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_YMPSTN5Z	PT_D6AJHDST	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_YN3KRPWP	PT_GG0D31DC	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_YNRTCMYD	PT_QAX38GM7	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_YP0K170J	PT_A63KF14B	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_YPFQ9ETM	PT_AJXE05XM	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_YQFXK4NE	PT_08M919BH	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_YQGDF81P	PT_E3ADF4ZB	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_YRMYYY6Q	PT_MVSWHXSR	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_YRP28J6X	PT_7H8X9M9E	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_YRVPJSEG	PT_4W8H3VB0	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_YSCSNR8A	PT_ZKGZPH3J	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_YSKS0XRF	PT_R6JT89KD	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_YSW34CCG	PT_8FBR94AD	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_YV74V5MA	PT_YD68JETJ	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_YVEXCE4P	PT_28W2R8EF	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_YW6QK549	PT_5S0XH1B0	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_YXAAM9J4	PT_ZSHEMD0K	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_YXWRNTQF	PT_V027RN3R	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_YXXVKQEK	PT_HYBNXPN8	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_YYBFBNKM	PT_88AT07F1	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_YYKX8NJR	PT_NTYAXPY3	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_YZ22MXW3	PT_6KZSV3D7	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_YZHNMD7J	PT_2H3ZMQKY	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_Z0C4H94E	PT_GQH2KRKF	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_Z14Z9P0G	PT_MXVNR2GC	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_Z3WY3R5N	PT_D9NTSYSC	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_Z7Y12BZC	PT_6WZ8RVRQ	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_Z7YJ0XTZ	PT_V5DQJ4D4	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_Z810J1CB	PT_3MNY9BRY	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_Z8MEQA6K	PT_ZMV2RMK3	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_Z8NSK04Z	PT_865QGR0X	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_Z8X2WQFH	PT_GAEP6C9D	Targeted Sequencing	Tumor	NA	PBTA	Mioncoseq
+BS_ZC79VQ26	PT_W2K9HSDH	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_ZCNRWXQ0	PT_WFQNVJ4Z	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_ZCTBFSNM	PT_94BFYTVZ	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_ZDFZZCHT	PT_G7YHHH4J	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_ZGN9EYS6	PT_JJKK6YFQ	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_ZKGXVT4C	PT_BVA0H9T9	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_ZKNNDZAC	PT_PYEA9WXV	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_ZN13KNGS	PT_QT9PS43V	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_ZNC3356D	PT_HQSVFBPH	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_ZP1ZDA22	PT_ZBFGMNXT	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_ZPCX9PC7	PT_TB8HPJBN	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_ZPNS09F2	PT_B880VBNQ	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_ZPRY7BGD	PT_Y0XPQ1SZ	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_ZSWZN5MN	PT_0QQ3S7RJ	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_ZTRXHX26	PT_PQZ6YE0F	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_ZWQR4YJT	PT_6QXP9GQT	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_ZWYXY82Q	PT_9KT4AA7A	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_ZXARSHFT	PT_3HPZ05BA	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+BS_ZY82YKQK	PT_BC0B16HC	Targeted Sequencing	Tumor	NA	PBTA	DGD
+BS_ZYA8VA9X	PT_QC4M7SGJ	Targeted Sequencing	Tumor	exome capture	PBTA	DGD
+TARGET-30-PARPUF-01A-01D	PARPUF	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PARSVF-01A-01D	PARSVF	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PARSXI-01A-01D	PARSXI	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PARSZV-01A-01D	PARSZV	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PARTCE-01A-01D	PARTCE	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PARTPF-01A-01D	PARTPF	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PARTRP-01A-01D	PARTRP	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PARTYI-01A-01D	PARTYI	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PARTZW-01A-01D	PARTZW	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PARUCL-01A-01D	PARUCL	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PARUCM-01A-01D	PARUCM	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PARUGX-01A-01D	PARUGX	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PARUPT-01A-01D	PARUPT	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PARUTJ-01A-01D	PARUTJ	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PARUTX-01A-01D	PARUTX	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PARVHG-01A-01D	PARVHG	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PARVIH-01A-01D	PARVIH	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PARVMU-01A-01D	PARVMU	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PARVVM-09A-01D	PARVVM	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PARVWL-01A-01D	PARVWL	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PARVZT-01A-01D	PARVZT	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PARWAM-01A-01D	PARWAM	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PARWBC-01A-01D	PARWBC	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PARWEH-01A-01D	PARWEH	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PARWEV-01A-01D	PARWEV	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PARWTY-01A-01D	PARWTY	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PARXAX-01A-01D	PARXAX	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PARXLL-01A-01D	PARXLL	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PARXLN-01A-01D	PARXLN	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PARXMH-01A-01D	PARXMH	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PARXMM-01A-01D	PARXMM	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PARXPD-01A-01D	PARXPD	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PARXVA-01A-01D	PARXVA	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PARXXC-01A-01D	PARXXC	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PARXZA-01A-01D	PARXZA	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PARYEH-01A-01D	PARYEH	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PARYRJ-01A-01D	PARYRJ	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PARYSR-01A-01D	PARYSR	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PARYUK-01A-01D	PARYUK	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PARYVD-01A-01D	PARYVD	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PARYWX-01A-01D	PARYWX	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PARZBH-01A-01D	PARZBH	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PARZKK-09A-01D	PARZKK	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PARZNV-01A-01D	PARZNV	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PARZZC-01A-01D	PARZZC	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PARZZD-01A-01D	PARZZD	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASAAB-01A-01D	PASAAB	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASAFG-01A-01D	PASAFG	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASAHC-01A-01D	PASAHC	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASAJY-01A-01D	PASAJY	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASALE-01A-01D	PASALE	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASANE-01A-01D	PASANE	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASATF-01A-01D	PASATF	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASAVJ-01A-01D	PASAVJ	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASAZZ-01A-01D	PASAZZ	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASBDN-01A-01D	PASBDN	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASBJY-01A-01D	PASBJY	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASBKP-01A-01D	PASBKP	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASBMW-01A-01D	PASBMW	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASBPN-01A-01D	PASBPN	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASBYW-01A-01D	PASBYW	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASBZV-01A-01D	PASBZV	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASCEW-09A-01D	PASCEW	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASCFA-01A-01D	PASCFA	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASCFD-01A-01D	PASCFD	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASCIX-09A-01D	PASCIX	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASCRK-01A-01D	PASCRK	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASCWD-01A-01D	PASCWD	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASCZY-01A-01D	PASCZY	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASDDP-01A-01D	PASDDP	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASDRV-01A-01D	PASDRV	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASDYT-01A-01D	PASDYT	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASEAR-01A-01D	PASEAR	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASEDP-01A-01D	PASEDP	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASEGF-01A-01D	PASEGF	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASEJZ-01A-01D	PASEJZ	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASESX-01A-01D	PASESX	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASEVK-01A-01D	PASEVK	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASEWX-01A-01D	PASEWX	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASEWZ-01A-01D	PASEWZ	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASEYW-01A-01D	PASEYW	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASFCG-01A-01D	PASFCG	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASFDJ-01A-01D	PASFDJ	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASFDU-01A-01D	PASFDU	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASFDV-01A-01D	PASFDV	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASFEV-01A-01D	PASFEV	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASFGD-01A-01D	PASFGD	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASFKX-01A-01D	PASFKX	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASFNF-01A-01D	PASFNF	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASFWL-01A-01D	PASFWL	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASFXC-01A-01D	PASFXC	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASFXS-01A-01D	PASFXS	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASGCD-01A-01D	PASGCD	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASGDB-01A-01D	PASGDB	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASGEE-01A-01D	PASGEE	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASGES-01A-01D	PASGES	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASGGI-01A-01D	PASGGI	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASGHN-01A-01D	PASGHN	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASGKP-01A-01D	PASGKP	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASGNT-01A-01D	PASGNT	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASJTA-01A-01D	PASJTA	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASJUU-01A-01D	PASJUU	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASJWA-01A-01D	PASJWA	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASJWG-01A-01D	PASJWG	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASJWU-01A-01D	PASJWU	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASKCS-01A-01D	PASKCS	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASKKZ-01A-01D	PASKKZ	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASKNK-01A-01D	PASKNK	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASKPC-01A-01D	PASKPC	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASKRA-01A-01D	PASKRA	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASKRS-01A-01D	PASKRS	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASKRX-01A-01D	PASKRX	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASKSR-01A-01D	PASKSR	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASKSX-01A-01D	PASKSX	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASKYH-01A-01D	PASKYH	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASKZT-01A-01D	PASKZT	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASLAE-01A-01D	PASLAE	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASLCD-01A-01D	PASLCD	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASLDM-01A-01D	PASLDM	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASLFG-01A-01D	PASLFG	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASLGM-01A-01D	PASLGM	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASLIH-01A-01D	PASLIH	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASLMN-01A-01D	PASLMN	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASLPG-01A-01D	PASLPG	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASLRM-01A-01D	PASLRM	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASLSS-01A-01D	PASLSS	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASLTC-01A-01D	PASLTC	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASLXS-01A-01D	PASLXS	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASLYF-01A-01D	PASLYF	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASMCP-01A-01D	PASMCP	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASMDG-01A-01D	PASMDG	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASMET-01A-01D	PASMET	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASMNU-01A-01D	PASMNU	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASMPT-01A-01D	PASMPT	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASMRC-01A-01D	PASMRC	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASMUB-01A-01D	PASMUB	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASNMJ-01A-01D	PASNMJ	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASNUI-01A-01D	PASNUI	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASNVM-01A-01D	PASNVM	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASNWH-01A-01D	PASNWH	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASPBY-01A-01D	PASPBY	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASPGB-01A-01D	PASPGB	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASPGU-01A-01D	PASPGU	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASPIK-01A-01D	PASPIK	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASPSE-01A-01D	PASPSE	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASPTF-01A-01D	PASPTF	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASPVR-09A-01D	PASPVR	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASPVZ-09A-01D	PASPVZ	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASPXU-01A-01D	PASPXU	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASRIB-01A-01D	PASRIB	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASRLC-01A-01D	PASRLC	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASRSG-01A-01D	PASRSG	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASRWE-01A-01D	PASRWE	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASSEC-01A-01D	PASSEC	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASSGT-01A-01D	PASSGT	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASSII-01A-01D	PASSII	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASSJK-01A-01D	PASSJK	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASSNN-01A-01D	PASSNN	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASSPI-01A-01D	PASSPI	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASSUU-01A-01D	PASSUU	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASSXA-01A-01D	PASSXA	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASSZI-01A-01D	PASSZI	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASTDT-01A-01D	PASTDT	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASTGD-01A-01D	PASTGD	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASTGH-09A-01D	PASTGH	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASTHF-01A-01D	PASTHF	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASTIJ-01A-01D	PASTIJ	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASTMW-09A-01D	PASTMW	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASTNT-01A-01D	PASTNT	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASTSI-01A-01D	PASTSI	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASTSY-01A-01D	PASTSY	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASTTX-01A-01D	PASTTX	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASTWY-01A-01D	PASTWY	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASTXV-01A-01D	PASTXV	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASUCU-01A-01D	PASUCU	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASUEA-01A-01D	PASUEA	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASUEZ-01A-01D	PASUEZ	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASUFL-01A-01D	PASUFL	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASUMG-01A-01D	PASUMG	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASUTC-01A-01D	PASUTC	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASUXH-01A-01D	PASUXH	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASUYL-01A-01D	PASUYL	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASVKE-01A-01D	PASVKE	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASVKL-09A-01D	PASVKL	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASVSU-09A-01D	PASVSU	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASVWG-01A-01D	PASVWG	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASVYV-01A-01D	PASVYV	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASWCY-01A-01D	PASWCY	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASWKI-01A-01D	PASWKI	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASWNG-01A-01D	PASWNG	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASWSZ-01A-01D	PASWSZ	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASWVD-01A-01D	PASWVD	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASWVE-01A-01D	PASWVE	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASWXG-01A-01D	PASWXG	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASXCG-01A-01D	PASXCG	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASXMI-09A-01D	PASXMI	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASYIP-01A-01D	PASYIP	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASYJF-01A-01D	PASYJF	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASYTP-01A-01D	PASYTP	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASYYM-01A-01D	PASYYM	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASYYX-01A-01D	PASYYX	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASZFX-01A-01D	PASZFX	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASZGB-01A-01D	PASZGB	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASZJB-01A-01D	PASZJB	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASZST-01A-01D	PASZST	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASZTV-01A-01D	PASZTV	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PASZYY-01A-01D	PASZYY	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATAAV-01A-01D	PATAAV	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATACA-01A-01D	PATACA	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATAFE-01A-01D	PATAFE	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATAFI-01A-01D	PATAFI	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATAKH-01A-01D	PATAKH	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATBAC-01A-01D	PATBAC	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATBHY-01A-01D	PATBHY	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATBJI-01A-01D	PATBJI	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATBKX-01A-01D	PATBKX	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATBPG-01A-01D	PATBPG	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATBRX-01A-01D	PATBRX	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATCDJ-01A-01D	PATCDJ	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATCEM-01A-01D	PATCEM	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATCJF-01A-01D	PATCJF	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATCJP-09A-01D	PATCJP	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATCKU-01A-01D	PATCKU	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATDBR-01A-01D	PATDBR	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATDCJ-01A-01D	PATDCJ	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATDFU-01A-01D	PATDFU	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATDSY-01A-01D	PATDSY	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATDVF-01A-01D	PATDVF	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATECM-01A-01D	PATECM	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATEUC-01A-01D	PATEUC	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATEWM-01A-01D	PATEWM	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATFES-01A-01D	PATFES	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATFMU-01A-01D	PATFMU	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATFPS-09A-01D	PATFPS	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATFTN-01A-01D	PATFTN	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATFTR-01A-01D	PATFTR	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATFTY-01A-01D	PATFTY	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATGWU-01A-01D	PATGWU	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATHJU-09A-01D	PATHJU	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATHJZ-01A-01D	PATHJZ	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATHUU-01A-01D	PATHUU	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATHYK-01A-01D	PATHYK	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATIHB-01A-01D	PATIHB	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATISU-01A-01D	PATISU	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATIWH-01A-01D	PATIWH	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATIYD-09A-01D	PATIYD	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATJET-01A-01D	PATJET	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATJEY-01A-01D	PATJEY	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATJHU-01A-01D	PATJHU	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATJIN-01A-01D	PATJIN	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATJPI-01A-01D	PATJPI	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATJXV-01A-01D	PATJXV	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATJZC-01A-01D	PATJZC	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATJZF-01A-01D	PATJZF	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATKGB-01A-01D	PATKGB	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATKHS-01A-01D	PATKHS	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATKPD-01A-01D	PATKPD	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATKSX-01A-01D	PATKSX	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATLCM-01A-01D	PATLCM	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATLKI-01A-01D	PATLKI	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATLLI-01A-01D	PATLLI	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATLNM-01A-01D	PATLNM	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATLUI-01A-01D	PATLUI	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATLXP-01A-01D	PATLXP	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATMAJ-01A-01D	PATMAJ	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATMAW-01A-01D	PATMAW	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATMFL-01A-01D	PATMFL	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATMJV-09A-01D	PATMJV	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATMPC-01A-01D	PATMPC	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATMRZ-01A-01D	PATMRZ	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATMSI-01A-01D	PATMSI	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATMSR-01A-01D	PATMSR	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATMTX-01A-01D	PATMTX	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATMXC-01A-01D	PATMXC	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATNCI-01A-01D	PATNCI	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATNEA-01A-01D	PATNEA	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATNGD-01A-01D	PATNGD	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATNPW-01A-01D	PATNPW	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATNRI-01A-01D	PATNRI	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATNRK-09A-01D	PATNRK	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATNWL-01A-01D	PATNWL	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATNXK-01A-01D	PATNXK	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATNZJ-01A-01D	PATNZJ	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATPET-01A-01D	PATPET	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATPHR-01A-01D	PATPHR	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATPJD-09A-01D	PATPJD	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATPNR-01A-01D	PATPNR	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATPPK-01A-01D	PATPPK	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATPPU-01A-01D	PATPPU	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATPXF-01A-01D	PATPXF	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATPXJ-01A-01D	PATPXJ	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATPYK-01A-01D	PATPYK	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATRHD-01A-01D	PATRHD	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATRJG-01A-01D	PATRJG	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATRJK-01A-01D	PATRJK	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATRMB-01A-01D	PATRMB	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATRUL-01A-01D	PATRUL	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATRUX-09A-01D	PATRUX	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATRXC-01A-01D	PATRXC	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATSDR-01A-01D	PATSDR	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATSJV-01A-01D	PATSJV	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATSKE-01A-01D	PATSKE	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATSPZ-01A-01D	PATSPZ	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATSRD-01A-01D	PATSRD	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATSSA-01A-01D	PATSSA	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATSXC-01A-01D	PATSXC	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATTDY-01A-01D	PATTDY	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATTEF-01A-01D	PATTEF	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATTFB-01A-01D	PATTFB	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATTHA-01A-01D	PATTHA	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATTMM-01A-01D	PATTMM	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATTNA-01A-01D	PATTNA	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATTPC-01A-01D	PATTPC	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATTPL-01A-01D	PATTPL	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATTPW-01A-01D	PATTPW	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATUEH-01A-01D	PATUEH	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATUNK-01A-01D	PATUNK	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATUNX-01A-01D	PATUNX	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATUNZ-01A-01D	PATUNZ	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATUPR-09A-01D	PATUPR	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATUVB-01A-01D	PATUVB	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATUWG-01A-01D	PATUWG	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATUZF-01A-01D	PATUZF	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATVDI-01A-01D	PATVDI	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATVDP-01A-01D	PATVDP	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATVDY-09A-01D	PATVDY	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATVJX-01A-01D	PATVJX	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATVMF-01A-01D	PATVMF	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATVNW-01A-01D	PATVNW	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATVSU-01A-01D	PATVSU	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATVTL-01A-01D	PATVTL	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATVWA-01A-01D	PATVWA	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATVYZ-01A-01D	PATVYZ	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATVZB-01A-01D	PATVZB	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATWED-01A-01D	PATWED	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATWGC-01A-01D	PATWGC	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATWGR-01A-01D	PATWGR	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATWIL-01A-01D	PATWIL	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATWMX-01A-01D	PATWMX	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATWNB-01A-01D	PATWNB	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATWTW-01A-01D	PATWTW	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATWWJ-01A-01D	PATWWJ	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATWZB-01A-01D	PATWZB	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATWZZ-01A-01D	PATWZZ	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATXDV-01A-01D	PATXDV	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATXHC-01A-01D	PATXHC	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATXHT-01A-01D	PATXHT	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATXHW-01A-01D	PATXHW	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATXKG-01A-01D	PATXKG	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATXTF-01A-01D	PATXTF	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATXUG-01A-01D	PATXUG	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATXWS-01A-01D	PATXWS	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATXWY-09A-01D	PATXWY	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATXXF-01A-01D	PATXXF	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATXXI-01A-01D	PATXXI	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATYCM-01A-01D	PATYCM	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATYDC-01A-01D	PATYDC	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATYEJ-01A-01D	PATYEJ	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATYMK-01A-01D	PATYMK	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATYMS-01A-01D	PATYMS	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATYMZ-01A-01D	PATYMZ	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATYPH-01A-01D	PATYPH	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATYWM-01A-01D	PATYWM	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATYWX-01A-01D	PATYWX	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATZBH-01A-01D	PATZBH	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATZIG-01A-01D	PATZIG	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATZRF-01A-01D	PATZRF	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PATZRU-01A-01D	PATZRU	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUAKT-01A-01D	PAUAKT	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUATG-01A-01D	PAUATG	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUAZA-01A-01D	PAUAZA	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUBDC-01A-01D	PAUBDC	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUBEC-01A-01D	PAUBEC	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUBFU-01A-01D	PAUBFU	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUBGW-01A-01D	PAUBGW	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUBHV-01A-01D	PAUBHV	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUBPW-09A-01D	PAUBPW	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUBRR-01A-01D	PAUBRR	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUBSW-01A-01D	PAUBSW	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUBVN-01A-01D	PAUBVN	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUBWP-01A-01D	PAUBWP	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUBYW-01A-01D	PAUBYW	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUCFI-01A-01D	PAUCFI	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUCGP-01A-01D	PAUCGP	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUCKF-01A-01D	PAUCKF	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUCRL-01A-01D	PAUCRL	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUDBX-01A-01D	PAUDBX	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUDDZ-01A-01D	PAUDDZ	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUDFR-01A-01D	PAUDFR	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUDIK-01A-01D	PAUDIK	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUDMU-01A-01D	PAUDMU	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUDPP-01A-01D	PAUDPP	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUDVA-09A-01D	PAUDVA	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUELT-01A-01D	PAUELT	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUEYW-09A-01D	PAUEYW	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUEZU-01A-01D	PAUEZU	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUFFP-01A-01D	PAUFFP	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUFIM-01A-01D	PAUFIM	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUFPG-01A-01D	PAUFPG	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUFSR-01A-01D	PAUFSR	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUFUS-01A-01D	PAUFUS	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUFVW-01A-01D	PAUFVW	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUGGK-01A-01D	PAUGGK	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUGIP-01A-01D	PAUGIP	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUGJI-01A-01D	PAUGJI	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUGNL-01A-01D	PAUGNL	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUGRP-01A-01D	PAUGRP	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUGVZ-01A-01D	PAUGVZ	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUGWT-01A-01D	PAUGWT	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUGZD-01A-01D	PAUGZD	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUHBZ-01A-01D	PAUHBZ	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUHFW-01A-01D	PAUHFW	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUHHW-01A-01D	PAUHHW	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUHIK-01A-01D	PAUHIK	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUHSJ-01A-01D	PAUHSJ	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUHYY-01A-01D	PAUHYY	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUICI-01A-01D	PAUICI	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUIFL-01A-01D	PAUIFL	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUIHH-01A-01D	PAUIHH	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUITU-01A-01D	PAUITU	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUIWS-01A-01D	PAUIWS	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUJLH-01A-01D	PAUJLH	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUJPC-01A-01D	PAUJPC	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUJRW-01A-01D	PAUJRW	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUJTY-01A-01D	PAUJTY	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUJVX-01A-01D	PAUJVX	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUKAP-01A-01D	PAUKAP	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUKAW-01A-01D	PAUKAW	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUKIJ-01A-01D	PAUKIJ	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUKLK-01A-01D	PAUKLK	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUKNU-01A-01D	PAUKNU	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUKRF-01A-01D	PAUKRF	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUKVC-01A-01D	PAUKVC	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAULMT-01A-01D	PAULMT	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAULNF-01A-01D	PAULNF	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAULVH-01A-01D	PAULVH	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUMBB-01A-01D	PAUMBB	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUMMZ-01A-01D	PAUMMZ	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUMUC-01A-01D	PAUMUC	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUMXC-01A-01D	PAUMXC	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUNST-01A-01D	PAUNST	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUNTY-01A-01D	PAUNTY	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUNWR-01A-01D	PAUNWR	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUPDY-01A-01D	PAUPDY	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUPGV-01A-01D	PAUPGV	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUPIC-01A-01D	PAUPIC	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUPRN-01A-01D	PAUPRN	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUPWX-01A-01D	PAUPWX	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAURCG-01A-01D	PAURCG	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAURGD-01A-01D	PAURGD	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAURPL-01A-01D	PAURPL	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAURUR-01A-01D	PAURUR	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAURYJ-01A-01D	PAURYJ	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAURZH-01A-01D	PAURZH	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUSJB-01A-01D	PAUSJB	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUSXH-01A-01D	PAUSXH	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUTKJ-09A-01D	PAUTKJ	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUTKP-01A-01D	PAUTKP	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUTLP-01A-01D	PAUTLP	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUTVX-01A-01D	PAUTVX	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUUGT-01A-01D	PAUUGT	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUUHD-01A-01D	PAUUHD	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUUZU-01A-01D	PAUUZU	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUVVE-01A-01D	PAUVVE	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUWDK-01A-01D	PAUWDK	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUWED-01A-01D	PAUWED	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUWEV-01A-01D	PAUWEV	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUWFE-01A-01D	PAUWFE	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUWXY-01A-01D	PAUWXY	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUWYM-01A-01D	PAUWYM	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUXFZ-01A-01D	PAUXFZ	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUXIW-09A-01D	PAUXIW	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUXSZ-01A-01D	PAUXSZ	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUXUP-01A-01D	PAUXUP	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUYDE-01A-01D	PAUYDE	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUYXX-01A-01D	PAUYXX	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUZAE-01A-01D	PAUZAE	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUZMG-01A-01D	PAUZMG	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUZRC-01A-01D	PAUZRC	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUZSB-01A-01D	PAUZSB	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUZTF-01A-01D	PAUZTF	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAUZZI-01A-01D	PAUZZI	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAVABN-01A-01D	PAVABN	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAVAGS-01A-01D	PAVAGS	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAVALS-01A-01D	PAVALS	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAVAYF-01A-01D	PAVAYF	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAVCGD-01A-01D	PAVCGD	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAVCHH-01A-01D	PAVCHH	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAVCJZ-01A-01D	PAVCJZ	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAVCKK-01A-01D	PAVCKK	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAVCLI-01A-01D	PAVCLI	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAVDBS-01A-01D	PAVDBS	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAVDGG-01A-01D	PAVDGG	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAVDNK-01A-01D	PAVDNK	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAVDPE-09A-01D	PAVDPE	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAVDYS-01A-01D	PAVDYS	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAVEKN-01A-01D	PAVEKN	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAVETV-01A-01D	PAVETV	Targeted Sequencing	Tumor	NA	TARGET	TARGET
+TARGET-30-PAVEZM-01A-01D	PAVEZM	Targeted Sequencing	Tumor	NA	TARGET	TARGET
