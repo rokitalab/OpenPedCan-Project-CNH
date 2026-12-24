@@ -61,9 +61,9 @@ echo "Recurrent fusions by histology"
 cd ${analyses_dir}/fusion_filtering
 RECURRENT_ONLY=1 bash run_fusion_merged.sh
 
-# GSEA scores, and their models by cancer group and broad histology (needs the new
+# GSVA scores, and their models by cancer group and broad histology (needs the new
 # histologies.tsv)
-echo "Run GSEA"
+echo "Run GSVA"
 cd ${analyses_dir}/gene-set-enrichment-analysis
 bash run-gsea.sh
 

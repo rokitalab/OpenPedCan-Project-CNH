@@ -2,9 +2,9 @@
 #########################################################################
 # Stephanie J. Spielman for ALSF CCDL 2020
 #
-# Run the GSEA pipeline:
+# Run the GSVA pipeline:
 ## 1. `01-conduct-gsea-analysis.R` to calculate scores
-## 2. `02-exploratory-gsea.Rmd` to explore the scores, lightly for now
+## 2. `02-model-gsea.Rmd` to model the scores by cancer group and broad histology
 #
 # Usage: bash run-gsea.sh
 #

@@ -140,7 +140,7 @@ cp ${analyses_dir}/tmb-calculation/results/snv-mutation-tmb-coding.tsv ${data_di
 cp ${analyses_dir}/tmb-calculation/results/snv-mutation-tmb-all.tsv ${release_dir}
 cp ${analyses_dir}/tmb-calculation/results/snv-mutation-tmb-all.tsv ${data_dir}
 
-## Generate the TP53 status needed for subtyping (GSEA is not an input of the
+## Generate the TP53 status needed for subtyping (GSVA is not an input of the
 ## subtyping: run-for-subtyping.sh runs it, with the new cancer groups)
 
 # Run TP53

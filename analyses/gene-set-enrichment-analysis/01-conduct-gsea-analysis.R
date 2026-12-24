@@ -37,7 +37,7 @@ library(optparse)
 `%>%` <- dplyr::`%>%`
 
 library(msigdbr) ## Contains the hallmark data sets
-library(GSVA)    ## Performs GSEA analysis
+library(GSVA)    ## Performs the GSVA analysis
 
 ## the release reader: parquet on demand, or the RDS of the testing / older releases
 root_dir <- rprojroot::find_root(rprojroot::has_dir(".git"))
@@ -125,7 +125,7 @@ histology_rna_df <- histology_df %>%
 expression_data <- expression_data %>% 
   dplyr::select(any_of(histology_rna_df$Kids_First_Biospecimen_ID))
 
-# for each type of the RNA library, we subset the expression matrix accordingly and run gsea scores for each RNA library 
+# for each type of the RNA library, we subset the expression matrix accordingly and run GSVA scores for each RNA library 
 rna_library_list <- histology_rna_df %>% 
   pull(RNA_library) %>% 
   unique()
@@ -201,7 +201,7 @@ for(i in 1:length(rna_library_list)){
 }
 
 
-#### Export GSEA scores to TSV --------------------------------------------------------------------
+#### Export GSVA scores to TSV --------------------------------------------------------------------
 write_tsv(gsea_scores_df_tidy, scores_output_file)
 
 #### Session info
