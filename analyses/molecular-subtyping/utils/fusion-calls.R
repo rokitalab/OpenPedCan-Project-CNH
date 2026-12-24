@@ -10,6 +10,14 @@
 #' it lost the kinase domain but its reciprocal fusion (3' partner first) is
 #' in-frame and retains it (a reciprocal fusion).
 #'
+#' Exceptions: KIAA1549--BRAF is always kept (the canonical fusion can be called
+#' without a frame), an in-frame fusion may retain part of the kinase domain
+#' ("Partial", as in FGFR2--SHTN1 and TPM3--NTRK1), and the DGD panel fusions are
+#' kept as they are, because the panel reports no frame or domain. The internal
+#' duplication of the FGFR1 kinase domain (called FGFR1--FGFR1, with the domain on
+#' both sides of the junction) is kept whatever its frame: the breakpoints are
+#' genomic, often in introns, so the frame of the call is not informative.
+#'
 #' @param root_dir Repository root (data/ holds the fusion files).
 #' @return A list with `lgg_hgg` and `ewings`: one row per RNA / fusion panel
 #'   biospecimen (Kids_First_Biospecimen_ID) and one 0/1 column per fusion.
@@ -19,11 +27,11 @@ fusion_calls_of_interest <- function(root_dir) {
             "Gene2B", "Gene1A_anno", "Gene1B_anno", "reciprocal_exists",
             "DomainRetainedGene1A", "DomainRetainedGene1B")
 
+  dgd <- read_tsv(file.path(data_dir, "fusion-dgd.tsv.gz"),
+                  show_col_types = FALSE, col_types = cols(.default = "c"))
   fusions <- bind_rows(
     read_tsv(file.path(data_dir, "fusion-putative-oncogenic.tsv"),
-             show_col_types = FALSE, col_types = cols(.default = "c")),
-    read_tsv(file.path(data_dir, "fusion-dgd.tsv.gz"),
-             show_col_types = FALSE, col_types = cols(.default = "c"))
+             show_col_types = FALSE, col_types = cols(.default = "c")), dgd
   ) %>%
     select(any_of(cols)) %>%
     distinct()
@@ -71,7 +79,8 @@ fusion_calls_of_interest <- function(root_dir) {
 
   annot <- read.delim(system.file("extdata", "genelistreference.txt",
                                   package = "annoFuseData"))
-  kinases <- annot %>% filter(type == "Kinase") %>% pull(Gene_Symbol)
+  # type lists every class of a gene ("Kinase, CosmicCensus, Oncogene")
+  kinases <- annot %>% filter(grepl("Kinase", type)) %>% pull(Gene_Symbol)
 
   lgg_fuses_df <- tibble(fusion = lgg_fuses) %>%
     separate(fusion, into = c("Gene1A", "Gene1B"), remove = FALSE) %>%
@@ -80,14 +89,21 @@ fusion_calls_of_interest <- function(root_dir) {
   nonkinase_genes <- setdiff(lgg_hgg_genes, kinases)
   nonkinase <- filter_fusion(fuses = nonkinase_fuses, genes = nonkinase_genes)
 
-  # a 3' kinase, in-frame, kinase domain retained
+  # kept without the frame and domain checks
+  unchecked <- all_fuse %>%
+    filter(Sample %in% dgd$Sample | FusionName == "KIAA1549--BRAF" |
+             (FusionName == "FGFR1--FGFR1" & DomainRetainedGene1A == "Yes" &
+                DomainRetainedGene1B == "Yes")) %>%
+    distinct(Sample, FusionName)
+
+  # a 3' kinase, in-frame, kinase domain retained (whole or in part)
   three_prime <- all_fuse %>%
     filter(grepl("Kinase", Gene1B_anno), Fusion_Type == "in-frame",
-           DomainRetainedGene1B == "Yes") %>%
+           DomainRetainedGene1B %in% c("Yes", "Partial")) %>%
     select(Sample, FusionName) %>% distinct()
-  # a 5' kinase, in-frame, kinase domain retained
+  # a 5' kinase, in-frame, kinase domain retained (whole or in part)
   five_prime_intact <- all_fuse %>%
-    filter(grepl("Kinase", Gene1A_anno), DomainRetainedGene1A == "Yes",
+    filter(grepl("Kinase", Gene1A_anno), DomainRetainedGene1A %in% c("Yes", "Partial"),
            Fusion_Type == "in-frame") %>%
     select(Sample, FusionName) %>% distinct()
   # a 5' kinase that lost the domain: kept when the reciprocal fusion (3' partner
@@ -103,7 +119,7 @@ fusion_calls_of_interest <- function(root_dir) {
     filter(Fusion_Type == "in-frame", DomainRetainedGene1B == "Yes") %>%
     select(Sample, FusionName = five_prime) %>% distinct()
 
-  lgg_hgg <- bind_rows(select(nonkinase, Sample, FusionName), three_prime,
+  lgg_hgg <- bind_rows(select(nonkinase, Sample, FusionName), unchecked, three_prime,
                        five_prime_intact, five_prime_reciprocal) %>%
     distinct() %>%
     to_matrix(lgg_fuses)
