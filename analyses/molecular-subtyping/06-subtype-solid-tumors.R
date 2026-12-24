@@ -53,9 +53,9 @@ source(file.path(module_dir, "utils", "mismatch-arrays.R"))
 # MYCN TPM cutoff from the legacy molecular-subtyping-NBL module
 mycn_tpm_cutoff <- 140.83
 
-# MYCN copies per ploidy: against the clinical reports of 527 neuroblastoma DNA
-# samples, more than 3 x the ploidy has 1 false positive and more than 2 x has 4,
-# for 1 true positive less; most amplified tumors have 13 copies or more
+# MYCN copies per ploidy: in 527 neuroblastoma DNA samples with a clinical MYCN
+# status, 3 tumors reported non-amplified are between 2 x and 3 x the ploidy (5 or
+# 6 copies), and so is 1 reported amplified; most amplified tumors have 13 or more
 mycn_cn_cutoff <- 3
 
 ### Tumors -----------------------------------------------------------------------
