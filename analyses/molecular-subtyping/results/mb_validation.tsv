@@ -1,6 +1,6 @@
 match_id	sample_id	mb_methylation_group	methyl_class	methyl_score	lesion_status	lesion_evidence	pathology_diagnosis	mb_expression_group	mb_expression_p	mb_shh_subtype	mb_shh_source	mb_concordance	mb_final_group	mb_group_source	needs_review
 PT_04YTK82N_7316-746_Solid Tissue_Initial CNS Tumor	7316-746	MB, Group3	MB_G34_II	0.999989202	confirmed	GABRA5 overexpression (z 3.1)	Medulloblastoma	MB, Group3	4.795880754014976e-7	NA	NA	concordant	MB, Group3	methylation	FALSE
-PT_0DWRY9ZX_7316-1017_Solid Tissue_Recurrence	7316-1017	MB, Group4	MB_G34_VIII	0.981535396	confirmed	17p loss + 17q gain	Medulloblastoma	MB, Group4	2.1908100537687898e-9	NA	NA	concordant	MB, Group4	methylation	FALSE
+PT_0DWRY9ZX_7316-1017_Solid Tissue_Recurrence	7316-1017	MB, Group4	MB_G34_VIII	0.981535396	not_detected	NA	Medulloblastoma	MB, Group4	2.1908100537687898e-9	NA	NA	concordant	MB, Group4	methylation	FALSE
 PT_0DWRY9ZX_7316-2221_Solid Tissue_Initial CNS Tumor	7316-2221	MB, Group4	MB_G34_VIII	0.981120699	confirmed	17p loss + 17q gain	Medulloblastoma	MB, Group4	4.457833831663291e-17	NA	NA	concordant	MB, Group4	methylation	FALSE
 PT_0DWRY9ZX_7316-3210_Solid Tissue_Recurrence	7316-3210	MB, Group4	MB_G34_VIII	0.943343761	not_detected	NA	Medulloblastoma	MB, Group4	1.186340049210281e-8	NA	NA	concordant	MB, Group4	methylation	FALSE
 PT_0Q0CX0GS_7316-6530_Solid Tissue_Initial CNS Tumor	7316-6530	MB, Group4	MB_G34_VIII	0.999455759	confirmed	UNC5D overexpression (z 3.6)	Medulloblastoma	MB, Group4	7.464283920902758e-6	NA	NA	concordant	MB, Group4	methylation	FALSE
@@ -248,7 +248,7 @@ PT_RFGZ2JGP_7316-135_Solid Tissue_Initial CNS Tumor	7316-135	NA	NA	NA	NA	NA	NA	M
 PT_RT1J9P8J_7316-307_Solid Tissue_Initial CNS Tumor	7316-307	NA	NA	NA	NA	NA	NA	MB, Group4	5.248010897282708e-5	NA	NA	expression only	MB, Group4	expression classifier	FALSE
 PT_SZHQTDKK_C4114965-Tumor_Solid Tissue_Initial CNS Tumor	C4114965-Tumor	NA	NA	NA	NA	NA	NA	MB, Group3	4.348443513778212e-13	NA	NA	expression only	MB, Group3	expression classifier	FALSE
 PT_T03AT4BJ_7316-2708_Solid Tissue_Initial CNS Tumor	7316-2708	NA	NA	NA	NA	NA	NA	MB, Group4	0.06851963723267765	NA	NA	expression only	MB, Group4	expression classifier	FALSE
-PT_T0MRCE9A_7316-8053_Solid Tissue_Deceased	7316-8053	NA	NA	NA	NA	NA	NA	MB, SHH	0.018923287903109837	MB, SHH alpha	Genomic/Expression	expression only	MB, SHH	expression classifier	FALSE
+PT_T0MRCE9A_7316-8053_Solid Tissue_Deceased	7316-8053	NA	NA	NA	NA	NA	NA	MB, SHH	0.018923287903109837	MB, SHH	NA	expression only	MB, SHH	expression classifier	FALSE
 PT_TVK2KY36_7316-2626_Solid Tissue_Initial CNS Tumor	7316-2626	NA	NA	NA	NA	NA	NA	MB, Group4	7.371970317729113e-4	NA	NA	expression only	MB, Group4	expression classifier	FALSE
 PT_W4M7YD0J_7316-7598_Solid Tissue_Initial CNS Tumor	7316-7598	NA	NA	NA	NA	NA	NA	MB, SHH	0.05601986927228062	MB, SHH gamma	Methylation	expression only	MB, SHH	expression classifier	FALSE
 PT_XA98HG1C_7316-931_Solid Tissue_Initial CNS Tumor	7316-931	NA	NA	NA	NA	NA	NA	MB, SHH	0.029645241341160353	MB, SHH alpha	Genomic/Expression	expression only	MB, SHH	expression classifier	FALSE

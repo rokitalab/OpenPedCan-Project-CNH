@@ -64,7 +64,7 @@ PT_6WZ8RVRQ_7316-6758_Derived Cell Line_Initial CNS Tumor_Serum-based_11	NA	TRUE
 PT_GYSNY9G2_U-CH2-CL_Derived Cell Line_Recurrence	TBXT overexpression (z 13.4); TBXT overexpression (z 13.9); TBXT overexpression (z 15.9)	FALSE	TRUE
 PT_C2D4JXS1_7316-1746_Derived Cell Line_Initial CNS Tumor_Serum-free_14	DDX3X p.L638F; DICER1 p.E1705K; DICER1 p.X884_splice; KRAS p.Q61H; TP53 p.Y163C	TRUE	TRUE
 PT_89XRZBSG_7316-445_Derived Cell Line_Initial CNS Tumor_Serum-free_12	NF1 loss	TRUE	TRUE
-PT_ZWY04DCR_7316-2666_Derived Cell Line_Initial CNS Tumor_Serum-free_13	MIR17HG gain	TRUE	FALSE
+PT_ZWY04DCR_7316-2666_Derived Cell Line_Initial CNS Tumor_Serum-free_13	CDKN2A deep deletion; MIR17HG gain	TRUE	FALSE
 PT_KEQ53KRH_7316-440_Derived Cell Line_Initial CNS Tumor_Serum-based_11	EGFR p.A289V; TP53 p.S94*	TRUE	FALSE
 PT_C2D4JXS1_7316-1746_Derived Cell Line_Initial CNS Tumor_Serum-free_10	DDX3X p.L638F; DICER1 p.E1705K; DICER1 p.X884_splice; KRAS p.Q61H; TP53 p.Y163C	TRUE	TRUE
 PT_EN2RN5Y1_SF11385_Derived Cell Line_Initial CNS Tumor_NA_NA	ATRX p.R2111L; H3-3A p.K28M	TRUE	FALSE
@@ -94,7 +94,7 @@ PT_PMEXVDFJ_7316-4800_Derived Cell Line_Deceased_Serum-based_8	NA	TRUE	FALSE
 PT_Z4BF2NSB_7316-5335_Derived Cell Line_Recurrence_Serum-free-1_7	CIC p.A1114Pfs*47; CTNNB1 p.S33Y; NKD1 overexpression (z 3.1); TP53 p.P72Lfs*48; TP53 p.R342P; WIF1 overexpression (z 3.3)	TRUE	TRUE
 PT_Z4PJA6KT_7316-1763_Derived Cell Line_Initial CNS Tumor_Serum-free_9	H3-3A p.K28M; TP53 p.R213*	TRUE	TRUE
 PT_PAB4RZG2_U-CH12-CL_Derived Cell Line_Primary Tumor	TBXT overexpression (z 17.7); TBXT overexpression (z 17.8); TBXT overexpression (z 17.9); TBXT overexpression (z 18.8)	FALSE	TRUE
-PT_JXSTA5HB_7316-8128_Derived Cell Line_Recurrence_Serum-based_8	22q loss; CDKN2A deep deletion	TRUE	FALSE
+PT_JXSTA5HB_7316-8128_Derived Cell Line_Recurrence_Serum-based_8	22q loss; CDKN2A deep deletion; SMARCB1 loss	TRUE	FALSE
 PT_3AWKWXEV_7316-85_Derived Cell Line_Initial CNS Tumor_Serum-free_0	BRAF p.V600E; CDKN2A deep deletion	TRUE	TRUE
 PT_VTM2STE3_7316-2189_Derived Cell Line_Progressive_Serum-based_4	NPR3 overexpression (z 3.5); TP53 p.G302Rfs*4; TP53 p.V157D	TRUE	TRUE
 PT_G4HD4QTK_7316-7943_Derived Cell Line_Initial CNS Tumor_Serum-based_7	HHIP overexpression (z 3.8); NPR3 overexpression (z 3.8)	TRUE	TRUE
@@ -119,7 +119,7 @@ PT_CTC9ZDNY_7316-7928_Derived Cell Line_Initial CNS Tumor_Serum-based_6	NA	TRUE	
 PT_3AWKWXEV_7316-85_Derived Cell Line_Initial CNS Tumor_Serum-based_5	NPR3 overexpression (z 4.1)	TRUE	TRUE
 PT_Y5KY6KN9_7316-195_Derived Cell Line_Initial CNS Tumor_Serum-based_4	H3-3A p.K28M; NF1 loss; PTCH1 loss; TP53 p.X331_splice	TRUE	TRUE
 PT_JXSTA5HB_7316-8128_Derived Cell Line_Recurrence_Serum-free-2_11	RTN3--ZFTA; ZFTA--RELA; ZFTA--SLC22A20P(10555)/ENSG00000287821(7684)	FALSE	TRUE
-PT_E99F32RF_7316-8121_Derived Cell Line_Initial CNS Tumor_Serum-free-1_6	NF1 loss	TRUE	TRUE
+PT_E99F32RF_7316-8121_Derived Cell Line_Initial CNS Tumor_Serum-free-1_6	CDKN2A deep deletion; NF1 loss	TRUE	TRUE
 PT_EDG0Q7P4_7316-3237_Derived Cell Line_Deceased_Serum-free_22	PRKCA--PITPNC1	FALSE	TRUE
 PT_KBFM551M_7316-4447_Derived Cell Line_Initial CNS Tumor_Serum-free_0	TP53 p.A159P	TRUE	FALSE
 PT_2BTC5TEN_7316-2183_Derived Cell Line_Initial CNS Tumor_Serum-based_6	NPR3 overexpression (z 5)	TRUE	TRUE
