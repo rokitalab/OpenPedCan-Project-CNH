@@ -14,7 +14,7 @@
 #     -> merge pairs (combine_merge_paired_cnv) -> resolve dups inside dels
 #     and vice versa (remove_inset_calls) -> neutral regions (neutral_regions)
 #   all samples: results/cnv_neutral.bed (merge_neutral),
-#     results/cnv_consensus.tsv (merge_all, clean_output) and
+#     results/cnv_consensus.tsv.gz (merge_all, clean_output) and
 #     results/cnv-consensus.seg.gz (make_segfile)
 # The intermediate files keep their names and places in the scratch directory.
 #
@@ -24,6 +24,7 @@
 
 import argparse
 import contextlib
+import gzip
 import multiprocessing
 import os
 import runpy
@@ -57,6 +58,17 @@ def sh(command):
     ## run a command as Snakemake did: bash in strict mode
     subprocess.run("set -euo pipefail; " + command, shell=True, check=True,
                    executable="/bin/bash")
+
+
+def check_two_callers(path):
+    ## every consensus call must have segments of two or more callers inside it
+    ## (columns 4-6: "NULL" or empty when a caller has none) (#211)
+    with gzip.open(path, "rt") as f:
+        next(f)
+        for line in f:
+            fields = line.rstrip("\n").split("\t")
+            if sum(calls not in ("", "NULL") for calls in fields[3:6]) < 2:
+                raise ValueError("Consensus call with fewer than two callers: " + line)
 
 
 def run_script(script, argv, stdout_file=None):
@@ -119,10 +131,13 @@ def gatk_filter(sample):
 def manta_filter(sample):
     ## column 6 is the SV type (DEL/DUP); keep the calls that PASS all filters
     ## (column 12) and are longer than SIZE_CUTOFF (column 5, the SV length);
-    ## NA for copy number, p-value and seg.mean; sort; tab-separate
+    ## NA for copy number, p-value and seg.mean; sort; tab-separate.
+    ## Only the "full" AnnotSV row of each SV (column 17, Annotation_mode): the
+    ## "split" rows, one per overlapped gene, repeat the SV (#208). The column
+    ## numbers are checked in merged_to_individual_files.py
     events = scratch_loc + "manta_manta/" + sample + str(config["manta_ext"])
     for cnv_type, dupdel in (("DEL", "del"), ("DUP", "dup")):
-        sh("awk '$6~/" + cnv_type + "/ {len=($5<0)?-$5:$5; if (len > " + SIZE_CUTOFF +
+        sh("awk -F'\\t' '$17 == \"full\" && $6~/" + cnv_type + "/ {len=($5<0)?-$5:$5; if (len > " + SIZE_CUTOFF +
            " && $12 == \"PASS\") {print \"chr\"$2,$3,$4,len,\"NA\",\"NA\",\"NA\",$6}}' " + events +
            " | sort -k1,1 -k2,2n "
            " | tr [:blank:] '\t' > " + interim + sample + ".manta." + dupdel + ".bed")
@@ -135,10 +150,10 @@ CALLER_FILTERS = {"freec": freec_filter, "cnvkit": cnvkit_filter,
 def filter_merge_restructure(sample, caller, dupdel):
     base = interim + sample + "." + caller + "." + dupdel
     ## filter_excluded: remove the calls that overlap the excluded regions by
-    ## 50% or more (an empty input gives an empty output)
-    sh("if [ -s " + base + ".bed ]; then "
-       "bedtools subtract -N -a " + base + ".bed -b ref/cnv_excluded_regions.bed -f 0.5 > " + base + ".filtered.bed; "
-       "else touch " + base + ".filtered.bed; fi")
+    ## 50% or more, but keep their pieces outside the immunoglobulin, T-cell
+    ## receptor and HLA regions
+    sh("bash " + os.path.join(scripts, "filter_excluded.sh") + " " + base + ".bed " +
+       base + ".filtered.bed " + SIZE_CUTOFF)
     ## first_merge: merge the calls within 10,000 bp, keeping columns 2 (start),
     ## 3 (end), 5 (copy number), 7 (seg.mean) and 8 (CNV type)
     sh("if [ -s " + base + ".filtered.bed ]; then "
@@ -261,13 +276,18 @@ if __name__ == "__main__":
         f.write("chrom\tstart\tend\tgatk_or_manta_CNVs\tcnvkit_CNVs\tfreec_CNVs\tCNV_type\tBiospecimen\n")
     sh("xargs -a " + scratch_loc + "final_files.txt cut -f 1-8 >> " + combined)
 
-    ## clean_output
+    ## clean_output, then give the focal amplifications and deep deletions
+    ## inside a longer call their own call (#211)
     sh("python3 " + os.path.join(scripts, "remove_dup_NULL_overlap_entries.py") +
-       " --file " + combined + " > results/cnv_consensus.tsv")
+       " --file " + combined +
+       " | python3 " + os.path.join(scripts, "split_focal_cn.py") + " --config " + args.config +
+       " --uncalled results/uncalled_samples.tsv"
+       " | gzip -n > results/cnv_consensus.tsv.gz")
+    check_two_callers("results/cnv_consensus.tsv.gz")
 
     ## make_segfile
     sh("Rscript " + os.path.join(scripts, "bed_to_segfile.R") +
-       " -i results/cnv_consensus.tsv"
+       " -i results/cnv_consensus.tsv.gz"
        " -n results/cnv_neutral.bed"
        " -u results/uncalled_samples.tsv"
        " -o results/cnv-consensus.seg.gz")

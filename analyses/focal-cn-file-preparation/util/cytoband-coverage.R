@@ -60,10 +60,14 @@ for (set in c("callable", "gain", "loss")) {
   samples <- files$sample
 
   # the first three columns (chromosome, start, end) of every sample file;
-  # coordinates as doubles (write_tsv() in 02 can write 1e+05)
-  segs <- read_tsv(files$path, col_names = FALSE, id = "path", progress = FALSE,
-                   col_types = cols_only(X1 = col_character(), X2 = col_double(),
-                                         X3 = col_double())) %>%
+  # coordinates as doubles (write_tsv() in 02 can write 1e+05). Read in batches
+  # of 500 files, not read lazily: one read_tsv() of every file keeps them all
+  # open, past the open-file limit (1024 in the project image) on the full cohort
+  segs <- split(files$path, ceiling(seq_along(files$path) / 500)) %>%
+    lapply(read_tsv, col_names = FALSE, id = "path", progress = FALSE, lazy = FALSE,
+           col_types = cols_only(X1 = col_character(), X2 = col_double(),
+                                 X3 = col_double())) %>%
+    bind_rows() %>%
     rename(chr = X1, start = X2, end = X3) %>%
     left_join(files, by = "path") %>%
     select(sample, chr, start, end)

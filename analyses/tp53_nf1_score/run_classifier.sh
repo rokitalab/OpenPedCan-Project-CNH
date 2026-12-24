@@ -44,7 +44,13 @@ scratch_dir="../../scratch"
 cds_file="${scratch_dir}/gencode.v39.primary_assembly.annotation.bed"
 snvconsensus_file="${data_dir}/snv-consensus-plus-hotspots.maf.tsv.gz"
 snvTumorOnly_file="${data_dir}/snv-mutect2-tumor-only-plus-hotspots.maf.tsv.gz"
-cnvconsensus_file="${data_dir}/consensus_wgs_plus_cnvkit_wxs_plus_freec_tumor_only.tsv.gz"
+# the gene-level copy number table is released as parquet only (linked in
+# data/parquet/ by scripts/download-parquet.sh or generate-analysis-files.sh)
+cnvconsensus_file="${data_dir}/parquet/consensus_wgs_plus_cnvkit_wxs_plus_freec_tumor_only.parquet"
+if [ ! -f "$cnvconsensus_file" ]; then
+  echo "Missing ${cnvconsensus_file}: run 'bash scripts/download-parquet.sh consensus_wgs_plus_cnvkit_wxs_plus_freec_tumor_only' from the repository root" >&2
+  exit 1
+fi
 collapsed_rna_file="${data_dir}/gene-expression-rsem-tpm-collapsed.rds"
 
 if [[ $RUN_FOR_SUBTYPING == "0" ]]

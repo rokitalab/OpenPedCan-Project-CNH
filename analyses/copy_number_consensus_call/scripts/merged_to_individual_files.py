@@ -63,7 +63,9 @@ parser.add_argument(
     "--maxcnvs",
     type=int,
     default=2500,
-    help="samples with more than 2500 cnvs are set to blank",
+    help="sample-caller pairs with more than this many CNVs (default 2500) are "
+    "set to blank; Manta is counted as DEL/DUP events (distinct AnnotSV_ID), "
+    "the other callers as rows",
 )
 parser.add_argument("--cnvsize", default=3000, help="cnv cutoff size in base pairs")
 parser.add_argument("--freecp", default=0.01, help="p-value cutoff for freec")
@@ -177,6 +179,16 @@ for chunk in pd.read_csv(
     manta_chunks.append(chunk[chunk_ids.isin(manta_wanted)])
 caller_dfs["manta"] = pd.concat(manta_chunks)
 
+## manta_filter of run_consensus.py reads the Manta columns by number (awk)
+manta_columns = {2: "SV_chrom", 3: "SV_start", 4: "SV_end", 5: "SV_length",
+                 6: "SV_type", 12: "FILTER", 17: "Annotation_mode"}
+found_columns = dict(enumerate(caller_dfs["manta"].columns, start=1))
+for number, name in manta_columns.items():
+    assert found_columns.get(number) == name, (
+        f"Manta column {number} is {found_columns.get(number, 'missing')}, "
+        f"not {name}, as manta_filter in run_consensus.py expects"
+    )
+
 ## Any sample with calls from any caller; a caller without calls for a sample
 ## gets an empty file for it
 all_samples = set().union(*samples.values())
@@ -210,6 +222,21 @@ for caller in extensions.keys():
         os.makedirs(my_dir)
     out_dirs[caller] = my_dir
 
+def n_cnvs(caller, export):
+    ## The number of CNVs of a sample's rows, compared with --maxcnvs (#208).
+    ## CNVkit, Control-FREEC and GATK have one row per CNV. The Manta table is
+    ## AnnotSV output: one "full" row per SV and one "split" row per gene it
+    ## overlaps, and every SV type. So Manta counts its DEL and DUP events: the
+    ## distinct AnnotSV_ID whose SV_type contains DEL or DUP (the substring,
+    ## case-sensitive match of manta_filter in run_consensus.py; an empty
+    ## SV_type is no match). Like the other callers, the count is taken before
+    ## the caller's own filters (PASS and length)
+    if caller != "manta":
+        return export.shape[0]
+    del_dup = export["SV_type"].str.contains("DEL|DUP", regex=True, na=False)
+    return export.loc[del_dup, "AnnotSV_ID"].nunique()
+
+
 bad_calls = []
 
 ## Loop through each sample and write a file of the sample's calls for
@@ -219,11 +246,14 @@ for sample in WGS_all_samples_to_run:
         # find the sample's rows; an empty table (with the header) if none
         export = caller_groups[caller].get(sample, caller_dfs[caller].iloc[0:0])
 
-        ## Write cnvs to file if less than maxcnvs / otherwise empty file and add to bad_calls list
+        ## Write all of the sample's rows if it has at least one and no more
+        ## than maxcnvs CNVs (for Manta, DEL/DUP events: other SV types alone
+        ## are not CNV calls); otherwise an empty file, and the pair goes in
+        ## the bad_calls list
         with open(
             os.path.join(out_dirs[caller], sample + extensions[caller]), "w"
         ) as file_out:
-            if export.shape[0] <= args.maxcnvs and export.shape[0] > 0:
+            if 0 < n_cnvs(caller, export) <= args.maxcnvs:
                 export.to_csv(file_out, sep="\t", index=False)
             else:
                 bad_calls.append(sample + "\t" + caller + "\n")
@@ -241,6 +271,15 @@ with open(args.config, "w") as file:
     for sample in WGS_all_samples_to_run:
         if sample in male_samples:
             file.write("  - " + str(sample) + "\n")
+
+    ## The tumor ploidy, for the amplifications of split_focal_cn.py
+    ploidy_of = histologies.drop_duplicates("Kids_First_Biospecimen_ID").set_index(
+        "Kids_First_Biospecimen_ID"
+    )["tumor_ploidy"]
+    file.write("ploidy:" + "\n")
+    for sample in WGS_all_samples_to_run:
+        if pd.notna(ploidy_of[sample]):
+            file.write("  " + str(sample) + ": " + str(int(float(ploidy_of[sample]))) + "\n")
 
     ## Define the extension for the config file
     for caller in extensions.keys():

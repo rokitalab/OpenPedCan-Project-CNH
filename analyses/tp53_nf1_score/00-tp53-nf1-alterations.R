@@ -34,7 +34,7 @@ option_list <- list(
   make_option(c("-t", "--snvTumorOnly"),type="character",
               help="SNV tumor only (.tsv) "),
   make_option(c("-c","--cnvConsensus"),type="character",
-               help="consensus cnv calls (.tsv) "),
+               help="consensus cnv calls (.parquet) "),
   make_option(c("-e","--expr"),type="character",
               help="rna expression tpm or fpkm (.rds) "),
   make_option(c("-h","--histologyFile"),type="character",
@@ -87,8 +87,16 @@ tumor_only_snv <- data.table::fread(snvTumorOnlyFile,
 consensus_snv <- consensus_snv %>% 
   bind_rows(tumor_only_snv)
 
-# read in consensus CNV file
-cnvConsensus <- data.table::fread(cnvConsensusFile) %>%
+# read in consensus CNV file (the release parquet table
+# consensus_wgs_plus_cnvkit_wxs_plus_freec_tumor_only.parquet); only the rows of
+# the two genes
+cnv_cols <- c("gene_symbol", "biospecimen_id", "status", "cytoband")
+con <- DBI::dbConnect(duckdb::duckdb())
+cnvConsensus <- DBI::dbGetQuery(con, sprintf(
+  "SELECT %s FROM read_parquet('%s') WHERE gene_symbol IN ('TP53', 'NF1')",
+  paste(cnv_cols, collapse = ", "), cnvConsensusFile))
+DBI::dbDisconnect(con, shutdown = TRUE)
+cnvConsensus <- cnvConsensus %>%
   dplyr::filter(!grepl('X|Y', cytoband)) %>%
   dplyr::select(gene_symbol,
            biospecimen_id,

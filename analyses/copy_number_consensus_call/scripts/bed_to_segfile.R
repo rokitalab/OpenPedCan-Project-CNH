@@ -11,7 +11,7 @@
 #
 # example invocation:
 # Rscript scripts/bed_to_segfile.R \
-#   -i results/cnv_consensus.tsv \
+#   -i results/cnv_consensus.tsv.gz \
 #   -o results/pbta-cnv-consensus.seg
 
 
@@ -63,6 +63,10 @@ opts <- parse_args(OptionParser(option_list = option_list))
 if (! (opts$segmean_method %in% c('weight_mean', 'weight_median', 'median_interpolate'))){
     stop("--segmean_method must be one of ['weight_mean', 'weight_median', 'median_interpolate']")
 }
+
+# the rule for the caller of the copy number: cn_from_cnvkit()
+script_file <- sub("--file=", "", grep("--file=", commandArgs(), value = TRUE))
+source(file.path(dirname(script_file), "cn-source.R"))
 
 # Read the cnv output table
 cnvs <- readr::read_tsv(opts$cnv_file)
@@ -123,8 +127,11 @@ cnvs <- cnvs %>%
                 segmean = purrr::map_dbl(cnvkit_df, segmean_function),
                 cnvkit_cn = purrr::map_dbl(cnvkit_df, copies_wmedian),
                 freec_cn = purrr::map_dbl(freec_df, copies_wmedian),
-                copynum = ifelse(is.finite(freec_cn), # use freec if available
-                                 freec_cn, cnvkit_cn), #otherwise use cnvkit
+                # use freec if available and not only for a small part of the
+                # call, otherwise use cnvkit (see cn-source.R)
+                copynum = ifelse(cn_from_cnvkit(freec_cn, cnvkit_cn, freec_CNVs,
+                                                cnvkit_CNVs, start, end),
+                                 cnvkit_cn, freec_cn),
                 num.mark = NA)
 
 
