@@ -27,8 +27,7 @@
 ################################################################################
 
 independent_list_columns <- c("Kids_First_Participant_ID", "Kids_First_Biospecimen_ID",
-                              "cohort", "cancer_group", "experimental_strategy",
-                              "tumor_descriptor")
+                              "cohort", "experimental_strategy", "tumor_descriptor")
 
 independent_default_preference <- function(data_type) {
   switch(data_type, wgswxspanel = "wgs", rnaseqpanel = "dna", methyl = "dna", "none")
@@ -70,7 +69,6 @@ opc_independent <- function(data_type = c("wgs", "wgswxspanel", "rnaseqpanel", "
       stop("No list ", data_type, " ", timepoint, " ", scope, " ", preference,
            if (pre_release) " (pre-release)", " in ", table_file)
     }
-    if (pre_release) out$cancer_group <- NULL
     return(out)
   }
   legacy <- file.path(data_dir, independent_list_file(data_type, timepoint, scope,

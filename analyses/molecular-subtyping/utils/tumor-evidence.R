@@ -91,8 +91,8 @@ for (id in unique(hist$sample_id)) {
        snv %>% distinct(Hugo_Symbol, HGVSp_Short, Variant_Classification) %>%
          arrange(Hugo_Symbol))
 
-  onc <- read_tsv(file.path(root_dir, "data", "fusion-putative-oncogenic.tsv"),
-                  show_col_types = FALSE, col_select = c(Sample, FusionName, Fusion_Type)) %>%
+  onc <- read_table("fusion-putative-oncogenic", root_dir,
+                    columns = c("Sample", "FusionName", "Fusion_Type")) %>%
     filter(Sample %in% ids_of)
   show("Putative oncogenic fusions", onc %>% distinct(FusionName, Fusion_Type))
 

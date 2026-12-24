@@ -1,6 +1,126 @@
 # release notes
 
 ## current release
+### release-v15a
+- Release date: 2026-12-24
+- Status: available
+- Overview of changes:
+    - v15a is v15 with bug fixes and the current molecular subtypes: the same samples, except one double registration and the 31 TGen Strexome exome pairs, which are removed (see below). Pathology diagnoses are as in v15. Histology QC fixes and new samples are planned for v16. Checklist: [#196](https://github.com/rokitalab/OpenPedCan-Project-CNH/issues/196).
+    - Every large table is released as parquet only, next to the other files (`<table>.parquet`), with no TSV or RDS copy: the MAFs, `sv-manta`, the fusion tables (arriba, STAR-Fusion, DGD, annoFuse, putative oncogenic), `cnvkit_with_status`, `consensus_seg_with_status`, the gene-level `consensus_wgs_plus_cnvkit_wxs_plus_freec_tumor_only`, the proteomics tables and the matrices (expression and counts, TCGA and GTEx, isoforms, miRNA, methylation, rMATS). `manifest.tsv` lists each table, its source file and row counts. `download-data.sh` downloads the tables (about 2 GB) and links them in `data/parquet/`; the matrices (64 GB) only with `OPENPEDCAN_PARQUET=1`. Modules read the tables with `read_table()` / `read_table_file()` and the matrices with `read_matrix()` (`scripts/utils/opc-data.R`). The gene-level `_autosomes` and `_x_and_y` slices are no longer released: filter `cytoband` of the full table.
+    - Histologies (`histologies-base.tsv`, `histologies.tsv`; every change is listed in `histologies-v15a-changes.tsv`):
+        - 117 Mioncoseq tumors sequenced on the onco1500 (OncoSeq) gene panel, and their 119 matched normals, are `Targeted Sequencing` instead of `WXS` ([opc-histologies-qc#67](https://github.com/rokitalab/opc-histologies-qc/issues/67)). The IDs come from the warehouse WXS/targeted metrics report.
+        - `RNA_library`: `exome_capture` is written `exome capture` (1,585 rows; 10 v15 rows already used that spelling) and `stranded` is `total RNA stranded` (1,986 rows), as the opc-histologies-qc build writes them.
+        - BS_NC976TBP is removed: a second registration of the DGD fusion panel aliquot ET_DRG8ESCE_DGD_FUSIP_64 under another participant, with no data in any release file ([#18](https://github.com/rokitalab/OpenPedCan-Project-CNH/issues/18)).
+        - The 31 TGen PBTA WXS tumors and their 31 TGen WXS matched normals (29 participants; `scripts/v15a-tgen-strexome-wxs.tsv`) are removed from the release: their libraries are Strexome, but their variant and copy number calls were run with the IDT xGen beds ([#193](https://github.com/rokitalab/OpenPedCan-Project-CNH/issues/193)). They come back after the rerun, mapped to the Strexome bed ([#207](https://github.com/rokitalab/OpenPedCan-Project-CNH/issues/207)). Their RNA-Seq and the participants' other samples stay. Removed from `histologies*.tsv`, `snv-consensus-plus-hotspots` (4,576 rows), `cnv-cnvkit.seg.gz` (3,432 rows), `cnv-controlfreec.tsv.gz` (10,089 rows), `biospecimen_id_to_bed_map.tsv`, `rna-dna-qc-stats.tsv`, and from the TMB, focal copy number and independent-specimen results (rerun).
+        - `histologies.tsv` has the current molecular subtypes, from the rewritten [`molecular-subtyping`](../analyses/molecular-subtyping) module (methylation first, WHO CNS5 names) on the v15a copy number and fusions. Of 7,094 tumors, 1,833 have another `molecular_subtype` than in v15: 984 are newly subtyped, 137 neuroblastomas have the opposite *MYCN* status, 158 have another subtype in the same cancer group (mostly a more specific one), 131 move to another cancer group, 12 lose their subtype for lack of evidence, and for 411 only the wording changes. 39 of them are still to be reviewed. **Filter on the new names:** a DMG with a confirmed H3 K28 variant is now `DMG, H3 K28-mutant`, for example. The plain name `DMG, H3 K28` is still used (69 tumors), but now means that no H3 K28 variant was confirmed, so a filter on the old name returns other tumors than in v15. TP53 status is no longer part of a subtype. The LGG and HGG kinase fusions count again only when they are in-frame with the kinase domain retained, with a few known drivers exempt; the check had stopped working in earlier releases ([#217](https://github.com/rokitalab/OpenPedCan-Project-CNH/issues/217), 21 tumors).
+        - Main subtype changes by tumor type:
+            - Newly subtyped (984): 561 neuroblastic tumors, 53 meningiomas (`MNG`), 48 nerve sheath tumors (`NST`), 48 choroid plexus tumors (`CPP`, `CPC`), 47 oligodendrogliomas (`Oligo, IDH`), 38 glioneuronal tumors (`GNT`, mostly DNET), 34 ependymomas, 33 low-grade gliomas, 29 rare CNS tumors (`Rare CNS`) and 26 diffuse midline gliomas, among others.
+            - Neuroblastoma: **recheck analyses that split v15 tumors by *MYCN* status.** 129 tumors go from *MYCN* amplified to non-amplified and 8 the other way; for 117 of the 137, the status is now the one reported clinically. v15 labeled many tumors by *MYCN* expression alone; v15a uses copy number and the clinical report first.
+            - High-grade glioma: many `HGG, H3 wildtype` tumors have a specific subtype, such as `HGG, RTK`, `HGG, MYCN` or `HGG, MES`.
+            - Low-grade glioma: 16 tumors are now `LGG, PXA BRAF V600E`: 15 low-grade gliomas and 1 `GNG, BRAF V600E, CDKN2A/B`, in the cancer group Pleomorphic xanthoastrocytoma.
+            - Ewing sarcomas of the PBTA cohort: `EWS` is now `Rare CNS, EWS` (35 tumors) or `Rare CNS, BCOR ITD` (3).
+        - The columns derived from the subtype change with it: `integrated_diagnosis`, `harmonized_diagnosis`, `broad_histology`, `short_histology`, `cancer_group`, `molecular_subtype_methyl` and `Notes`. The cancer group changes for 440 tumors; most often from Pilocytic astrocytoma to Low-grade glioma, and from Ewing sarcoma to Rare CNS tumor (PBTA cohort).
+        - Four new columns: `subtype_source` (what set the subtype), `subtype_alterations_confirmed` (the alterations found that support it), `alteration_confirmed`, and `subtype_review_flag` (why a tumor is still to be reviewed, for example a methylation class that does not match the diagnosis).
+        - *MYCN* amplified neuroblastoma needs more than 3 times the ploidy in copies ([#212](https://github.com/rokitalab/OpenPedCan-Project-CNH/issues/212)); the gene-level copy number table keeps its limit of 2 times. PARYXW (5 copies, reported as amplified) is amplified by manual review.
+        - 7316-6807 is `LGG, PA ST, FGFR` by manual review (v15: high-grade glioma): the pathology report supports pilocytic astrocytoma, and its RNA has the *FGFR1* kinase domain duplication. This duplication now counts as an FGFR alteration of LGG and HGG.
+        - 28 PBTA DIPG samples whose TGen exome is removed are `DMG, H3 K28-mutant` by manual review, because their H3 K28M was found in that exome.
+        - `efo-mondo-map.tsv` has 31 new rows, so every cancer group in `histologies.tsv` has one (167 rows). In 91 of the 136 v15 rows, the EFO ID was obsolete and is replaced by the MONDO ID that EFO gives for it. Obsolete or wrong codes are also corrected for `Glioblastoma`, `Mesothelioma`, `Infant-type hemispheric glioma`, `Histiocytic tumor`, `Melanocytic tumor`, `Desmoid-type fibromatosis` and `Dysgerminoma`; `CNS neuroblastoma` has no NCIt code, because the only current term is for FOXR2-activated tumors. For the new rows, where an ontology has no term for the tumor, the code is the closest broader term: `Rare CNS tumor` is central nervous system neoplasm, `Hybrid nerve sheath tumor` is nerve sheath neoplasm, and `Hepatocellular neoplasm NOS` is liver cancer, for example. `Other tumor` mixes unrelated diagnoses, so its codes are `NA`.
+        - 47,895 -> 47,832 rows.
+    - Copy number ([#191](https://github.com/rokitalab/OpenPedCan-Project-CNH/issues/191), [#195](https://github.com/rokitalab/OpenPedCan-Project-CNH/issues/195), [#199](https://github.com/rokitalab/OpenPedCan-Project-CNH/issues/199); PR [#192](https://github.com/rokitalab/OpenPedCan-Project-CNH/pull/192)):
+        - CNVkit male chrX and chrY: copy number and status are corrected for male tumors run against a reference built without male chrX. Tumors whose sex is uncertain get no chrX/chrY calls.
+        - Sex is taken from a WGS germline estimate of the participant (tumor or normal), else the reported gender; WXS and panel estimates are not used.
+        - Consensus copy number: male chrX and chrY CNVkit calls are tested against 1 copy, and each consensus segment's status is called on the scale of the caller its copy number comes from (CNVkit on a diploid scale, Control-FREEC on the tumor's ploidy).
+        - Panel tumors are not used for copy number: `cnv-cnvkit.seg.gz` and `cnv-controlfreec.tsv.gz` drop 617 panel tumors (499 TARGET, 118 PBTA including the 117 Mioncoseq tumors) and the 31 TGen exomes; 4,739 -> 4,091 samples.
+        - `cnv-controlfreec-tumor-only.tsv.gz`: repeated rows removed (342,339 -> 20,782 rows, the same 17 samples) and `status` lowercased (gain / loss / neutral), as in the other copy number files ([#20](https://github.com/rokitalab/OpenPedCan-Project-CNH/issues/20)).
+        - Consensus calls cover only regions that two callers share ([#211](https://github.com/rokitalab/OpenPedCan-Project-CNH/issues/211), [#208](https://github.com/rokitalab/OpenPedCan-Project-CNH/issues/208); PR [#209](https://github.com/rokitalab/OpenPedCan-Project-CNH/pull/209)). In v15 a call ran from the first to the last shared region, gaps included, so one long call could join many small ones. Manta is counted by its deletions and duplications, so 27 tumors without GATK calls keep it as their third caller.
+        - Two-caller calls that the rules dropped are kept: an overlap is also tested alone, each pair of callers is tested in both orders, and the immunoglobulin, T-cell receptor and HLA regions are cut out of a call instead of removing the whole call. Four ATRTs get their *SMARCB1* loss from this (BS_3V7ZNBTG, BS_8WJR4AA3, BS_T3AXBKKY, and BS_R5G3QP11 with both copies lost).
+        - The copy number of a consensus call is CNVkit's when Control-FREEC's segments cover less than a quarter of the call and CNVkit's cover more. In v15 a Control-FREEC segment of a few kb could set the copy number of a call of many Mb, which gave false deep deletions and amplifications. **Recheck any deep deletion or amplification of a WGS tumor that was reported from v15.**
+        - `copy.num` does not say which caller it comes from: Control-FREEC's is on the tumor's ploidy scale, CNVkit's on a diploid one. The README of `copy_number_consensus_call` explains how to get the caller. The `status` columns already take it into account.
+        - The excluded regions now include T-cell receptor beta (chr7:142.29-142.82 Mb) and gamma (chr7:38.24-38.37 Mb) and all of immunoglobulin kappa (chr2:88.85-90.24 Mb). These rearrange in normal immune cells: 745 tumors had a consensus call mostly inside T-cell receptor beta, now 18. *PRSS1* and *PRSS2* are inside it and are rarely called now, and a long chr7 call can be two calls, one on each side.
+        - Focal amplifications and deep deletions inside a longer call have their own call ([#212](https://github.com/rokitalab/OpenPedCan-Project-CNH/issues/212)), where CNVkit and Control-FREEC both have them. A long segment that only touches such a call no longer sets its copy number. GATK is the second caller when a tumor has no CNVkit or no Control-FREEC calls. In v15 a call had one median copy number, so *MYCN* with 400 copies in a long gain was a gain, and 32 of the 37 homozygous *CDKN2A* deletions that both callers have were losses. **Recheck *MYCN*, *CDKN2A*, *EGFR*, *PDGFRA*, *MET* and *SMARCB1* calls of WGS tumors taken from v15.** Many small deep deletions (under 100 kb) are at common germline deletions, such as *LILRA3* and *APOBEC3B*, where the tumor lost the other copy.
+        - Results: `cnv-consensus.seg.gz` (580,122 -> 641,428 rows), `consensus_seg_with_status` (62,006 -> 93,355; more calls because long ones are split, with about 6% less called length than under the v15 rules), `cnvkit_with_status` (5,106,398 -> 5,059,499) and the gene-level `consensus_wgs_plus_cnvkit_wxs_plus_freec_tumor_only` (53,187,322 -> 47,045,966 rows; `status` is lowercase throughout), with the TGen exomes removed.
+        - GISTIC rerun on the v15a consensus calls (`cnv-consensus-gistic.zip`, `cnv-consensus-gistic-only.seg.gz`; 2,755 -> 2,760 tumors): 43 amplification and 29 deletion peaks (v15: 46 and 27), 1 of them on chrX (v15: 5, before the male chrX fix). The amplification peaks at 2p11.2 and 7p14.1 are gone because the immunoglobulin kappa and T-cell receptor gamma regions are now excluded. *CDKN2A*, *TP53*, *RB1* and *SMARCB1* (22q11.23) are still in deletion peaks. The GISTIC script also failed silently before and shipped old results; it now stops on errors ([#196](https://github.com/rokitalab/OpenPedCan-Project-CNH/issues/196)).
+    - Fusions:
+        - `fusion-annoFuse`: 1,522 rows in 669 groups that repeated a fusion call once per gene annotation are each collapsed to one row with the annotation terms joined (248,629 -> 247,776 rows; [#19](https://github.com/rokitalab/OpenPedCan-Project-CNH/issues/19)). Re-annotation with a current gene list is planned for v16 ([#204](https://github.com/rokitalab/OpenPedCan-Project-CNH/issues/204)).
+        - `fusion-putative-oncogenic`: fusion filtering rerun on the fixed annoFuse file and the current histologies (81,348 -> 77,902 rows). The v15 file still had rows of 1,342 samples no longer in the histologies. A fusion in more than 4 broad histologies is removed as an artifact, unless one of its genes is an oncogene in annoFuseData 1.0.0 (OncoKB; v15 needed both genes in an older, longer list) and either both callers found it in at least half of its tumors or it is a break within that gene (#214). This keeps *FGFR1--TACC1* and *FLT3--FLT3*, and removes *SLC45A3--ELK4*, *CFAP299--FGF5* and breaks within other genes such as *NRXN2--NRXN2*. Widespread breaks within an oncogene, such as *JAK2--JAK2* and *KSR2--KSR2*, can also be artifacts: check them before use.
+    - TMB (`snv-mutation-tmb-all.tsv`, `snv-mutation-tmb-coding.tsv`): the current results (4,467 and 4,464 tumors after the TGen removal; v15 shipped 4,148 and 4,145 from before the 2024-03 fix), with the Mioncoseq panel tumors labelled `Targeted Sequencing`. A call that is in the MAF twice now counts by its row with the higher depth (#213): only TARGET-50-PAKECR changes, from 45 to 44 mutations.
+    - Bed files: the 20 target and calling-region beds are in the bucket `reference/` folder (with the genome, GENCODE and cytobands, listed in `reference/md5sum.txt`), not in the release folder, as they are the same for every release. `download-data.sh` and the testing download fetch them into `data/` (`fetch_beds` in `scripts/reference-files.sh`), so modules read them where they did. `biospecimen_id_to_bed_map.tsv`, which changes with the samples, stays in the release.
+    - Independent specimens: one table, `independent-specimens.tsv.gz`, replaces the 33 `independent-specimens.*.tsv` lists ([#206](https://github.com/rokitalab/OpenPedCan-Project-CNH/pull/206)). It is made from the v15a histologies, so the relabelled panel tumors are no longer picked as WXS, patient-derived xenografts are left out, and the 29 participants of the removed TGen exomes get a WGS tumor in their place. The each-cohort lists have one specimen per participant and cohort; in v15 most were also split by cancer group, so a participant could be in a list twice. The lists no longer have a `cancer_group` column; join it from `histologies.tsv` by biospecimen ID. Read a list with `opc_independent()` (`scripts/utils/opc-independent.R`).
+    - Files changed:
+        - `histologies-base.tsv`, `histologies.tsv`, `efo-mondo-map.tsv`, `biospecimen_id_to_bed_map.tsv`, `rna-dna-qc-stats.tsv`
+        - `cnv-cnvkit.seg.gz`, `cnv-controlfreec.tsv.gz`, `cnv-controlfreec-tumor-only.tsv.gz`, `cnv-consensus.seg.gz`
+        - `cnv-consensus-gistic-only.seg.gz`, `cnv-consensus-gistic.zip`
+        - `snv-mutation-tmb-all.tsv`, `snv-mutation-tmb-coding.tsv`
+        - as parquet tables (below): `snv-consensus-plus-hotspots`, `cnvkit_with_status`, `consensus_seg_with_status`, `consensus_wgs_plus_cnvkit_wxs_plus_freec_tumor_only`, `fusion-annoFuse`, `fusion-putative-oncogenic`
+    - Files added:
+        - `independent-specimens.tsv.gz`, `histologies-v15a-changes.tsv`, `manifest.tsv`
+        - the parquet tables (`<table>.parquet`, listed in `manifest.tsv`), in place of the files below
+    - Files removed:
+        - the TSVs of the parquet tables: `snv-consensus-plus-hotspots.maf.tsv.gz`, `snv-mutect2-tumor-only-plus-hotspots.maf.tsv.gz`, `sv-manta.tsv.gz`, `fusion-arriba.tsv.gz`, `fusion-starfusion.tsv.gz`, `fusion-dgd.tsv.gz`, `fusion-annoFuse.tsv.gz`, `fusion-putative-oncogenic.tsv`, `cnvkit_with_status.tsv`, `consensus_seg_with_status.tsv`, `consensus_wgs_plus_cnvkit_wxs_plus_freec_tumor_only.tsv.gz`, `splice-events-rmats.tsv.gz` and the 7 proteomics `*-protein-imputed-*.tsv.gz`
+        - the RDS matrices: `gene-counts-rsem-expected_count-collapsed.rds`, `gene-expression-rsem-tpm-collapsed.rds`, `gtex_gene-counts-rsem-expected_count-collapsed.rds`, `gtex_gene-expression-rsem-tpm-collapsed.rds`, `tcga_gene-counts-rsem-expected_count-collapsed.rds`, `tcga_gene-expression-rsem-tpm-collapsed.rds`, `mirna-expression-counts.rds`, `rna-isoform-expression-rsem-tpm.rds`
+        - `consensus_wgs_plus_cnvkit_wxs_plus_freec_tumor_only_autosomes.tsv.gz`, `consensus_wgs_plus_cnvkit_wxs_plus_freec_tumor_only_x_and_y.tsv.gz` (slices of the full gene-level table)
+        - the 33 `independent-specimens.*.tsv` lists (now `independent-specimens.tsv.gz`)
+        - `fusion_summary_{embryonal,ependymoma,ewings,lgg_hgg}_foi.tsv` (no active module reads them)
+        - the 20 bed files, moved to the bucket `reference/` folder (see above)
+        - beds mapped to no sample and read by no module (not in `reference/` either): `WGS.hg38.lancet.300bp_padded.bed`, `WGS.hg38.lancet.unpadded.bed`, `WGS.hg38.vardict.100bp_padded.bed`, `intersect_cds_lancet_strelka_mutect_WGS.bed`, `intersect_strelka_mutect_WGS.bed`, `20038D-17Q6-01.regions.100bp_padded.bed`, `truseq-exome-targeted-regions-manifest-v1-2_hg38_100.bed`
+
+```
+v15a
+├── biospecimen_id_to_bed_map.tsv
+├── cnv-cnvkit.seg.gz
+├── cnv-consensus-gistic-only.seg.gz
+├── cnv-consensus-gistic.zip
+├── cnv-consensus.seg.gz
+├── cnv-controlfreec-tumor-only.tsv.gz
+├── cnv-controlfreec.tsv.gz
+├── cnv-gatk.seg.gz
+├── cnvkit_with_status.parquet
+├── consensus_seg_with_status.parquet
+├── consensus_wgs_plus_cnvkit_wxs_plus_freec_tumor_only.parquet
+├── cptac-protein-imputed-phospho-expression-log2-ratio.parquet
+├── cptac-protein-imputed-prot-expression-abundance.parquet
+├── cptac-protein-imputed-prot-expression-log2-ratio.parquet
+├── efo-mondo-map.tsv
+├── ensg-hugo-pmtl-mapping.tsv
+├── fusion-annoFuse.parquet
+├── fusion-arriba.parquet
+├── fusion-dgd.parquet
+├── fusion-putative-oncogenic.parquet
+├── fusion-starfusion.parquet
+├── gbm-protein-imputed-phospho-expression-abundance.parquet
+├── gbm-protein-imputed-prot-expression-abundance.parquet
+├── gene-counts-rsem-expected_count-collapsed.parquet
+├── gene-expression-rsem-tpm-collapsed.parquet
+├── gtex-gene-counts-rsem-expected_count-collapsed.parquet
+├── gtex-gene-expression-rsem-tpm-collapsed.parquet
+├── histologies-base.tsv
+├── histologies-v15a-changes.tsv
+├── histologies.tsv
+├── hope-protein-imputed-phospho-expression-abundance.parquet
+├── hope-protein-imputed-prot-expression-abundance.parquet
+├── independent-specimens.tsv.gz
+├── manifest.tsv
+├── md5sum.txt
+├── methyl-beta-values.parquet
+├── methyl-cn-values.parquet
+├── methyl-m-values.parquet
+├── mirna-expression-counts.parquet
+├── release-notes.md
+├── rna-dna-qc-stats.tsv
+├── rna-isoform-expression-rsem-tpm.parquet
+├── snv-consensus-plus-hotspots.parquet
+├── snv-mutation-tmb-all.tsv
+├── snv-mutation-tmb-coding.tsv
+├── snv-mutect2-tumor-only-plus-hotspots.parquet
+├── splice-events-rmats.parquet
+├── sv-manta.parquet
+├── tcga-gene-counts-rsem-expected_count-collapsed.parquet
+├── tcga-gene-expression-rsem-tpm-collapsed.parquet
+├── uberon-map-gtex-group.tsv
+└── uberon-map-gtex-subgroup.tsv
+```
+
+## previous release
 ### release-v15
 - Release date: 2024-03-01
 - Status: available
@@ -156,7 +276,6 @@ v15
 └── xgen-exome-research-panel-targets_hg38_ucsc_liftover.100bp_padded.sort.merged.bed
 ```
 
-## previous release
 ### release-v14
 
 - Release date: 2024-01-29

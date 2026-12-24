@@ -33,6 +33,9 @@ if ( params$base_run ==0 ){
 } else{
   clinical<-read.delim(file.path(data_dir,"histologies-base.tsv"), stringsAsFactors = FALSE)  
 }
+# the library names of this notebook (from v15a the histologies call stranded
+# "total RNA stranded", as opc-histologies-qc does)
+clinical$RNA_library[clinical$RNA_library %in% "total RNA stranded"] <- "stranded"
 
 # recording of "BS_ETC8R0TD" GMKF NBL sample; needs to be remove once updated in v12
 #clinical$RNA_library[clinical$Kids_First_Biospecimen_ID == "BS_ETC8R0TD"] <- "stranded"
@@ -68,8 +71,11 @@ Read in expression matrices and filter expression matrices to only contain cohor
 
 ```{r}
 
-exp_file <- file.path(data_dir,"gene-expression-rsem-tpm-collapsed.rds")
-expressionMatrix<-readRDS(exp_file) 
+# the release parquet (data/parquet, or on demand from the bucket); an .rds in
+# data/ is read as it is (older releases)
+source(file.path(root_dir, "scripts", "utils", "opc-data.R"))
+exp_file <- file.path(data_dir, "gene-expression-rsem-tpm-collapsed.rds")
+expressionMatrix <- read_matrix_file(exp_file, root_dir)
 
 clinical_filtered <- clinical %>% 
   filter(Kids_First_Biospecimen_ID %in% names(expressionMatrix))

@@ -19,6 +19,9 @@ suppressPackageStartupMessages(library("GenomicRanges"))
 # TODO: if a common util folder is established, use that instead
 root_dir <- rprojroot::find_root(rprojroot::has_dir(".git"))
 scratch_dir <- file.path(root_dir, "scratch")
+# release tables (parquet from v15a): a missing data/<table>.tsv.gz is read from its
+# parquet table
+source(file.path(root_dir, "scripts", "utils", "opc-data.R"))
 
 source(file.path(root_dir, 
                  "analyses", 
@@ -64,25 +67,13 @@ if(!dir.exists(outputFolder)){
 #### Generate files with TP53, NF1 mutations -----------------------------------
 
 # read in consensus SNV files
-consensus_snv <- data.table::fread(snvConsensusFile,
-                                   select = c("Chromosome",
-                                              "Start_Position",
-                                              "End_Position",
-                                              "Strand",
-                                              "Variant_Classification",
-                                              "Tumor_Sample_Barcode",
-                                              "Hugo_Symbol"),
-                                   data.table = FALSE)
+snv_cols <- c("Chromosome", "Start_Position", "End_Position", "Strand",
+              "Variant_Classification", "Tumor_Sample_Barcode", "Hugo_Symbol")
+consensus_snv <- as.data.frame(read_table_file(snvConsensusFile, root_dir,
+                                               columns = snv_cols))
 
-tumor_only_snv <- data.table::fread(snvTumorOnlyFile, 
-                                    select = c("Chromosome",
-                                               "Start_Position",
-                                               "End_Position",
-                                               "Strand",
-                                               "Variant_Classification",
-                                               "Tumor_Sample_Barcode",
-                                               "Hugo_Symbol"),
-                                    data.table = FALSE)
+tumor_only_snv <- as.data.frame(read_table_file(snvTumorOnlyFile, root_dir,
+                                                columns = snv_cols))
 
 consensus_snv <- consensus_snv %>% 
   bind_rows(tumor_only_snv)
@@ -90,13 +81,10 @@ consensus_snv <- consensus_snv %>%
 # read in consensus CNV file (the release parquet table
 # consensus_wgs_plus_cnvkit_wxs_plus_freec_tumor_only.parquet); only the rows of
 # the two genes
-cnv_cols <- c("gene_symbol", "biospecimen_id", "status", "cytoband")
-con <- DBI::dbConnect(duckdb::duckdb())
-cnvConsensus <- DBI::dbGetQuery(con, sprintf(
-  "SELECT %s FROM read_parquet('%s') WHERE gene_symbol IN ('TP53', 'NF1')",
-  paste(cnv_cols, collapse = ", "), cnvConsensusFile))
-DBI::dbDisconnect(con, shutdown = TRUE)
-cnvConsensus <- cnvConsensus %>%
+cnvConsensus <- read_table_file(cnvConsensusFile, root_dir,
+                                columns = c("gene_symbol", "biospecimen_id", "status",
+                                            "cytoband"),
+                                where = "gene_symbol IN ('TP53', 'NF1')") %>%
   dplyr::filter(!grepl('X|Y', cytoband)) %>%
   dplyr::select(gene_symbol,
            biospecimen_id,
@@ -123,10 +111,10 @@ tp53_coding <- coding_consensus_snv %>%
   filter(Hugo_Symbol == "TP53") %>%
   filter(!(Variant_Classification %in% c("Silent", "Intron")))
 
-# subset to TP53 cnv loss and format to tp53_coding file format
+# subset to TP53 cnv loss (deep deletions included) and format to tp53_coding file format
 tp53_loss<-cnvConsensus %>% 
   filter(gene_symbol=="TP53",
-         status=="loss") %>%
+         status %in% c("loss", "deep deletion")) %>%
   rename("biospecimen_id"="Tumor_Sample_Barcode",
          "status"="Variant_Classification",
          "gene_symbol"="Hugo_Symbol")
@@ -141,10 +129,10 @@ nf1_coding <- coding_consensus_snv %>%
                                          "Intron",
                                          "Missense_Mutation")))
 
-# subset to NF1 loss and format to nf1_coding file format
+# subset to NF1 loss (deep deletions included) and format to nf1_coding file format
 nf1_loss<-cnvConsensus %>% 
   filter(gene_symbol=="NF1",
-         status=="loss") %>%
+         status %in% c("loss", "deep deletion")) %>%
   rename("biospecimen_id"="Tumor_Sample_Barcode",
          "status"="Variant_Classification",
          "gene_symbol"="Hugo_Symbol")
@@ -177,14 +165,19 @@ tp53_nf1_coding <- bind_rows(tp53_nf1_coding,
 write_tsv(tp53_nf1_coding,
           file.path(outputFolder, "TP53_NF1_snv_alteration.tsv"))
 
-# read in expression RDS file
-rna <- readRDS(expFile)
+# read in the expression matrix (the release parquet on demand, or an existing .rds)
+source(file.path(root_dir, "scripts", "utils", "opc-data.R"))
+rna <- read_matrix_file(expFile, root_dir)
 
 # subset hist for those in rna matrix
 hist_rna <- histology %>%
   filter(Kids_First_Biospecimen_ID %in% names(rna),
          cohort %in% cohort_interest) %>%
+  # library names for the file names that run_classifier.sh reads (from v15a the
+  # histologies use the opc-histologies-qc names exome capture and total RNA stranded)
   mutate(RNA_library = case_when(RNA_library == "poly-A stranded" ~ "poly-A-stranded",
+                                 RNA_library == "exome capture" ~ "exome_capture",
+                                 RNA_library == "total RNA stranded" ~ "stranded",
                                  TRUE ~ as.character(RNA_library)))
 
 # prepare rna-seq files

@@ -76,7 +76,10 @@ suppressPackageStartupMessages(library("reshape2"))
 suppressPackageStartupMessages(library("qdapRegex"))
 
 #read filtFusion files
-QCGeneFiltered_filtFusion<-read_tsv(file.path(root_dir, params$dataRNA))
+# the release annoFuse table (parquet from v15a): a missing data/fusion-annoFuse.tsv.gz
+# is read from its parquet table (scripts/utils/opc-data.R)
+source(file.path(root_dir, "scripts", "utils", "opc-data.R"))
+QCGeneFiltered_filtFusion <- read_table_file(file.path(root_dir, params$dataRNA), root_dir)
 
 # results folder
 outputfolder<-params$outputfolder
@@ -132,7 +135,8 @@ fusion_caller.summary <- fusion_calls %>%
   unique() %>%
   ungroup() %>%
   group_by(FusionName, Sample) %>%
-  dplyr::summarize(CalledBy = toString(Caller), caller.count = n()) %>%
+  # a fixed order ("STARFUSION, ARRIBA"), whatever the row order of the input
+  dplyr::summarize(CalledBy = toString(sort(Caller, decreasing = TRUE)), caller.count = n()) %>%
   ungroup()
 
 #to add aggregated caller from fusion_caller.summary

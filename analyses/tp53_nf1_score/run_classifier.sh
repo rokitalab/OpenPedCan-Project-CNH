@@ -47,10 +47,6 @@ snvTumorOnly_file="${data_dir}/snv-mutect2-tumor-only-plus-hotspots.maf.tsv.gz"
 # the gene-level copy number table is released as parquet only (linked in
 # data/parquet/ by scripts/download-parquet.sh or generate-analysis-files.sh)
 cnvconsensus_file="${data_dir}/parquet/consensus_wgs_plus_cnvkit_wxs_plus_freec_tumor_only.parquet"
-if [ ! -f "$cnvconsensus_file" ]; then
-  echo "Missing ${cnvconsensus_file}: run 'bash scripts/download-parquet.sh consensus_wgs_plus_cnvkit_wxs_plus_freec_tumor_only' from the repository root" >&2
-  exit 1
-fi
 collapsed_rna_file="${data_dir}/gene-expression-rsem-tpm-collapsed.rds"
 
 if [[ $RUN_FOR_SUBTYPING == "0" ]]
@@ -96,7 +92,10 @@ if [ "$POLYA_STRAND" -gt "0" ]; then
   python3 ${analysis_dir}/01-apply-classifier.py -f ${collapsed_exome_capture}
 fi
 
-# check correlation expression and scores
+# the scores of the libraries in one table, read by 03 and 05
+Rscript --vanilla ${analysis_dir}/util/combine-scores.R ${analysis_dir}/results
+
+# check correlation expression and scores (optional, not part of the release)
 # Rscript -e "rmarkdown::render('${analysis_dir}/02-qc-rna_expression_score.Rmd',params=list(base_run = $RUN_FOR_SUBTYPING, ci_run = $POLYA_STRAND))"
 
 # subset cnv where tp53 is lost

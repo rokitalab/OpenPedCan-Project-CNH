@@ -33,16 +33,13 @@ table %>%
 
 Each list has a biospecimen at most once, and a participant at most once per
 unit (participant for all-cohorts lists; participant and cohort for each-cohort
-`wgswxspanel` lists; participant, cohort and cancer group for the other
-each-cohort lists).
+lists).
 
 ```{r checks}
 stopifnot(!anyDuplicated(table[c(list_keys, "Kids_First_Biospecimen_ID")]))
 units <- table %>%
-  mutate(unit = case_when(
-    scope == "all-cohorts" ~ Kids_First_Participant_ID,
-    data_type == "wgswxspanel" ~ paste(Kids_First_Participant_ID, cohort),
-    .default = paste(Kids_First_Participant_ID, cohort, cancer_group)))
+  mutate(unit = if_else(scope == "all-cohorts", Kids_First_Participant_ID,
+                        paste(Kids_First_Participant_ID, cohort)))
 stopifnot(!anyDuplicated(units[c(list_keys, "unit")]))
 
 histologies <- c("histologies.tsv", "histologies-base.tsv") %>%

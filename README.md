@@ -43,13 +43,15 @@ No download or code needed:
 
 [PedcBioPortal](https://pedcbioportal.kidsfirstdrc.org/) shows the mutations, copy number, fusions and clinical data of each tumor.
 
-## What is in release v15
+## What is in release v15a
+
+v15a has new molecular subtypes and corrected copy number: see the [release notes](doc/release-notes.md) for everything that changed since v15.
 
 | Cohort | Data | Patients with tumor data |
 |---|---|---:|
 | **PBTA** | Pediatric Brain Tumor Atlas: CBTN, PNOC, Mioncoseq, Chordoma Foundation | 2,806 |
 | **TARGET** | Leukemias, neuroblastoma, kidney tumors, osteosarcoma | 2,339 |
-| **DGD** | Tumor and fusion panels of CHOP's Division of Genome Diagnostics | 509 |
+| **DGD** | Tumor and fusion panels of CHOP's Division of Genome Diagnostics | 508 |
 | **GMKF** | Gabriella Miller Kids First neuroblastoma | 343 |
 | **PPTC, Maris** | Patient-derived xenografts and neuroblastoma cell lines (RNA-Seq) | 250 |
 | **TCGA, CPTAC** | Adult tumors, for comparison | 9,646 |
@@ -65,8 +67,8 @@ A patient can be in two cohorts: 107 are in both TARGET and GMKF, and 28 in both
 | RNA-Seq | 13,803 | 18,115 |
 | WGS | 2,936 | 3,491 |
 | Methylation | 2,606 | 176 |
-| Targeted sequencing | 2,261 | 823 |
-| WXS | 1,320 | 1,288 |
+| Targeted sequencing | 2,377 | 942 |
+| WXS | 1,172 | 1,138 |
 | Whole cell proteomics | 407 | 0 |
 | Phospho-proteomics | 407 | 0 |
 | miRNA-Seq | 262 | 0 |
@@ -80,10 +82,10 @@ The [pediatric cancer groups table](analyses/molecular-subtyping-integrate/resul
 ```bash
 git clone https://github.com/rokitalab/OpenPedCan-Project-CNH.git
 cd OpenPedCan-Project-CNH
-OPENPEDCAN_RELEASE=v15 bash download-data.sh    # from AWS S3 into data/
+OPENPEDCAN_RELEASE=v15a bash download-data.sh    # from AWS S3 into data/
 ```
 
-Name the release, as here, so that your results can be reproduced. Without it, the script gets the current default. Read files through the links in `data/`, not from a release folder.
+Name the release, as here, so that your results can be reproduced. Without it, the script gets the current default. Read files through the links in `data/`, not from a release folder. From v15a the large tables are parquet, and can be [read in place](doc/data-access.md#parquet-tables-and-on-demand-reads) without a download.
 
 - [**Data access**](doc/data-access.md): download script, parquet tables, CAVATICA
 - [**File descriptions**](doc/data-files-description.md) and [**formats**](doc/data-formats.md)
@@ -125,7 +127,7 @@ These modules are no longer kept here. Their code is in the [OpenPBTA repository
 
 ## Papers and citation
 
-Please cite the papers for the resources you use, and give the data release (for example, v15). DOI for all releases: [`10.5281/zenodo.6473912`](https://doi.org/10.5281/zenodo.6473912).
+Please cite the papers for the resources you use, and give the data release (for example, v15a). DOI for all releases: [`10.5281/zenodo.6473912`](https://doi.org/10.5281/zenodo.6473912).
 
 <table>
 <tr>

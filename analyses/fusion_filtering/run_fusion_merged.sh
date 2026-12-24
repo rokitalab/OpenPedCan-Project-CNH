@@ -11,6 +11,9 @@ set -e
 set -o pipefail
 
 RUN_FOR_SUBTYPING=${OPENPBTA_BASE_SUBTYPING:-0}
+# RECURRENT_ONLY=1 runs only step 06 (recurrent fusions by broad histology) on the
+# filtered fusions already in results/, for the final histologies.tsv of a release
+RECURRENT_ONLY=${RECURRENT_ONLY:-0}
 
 # This script should always run as if it were being called from
 # the directory it lives in.
@@ -25,23 +28,8 @@ scratch_path="../../scratch"
 results_path="results/"
 
 
-# fusion files before and after standardization
-arriba_file="${data_path}/fusion-arriba.tsv.gz"
-starfusion_file="${data_path}/fusion-starfusion.tsv.gz"
-annofuse_file="${data_path}/fusion-annoFuse.tsv.gz"
-
-
-# general filtering parameters
-artifact_filter="DGD_PARALOGS|Normal|BodyMap"
-reading_frame_filter="in-frame|frameshift|other"
-spanningFragCountFilter=100
-
-
-# relevant gene expression files
-rna_expression_file="${data_path}/gene-expression-rsem-tpm-collapsed.rds"
-
-# reference expression file
-gtex_file="${data_path}/gtex_gene-expression-rsem-tpm-collapsed.rds"
+# 04 reads data/fusion-annoFuse.tsv.gz itself; the filtering and expression steps that
+# read the arriba, STAR-Fusion and expression files were archived (see archive/)
 
 # independent sample list
 # (from the release table, scripts/utils/opc-independent.R)
@@ -64,11 +52,14 @@ fi
 putative_oncogenic_fusion="${results_path}/fusion-putative-oncogenic.tsv"
 
 
+if [[ "$RECURRENT_ONLY" -eq "0" ]]
+then
 # Project specific filtering
 Rscript -e "rmarkdown::render('04-project-specific-filtering.Rmd',params=list(base_run = $RUN_FOR_SUBTYPING))"
 
 # QC filter putative oncogene found in more than 4 histologies
 Rscript -e "rmarkdown::render('05-QC_putative_onco_fusion_distribution.Rmd',params=list(base_run = $RUN_FOR_SUBTYPING))"
+fi
 
 # Recurrent fusion/fused genes
 Rscript 06-recurrent-fusions-sample-group.R --standardFusionCalls $putative_oncogenic_fusion \

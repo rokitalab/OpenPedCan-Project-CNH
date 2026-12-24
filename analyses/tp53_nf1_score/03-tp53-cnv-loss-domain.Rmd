@@ -50,14 +50,12 @@ if (!dir.exists(results_dir)) {
 Read in CNV files with status and location-domain overlap file
 ```{r}
 # consensus seg for file for the location of CNVs (WGS samples)
-consensus_seg <- read_tsv(file.path(root_dir, 
-                                    "data",
-                                    "consensus_seg_with_status.tsv"))
+# release tables: parquet from v15a (scripts/utils/opc-data.R)
+source(file.path(root_dir, "scripts", "utils", "opc-data.R"))
+consensus_seg <- read_table("consensus_seg_with_status", root_dir)
 
 # cnvkit seg for file for the location of CNVs (WXS samples)
-cnvkit_seg<- read_tsv(file.path(root_dir, 
-                                "data",
-                                "cnvkit_with_status.tsv"))
+cnvkit_seg <- read_table("cnvkit_with_status", root_dir)
 
 # Gene location and domain overlap file 
 bioMartDataPfamTp53 <- 

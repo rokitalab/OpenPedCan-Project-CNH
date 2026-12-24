@@ -1,18 +1,18 @@
 # Subtyping summary
 
-Tumors in the subtype table: 4299; with a subtype: 4299.
+Tumors in the subtype table: 4300; with a subtype: 4300.
 
 ## Change from the previous release
 
-1807 tumors changed their subtype. Change type by verdict (`subtype_changes_from_release.tsv`, transitions in `subtype_change_transitions.tsv`, the tumors to review in `subtype_changes_needing_review.tsv`):
+1833 tumors changed their subtype. Change type by verdict (`subtype_changes_from_release.tsv`, transitions in `subtype_change_transitions.tsv`, the tumors to review in `subtype_changes_needing_review.tsv`):
 
 | change_type | supported | supported, diagnosis uninformative | review | no change in meaning |
 |---|---|---|---|---|
-| lost | 1 | 10 | 0 | 0 |
-| newly subtyped | 859 | 86 | 29 | 0 |
+| lost | 1 | 11 | 0 | 0 |
+| newly subtyped | 865 | 90 | 29 | 0 |
 | reclassified | 93 | 34 | 4 | 0 |
-| refined | 225 | 43 | 8 | 0 |
-| vocabulary | 0 | 0 | 0 | 415 |
+| refined | 241 | 48 | 6 | 0 |
+| vocabulary | 0 | 0 | 0 | 411 |
 
 ## Methylation mismatches
 
@@ -42,16 +42,16 @@ Likely mismatches:
 
 | area | check | n |
 |---|---|---|
-| methylation | CHOP DGD classes of samples with no serum-free cell line in the histologies | 3 |
-| methylation | every high-confidence class is in the crosswalk | 10 |
-| subtype | tumors flagged for review (diagnosis discordant, classifiers disagree, ...) | 90 |
+| methylation | every high-confidence class is in the crosswalk | 4 |
+| subtype | tumors flagged for review (diagnosis discordant, classifiers disagree, ...) | 81 |
 | subtype | methylation contradicts the diagnosis and is not yet reviewed (the subtype is kept; review the diagnosis; add reviewed ones to input/reviewed_diagnosis_discordance.tsv) | 19 |
 | subtype | H3 K27/K28 variant outside DMG/DHG (a mix-up or a real H3 K27M tumor) | 2 |
-| subtype | cell line subtype differs from its tumor | 17 |
-| subtype | neuroblastoma MYCN status differs between copy number, expression and the clinical report | 19 |
+| subtype | cell line subtype differs from its tumor | 15 |
+| subtype | neuroblastoma MYCN status differs between copy number, expression and the clinical report | 12 |
 | subtype | likely methylation mismatches (genomics supports the diagnosis): collect and remove from the cohort (results/methylation_likely_mismatch.tsv) | 11 |
 | subtype | SHH gamma calls older than 5 years (check the methylation score and the UMAP) | 2 |
 | integrate | every tumor diagnosis is in input/cancer_group_table.tsv (results/cancer_group_unmapped.tsv) | 1 |
-| integrate | plot-mapping rows added automatically and still to review (status column) | 39 |
-| reviews | manual reviews that the automated subtype now agrees with (can be retired) | 21 |
+| integrate | plot-mapping rows added automatically and still to review (status column) | 40 |
+| reviews | every reviewed sample_id exists in the histologies | 1 |
+| reviews | manual reviews that the automated subtype now agrees with (can be retired) | 18 |
 

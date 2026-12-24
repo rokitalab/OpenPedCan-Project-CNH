@@ -64,16 +64,15 @@ smarcb1_con <- connect_duckdb()
 smarcb1_loss <- DBI::dbGetQuery(
   smarcb1_con,
   sprintf("SELECT DISTINCT biospecimen_id FROM %s
-           WHERE gene_symbol = 'SMARCB1' AND status = 'loss'",
+           WHERE gene_symbol = 'SMARCB1' AND status IN ('loss', 'deep deletion')",
           release_source("consensus_wgs_plus_cnvkit_wxs_plus_freec_tumor_only",
                          "consensus_wgs_plus_cnvkit_wxs_plus_freec_tumor_only.tsv.gz",
                          root_dir)))$biospecimen_id
 DBI::dbDisconnect(smarcb1_con, shutdown = TRUE)
 
-expression_all <- readRDS(file.path(root_dir, "data",
-                                    "gene-expression-rsem-tpm-collapsed.rds"))
-smarcb1_tpm <- unlist(expression_all["SMARCB1", ])
-rm(expression_all)
+# one row of the TPM matrix (parquet, local or on demand; or the RDS of the testing release)
+smarcb1_tpm <- unlist(read_matrix("gene-expression-rsem-tpm-collapsed", root_dir,
+                                  rows = "SMARCB1")["SMARCB1", ])
 
 smarcb1_status <- chordoma %>%
   mutate(
@@ -282,13 +281,12 @@ compiled <- bind_rows(
   ) %>%
   # reviewed tumors with no automated source still need a row
   (function(d) {
-    missing <- manual_review %>%
-      filter(!sample_id %in% d$sample_id) %>%
-      inner_join(tumor_ids, by = "sample_id")
+    # by match_id: a TARGET sample_id (such as 01) is shared by many participants
+    missing <- tumor_ids %>% filter(!match_id %in% d$match_id)
     bind_rows(d, missing %>% select(match_id, Kids_First_Participant_ID, sample_id))
   }) %>%
   # manual review overrides the automated subtype
-  left_join(manual_review, by = "sample_id") %>%
+  attach_manual_review(manual_review) %>%
   mutate(
     automated_subtype = molecular_subtype,
     manual_conflict = !is.na(manual_subtype) & !is.na(automated_subtype) &
@@ -651,7 +649,7 @@ print(count(compiled, subtype_review_flag, sort = TRUE))
 # the input files the results were made on, so that a rerun on other data is visible
 # (utils/check-subtyping.R compares them with the files that are there)
 provenance_files <- c("data/histologies-base.tsv", "data/histologies.tsv",
-                      "data/fusion-putative-oncogenic.tsv",
+                      "data/parquet/fusion-putative-oncogenic.parquet",
                       "analyses/molecular-subtyping/input/bti_methylation_classifications.tsv",
                       "analyses/molecular-subtyping/input/subtype_lesion_rules.tsv")
 provenance <- tibble(file = provenance_files,

@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/bin/bash
 
 set -e
 set -o pipefail
@@ -6,8 +6,9 @@ set -o pipefail
 printf "Start molecular subtyping...\n\n"
 
 # Set locations for s3 bucket that contains release file
-URL="s3://d3b-openaccess-us-east-1-prd-pbta/open-targets"
-RELEASE="v14"
+URL="s3://bti-openaccess-us-east-1-prd-opc"
+# same variable and default as generate-analysis-files.sh
+RELEASE=${OPENPEDCAN_RELEASE:-v15a}
 
 # Set the working directory to the directory of this file
 cd "$(dirname "${BASH_SOURCE[0]}")"
@@ -33,7 +34,7 @@ mkdir -p ${release_dir}
 # per-diagnosis modules are archived in analyses/archive.
 echo "Run molecular subtyping"
 cd ${analyses_dir}/molecular-subtyping
-bash run-molecular-subtyping.sh
+SUBTYPING_STEPS=calls bash run-molecular-subtyping.sh
 
 # Run integrate subtyping
 echo "Run integrate subtyping"
@@ -54,6 +55,26 @@ bash run-independent-samples.sh
 cp ${analyses_dir}/independent-samples/results/independent-specimens.tsv.gz ${data_dir}
 cp ${analyses_dir}/independent-samples/results/independent-specimens.tsv.gz ${release_dir}
 
+# Methylation plots and embedding of the subtyping module: one array per patient, from the
+# independent specimen lists made above
+echo "Methylation plots"
+cd ${analyses_dir}/molecular-subtyping
+SUBTYPING_STEPS=plots bash run-molecular-subtyping.sh
+
+# Recurrent fusions by broad histology: again with the new histologies.tsv (the filtered
+# fusions themselves do not change)
+echo "Recurrent fusions by histology"
+cd ${analyses_dir}/fusion_filtering
+RECURRENT_ONLY=1 bash run_fusion_merged.sh
+
+# GSVA scores, and their models by cancer group and broad histology (needs the new
+# histologies.tsv)
+echo "Run GSVA"
+cd ${analyses_dir}/gene-set-enrichment-analysis
+bash run-gsea.sh
+
+# md5 lines of the release files written above
+bash ${BASEDIR}/scripts/update-md5sum.sh ${RELEASE}
 
 # Create an md5sum file for all the files in the directories where the analysis
 # files are compiled

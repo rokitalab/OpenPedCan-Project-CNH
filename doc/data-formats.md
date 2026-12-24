@@ -8,6 +8,8 @@ output:
 The release notes for each release are provided in the `release-notes.md` file that accompanies the data files.
 A table with brief descriptions for each data file is provided in the `data-files-description.md` file included in the download.
 
+From v15a every table that has a parquet version is released as parquet only (`<table>.parquet`; the release `manifest.tsv` names the source file each was made from): the MAFs, the SV, fusion, copy number status, gene-level copy number and proteomics tables, and the matrices. Read them with `read_table()` / `read_matrix()` from `scripts/utils/opc-data.R`, or any parquet reader. Up to v15 they were TSV files of the names in parentheses below.
+
 ## Processed Data Files
 
 Processed data files are all files derived from samples (e.g., tumors, cell lines) that are processed upstream of this repository and are not the product of any analysis code in the `AlexsLemonade/OpenPBTA-analysis` or `PediatricOpenTargets/OpenPedCan-analysis` repository.
@@ -15,7 +17,7 @@ Processed data files are all files derived from samples (e.g., tumors, cell line
 ### Consensus Somatic Variant Data
 Somatic calls that are retained if they are supported by at least 2 callers OR marked as `HotSpotAllele` because they overlap SNV/INDELs considered as [Cancer Hotspots](https://www.cancerhotspots.org/#/download) OR are TERT promoter SNVs. Please find additional information [here](https://github.com/kids-first/kf-somatic-workflow/blob/master/docs/kfdrc-consensus-calling.md)
 
-* `snv-consensus-plus-hotspots.maf.tsv.gz`
+* `snv-consensus-plus-hotspots.parquet` (`snv-consensus-plus-hotspots.maf.tsv.gz` up to v15), and the tumor-only calls `snv-mutect2-tumor-only-plus-hotspots.parquet` (`snv-mutect2-tumor-only-plus-hotspots.maf.tsv.gz`)
 
 ### Somatic Copy Number Variant (CNV) Data
 
@@ -32,10 +34,10 @@ The _copy number_ annotated in the CNVkit SEG file is annotated with respect to 
 ### Gene Expression Data
 
 Gene expression estimates from the [applied software packages](https://alexslemonade.github.io/OpenPBTA-manuscript/#gene-expression-abundance-estimation) are provided as a feature (e.g., gene or transcript) by sample matrix.
-Gene expression are available in multiple forms in the following files:
+Gene expression are available in multiple forms in the following parquet tables (from v15a the matrices are released as parquet only):
 
-* `gene-counts-rsem-expected_count.rds`
-* `gene-expression-rsem-tpm.rds`
+* `gene-counts-rsem-expected_count-collapsed.parquet`
+* `gene-expression-rsem-tpm-collapsed.parquet`
 
 See [the data description file](data-description.md) for more information about the individual gene expression files.
 
@@ -46,20 +48,17 @@ If your analysis requires de-duplicated gene symbols as row names, please use th
 
 RNA splice events rmats file generated from the [established pipeline](https://github.com/d3b-center/pbta-splicing/blob/main/workflows/rmats_wf.cwl) is provided as:
 
-  * `splice-events-rmats.tsv.gz`
+* `splice-events-rmats.parquet` (parquet only from v15a)
+
 
 ### Derived Fusion Files
 
 The filtered and prioritized fusion and downstream files are a product of the [`analyses/fusion_filtering`](https://github.com/PediatricOpenTargets/OpenPedCan-analysis/tree/dev/analyses/fusion_filtering) analysis module. 
 
-  * `fusion-putative-oncogenic.tsv` contains the filtered and prioritized fusions. 
+  * `fusion-putative-oncogenic.parquet` (`fusion-putative-oncogenic.tsv` up to v15) contains the filtered and prioritized fusions. 
 
 Binary matrices for the presence of tumor-specific fusions across all RNA biospecimens are the product of [`fusion-summary`](https://github.com/PediatricOpenTargets/OpenPedCan-analysis/tree/dev/analyses/fusion-summary).
 
-  * `fusion_summary_embryonal_foi.tsv` contains a binary matrix that denotes the presence or absence of a recurrent embryonal tumor fusions of interest per individual RNA-seq specimen.
-  * `fusion_summary_ependymoma_foi.tsv` contains a binary matrix that denotes the presence or absence of a recurrent ependymal tumor fusions of interest per individual RNA-seq specimen.
-  * `fusion_summary_ewings_foi.tsv` contains a binary matrix that denotes the presence or absence of a recurrent Ewing's sarcoma tumor fusions of interest per individual RNA-seq specimen.
-  * `fusion_summary_lgat_foi.tsv` contains a binary matrix that denotes the presence or absence of a recurrent LGAT tumor fusions of interest per individual RNA-seq specimen.
 
 
 ### Structural Variant Data
@@ -67,7 +66,7 @@ Binary matrices for the presence of tumor-specific fusions across all RNA biospe
 Structural Variants data produced by the [`MANTA` package](https://github.com/Illumina/manta) is 
 provided as:
 
-* `sv-manta.tsv.gz`
+* `sv-manta.parquet` (`sv-manta.tsv.gz` up to v15)
 
 ### Proteomic data
 
@@ -75,13 +74,13 @@ Whole cell proteomic and phosphorylation proteomic data from `project HOPE` and 
 
 | File name | Data type | Data source | Data description |
 |---|---|---|---|
-|`cptac-protein-imputed-phospho-expression-log2-ratio.tsv.gz`| Processed data | [CPTAC pediatric brain tumor phospho-proteomics expression](https://pubmed.ncbi.nlm.nih.gov/33242424/) | Imputed phospho-protein expression, log2 abundance
-|`cptac-protein-imputed-prot-expression-abundance.tsv.gz`| Processed data | [CPTAC pediatric brain tumor protein expression](https://pubmed.ncbi.nlm.nih.gov/33242424/) | Imputed whole cell protein expression, total abundance
-|`cptac-protein-imputed-prot-expression-log2-ratio.tsv.gz`| Processed data | [CPTAC pediatric brain tumor protein expression](https://pubmed.ncbi.nlm.nih.gov/33242424/) | Imputed whole cell protein expression, log2 abundance
-|`gbm-protein-imputed-phospho-expression-abundance.tsv.gz`| Processed data | [CPTAC adult GBM brain tumor phospho-proteomics expression](https://www.sciencedirect.com/science/article/pii/S1535610821000507) | Imputed phospho-protein expression, total abundance
-|`gbm-protein-imputed-prot-expression-abundance.tsv.gz`| Processed data | [CPTAC adult GBM brain tumor protein expression](https://www.sciencedirect.com/science/article/pii/S1535610821000507) | Imputed whole cell expression, total abundance
-|`hope-protein-imputed-phospho-expression-abundance.tsv.gz`| Processed data | Adult and Young Adolescent (AYA) brain tumor phospho-proteomics expression (Project HOPE) | Imputed phospho-protein expression, total abundance
-|`hope-protein-imputed-prot-expression-abundance.tsv.gz`| Processed data | Adult and Young Adolescent (AYA) brain tumor protein expression (Project HOPE) | Imputed whole cell protein expression, total abundance
+|`cptac-protein-imputed-phospho-expression-log2-ratio.parquet`| Processed data | [CPTAC pediatric brain tumor phospho-proteomics expression](https://pubmed.ncbi.nlm.nih.gov/33242424/) | Imputed phospho-protein expression, log2 abundance
+|`cptac-protein-imputed-prot-expression-abundance.parquet`| Processed data | [CPTAC pediatric brain tumor protein expression](https://pubmed.ncbi.nlm.nih.gov/33242424/) | Imputed whole cell protein expression, total abundance
+|`cptac-protein-imputed-prot-expression-log2-ratio.parquet`| Processed data | [CPTAC pediatric brain tumor protein expression](https://pubmed.ncbi.nlm.nih.gov/33242424/) | Imputed whole cell protein expression, log2 abundance
+|`gbm-protein-imputed-phospho-expression-abundance.parquet`| Processed data | [CPTAC adult GBM brain tumor phospho-proteomics expression](https://www.sciencedirect.com/science/article/pii/S1535610821000507) | Imputed phospho-protein expression, total abundance
+|`gbm-protein-imputed-prot-expression-abundance.parquet`| Processed data | [CPTAC adult GBM brain tumor protein expression](https://www.sciencedirect.com/science/article/pii/S1535610821000507) | Imputed whole cell expression, total abundance
+|`hope-protein-imputed-phospho-expression-abundance.parquet`| Processed data | Adult and Young Adolescent (AYA) brain tumor phospho-proteomics expression (Project HOPE) | Imputed phospho-protein expression, total abundance
+|`hope-protein-imputed-prot-expression-abundance.parquet`| Processed data | Adult and Young Adolescent (AYA) brain tumor protein expression (Project HOPE) | Imputed whole cell protein expression, total abundance
 
 ### Harmonized Clinical Data
 
@@ -92,72 +91,24 @@ Whole cell proteomic and phosphorylation proteomic data from `project HOPE` and 
 
 ### Independent Sample Lists
 
-[Independent sample list](https://github.com/PediatricOpenTargets/OpenPedCan-analysis/tree/dev/analyses/independent-samples) are released as tab separated values in the following files. 
-`wgswxspanel` indicates it includes all experimental strategies for DNA sequencing, `rnaseqpanel` indicates it includes all experimental strategies for RNA sequencing.
-`eachcohort` indicates the selection is cohort-based. 
-Additionally, `.prefer.wxs` (or `.prefer.wgs`) indicates WXS (or WGS) samples were preferentially select when both WGS and WXS are available for a particular participant. 
-
-* `independent-specimens.methyl.primary-plus.tsv`
-* `independent-specimens.methyl.primary.tsv`
-* `independent-specimens.methyl.relapse.tsv`
-* `independent-specimens.rnaseq.primary-plus-pre-release.tsv`
-* `independent-specimens.rnaseq.primary-pre-release.tsv`
-* `independent-specimens.rnaseq.primary.eachcohort.tsv`
-* `independent-specimens.rnaseq.primary.tsv`
-* `independent-specimens.rnaseq.relapse-pre-release.tsv`
-* `independent-specimens.rnaseq.relapse.eachcohort.tsv`
-* `independent-specimens.rnaseq.relapse.tsv`
-* `independent-specimens.rnaseqpanel.primary-plus.eachcohort.tsv`
-* `independent-specimens.rnaseqpanel.primary-plus.pre-release.tsv`
-* `independent-specimens.rnaseqpanel.primary-plus.tsv`
-* `independent-specimens.rnaseqpanel.primary.eachcohort.tsv`
-* `independent-specimens.rnaseqpanel.primary.pre-release.tsv`
-* `independent-specimens.rnaseqpanel.primary.tsv`
-* `independent-specimens.rnaseqpanel.relapse.eachcohort.tsv`
-* `independent-specimens.rnaseqpanel.relapse.pre-release.tsv`
-* `independent-specimens.rnaseqpanel.relapse.tsv`
-* `independent-specimens.wgs.primary-plus.eachcohort.tsv`
-* `independent-specimens.wgs.primary-plus.tsv`
-* `independent-specimens.wgs.primary.eachcohort.tsv`
-* `independent-specimens.wgs.primary.tsv`
-* `independent-specimens.wgs.relapse.eachcohort.tsv`
-* `independent-specimens.wgs.relapse.tsv`
-* `independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wgs.tsv`
-* `independent-specimens.wgswxspanel.primary-plus.eachcohort.prefer.wxs.tsv`
-* `independent-specimens.wgswxspanel.primary-plus.prefer.wgs.tsv`
-* `independent-specimens.wgswxspanel.primary-plus.prefer.wxs.tsv`
-* `independent-specimens.wgswxspanel.primary.eachcohort.prefer.wgs.tsv`
-* `independent-specimens.wgswxspanel.primary.eachcohort.prefer.wxs.tsv`
-* `independent-specimens.wgswxspanel.primary.eachcohort.tsv`
-* `independent-specimens.wgswxspanel.primary.prefer.wgs.tsv`
-* `independent-specimens.wgswxspanel.primary.prefer.wxs.tsv`
-* `independent-specimens.wgswxspanel.primary.tsv`
-* `independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wgs.tsv`
-* `independent-specimens.wgswxspanel.relapse.eachcohort.prefer.wxs.tsv`
-* `independent-specimens.wgswxspanel.relapse.eachcohort.tsv`
-* `independent-specimens.wgswxspanel.relapse.prefer.wgs.tsv`
-* `independent-specimens.wgswxspanel.relapse.prefer.wxs.tsv`
-* `independent-specimens.wgswxspanel.relapse.tsv`
-
-## Analysis Files
-
-Analysis files are created by a script in `analyses/*`. 
-They can be viewed as _derivatives_ of Processed data files.
+[Independent specimen lists](https://github.com/rokitalab/OpenPedCan-Project-CNH/tree/dev/analyses/independent-samples) are released as one table, `independent-specimens.tsv.gz`, with one row per pick. Its columns say which list a pick belongs to: `data_type` (`wgs`, `wgswxspanel`, `rnaseq`, `rnaseqpanel`, `methyl`), `timepoint` (`primary`, `primary-plus`, `relapse`), `scope` (`all-cohorts`, `each-cohort`), `preference` (e.g. WGS or WXS preferred when a participant has both) and `pre_release` (the lists made from `histologies-base.tsv` for subtyping). Up to v15 each list was a separate `independent-specimens.*.tsv` file. Read a list with `opc_independent()` in [`scripts/utils/opc-independent.R`](../scripts/utils/opc-independent.R).
 
 ### Collapsed Expression Matrices
 
 Collapsed expression matrices are products of the [`analyses/archive/collapse-rnaseq`](https://github.com/rokitalab/OpenPedCan-Project-CNH/tree/dev/analyses/archive/collapse-rnaseq) analysis module.
 In cases where more than one Ensembl gene identifier maps to the same gene symbol, the instance of the gene symbol with the maximum mean FPKM in the RSEM FPKM file is retained to produce the following files:
 
-* `gene-counts-rsem-expected_count-collapsed.rds`  
-* `gene-expression-rsem-tpm-collapsed.rds`
-* `rna-isoform-expression-rsem-tpm.rds`
+* `gene-counts-rsem-expected_count-collapsed.parquet`
+* `gene-expression-rsem-tpm-collapsed.parquet`
+* `rna-isoform-expression-rsem-tpm.parquet`
 
 Additionally, available TCGA and GTEx gene expression files with same format are included:
-* `tcga-gene-counts-rsem-expected_count.rds`
-* `tcga-gene-expression-rsem-tpm.rds`
-* `gtex_gene-counts-rsem-expected_count-collapsed.rds`
-* `gtex_gene-expression-rsem-tpm-collapsed.rds`
+* `tcga-gene-counts-rsem-expected_count-collapsed.parquet`
+* `tcga-gene-expression-rsem-tpm-collapsed.parquet`
+* `gtex-gene-counts-rsem-expected_count-collapsed.parquet`
+* `gtex-gene-expression-rsem-tpm-collapsed.parquet`
+
+From v15a these matrices are released as parquet only (until v15 as RDS, with `tcga_` / `gtex_` prefixes). Each gene matrix has a `gene_symbol` column and one column per biospecimen, sorted by gene symbol; the isoform matrix has `transcript_id` and `gene_symbol` (the transcript name) columns. `read_matrix()` in [`scripts/utils/opc-data.R`](../scripts/utils/opc-data.R) returns them as the RDS held them (gene symbols as row names), reading only the genes or biospecimens asked for.
 
 ### Derived Copy Number Files
 
@@ -167,7 +118,7 @@ Copy number consensus calls from the copy number and structural variant callers 
 
 * `cnv-consensus.seg.gz` contains consensus segments and segment means (log R ratios) from two or more callers, as described in the [analysis README](https://github.com/PediatricOpenTargets/OpenPedCan-analysis/tree/dev/analyses/copy_number_consensus_call/README.md) - contains only WGS samples. Each segment with a copy number is a region that at least two callers cover; from v15a, regions between them that only one caller covers are not called ([#211](https://github.com/rokitalab/OpenPedCan-Project-CNH/issues/211)). 
 
-* `cnvkit_with_status.tsv` and `consensus_seg_with_status.tsv` contain CNVkit calls for WXS or CNV consensus calls for WGS with gain/loss status, respectively
+* `cnvkit_with_status.parquet` and `consensus_seg_with_status.parquet` (`.tsv` up to v15) contain CNVkit calls for WXS or CNV consensus calls for WGS with gain/loss status, respectively
 
 ##### Focal Copy Number Files
 
@@ -183,5 +134,5 @@ Note: these files contain biospecimens and genes with copy number changes.
   - `cnvkit_annotated_cn_wxs_autosomes.tsv.gz` contains focal gene copy number alterations for all autosomes.
   - `cnvkit_annotated_cn_wxs_x_and_y.tsv.gz` contains focal gene copy number alterations for the sex chromosomes.
   
-  The autosomes and x_and_y files of WGS (consensus), WXS (CNVkit) and tumor only (Control-FREEC) samples are merged into one file (from v15a the merged autosomes and x_and_y files are not released):
-  - `consensus_wgs_plus_cnvkit_wxs_plus_freec_tumor_only.parquet` (parquet only, sorted by gene and biospecimen)
+  The WGS consensus, WXS CNVkit and tumor-only Control-FREEC gene-level calls are merged into one table, released as:
+  - `consensus_wgs_plus_cnvkit_wxs_plus_freec_tumor_only.parquet` (`consensus_wgs_plus_cnvkit_wxs_plus_freec_tumor_only.tsv.gz` up to v15). Up to v15 the release also had its `_autosomes` and `_x_and_y` slices; filter the `cytoband` column (chromosome X and Y bands start with `X` / `Y`) for those.

@@ -13,7 +13,7 @@ Primary goals include:
 Note that running this analyis on the full dataset requires > 16GB of memory. 
 Run the bash script of this analysis module:
 
-using OPENPBTA_BASE_SUBTYPING=1 to run this module using the pbta-histologies-base.tsv from data folder while running molecular-subtyping modules for release.
+using RUN_FOR_SUBTYPING=1 (or OPENPBTA_BASE_SUBTYPING=1) to run this module using the pbta-histologies-base.tsv from data folder while running molecular-subtyping modules for release.
 ```sh
 OPENPBTA_BASE_SUBTYPING=1 analyses/gene-set-enrichment-analysis/run-gsea.sh
 ```
@@ -33,7 +33,6 @@ bash analyses/gene-set-enrichment-analysis/run-gsea.sh
 
 + `results/gsva_scores.tsv` represents GSVA scores calculated from `gene-expression-rsem-tpm-collapsed.rds` with `Rscript --vanilla 01-conduct-gsea-analysis.R`
 
-+ `results/gsva_scores_polya.tsv` represents GSVA scores calculated from `pbta-gene-expression-rsem-fpkm-collapsed.polya.rds` with with `Rscript --vanilla 01-conduct-gsea-analysis.R`
 
 + Files named as `results/gsva_<tukey/anova>_<all_possible_RNA_library>_<broad_histology/cancer_group)>.tsv` represent results from modeling
 	+ Files created with: `Rscript -e "rmarkdown::render('02-model-gsea.Rmd', clean = TRUE, params=list(is_ci = ${IS_CI}))"`

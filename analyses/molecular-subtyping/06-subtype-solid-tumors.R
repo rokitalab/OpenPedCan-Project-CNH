@@ -6,8 +6,10 @@
 # Ported from molecular-subtyping-NBL.
 #
 # MYCN evidence, in this order:
-#   1. copy number: the consensus gene-level call "amplification" on a DNA
-#      assay of the tumor decides (reviewer decision)
+#   1. copy number: a gene-level "amplification" with more than 3 x the ploidy
+#      (7 copies or more in a diploid tumor) on a DNA assay of the tumor decides
+#      (reviewer decision). The gene-level table calls more than 2 x the ploidy an
+#      amplification; tumors between the two count as "gain" here (#212)
 #   2. the clinically reported MYCN status (the free-text diagnosis, filled from
 #      the TARGET and GMKF clinical MYCN tables when it is missing), which
 #      outranks expression (reviewer decision, 7316 NLF cell line)
@@ -50,6 +52,11 @@ source(file.path(module_dir, "utils", "mismatch-arrays.R"))
 
 # MYCN TPM cutoff from the legacy molecular-subtyping-NBL module
 mycn_tpm_cutoff <- 140.83
+
+# MYCN copies per ploidy: in 527 neuroblastoma DNA samples with a clinical MYCN
+# status, 3 tumors reported non-amplified are between 2 x and 3 x the ploidy (5 or
+# 6 copies), and so is 1 reported amplified; most amplified tumors have 13 or more
+mycn_cn_cutoff <- 3
 
 ### Tumors -----------------------------------------------------------------------
 
@@ -134,7 +141,7 @@ on.exit(dbDisconnect(con, shutdown = TRUE), add = TRUE)
 id_list <- function(ids) paste0("'", ids, "'", collapse = ", ")
 
 cn <- dbGetQuery(con, sprintf(
-  "SELECT biospecimen_id AS id, status FROM %s
+  "SELECT biospecimen_id AS id, status, copy_number, ploidy FROM %s
    WHERE gene_symbol = 'MYCN' AND biospecimen_id IN (%s)",
   release_source("consensus_wgs_plus_cnvkit_wxs_plus_freec_tumor_only",
                  "consensus_wgs_plus_cnvkit_wxs_plus_freec_tumor_only.tsv.gz",
@@ -142,26 +149,22 @@ cn <- dbGetQuery(con, sprintf(
   id_list(dna_ids$id))) %>%
   as_tibble() %>%
   inner_join(dna_ids, by = "id") %>%
-  mutate(status = str_to_lower(status)) %>%
+  mutate(status = str_to_lower(status),
+         status = if_else(status %in% "amplification" &
+                            as.numeric(copy_number) <=
+                              mycn_cn_cutoff * coalesce(as.numeric(ploidy), 2),
+                          "gain", status,
+                          # no copy number: the call is kept
+                          missing = status)) %>%
   group_by(match_id) %>%
   summarise(mycn_cn_status = if_else(any(status == "amplification"),
                                      "amplification",
                                      paste(sort(unique(status)), collapse = ";")),
             .groups = "drop")
 
-tpm_parquet <- file.path(root_dir, "data", "parquet",
-                         "gene-expression-rsem-tpm-collapsed.parquet")
-if (file.exists(tpm_parquet)) {
-  message("Reading gene-expression-rsem-tpm-collapsed from parquet")
-  tpm_wide <- dbGetQuery(con, sprintf(
-    "SELECT * FROM read_parquet('%s') WHERE gene_symbol = 'MYCN'",
-    normalizePath(tpm_parquet))) %>%
-    as_tibble()
-} else {
-  message("Reading gene-expression-rsem-tpm-collapsed.rds (no parquet copy)")
-  m <- readRDS(file.path(root_dir, "data", "gene-expression-rsem-tpm-collapsed.rds"))
-  tpm_wide <- as_tibble(m["MYCN", , drop = FALSE], rownames = "gene_symbol")
-}
+# local parquet copy, else the release RDS (older releases), else the bucket
+tpm_wide <- read_matrix("gene-expression-rsem-tpm-collapsed", root_dir, rows = "MYCN") %>%
+  as_tibble(rownames = "gene_symbol")
 mycn_tpm <- tpm_wide %>%
   pivot_longer(-gene_symbol, names_to = "id", values_to = "tpm") %>%
   inner_join(rna_ids, by = "id") %>%

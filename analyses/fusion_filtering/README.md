@@ -55,6 +55,8 @@ use OPENPBTA_BASE_SUBTYPING=1 to run this module using the histologies-base.tsv 
 OPENPBTA_BASE_SUBTYPING=1 run_fusion_merged.sh 
 ```
 
+After the subtyping, `scripts/run-for-subtyping.sh` runs only the recurrent-fusion step again (`RECURRENT_ONLY=1`), so the `fusion-recurrent-*` tables are grouped on the broad histologies of the released `histologies.tsv`.
+
 OR by default uses histologies.tsv from data folder
 ```sh
 bash run_fusion_merged.sh

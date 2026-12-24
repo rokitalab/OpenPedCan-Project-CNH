@@ -147,6 +147,21 @@ def get_roc_plot(scores_df, gene, outputfilename, color):
     shuffle_score = scores_df.loc[:, "{}_shuffle".format(lower_gene)]
     print(sample_status.head())
     print(sample_score.head())
+    # a ROC needs samples with and without two hits (tp53_status above): skip a
+    # library type with only one of them, and remove its files of an earlier run
+    # (they would be of other samples)
+    if sample_status.nunique() < 2:
+        print("No ROC for {}: all {} samples have the same two-hit {} status".format(
+            outputfilename, len(sample_status), gene))
+        prefix = outputfilename + "_" + gene + "_roc"
+        for path in [
+            os.path.join("results", prefix + "_threshold_results.tsv"),
+            os.path.join("results", prefix + "_threshold_results_shuffled.tsv"),
+            os.path.join("plots", prefix + ".png"),
+        ]:
+            if os.path.exists(path):
+                os.remove(path)
+        return
     fpr_pbta, tpr_pbta, thresh_pbta = roc_curve(
         sample_status, sample_score, drop_intermediate=False
     )

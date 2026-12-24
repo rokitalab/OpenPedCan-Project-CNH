@@ -2,9 +2,9 @@
 #########################################################################
 # Stephanie J. Spielman for ALSF CCDL 2020
 #
-# Run the GSEA pipeline:
+# Run the GSVA pipeline:
 ## 1. `01-conduct-gsea-analysis.R` to calculate scores
-## 2. `02-exploratory-gsea.Rmd` to explore the scores, lightly for now
+## 2. `02-model-gsea.Rmd` to model the scores by cancer group and broad histology
 #
 # Usage: bash run-gsea.sh
 #
@@ -20,7 +20,8 @@ set -e
 set -o pipefail
 
 IS_CI=${OPENPBTA_TESTING:-0}
-RUN_FOR_SUBTYPING=${RUN_FOR_SUBTYPING:-0}
+# OPENPBTA_BASE_SUBTYPING is read too, for older callers
+RUN_FOR_SUBTYPING=${RUN_FOR_SUBTYPING:-${OPENPBTA_BASE_SUBTYPING:-0}}
 
 # This script should always run as if it were being called from
 # the directory it lives in.

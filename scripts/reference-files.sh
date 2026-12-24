@@ -2,7 +2,8 @@
 # Shared by the download scripts (source it, do not run it).
 #
 # Reference files that are the same for every release: the GENCODE annotations, the
-# reference genome, the hg19 to hg38 liftover chain and the hg38 UCSC cytobands. They come from the data bucket
+# reference genome, the hg19 to hg38 liftover chain, the hg38 UCSC cytobands and the
+# methylation probe annotation and EPIC manifest, and (from v15a) the bed files. They come from the data bucket
 # (reference/ next to the releases), so that the jobs do not depend on an outside server
 # (the EBI ftp server refuses connections now and then and failed whole CI jobs), and from
 # the public server (EBI, UCSC) only when the bucket does not have the file. A file that is
@@ -74,8 +75,34 @@ fetch_liftover_chain() {
   fetch_reference "$1" "${UCSC_CHAIN##*/}" "$UCSC_CHAIN"
 }
 
+# fetch_methyl_annotations <directory>: the Illumina EPIC manifest and the probe
+# annotation against GENCODE v39 (analyses/methylation-probe-annotations), shipped with
+# each release up to v15 (methyl-md5sum.txt); the v15 release copy is the fallback
+METHYL_REFERENCE_FILES=(infinium.gencode.v39.probe.annotations.tsv.gz
+                        infinium-methylationepic-v-1-0-b5-manifest-file-csv.zip)
+fetch_methyl_annotations() {
+  local file data_url=${OPENPEDCAN_URL:-https://s3.amazonaws.com/bti-openaccess-us-east-1-prd-opc}
+  for file in "${METHYL_REFERENCE_FILES[@]}"; do
+    fetch_reference "$1" "$file" "$data_url/v15/$file" || return 1
+  done
+}
+
 # fetch_cytoband <directory>: the hg38 UCSC cytobands (focal-cn-file-preparation), as
 # hg38.cytoBand.txt.gz (UCSC does not version the file; the bucket md5 pins the copy)
 fetch_cytoband() {
   fetch_reference "$1" hg38.cytoBand.txt.gz "$UCSC_CYTOBAND"
+}
+
+# fetch_beds <directory>: the target and calling-region bed files (biospecimen_id_to_bed_map.tsv
+# of the release names the one for each sample). From v15a they are in the bucket reference/
+# folder, not in each release: every *.bed that reference/md5sum.txt lists, the v15 release
+# copy as the fallback.
+fetch_beds() {
+  local bed data_url=${OPENPEDCAN_URL:-https://s3.amazonaws.com/bti-openaccess-us-east-1-prd-opc} beds
+  beds=$(curl --retry 3 --retry-delay 5 --retry-connrefused -fsS "$REFERENCE_URL/md5sum.txt" \
+           | tr -s ' ' | cut -d ' ' -f 2 | grep '\.bed$') || {
+    echo "No bed files listed in $REFERENCE_URL/md5sum.txt" >&2; return 1; }
+  for bed in $beds; do
+    fetch_reference "$1" "$bed" "$data_url/v15/$bed" || return 1
+  done
 }

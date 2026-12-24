@@ -21,7 +21,11 @@ cds_file="${scratch_dir}/gencode.v39.primary_assembly.annotation.bed"
 wgs_bed="${scratch_dir}/intersect_strelka_mutect2_vardict_WGS.bed"
 
 # Filtered Fusion file 
-variant_file="${data_dir}/snv-consensus-plus-hotspots.maf.tsv.gz"
+# (the parquet table of the release, much faster to read, when it is there)
+variant_file="${data_dir}/parquet/snv-consensus-plus-hotspots.parquet"
+if [ ! -f "$variant_file" ]; then
+  variant_file="${data_dir}/snv-consensus-plus-hotspots.maf.tsv.gz"
+fi
 
 # sample to BED mapping file
 #mapping_file="${data_dir}/biospecimen_id_to_bed_map.tsv"

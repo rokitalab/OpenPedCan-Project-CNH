@@ -73,7 +73,7 @@ results_dir <- "results"
 ## Metadata file (histologies/clinical data)
 metadata_file <- file.path(data_dir, "histologies.tsv")
 
-## GSEA scores
+## GSVA scores
 scores_file <- file.path(results_dir, "gsva_scores.tsv")
 
 ######## Load input files
@@ -123,7 +123,7 @@ First, prepare the data for modeling:
 
 ```{r aov-prep}
 
-### Merge histology metadata with each set of gsea scores
+### Merge histology metadata with each set of GSVA scores
 
 metadata_with_gsva <- metadata %>%
   inner_join(scores_file, by = "Kids_First_Biospecimen_ID") 

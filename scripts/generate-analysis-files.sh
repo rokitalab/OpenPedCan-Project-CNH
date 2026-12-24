@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/bin/bash
 
 set -e
 set -o pipefail
@@ -6,10 +6,10 @@ set -o pipefail
 printf "Start generating pre-release files...\n\n"
 
 # Set locations for s3 bucket that contains release files
-URL="s3://d3b-openaccess-us-east-1-prd-pbta/open-targets"
+URL="s3://bti-openaccess-us-east-1-prd-opc"
 # Release folder in data/ that the files are copied to (and the parquet copies
 # written in); same variable and default as download-data.sh
-RELEASE=${OPENPEDCAN_RELEASE:-v15}
+RELEASE=${OPENPEDCAN_RELEASE:-v15a}
 
 # Set the working directory to the directory of this file
 cd "$(dirname "${BASH_SOURCE[0]}")"
@@ -68,6 +68,14 @@ OPENPBTA_BASE_SUBTYPING=1 bash run_fusion_merged.sh
 cp ${analyses_dir}/fusion_filtering/results/fusion-putative-oncogenic.tsv ${release_dir}
 cp ${analyses_dir}/fusion_filtering/results/fusion-putative-oncogenic.tsv ${data_dir}
 
+# The release table is the parquet copy, and modules read data/parquet/ first: write it
+# and link it, so tp53_nf1_score and the subtyping read this table and not the
+# downloaded one
+mkdir -p ${BASEDIR}/data/parquet
+PARQUET_TABLES=fusion-putative-oncogenic \
+  Rscript --vanilla ${BASEDIR}/scripts/make-parquet.R ${RELEASE}
+ln -sfn ../${RELEASE}/fusion-putative-oncogenic.parquet \
+  ${BASEDIR}/data/parquet/fusion-putative-oncogenic.parquet
 
 # Run modules that cannot be run locally due to memory requirements
 if [ "$RUN_LOCAL" -lt "1" ]; then
@@ -80,6 +88,7 @@ if [ "$RUN_LOCAL" -lt "1" ]; then
   cp ${analyses_dir}/run-gistic/results/cnv-consensus-gistic.zip ${release_dir}
   cp ${analyses_dir}/run-gistic/results/cnv-consensus-gistic.zip ${data_dir}
   cp ${analyses_dir}/run-gistic/results/cnv-consensus-gistic-only.seg.gz ${release_dir}
+  cp ${analyses_dir}/run-gistic/results/cnv-consensus-gistic-only.seg.gz ${data_dir}
   
   # Run step that generates "most focal CN" files (annotation) using the *BASE* histology file
   echo "Run focal CN file preparation"
@@ -89,11 +98,12 @@ if [ "$RUN_LOCAL" -lt "1" ]; then
   ## Copy over focal CN (the full gene-level table only: from v15a the _autosomes and
   ## _x_and_y slices are not released)
   # the combined table is written as parquet by 07-consensus-annotated-merge.R:
-  # put it with the other parquet tables, linked in data/parquet/ so the modules
-  # below (tp53_nf1_score, molecular subtyping) read this copy
-  mkdir -p ${data_dir}/parquet ${BASEDIR}/data/parquet
-  cp ${analyses_dir}/focal-cn-file-preparation/results/consensus_wgs_plus_cnvkit_wxs_plus_freec_tumor_only.parquet ${data_dir}/parquet/
-  ln -sfn ../${RELEASE}/parquet/consensus_wgs_plus_cnvkit_wxs_plus_freec_tumor_only.parquet \
+  # put it with the release parquet tables in data/$RELEASE/, linked in
+  # data/parquet/ so the modules below (tp53_nf1_score, molecular subtyping)
+  # read this copy
+  mkdir -p ${BASEDIR}/data/parquet
+  cp ${analyses_dir}/focal-cn-file-preparation/results/consensus_wgs_plus_cnvkit_wxs_plus_freec_tumor_only.parquet ${data_dir}/
+  ln -sfn ../${RELEASE}/consensus_wgs_plus_cnvkit_wxs_plus_freec_tumor_only.parquet \
     ${BASEDIR}/data/parquet/consensus_wgs_plus_cnvkit_wxs_plus_freec_tumor_only.parquet
 
   # Copy over the consensus with status file
@@ -103,10 +113,10 @@ if [ "$RUN_LOCAL" -lt "1" ]; then
   cp ${analyses_dir}/focal-cn-file-preparation/results/cnvkit_with_status.tsv ${data_dir}
 
   # Parquet copies of the focal CN tables (scripts/make-parquet.R reads them
-  # from data/$RELEASE/ and writes data/$RELEASE/parquet/; upload that folder
-  # to <release>/parquet/ next to the release files). The combined gene-level
-  # table is already parquet: make-parquet.R only lists it in manifest.tsv and
-  # md5sum-parquet.txt
+  # from data/$RELEASE/ and writes the parquet files, manifest.tsv and their
+  # md5sum.txt lines to the same folder; upload them with the release files).
+  # The combined gene-level table is already parquet: make-parquet.R only
+  # lists it in manifest.tsv and md5sum.txt
   echo "Write parquet copies of the focal CN tables"
   PARQUET_TABLES=consensus_wgs_plus_cnvkit_wxs_plus_freec_tumor_only,consensus_seg_with_status,cnvkit_with_status \
     Rscript --vanilla ${BASEDIR}/scripts/make-parquet.R ${RELEASE}
@@ -114,7 +124,7 @@ if [ "$RUN_LOCAL" -lt "1" ]; then
   # Link the other two tables as well: modules read data/parquet/ first, and
   # must not read the new gene-level table with segments of an earlier release
   for table in consensus_seg_with_status cnvkit_with_status; do
-    ln -sfn ../${RELEASE}/parquet/${table}.parquet ${BASEDIR}/data/parquet/${table}.parquet
+    ln -sfn ../${RELEASE}/${table}.parquet ${BASEDIR}/data/parquet/${table}.parquet
   done
 
 fi
@@ -130,19 +140,17 @@ cp ${analyses_dir}/tmb-calculation/results/snv-mutation-tmb-coding.tsv ${data_di
 cp ${analyses_dir}/tmb-calculation/results/snv-mutation-tmb-all.tsv ${release_dir}
 cp ${analyses_dir}/tmb-calculation/results/snv-mutation-tmb-all.tsv ${data_dir}
 
-## Generate summary files needed for subtyping
-
-# Run GSEA
-echo "Run GSEA"
-cd ${analyses_dir}/gene-set-enrichment-analysis
-OPENPBTA_BASE_SUBTYPING=1 bash run-gsea.sh
-
+## Generate the TP53 status needed for subtyping (GSVA is not an input of the
+## subtyping: run-for-subtyping.sh runs it, with the new cancer groups)
 
 # Run TP53
 echo "TP53 altered score"
 cd ${analyses_dir}/tp53_nf1_score
 OPENPBTA_BASE_SUBTYPING=1 bash run_classifier.sh
 
+# md5 lines of the release files written above (the parquet lines are written by
+# make-parquet.R)
+bash ${BASEDIR}/scripts/update-md5sum.sh ${RELEASE}
 
 # Create an md5sum file for all the files in the directories where the analysis
 # files are compiled

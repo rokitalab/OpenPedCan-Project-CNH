@@ -37,6 +37,8 @@ suppressPackageStartupMessages(library(data.table))
 # directories for input and output files
 root_dir <- rprojroot::find_root(rprojroot::has_dir(".git"))
 data_dir <- file.path(root_dir, "data")
+# release matrices: parquet (data/parquet, else on demand from the release bucket) or RDS
+source(file.path(root_dir, "scripts", "utils", "opc-data.R"))
 analyses_dir <- file.path(root_dir, "analyses")
 results_dir <- file.path(analyses_dir, "data-pre-release-qc", "results")
 
@@ -88,9 +90,7 @@ hist_ids <- hist_df %>%
   dplyr::pull(Kids_First_Biospecimen_ID)
 
 # check that all OpenPedCan RNA-Seq biospecimen IDs are in the expected count expression matrix
-biospecimen_ids <- readr::read_rds(file.path(data_dir,
-                                        "gene-counts-rsem-expected_count-collapsed.rds")) %>%
-  colnames()
+biospecimen_ids <- matrix_samples("gene-counts-rsem-expected_count-collapsed", root_dir)
 missing_ids <- setdiff(hist_ids, biospecimen_ids)
 missing_hist_ids <- setdiff(biospecimen_ids, hist_ids)
 if (length(missing_ids) > 0) {
@@ -112,9 +112,7 @@ hist_ids <- hist_df %>%
   filter(experimental_strategy == "RNA-Seq", cohort == "GTEx") %>%
   dplyr::pull(Kids_First_Biospecimen_ID)
 
-biospecimen_ids <- readr::read_rds(file.path(data_dir,
-                                        "gtex_gene-counts-rsem-expected_count-collapsed.rds")) %>%
-  colnames()
+biospecimen_ids <- matrix_samples("gtex_gene-counts-rsem-expected_count-collapsed", root_dir)
 
 missing_ids <- setdiff(hist_ids, biospecimen_ids)
 missing_hist_ids <- setdiff(biospecimen_ids, hist_ids)
@@ -136,9 +134,7 @@ hist_ids <- hist_df %>%
   dplyr::pull(Kids_First_Biospecimen_ID)
 
 # check that all OpenPedCan RNA-Seq biospecimen IDs are in the tpm expression matrix
-biospecimen_ids <- readr::read_rds(file.path(data_dir,
-                                        "gene-expression-rsem-tpm-collapsed.rds")) %>%
-  colnames()
+biospecimen_ids <- matrix_samples("gene-expression-rsem-tpm-collapsed", root_dir)
 missing_ids <- setdiff(hist_ids, biospecimen_ids)
 missing_hist_ids <- setdiff(biospecimen_ids, hist_ids)
 if (length(missing_ids) > 0) {
@@ -160,9 +156,7 @@ hist_ids <- hist_df %>%
   filter(experimental_strategy == "RNA-Seq", cohort == "GTEx") %>%
   dplyr::pull(Kids_First_Biospecimen_ID)
 
-biospecimen_ids <- readr::read_rds(file.path(data_dir,
-                                        "gtex_gene-expression-rsem-tpm-collapsed.rds")) %>%
-  colnames()
+biospecimen_ids <- matrix_samples("gtex_gene-expression-rsem-tpm-collapsed", root_dir)
 
 missing_ids <- setdiff(hist_ids, biospecimen_ids)
 missing_hist_ids <- setdiff(biospecimen_ids, hist_ids)
@@ -191,10 +185,7 @@ isoform_hist_df <-  hist_df %>%
 isoform_hist_ids <- isoform_hist_df %>% dplyr::pull(Kids_First_Biospecimen_ID)
 
 # check that all OpenPedCan RNA-Seq biospecimen IDs are in the tpm expression matrix
-biospecimen_ids <- readr::read_rds(file.path(data_dir,
-                                        "rna-isoform-expression-rsem-tpm.rds")) %>%
-  dplyr::select(-c("transcript_id", "gene_symbol")) %>%
-  colnames()
+biospecimen_ids <- matrix_samples("rna-isoform-expression-rsem-tpm", root_dir)
 missing_ids <- setdiff(isoform_hist_ids, biospecimen_ids)
 missing_hist_ids <- setdiff(biospecimen_ids, isoform_hist_ids)
 if (length(missing_ids) > 0) {
@@ -247,9 +238,7 @@ hist_ids <- hist_df %>%
   dplyr::pull(Kids_First_Biospecimen_ID)
 
 # check that all TCGA RNA-Seq biospecimen IDs are in the tpm expression matrix
-biospecimen_ids <- readr::read_rds(file.path(data_dir,
-                                        "tcga-gene-expression-rsem-tpm-collapsed.rds")) %>%
-  colnames()
+biospecimen_ids <- matrix_samples("tcga-gene-expression-rsem-tpm-collapsed", root_dir)
 missing_ids <- setdiff(hist_ids, biospecimen_ids)
 missing_hist_ids <- setdiff(biospecimen_ids, hist_ids)
 if (length(missing_ids) > 0) {
@@ -274,37 +263,32 @@ print(paste("RNA-Seq biospecimen in tcga-gene-expression-rsem-tpm-collapsed.rds 
 # OPC counts matrix
 opc_counts <-
   tibble::tibble(OPC_COUNTS =
-    readr::read_rds(file.path(data_dir, "gene-counts-rsem-expected_count-collapsed.rds")) %>%
-      rownames() %>% unique()) %>%
+    matrix_genes("gene-counts-rsem-expected_count-collapsed", root_dir)) %>%
   dplyr::mutate(gene_symbol = OPC_COUNTS)
 
 # OPC tpm matrix
 opc_tpm <-
   tibble::tibble(OPC_TPM =
-    readr::read_rds(file.path(data_dir, "gene-expression-rsem-tpm-collapsed.rds")) %>%
-      rownames() %>% unique()) %>%
+    matrix_genes("gene-expression-rsem-tpm-collapsed", root_dir)) %>%
   dplyr::mutate(gene_symbol = OPC_TPM)
 
 # gtex tpm matrix
 gtex_tpm <-
   tibble::tibble(GTEx_TPM =
-    readr::read_rds(file.path(data_dir, "gtex_gene-expression-rsem-tpm-collapsed.rds")) %>%
-      rownames() %>% unique()) %>%
+    matrix_genes("gtex_gene-expression-rsem-tpm-collapsed", root_dir)) %>%
   dplyr::mutate(gene_symbol = GTEx_TPM)
 
 # gtex count matrix
 gtex_counts <-
   tibble::tibble(GTEx_COUNTS =
-    readr::read_rds(file.path(data_dir, "gtex_gene-counts-rsem-expected_count-collapsed.rds")) %>%
-      rownames() %>% unique()) %>%
+    matrix_genes("gtex_gene-counts-rsem-expected_count-collapsed", root_dir)) %>%
   dplyr::mutate(gene_symbol = GTEx_COUNTS)
 
 
 # TCGA tpm matrix
 tcga_tpm <-
   tibble::tibble(TCGA_TPM =
-    readr::read_rds(file.path(data_dir, "tcga-gene-expression-rsem-tpm-collapsed.rds")) %>%
-      rownames() %>% unique()) %>%
+    matrix_genes("tcga-gene-expression-rsem-tpm-collapsed", root_dir)) %>%
   dplyr::mutate(gene_symbol = TCGA_TPM)
 
 # merge and list differences
@@ -335,8 +319,7 @@ hist_ids <- hist_df %>%
 
 # check all CPTAC whole cell proteomics biospecimen IDs 
 ### abundance file
-biospecimen_ids <- readr::read_tsv(file.path(data_dir,
-                                        "cptac-protein-imputed-prot-expression-abundance.tsv.gz")) %>%
+biospecimen_ids <- read_table("cptac-protein-imputed-prot-expression-abundance", root_dir) %>%
   colnames()
 biospecimen_ids <- biospecimen_ids[grepl("WCP", biospecimen_ids)]
 missing_ids <- setdiff(hist_ids, biospecimen_ids)
@@ -356,8 +339,7 @@ if (length(missing_hist_ids) > 0) {
 print(paste("WCP biospecimen in cptac-protein-imputed-prot-expression-abundance.tsv.gz missing in histolgies = ", length(missing_hist_ids)))
 
 ### log2 file
-biospecimen_ids_log2 <- readr::read_tsv(file.path(data_dir,
-                                        "cptac-protein-imputed-prot-expression-log2-ratio.tsv.gz")) %>%
+biospecimen_ids_log2 <- read_table("cptac-protein-imputed-prot-expression-log2-ratio", root_dir) %>%
   colnames()
 biospecimen_ids <- biospecimen_ids[grepl("WCP", biospecimen_ids)]
 missing_ids <- setdiff(hist_ids, biospecimen_ids)
@@ -387,8 +369,7 @@ hist_ids <- hist_df %>%
   dplyr::pull(Kids_First_Biospecimen_ID)
 
 # check all HOPE whole cell proteomics biospecimen IDs 
-biospecimen_ids <- readr::read_tsv(file.path(data_dir,
-                                        "hope-protein-imputed-prot-expression-abundance.tsv.gz")) %>%
+biospecimen_ids <- read_table("hope-protein-imputed-prot-expression-abundance", root_dir) %>%
   colnames()
 biospecimen_ids <- biospecimen_ids[grepl("WCP", biospecimen_ids)]
 missing_ids <- setdiff(hist_ids, biospecimen_ids)
@@ -418,8 +399,7 @@ hist_ids <- hist_df %>%
   dplyr::pull(Kids_First_Biospecimen_ID)
 
 # check all CPTAC Phospho-Proteomics biospecimen IDs
-biospecimen_ids <- readr::read_tsv(file.path(data_dir,
-                                        "cptac-protein-imputed-phospho-expression-log2-ratio.tsv.gz")) %>%
+biospecimen_ids <- read_table("cptac-protein-imputed-phospho-expression-log2-ratio", root_dir) %>%
   colnames()
 biospecimen_ids <- biospecimen_ids[grepl("PHOS", biospecimen_ids)]
 missing_ids <- setdiff(hist_ids, biospecimen_ids)
@@ -449,8 +429,7 @@ hist_ids <- hist_df %>%
   dplyr::pull(Kids_First_Biospecimen_ID)
 
 # check all Hope Phospho-Proteomics biospecimen IDs
-biospecimen_ids <- readr::read_tsv(file.path(data_dir,
-                                        "hope-protein-imputed-phospho-expression-abundance.tsv.gz")) %>%
+biospecimen_ids <- read_table("hope-protein-imputed-phospho-expression-abundance", root_dir) %>%
   colnames()
 biospecimen_ids <- biospecimen_ids[grepl("PHOS", biospecimen_ids)]
 missing_ids <- setdiff(hist_ids, biospecimen_ids)
@@ -481,8 +460,7 @@ hist_ids <- hist_df %>%
   dplyr::pull(Kids_First_Biospecimen_ID)
 
 # check all GBM Phospho-Proteomics biospecimen IDs
-biospecimen_ids <- readr::read_tsv(file.path(data_dir,
-                                        "gbm-protein-imputed-phospho-expression-abundance.tsv.gz")) %>%
+biospecimen_ids <- read_table("gbm-protein-imputed-phospho-expression-abundance", root_dir) %>%
   colnames()
 biospecimen_ids <- biospecimen_ids[grepl("PHOS", biospecimen_ids)]
 missing_ids <- setdiff(hist_ids, biospecimen_ids)
@@ -509,8 +487,7 @@ hist_ids <- hist_df %>%
 
 
 # check all Hope Phospho-Proteomics biospecimen IDs
-biospecimen_ids <- readr::read_tsv(file.path(data_dir,
-                                        "gbm-protein-imputed-prot-expression-abundance.tsv.gz")) %>%
+biospecimen_ids <- read_table("gbm-protein-imputed-prot-expression-abundance", root_dir) %>%
   colnames()
 biospecimen_ids <- biospecimen_ids[grepl("WCP", biospecimen_ids)]
 missing_ids <- setdiff(hist_ids, biospecimen_ids)
@@ -540,25 +517,12 @@ hist_ids <- hist_df %>%
   dplyr::filter(experimental_strategy == "Methylation") %>%
   dplyr::pull(Kids_First_Biospecimen_ID)
 
-# Probe IDs and array (biospecimen) IDs of a methylation matrix. The parquet
-# copy (data/parquet/<matrix>.parquet) is queried when it exists, so the matrix
-# is not read into memory; otherwise the RDS is read.
+# Probe IDs and array (biospecimen) IDs of a methylation matrix: the parquet copy
+# (local, or on demand from the bucket: the footer and the Probe_ID column only) is
+# queried, so the matrix is not read into memory; otherwise the RDS is read.
 methyl_matrix_ids <- function(name) {
-  parquet_file <- file.path(data_dir, "parquet", paste0(name, ".parquet"))
-  if (file.exists(parquet_file)) {
-    con <- DBI::dbConnect(duckdb::duckdb())
-    on.exit(DBI::dbDisconnect(con, shutdown = TRUE))
-    src <- sprintf("read_parquet('%s')", normalizePath(parquet_file))
-    list(
-      probe_ids = DBI::dbGetQuery(
-        con, sprintf("SELECT DISTINCT Probe_ID FROM %s", src))$Probe_ID,
-      array_ids = setdiff(DBI::dbGetQuery(
-        con, sprintf("DESCRIBE SELECT * FROM %s", src))$column_name, "Probe_ID"))
-  } else {
-    mat <- readr::read_rds(file.path(data_dir, paste0(name, ".rds")))
-    list(probe_ids = unique(mat$Probe_ID),
-         array_ids = setdiff(colnames(mat), "Probe_ID"))
-  }
+  ids <- matrix_ids(name, root_dir)
+  list(probe_ids = ids$rows, array_ids = ids$samples)
 }
 
 # check that all methylation biospecimen IDs are in the beta-values methylation matrix
@@ -784,16 +748,14 @@ print(paste("DNA biospecimen in cnv-gatk.seg.gz missing in histolgies = ", lengt
 - SNV MAF file (snv-consensus-plus-hotspots.maf.tsv.gz + snv-mutect2-tumor-only-plus-hotspots.maf.tsv.gz)
 ```{r}
 # check that all biospecimen IDs are in the file
-snv_consensus_maf <- data.table::fread(file.path(data_dir,
-                                                 "snv-consensus-plus-hotspots.maf.tsv.gz"),
-                                       select = "Tumor_Sample_Barcode")
+snv_consensus_maf <- read_table("snv-consensus-plus-hotspots", root_dir,
+                                columns = "Tumor_Sample_Barcode")
 snv_consensus_bs_id <- snv_consensus_maf %>% 
   dplyr::pull(Tumor_Sample_Barcode) %>%
   unique()
 
-snv_tumor_only <- data.table::fread(file.path(data_dir,
-                                                 "snv-mutect2-tumor-only-plus-hotspots.maf.tsv.gz"),
-                                       data.table = FALSE)
+snv_tumor_only <- read_table("snv-mutect2-tumor-only-plus-hotspots", root_dir,
+                             columns = "Tumor_Sample_Barcode")
 tumor_only_bs_id <- snv_tumor_only %>% 
   pull(Tumor_Sample_Barcode) %>% 
   unique()
@@ -880,9 +842,8 @@ print(paste("DNA biospecimen in snv-maf missing in histolgies = ", length(missin
 - SV Manta file (sv-manta.tsv.gz)
 ```{r}
 # check that all biospecimen IDs are in the file
-biospecimen_ids <- data.table::fread(file.path(data_dir,
-                                               "sv-manta.tsv.gz"),
-                                     data.table = FALSE) %>%
+biospecimen_ids <- read_table("sv-manta", root_dir,
+                              columns = "Kids.First.Biospecimen.ID.Tumor") %>%
   dplyr::pull(Kids.First.Biospecimen.ID.Tumor) %>%
   unique()
 hist_ids <- hist_df %>%
@@ -972,7 +933,7 @@ print(paste("DNA biospecimen in biospecimen_id_to_bed_map.tsv missing in histolg
 - AnnoFuse file (fusion-annoFuse.tsv.gz)
 ```{r}
 # check that all biospecimen IDs are in the file
-biospecimen_ids <- readr::read_tsv(file.path(data_dir, "fusion-annoFuse.tsv.gz")) %>%
+biospecimen_ids <- read_table("fusion-annoFuse", root_dir, columns = "Sample") %>%
   dplyr::pull(Sample) %>%
   unique()
 hist_ids <- hist_df %>%
@@ -992,7 +953,7 @@ print(paste("RNA biospecimen in fusion-annoFuse.tsv.gz missing in histolgies = "
 - Arriba fusion file (fusion-arriba.tsv.gz)
 ```{r}
 # check that all biospecimen IDs are in the file
-biospecimen_ids <- readr::read_tsv(file.path(data_dir, "fusion-arriba.tsv.gz")) %>%
+biospecimen_ids <- read_table("fusion-arriba", root_dir, columns = "tumor_id") %>%
   dplyr::pull(tumor_id) %>%
   unique()
 hist_ids <- hist_df %>%
@@ -1013,7 +974,7 @@ print(paste("RNA biospecimen in fusion-arriba.tsv.gz missing in histolgies = ", 
 - STAR-Fusion file (fusion-starfusion.tsv.gz)
 ```{r}
 # check that all biospecimen IDs are in the file
-biospecimen_ids <- readr::read_tsv(file.path(data_dir, "fusion-starfusion.tsv.gz")) %>%
+biospecimen_ids <- read_table("fusion-starfusion", root_dir, columns = "tumor_id") %>%
   dplyr::pull(tumor_id) %>%
   unique()
 hist_ids <- hist_df %>%
@@ -1033,7 +994,7 @@ print(paste("RNA biospecimen in fusion-starfusion.tsv.gz missing in histolgies =
 - Fusion DGD file (fusion-dgd.tsv.gz)
 ```{r}
 # check that all biospecimen IDs are in the file
-biospecimen_ids <- readr::read_tsv(file.path(data_dir, "fusion-dgd.tsv.gz")) %>%
+biospecimen_ids <- read_table("fusion-dgd", root_dir, columns = "Sample") %>%
   dplyr::pull(Sample) %>%
   unique()
 hist_ids <- hist_df %>%

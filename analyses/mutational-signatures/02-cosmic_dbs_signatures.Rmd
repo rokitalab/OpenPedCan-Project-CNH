@@ -93,7 +93,11 @@ Read in the consensus MAF file.
 
 ```{r}
 # Read in the file
-maf <- data.table::fread(consensus_file, data.table = FALSE)
+# release tables are parquet from v15a: a missing data/<table>.maf.tsv.gz is read from
+# its parquet table (scripts/utils/opc-data.R)
+source(file.path(rprojroot::find_root(rprojroot::has_dir(".git")), "scripts", "utils", "opc-data.R"))
+maf <- as.data.frame(read_table_file(consensus_file,
+                                     rprojroot::find_root(rprojroot::has_dir(".git"))))
 ```
 
 ### Read in color palettes

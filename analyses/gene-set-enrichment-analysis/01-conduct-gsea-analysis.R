@@ -37,7 +37,11 @@ library(optparse)
 `%>%` <- dplyr::`%>%`
 
 library(msigdbr) ## Contains the hallmark data sets
-library(GSVA)    ## Performs GSEA analysis
+library(GSVA)    ## Performs the GSVA analysis
+
+## the release reader: parquet on demand, or the RDS of the testing / older releases
+root_dir <- rprojroot::find_root(rprojroot::has_dir(".git"))
+source(file.path(root_dir, "scripts", "utils", "opc-data.R"))
 
 
 #### Set Up optparse --------------------------------------------------------------------
@@ -89,14 +93,17 @@ if (!dir.exists(output_dir)) {
 
 ## Ensure the input file exists in `data/` and specify input/output files
 expression_data_file <- opt$input_file
-if (!file.exists(expression_data_file)) stop("\n\nERROR: Provided input file does not exist.")
 scores_output_file <- file.path(output_dir, basename(opt$output_file))
 
 #### Load input files --------------------------------------------------------------------
-expression_data <- as.data.frame(readr::read_rds(expression_data_file))
+expression_data <- read_matrix_file(expression_data_file, root_dir)
 human_hallmark  <- msigdbr::msigdbr(species = "Homo sapiens", category = "H") ## human hallmark genes from `migsdbr` package. The loaded data is a tibble.
 
-histology_df <- readr::read_tsv(opt$histology, guess_max = 100000)
+# stranded is "total RNA stranded" from v15a (the opc-histologies-qc name): one name
+# here, so the scores have one data_type label ("stranded") in every release
+histology_df <- readr::read_tsv(opt$histology, guess_max = 100000) %>%
+  dplyr::mutate(RNA_library = dplyr::if_else(RNA_library %in% "total RNA stranded",
+                                             "stranded", RNA_library))
 
 #### Prepare hallmark genes: Create a list of hallmarks, each of which is a list of genes -----------------------------------------------
 human_hallmark_twocols <- human_hallmark %>% 
@@ -118,7 +125,7 @@ histology_rna_df <- histology_df %>%
 expression_data <- expression_data %>% 
   dplyr::select(any_of(histology_rna_df$Kids_First_Biospecimen_ID))
 
-# for each type of the RNA library, we subset the expression matrix accordingly and run gsea scores for each RNA library 
+# for each type of the RNA library, we subset the expression matrix accordingly and run GSVA scores for each RNA library 
 rna_library_list <- histology_rna_df %>% 
   pull(RNA_library) %>% 
   unique()
@@ -135,15 +142,17 @@ for(i in 1:length(rna_library_list)){
  
    if (opt$library == "rna_library") {
     rna_library = rna_library_list[i]
+    library_label = rna_library
    }
   
     else if (opt$library == "stranded") {
      rna_library = "stranded"
+     library_label = rna_library
     }
   
   # get bs id for one particular rna library type
   rna_library_type_bs_id <- histology_rna_df %>% 
-    dplyr::filter(RNA_library == rna_library) %>% 
+    dplyr::filter(RNA_library %in% rna_library) %>% 
     pull(Kids_First_Biospecimen_ID) %>%
     unique()
   
@@ -177,22 +186,22 @@ for(i in 1:length(rna_library_list)){
   gsea_scores_each_df <- as.data.frame(gsea_scores_each) %>%
     rownames_to_column(var = "hallmark_name")
 
-  rna_library<-gsub(" ", "_", rna_library)
-  rna_library<-stringr::str_to_lower(gsub("-", "", rna_library))
+  library_label <- gsub(" ", "_", library_label)
+  library_label <- stringr::str_to_lower(gsub("-", "", library_label))
   
   gsea_scores_each_df_tidy <- gsea_scores_each_df %>%
     tidyr::pivot_longer(cols = -hallmark_name, 
                         names_to = "Kids_First_Biospecimen_ID", 
                         values_to = "gsea_score") %>%
     dplyr::select(Kids_First_Biospecimen_ID, hallmark_name, gsea_score) %>%
-    dplyr::mutate(data_type = rna_library)
+    dplyr::mutate(data_type = library_label)
   
   gsea_scores_df_tidy <-  bind_rows(gsea_scores_df_tidy, 
                                     gsea_scores_each_df_tidy)
 }
 
 
-#### Export GSEA scores to TSV --------------------------------------------------------------------
+#### Export GSVA scores to TSV --------------------------------------------------------------------
 write_tsv(gsea_scores_df_tidy, scores_output_file)
 
 #### Session info

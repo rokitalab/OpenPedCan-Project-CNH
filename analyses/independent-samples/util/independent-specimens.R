@@ -70,13 +70,13 @@ pick_one <- function(df, unit, ...) {
     dplyr::distinct(dplyr::across(dplyr::all_of(unit)), .keep_all = TRUE)
 }
 
-# The units of the lists (as in v15): one per participant for the all-cohorts
-# lists; each-cohort lists are one per participant, cohort and cancer group,
-# except the wgswxspanel lists, which are one per participant and cohort
-unit_of <- function(scope, data_type) {
+# The units of the lists: one per participant for the all-cohorts lists, one per
+# participant and cohort for the each-cohort lists. Up to v15 the each-cohort lists
+# other than wgswxspanel were also split by cancer group, so a participant could
+# be in them twice, and the picks changed with the subtypes
+unit_of <- function(scope) {
   if (scope == "all-cohorts") return("Kids_First_Participant_ID")
-  if (data_type == "wgswxspanel") return(c("Kids_First_Participant_ID", "cohort"))
-  c("Kids_First_Participant_ID", "cohort", "cancer_group")
+  c("Kids_First_Participant_ID", "cohort")
 }
 
 # Matched picks: the specimens of participants in the list `matched_to` (the
@@ -102,5 +102,4 @@ matched_candidates <- function(df, matched_to, timepoint) {
 }
 
 list_columns <- c("Kids_First_Participant_ID", "Kids_First_Biospecimen_ID",
-                  "cohort", "cancer_group", "experimental_strategy",
-                  "tumor_descriptor")
+                  "cohort", "experimental_strategy", "tumor_descriptor")

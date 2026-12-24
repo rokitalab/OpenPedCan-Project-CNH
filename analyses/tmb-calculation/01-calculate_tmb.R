@@ -63,6 +63,8 @@ input_dir <- file.path(module_dir, "input")
 # source functions splitting MNVs and computing TMB scores
 source(file.path(root_dir, "analyses", "tmb-calculation", 
                  "util", "split_mnv.R"))
+# release tables (parquet from v15a; scripts/utils/opc-data.R)
+source(file.path(root_dir, "scripts", "utils", "opc-data.R"))
 source(file.path(root_dir, "analyses", "tmb-calculation", 
                  "util", "tmb_functions.R"))
 
@@ -98,8 +100,8 @@ required_cols <- c(
 )
 
 # read consensus maf file
-consensus_maf_df <- readr::read_delim(consensus_maf_file, comment = "#", delim = "\t") %>%
-  select(required_cols) %>%
+consensus_maf_df <- read_table_file(consensus_maf_file, root_dir,
+                                    columns = required_cols) %>%
   dplyr::mutate(vaf = (t_alt_count / (t_ref_count + t_alt_count)))
 
 message("Spliting MNV calls and merging with SNV calls...\n")
@@ -139,8 +141,10 @@ snv_maf_df <- consensus_maf_df %>%
 split_mnv_maf_df <- split_mnv(consensus_maf_df) %>%
   dplyr::select(-c(mnv_id, mnv_pos))
 
-# Merge SNV calls with split MNV calls
+# Merge SNV calls with split MNV calls. A few tumors have the same call twice, with
+# another depth: the deeper one is kept, whatever the order of the rows in the file
 snv_mnv_maf_df <- rbind(snv_maf_df, split_mnv_maf_df) %>% 
+  dplyr::arrange(dplyr::desc(t_depth), dplyr::desc(t_alt_count)) %>%
   distinct(Chromosome, Start_Position, Reference_Allele, Allele, 
            Tumor_Sample_Barcode, .keep_all= TRUE)
            
@@ -287,15 +291,7 @@ coding_bed_ranges_list <- lapply(bed_ranges_list, function(bed_range,
 message("Calcultating overall TMB...\n")
 
 # Run TMB calculation on each tumor sample and its respective BED range
-tmb_all_df <- purrr::map2_df(
-  bed_files_key_df$Tumor_Sample_Barcode,
-  bed_files_key_df$target_bed,
-  ~ calculate_tmb(
-    tumor_sample_barcode = .x,
-    maf_df = snv_mnv_maf_df,
-    bed_ranges = bed_ranges_list[[.y]]
-    )
-  )
+tmb_all_df <- calculate_tmb(snv_mnv_maf_df, bed_files_key_df, bed_ranges_list)
 
 # Write to TSV file
 readr::write_tsv(tmb_all_df, tmb_all_file)
@@ -307,15 +303,7 @@ message(paste("\nCalculating coding only TMB...\n"))
 
 # Run coding TMB calculation on each tumor sample and its
 # respective coding BED range
-tmb_coding_df <- purrr::map2_df(
-  bed_files_key_df$Tumor_Sample_Barcode,
-  bed_files_key_df$target_bed,
-  ~ calculate_tmb(
-    tumor_sample_barcode = .x,
-    maf_df = snv_mnv_maf_df,
-    bed_ranges = coding_bed_ranges_list[[.y]]
-    )
-  )
+tmb_coding_df <- calculate_tmb(snv_mnv_maf_df, bed_files_key_df, coding_bed_ranges_list)
 
 # Write to TSV file
 readr::write_tsv(tmb_coding_df, tmb_coding_file)

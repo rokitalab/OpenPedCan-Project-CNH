@@ -62,6 +62,7 @@ Within the `analyses` directory, create a folder for your analysis.
 Choose a name that is unique from other analyses and somewhat detailed.
 For example, instead of `gene-expression`, choose `gene-expression-clustering` if you are clustering samples by their gene expression values.
 You should assume that any data files are in the `../../data` directory and that their file names match what the `download-data.sh` script produces.
+Read the large tables and matrices (parquet) through [`scripts/utils/opc-data.R`](../scripts/utils/opc-data.R) (`read_table()`, `read_table_file()`, `opc_source()`, `read_matrix()`), which uses a local copy when there is one and otherwise reads only what is needed from the release bucket; see [Parquet tables and on-demand reads](data-access.md#parquet-tables-and-on-demand-reads).
 These files should be read in at their relative path, so that we can re-run analyses if the underlying data change.
 Files that are primarily graphic should be placed in a `plots` subdirectory and should adhere to the [color palette guide](../figures/README.md#color-palettes).
 Files that are primarily tabular results files should be placed in a `results` subdirectory.
@@ -246,7 +247,8 @@ If you would like to work with the files used in GA locally, e.g., for debugging
 bash scripts/download-general-testing-files.sh
 ```
 
-Running this will change the symlinks in `data` to point to the files in `data/testing`.
+Running this will change the symlinks in `data` to point to the files in `data/testing/v15a` (the testing release of v15a; `OPENPEDCAN_TESTING_RELEASE` picks another), and link the testing parquet tables in `data/parquet/`.
+The CI jobs set `OPENPEDCAN_REMOTE=false`: a module that reads a release table the testing release does not have fails instead of reading the full table from the bucket. Set it locally too to reproduce a CI run.
 
 #### Adding Analyses to Github Actions workflow
 

@@ -2,9 +2,12 @@
 
 # Jaclyn Taroni for ALSF CCDL 2020
 
+# Stop on any error: a failed GISTIC run must not zip and ship old results
+set -euo pipefail
+
 # Configure environmental variables for MCR
-ORIG_LD_LIBRARY_PATH=$LD_LIBRARY_PATH
-export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/opt/mcr/v83/runtime/glnxa64:/opt/mcr/v83/bin/glnxa64:/opt/mcr/v83/sys/os/glnxa64
+ORIG_LD_LIBRARY_PATH=${LD_LIBRARY_PATH:-}
+export LD_LIBRARY_PATH=${LD_LIBRARY_PATH:-}:/opt/mcr/v83/runtime/glnxa64:/opt/mcr/v83/bin/glnxa64:/opt/mcr/v83/sys/os/glnxa64
 export XAPPLRESDIR=/opt/mcr/v83/X11/app-defaults
 
 # This script should always run as if it were being called from
@@ -26,6 +29,8 @@ RESULTSDIR=${RESULTSDIR:-"../results"}
 OUTPUTFOLDER=${OUTPUTFOLDER:-"cnv-consensus-gistic"}
 
 basedir=${RESULTSDIR}/${OUTPUTFOLDER}
+# remove the results of an earlier run, so only this run's output is zipped
+rm -rf $basedir ${RESULTSDIR}/${OUTPUTFOLDER}.zip
 mkdir -p $basedir
 
 # It's unclear if GISTIC can handle gzipped files
@@ -37,11 +42,27 @@ mkdir -p $scratchdir
 segfile=${scratchdir}/${FILEPREFIX}_seg_file_for_gistic.seg
 gunzip -c $SEGFILE > $segfile
 
+# The GISTIC2 install: the openpedcanverse image has it under
+# gistic_install/share/gistic2-2.0.23-0 (as methylation-cnv-calling/scripts/04-run-gistic.sh)
+if [[ -z "${GISTIC_DIR:-}" ]]; then
+  for candidate in /home/rstudio/gistic_install \
+                   /home/rstudio/gistic_install/share/gistic2-2.0.23-0; do
+    if [[ -x "$candidate/gp_gistic2_from_seg" ]]; then
+      GISTIC_DIR="$candidate"
+      break
+    fi
+  done
+fi
+if [[ -z "${GISTIC_DIR:-}" ]]; then
+  echo "GISTIC2 (gp_gistic2_from_seg) not found; set GISTIC_DIR" >&2
+  exit 1
+fi
+
 # This is the correct genome build for OpenPedCan
-refgenefile=/home/rstudio/gistic_install/refgenefiles/hg38.UCSC.add_miR.160920.refgene.mat
+refgenefile=$GISTIC_DIR/refgenefiles/hg38.UCSC.add_miR.160920.refgene.mat
 
 # Run GISTIC! These parameters are from: https://github.com/d3b-center/OpenPBTA-workflows/blob/cb87a2b725d0e41d34a88436492830802c40f7f0/bash/run-gistic.sh#L16
-/home/rstudio/gistic_install/gp_gistic2_from_seg \
+$GISTIC_DIR/gp_gistic2_from_seg \
 -v 30 \
 -b $basedir \
 -seg $segfile \
