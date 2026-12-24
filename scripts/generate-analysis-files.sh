@@ -6,7 +6,7 @@ set -o pipefail
 printf "Start generating pre-release files...\n\n"
 
 # Set locations for s3 bucket that contains release files
-URL="s3://d3b-openaccess-us-east-1-prd-pbta/open-targets"
+URL="s3://bti-openaccess-us-east-1-prd-opc"
 # Release folder in data/ that the files are copied to (and the parquet copies
 # written in); same variable and default as download-data.sh
 RELEASE=${OPENPEDCAN_RELEASE:-v15a}

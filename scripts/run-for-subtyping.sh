@@ -6,7 +6,7 @@ set -o pipefail
 printf "Start molecular subtyping...\n\n"
 
 # Set locations for s3 bucket that contains release file
-URL="s3://d3b-openaccess-us-east-1-prd-pbta/open-targets"
+URL="s3://bti-openaccess-us-east-1-prd-opc"
 # same variable and default as generate-analysis-files.sh
 RELEASE=${OPENPEDCAN_RELEASE:-v15a}
 
