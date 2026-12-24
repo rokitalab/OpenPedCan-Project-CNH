@@ -194,13 +194,20 @@ read_table <- function(name, root_dir, columns = NULL, where = NULL) {
 #' An existing file is read as it is: a .parquet file with duckdb, a TSV with read_tsv()
 #' (a module's own results, or a release TSV of an older release). A missing release
 #' TSV, for example data/snv-consensus-plus-hotspots.maf.tsv.gz in v15a, which lists the
-#' table as parquet only, is read with read_table() under its table name.
+#' table as parquet only, is read with read_table() under its table name. Only a path in
+#' data/ gets this: any other missing file is an error.
 read_table_file <- function(path, root_dir, columns = NULL, where = NULL) {
   if (file.exists(path) && grepl("\\.parquet$", path)) {
     message("Reading ", path)
     return(query_table(sprintf("read_parquet('%s')", normalizePath(path)), columns, where))
   }
   if (file.exists(path)) return(read_table_tsv(path, columns, where))
+  # normalize the folder, not the file, which does not exist
+  data_dir <- normalizePath(file.path(root_dir, "data"), mustWork = FALSE)
+  path_dir <- normalizePath(dirname(path), mustWork = FALSE)
+  if (path_dir != data_dir && !startsWith(path_dir, paste0(data_dir, "/"))) {
+    stop("File not found: ", path)
+  }
   read_table(opc_file_table(path), root_dir, columns = columns, where = where)
 }
 

@@ -41,6 +41,10 @@
 # data/v15a/histologies-v15a-changes.tsv (one row per change, for the release notes).
 #
 # Usage: Rscript scripts/v15a-histologies.R
+#
+# One-off script for v15a. It needs access to the private opc-histologies-qc submodule,
+# and it stops unless it finds the counts expected for the v15 files (117, 119, 1,585
+# and 1,986 rows).
 ################################################################################
 
 suppressPackageStartupMessages(library(tidyverse))

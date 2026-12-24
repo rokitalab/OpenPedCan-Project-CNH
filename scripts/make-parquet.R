@@ -77,7 +77,8 @@ tsv_tables <- list(
   list("splice-events-rmats", "splice-events-rmats.tsv.gz",
        "geneSymbol, splicing_case, sample_id", 100000),
   # proteomics (CPTAC, GBM, HOPE): GeneSymbol and NP_id (plus the peptide residue and
-  # site for phospho), then one column per sample; the TSVs stay in the release
+  # site for phospho), then one column per sample (v15a: the parquet copies replace
+  # the TSVs in the release)
   list("cptac-protein-imputed-prot-expression-abundance", "cptac-protein-imputed-prot-expression-abundance.tsv.gz",
        "GeneSymbol, NP_id", 5000),
   list("cptac-protein-imputed-prot-expression-log2-ratio", "cptac-protein-imputed-prot-expression-log2-ratio.tsv.gz",
