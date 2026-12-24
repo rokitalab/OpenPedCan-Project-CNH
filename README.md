@@ -45,6 +45,8 @@ No download or code needed:
 
 ## What is in release v15a
 
+v15a has new molecular subtypes and corrected copy number: see the [release notes](doc/release-notes.md) for everything that changed since v15.
+
 | Cohort | Data | Patients with tumor data |
 |---|---|---:|
 | **PBTA** | Pediatric Brain Tumor Atlas: CBTN, PNOC, Mioncoseq, Chordoma Foundation | 2,806 |
