@@ -308,6 +308,12 @@ for caller1, caller2 in caller_pairs:
     ## Call the "generate_consensus" function to get consensus CNVs
     consensus_list = generate_consensus(caller1, list1, caller2, list2)
 
+    ## The overlap test pools the calls of the second caller only, so test the
+    ## pair in the other order too, and add the regions that only this order accepts
+    for row in generate_consensus(caller2, list2, caller1, list1):
+        if row not in consensus_list:
+            consensus_list.append(row)
+
     ## Add the consensus list into a final list that hold the
     ## content of 3 files - gatk_cnvkit , gatk_freec, and cnvkit_freec
     fin_list.append(consensus_list)

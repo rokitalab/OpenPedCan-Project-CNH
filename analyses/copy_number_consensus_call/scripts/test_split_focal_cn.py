@@ -102,3 +102,14 @@ def test_close_and_small_parts():
     assert regions(split("DUP", 0, 900000, cells, cells)) == [(0, 100000), (100000, 300000), (300000, 900000)]
     cells = "0:100000:3:0.5,100000:103000:20:3,103000:900000:3:0.5"
     assert len(split("DUP", 0, 900000, cells, cells)) == 1
+
+
+def test_a_focal_part_that_fills_the_call_drops_its_neighbors():
+    # CDKN2A in BS_A79S84KJ: the 23 Mb segment that starts at the end of the call
+    # must not set its copy number
+    cnvkit = "10001:21766526:1:-0.6,21766527:22348612:0:-20.7,22348613:45514339:1:-0.5"
+    gatk = "21766514:22348713:NA:-29"
+    rows = split("DEL", 21766514, 22348713, cnvkit, "NULL", chrom="chr9", third=gatk, missing={"freec"})
+    assert regions(rows) == [(21766514, 22348713)]
+    lengths = {s.split(":")[2]: int(s.split(":")[1]) - int(s.split(":")[0]) for s in rows[0][2].split(",")}
+    assert lengths["0"] > lengths["1"]
