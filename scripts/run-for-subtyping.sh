@@ -34,7 +34,7 @@ mkdir -p ${release_dir}
 # per-diagnosis modules are archived in analyses/archive.
 echo "Run molecular subtyping"
 cd ${analyses_dir}/molecular-subtyping
-bash run-molecular-subtyping.sh
+SUBTYPING_STEPS=calls bash run-molecular-subtyping.sh
 
 # Run integrate subtyping
 echo "Run integrate subtyping"
@@ -54,6 +54,12 @@ bash run-independent-samples.sh
 # scripts/utils/opc-independent.R)
 cp ${analyses_dir}/independent-samples/results/independent-specimens.tsv.gz ${data_dir}
 cp ${analyses_dir}/independent-samples/results/independent-specimens.tsv.gz ${release_dir}
+
+# Methylation plots and embedding of the subtyping module: one array per patient, from the
+# independent specimen lists made above
+echo "Methylation plots"
+cd ${analyses_dir}/molecular-subtyping
+SUBTYPING_STEPS=plots bash run-molecular-subtyping.sh
 
 # Recurrent fusions by broad histology: again with the new histologies.tsv (the filtered
 # fusions themselves do not change)

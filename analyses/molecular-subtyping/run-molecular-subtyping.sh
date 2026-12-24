@@ -18,6 +18,16 @@
 set -e
 set -o pipefail
 
+# SUBTYPING_STEPS: "all" (default), "calls" (01 to 09, the subtypes) or "plots" (10, 11
+# and 00: the methylation plots and the embedding, one array per patient). The plots read
+# the independent methylation specimens, which a release has only after the subtyping and
+# independent-samples: scripts/run-for-subtyping.sh runs the two parts apart.
+STEPS=${SUBTYPING_STEPS:-all}
+case "$STEPS" in
+  all|calls|plots) ;;
+  *) echo "SUBTYPING_STEPS is all, calls or plots, not $STEPS" >&2; exit 1 ;;
+esac
+
 # This script should always run as if it were being called from
 # the directory it lives in.
 script_directory="$(perl -e 'use File::Basename;
@@ -40,15 +50,19 @@ run_step() {
   echo "[time] $1: $((SECONDS - start)) s"
 }
 
-run_step 01-build-methylation-calls.R
-run_step 02-prepare-lesion-tables.R
-run_step 03-validate-subtypes.R
-run_step 04-lgg-lesions.R
-run_step 05-validate-mb.R
-run_step 06-subtype-solid-tumors.R
-run_step 07-compile-subtypes.R
-run_step 08-score-gcimp.R
-run_step 09-compare-to-legacy.R
-run_step 10-plot-mb-methylation.R
-run_step 11-plot-mb-highlight.R
-run_step 00-methylation-embedding.R
+if [ "$STEPS" != "plots" ]; then
+  run_step 01-build-methylation-calls.R
+  run_step 02-prepare-lesion-tables.R
+  run_step 03-validate-subtypes.R
+  run_step 04-lgg-lesions.R
+  run_step 05-validate-mb.R
+  run_step 06-subtype-solid-tumors.R
+  run_step 07-compile-subtypes.R
+  run_step 08-score-gcimp.R
+  run_step 09-compare-to-legacy.R
+fi
+if [ "$STEPS" != "calls" ]; then
+  run_step 10-plot-mb-methylation.R
+  run_step 11-plot-mb-highlight.R
+  run_step 00-methylation-embedding.R
+fi
