@@ -11,6 +11,9 @@ set -e
 set -o pipefail
 
 RUN_FOR_SUBTYPING=${OPENPBTA_BASE_SUBTYPING:-0}
+# RECURRENT_ONLY=1 runs only step 06 (recurrent fusions by broad histology) on the
+# filtered fusions already in results/, for the final histologies.tsv of a release
+RECURRENT_ONLY=${RECURRENT_ONLY:-0}
 
 # This script should always run as if it were being called from
 # the directory it lives in.
@@ -49,11 +52,14 @@ fi
 putative_oncogenic_fusion="${results_path}/fusion-putative-oncogenic.tsv"
 
 
+if [[ "$RECURRENT_ONLY" -eq "0" ]]
+then
 # Project specific filtering
 Rscript -e "rmarkdown::render('04-project-specific-filtering.Rmd',params=list(base_run = $RUN_FOR_SUBTYPING))"
 
 # QC filter putative oncogene found in more than 4 histologies
 Rscript -e "rmarkdown::render('05-QC_putative_onco_fusion_distribution.Rmd',params=list(base_run = $RUN_FOR_SUBTYPING))"
+fi
 
 # Recurrent fusion/fused genes
 Rscript 06-recurrent-fusions-sample-group.R --standardFusionCalls $putative_oncogenic_fusion \

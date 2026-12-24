@@ -38,10 +38,19 @@ mkdir -p "$PARQUET_DIR" "$BASEDIR/data/parquet"
 
 # The md5sum file provides our single point of truth for which files are in the
 # release; the manifest lists the parquet tables, row counts and source files.
-curl -fsS --retry 3 "$REMOTE$MD5_FILE" -o "$PARQUET_DIR/$MD5_FILE"
-curl -fsS --retry 3 "$REMOTE""manifest.tsv" -o "$PARQUET_DIR/manifest.tsv"
+# The bucket's lists are read from a temporary folder. The release folder's own
+# md5sum.txt and manifest.tsv are only written when they are missing: in a release build
+# scripts/make-parquet.R has added its new tables to them (download-data.sh updates
+# md5sum.txt).
+LISTS="$(mktemp -d)"
+trap 'rm -rf "$LISTS"' EXIT
+for list in "$MD5_FILE" manifest.tsv
+do
+  curl -fsS --retry 3 "$REMOTE$list" -o "$LISTS/$list"
+  if [ ! -e "$PARQUET_DIR/$list" ]; then cp "$LISTS/$list" "$PARQUET_DIR/$list"; fi
+done
 
-ALL_FILES=(`tr -s ' ' < "$PARQUET_DIR/$MD5_FILE" | cut -d ' ' -f 2 | grep '\.parquet$' || true`)
+ALL_FILES=(`tr -s ' ' < "$LISTS/$MD5_FILE" | cut -d ' ' -f 2 | grep '\.parquet$' || true`)
 if [ "${#ALL_FILES[@]}" -eq 0 ]
 then
   echo "No parquet files listed in $REMOTE$MD5_FILE for $RELEASE" >&2
@@ -100,7 +109,7 @@ then
   cd "$PARQUET_DIR"
   for file in "${CHECK[@]}"
   do
-    if ! grep -E "[[:space:]]${file}\$" "$MD5_FILE" | md5sum -c -
+    if ! grep -E "[[:space:]]${file}\$" "$LISTS/$MD5_FILE" | md5sum -c -
     then
       echo "MD5 mismatch for $file; deleting it, rerun to download it again" >&2
       rm -f "$file"

@@ -56,8 +56,9 @@ reviewed_tumor_ids <- function(manual_review, root_dir) {
     left_join(distinct(manual_review, sample_id, manual_participant), by = "sample_id",
               relationship = "many-to-many") %>%
     filter(is.na(manual_participant) | manual_participant == Kids_First_Participant_ID) %>%
-    distinct(sample_id, match_id, Kids_First_Participant_ID) %>%
-    group_by(sample_id) %>%
+    distinct(sample_id, manual_participant, match_id, Kids_First_Participant_ID) %>%
+    # one tumor per review (a sample_id can have a review for each of its participants)
+    group_by(sample_id, manual_participant) %>%
     slice(1) %>%
     ungroup()
 }

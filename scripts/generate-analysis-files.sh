@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/bin/bash
 
 set -e
 set -o pipefail
@@ -68,6 +68,14 @@ OPENPBTA_BASE_SUBTYPING=1 bash run_fusion_merged.sh
 cp ${analyses_dir}/fusion_filtering/results/fusion-putative-oncogenic.tsv ${release_dir}
 cp ${analyses_dir}/fusion_filtering/results/fusion-putative-oncogenic.tsv ${data_dir}
 
+# The release table is the parquet copy, and modules read data/parquet/ first: write it
+# and link it, so tp53_nf1_score and the subtyping read this table and not the
+# downloaded one
+mkdir -p ${BASEDIR}/data/parquet
+PARQUET_TABLES=fusion-putative-oncogenic \
+  Rscript --vanilla ${BASEDIR}/scripts/make-parquet.R ${RELEASE}
+ln -sfn ../${RELEASE}/fusion-putative-oncogenic.parquet \
+  ${BASEDIR}/data/parquet/fusion-putative-oncogenic.parquet
 
 # Run modules that cannot be run locally due to memory requirements
 if [ "$RUN_LOCAL" -lt "1" ]; then
@@ -80,6 +88,7 @@ if [ "$RUN_LOCAL" -lt "1" ]; then
   cp ${analyses_dir}/run-gistic/results/cnv-consensus-gistic.zip ${release_dir}
   cp ${analyses_dir}/run-gistic/results/cnv-consensus-gistic.zip ${data_dir}
   cp ${analyses_dir}/run-gistic/results/cnv-consensus-gistic-only.seg.gz ${release_dir}
+  cp ${analyses_dir}/run-gistic/results/cnv-consensus-gistic-only.seg.gz ${data_dir}
   
   # Run step that generates "most focal CN" files (annotation) using the *BASE* histology file
   echo "Run focal CN file preparation"
@@ -131,19 +140,17 @@ cp ${analyses_dir}/tmb-calculation/results/snv-mutation-tmb-coding.tsv ${data_di
 cp ${analyses_dir}/tmb-calculation/results/snv-mutation-tmb-all.tsv ${release_dir}
 cp ${analyses_dir}/tmb-calculation/results/snv-mutation-tmb-all.tsv ${data_dir}
 
-## Generate summary files needed for subtyping
-
-# Run GSEA
-echo "Run GSEA"
-cd ${analyses_dir}/gene-set-enrichment-analysis
-OPENPBTA_BASE_SUBTYPING=1 bash run-gsea.sh
-
+## Generate the TP53 status needed for subtyping (GSEA is not an input of the
+## subtyping: run-for-subtyping.sh runs it, with the new cancer groups)
 
 # Run TP53
 echo "TP53 altered score"
 cd ${analyses_dir}/tp53_nf1_score
 OPENPBTA_BASE_SUBTYPING=1 bash run_classifier.sh
 
+# md5 lines of the release files written above (the parquet lines are written by
+# make-parquet.R)
+bash ${BASEDIR}/scripts/update-md5sum.sh ${RELEASE}
 
 # Create an md5sum file for all the files in the directories where the analysis
 # files are compiled

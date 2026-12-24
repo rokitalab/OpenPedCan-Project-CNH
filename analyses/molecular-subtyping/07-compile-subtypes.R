@@ -281,9 +281,8 @@ compiled <- bind_rows(
   ) %>%
   # reviewed tumors with no automated source still need a row
   (function(d) {
-    missing <- manual_review %>%
-      filter(!sample_id %in% d$sample_id) %>%
-      inner_join(tumor_ids, by = "sample_id")
+    # by match_id: a TARGET sample_id (such as 01) is shared by many participants
+    missing <- tumor_ids %>% filter(!match_id %in% d$match_id)
     bind_rows(d, missing %>% select(match_id, Kids_First_Participant_ID, sample_id))
   }) %>%
   # manual review overrides the automated subtype

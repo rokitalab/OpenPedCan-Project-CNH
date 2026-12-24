@@ -20,7 +20,8 @@ set -e
 set -o pipefail
 
 IS_CI=${OPENPBTA_TESTING:-0}
-RUN_FOR_SUBTYPING=${RUN_FOR_SUBTYPING:-0}
+# OPENPBTA_BASE_SUBTYPING is read too, for older callers
+RUN_FOR_SUBTYPING=${RUN_FOR_SUBTYPING:-${OPENPBTA_BASE_SUBTYPING:-0}}
 
 # This script should always run as if it were being called from
 # the directory it lives in.

@@ -92,7 +92,10 @@ if [ "$POLYA_STRAND" -gt "0" ]; then
   python3 ${analysis_dir}/01-apply-classifier.py -f ${collapsed_exome_capture}
 fi
 
-# check correlation expression and scores
+# the scores of the libraries in one table, read by 03 and 05
+Rscript --vanilla ${analysis_dir}/util/combine-scores.R ${analysis_dir}/results
+
+# check correlation expression and scores (optional, not part of the release)
 # Rscript -e "rmarkdown::render('${analysis_dir}/02-qc-rna_expression_score.Rmd',params=list(base_run = $RUN_FOR_SUBTYPING, ci_run = $POLYA_STRAND))"
 
 # subset cnv where tp53 is lost

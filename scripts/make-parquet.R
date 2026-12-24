@@ -381,7 +381,10 @@ if (nrow(mismatch) > 0) {
 # md5 lines of the parquet files (md5s from the manifest, computed when each table
 # was written); other lines of the release md5sum.txt are kept
 files <- file.path(out_dir, paste0(manifest_df$table, ".parquet"))
-stopifnot(all(file.exists(files)))
+# only the tables of this run have to be here: a default download does not have the
+# matrices, whose md5s stay as the manifest has them
+missing_files <- files[!file.exists(files) & vapply(manifest_df$table, keep, logical(1))]
+if (length(missing_files) > 0) stop("Not written: ", paste(missing_files, collapse = ", "))
 parquet_lines <- paste(manifest_df$md5, basename(files), sep = "  ")
 other_lines <- character()
 if (!legacy && file.exists(md5_file)) {

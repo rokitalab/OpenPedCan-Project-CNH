@@ -151,27 +151,20 @@ cn <- dbGetQuery(con, sprintf(
   inner_join(dna_ids, by = "id") %>%
   mutate(status = str_to_lower(status),
          status = if_else(status %in% "amplification" &
-                            copy_number <= mycn_cn_cutoff * coalesce(as.numeric(ploidy), 2),
-                          "gain", status)) %>%
+                            as.numeric(copy_number) <=
+                              mycn_cn_cutoff * coalesce(as.numeric(ploidy), 2),
+                          "gain", status,
+                          # no copy number: the call is kept
+                          missing = status)) %>%
   group_by(match_id) %>%
   summarise(mycn_cn_status = if_else(any(status == "amplification"),
                                      "amplification",
                                      paste(sort(unique(status)), collapse = ";")),
             .groups = "drop")
 
-tpm_parquet <- file.path(root_dir, "data", "parquet",
-                         "gene-expression-rsem-tpm-collapsed.parquet")
-if (file.exists(tpm_parquet)) {
-  message("Reading gene-expression-rsem-tpm-collapsed from parquet")
-  tpm_wide <- dbGetQuery(con, sprintf(
-    "SELECT * FROM read_parquet('%s') WHERE gene_symbol = 'MYCN'",
-    normalizePath(tpm_parquet))) %>%
-    as_tibble()
-} else {
-  message("Reading gene-expression-rsem-tpm-collapsed.rds (no parquet copy)")
-  m <- readRDS(file.path(root_dir, "data", "gene-expression-rsem-tpm-collapsed.rds"))
-  tpm_wide <- as_tibble(m["MYCN", , drop = FALSE], rownames = "gene_symbol")
-}
+# local parquet copy, else the release RDS (older releases), else the bucket
+tpm_wide <- read_matrix("gene-expression-rsem-tpm-collapsed", root_dir, rows = "MYCN") %>%
+  as_tibble(rownames = "gene_symbol")
 mycn_tpm <- tpm_wide %>%
   pivot_longer(-gene_symbol, names_to = "id", values_to = "tpm") %>%
   inner_join(rna_ids, by = "id") %>%

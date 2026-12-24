@@ -99,7 +99,11 @@ scores_output_file <- file.path(output_dir, basename(opt$output_file))
 expression_data <- read_matrix_file(expression_data_file, root_dir)
 human_hallmark  <- msigdbr::msigdbr(species = "Homo sapiens", category = "H") ## human hallmark genes from `migsdbr` package. The loaded data is a tibble.
 
-histology_df <- readr::read_tsv(opt$histology, guess_max = 100000)
+# stranded is "total RNA stranded" from v15a (the opc-histologies-qc name): one name
+# here, so the scores have one data_type label ("stranded") in every release
+histology_df <- readr::read_tsv(opt$histology, guess_max = 100000) %>%
+  dplyr::mutate(RNA_library = dplyr::if_else(RNA_library %in% "total RNA stranded",
+                                             "stranded", RNA_library))
 
 #### Prepare hallmark genes: Create a list of hallmarks, each of which is a list of genes -----------------------------------------------
 human_hallmark_twocols <- human_hallmark %>% 
@@ -142,10 +146,8 @@ for(i in 1:length(rna_library_list)){
    }
   
     else if (opt$library == "stranded") {
-     # stranded is "total RNA stranded" from v15a (the opc-histologies-qc name)
-     rna_library = c("stranded", "total RNA stranded")
-     # one data_type label for both names
-     library_label = "stranded"
+     rna_library = "stranded"
+     library_label = rna_library
     }
   
   # get bs id for one particular rna library type

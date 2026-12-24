@@ -319,8 +319,7 @@ hist_ids <- hist_df %>%
 
 # check all CPTAC whole cell proteomics biospecimen IDs 
 ### abundance file
-biospecimen_ids <- readr::read_tsv(file.path(data_dir,
-                                        "cptac-protein-imputed-prot-expression-abundance.tsv.gz")) %>%
+biospecimen_ids <- read_table("cptac-protein-imputed-prot-expression-abundance", root_dir) %>%
   colnames()
 biospecimen_ids <- biospecimen_ids[grepl("WCP", biospecimen_ids)]
 missing_ids <- setdiff(hist_ids, biospecimen_ids)
@@ -340,8 +339,7 @@ if (length(missing_hist_ids) > 0) {
 print(paste("WCP biospecimen in cptac-protein-imputed-prot-expression-abundance.tsv.gz missing in histolgies = ", length(missing_hist_ids)))
 
 ### log2 file
-biospecimen_ids_log2 <- readr::read_tsv(file.path(data_dir,
-                                        "cptac-protein-imputed-prot-expression-log2-ratio.tsv.gz")) %>%
+biospecimen_ids_log2 <- read_table("cptac-protein-imputed-prot-expression-log2-ratio", root_dir) %>%
   colnames()
 biospecimen_ids <- biospecimen_ids[grepl("WCP", biospecimen_ids)]
 missing_ids <- setdiff(hist_ids, biospecimen_ids)
@@ -371,8 +369,7 @@ hist_ids <- hist_df %>%
   dplyr::pull(Kids_First_Biospecimen_ID)
 
 # check all HOPE whole cell proteomics biospecimen IDs 
-biospecimen_ids <- readr::read_tsv(file.path(data_dir,
-                                        "hope-protein-imputed-prot-expression-abundance.tsv.gz")) %>%
+biospecimen_ids <- read_table("hope-protein-imputed-prot-expression-abundance", root_dir) %>%
   colnames()
 biospecimen_ids <- biospecimen_ids[grepl("WCP", biospecimen_ids)]
 missing_ids <- setdiff(hist_ids, biospecimen_ids)
@@ -402,8 +399,7 @@ hist_ids <- hist_df %>%
   dplyr::pull(Kids_First_Biospecimen_ID)
 
 # check all CPTAC Phospho-Proteomics biospecimen IDs
-biospecimen_ids <- readr::read_tsv(file.path(data_dir,
-                                        "cptac-protein-imputed-phospho-expression-log2-ratio.tsv.gz")) %>%
+biospecimen_ids <- read_table("cptac-protein-imputed-phospho-expression-log2-ratio", root_dir) %>%
   colnames()
 biospecimen_ids <- biospecimen_ids[grepl("PHOS", biospecimen_ids)]
 missing_ids <- setdiff(hist_ids, biospecimen_ids)
@@ -433,8 +429,7 @@ hist_ids <- hist_df %>%
   dplyr::pull(Kids_First_Biospecimen_ID)
 
 # check all Hope Phospho-Proteomics biospecimen IDs
-biospecimen_ids <- readr::read_tsv(file.path(data_dir,
-                                        "hope-protein-imputed-phospho-expression-abundance.tsv.gz")) %>%
+biospecimen_ids <- read_table("hope-protein-imputed-phospho-expression-abundance", root_dir) %>%
   colnames()
 biospecimen_ids <- biospecimen_ids[grepl("PHOS", biospecimen_ids)]
 missing_ids <- setdiff(hist_ids, biospecimen_ids)
@@ -465,8 +460,7 @@ hist_ids <- hist_df %>%
   dplyr::pull(Kids_First_Biospecimen_ID)
 
 # check all GBM Phospho-Proteomics biospecimen IDs
-biospecimen_ids <- readr::read_tsv(file.path(data_dir,
-                                        "gbm-protein-imputed-phospho-expression-abundance.tsv.gz")) %>%
+biospecimen_ids <- read_table("gbm-protein-imputed-phospho-expression-abundance", root_dir) %>%
   colnames()
 biospecimen_ids <- biospecimen_ids[grepl("PHOS", biospecimen_ids)]
 missing_ids <- setdiff(hist_ids, biospecimen_ids)
@@ -493,8 +487,7 @@ hist_ids <- hist_df %>%
 
 
 # check all Hope Phospho-Proteomics biospecimen IDs
-biospecimen_ids <- readr::read_tsv(file.path(data_dir,
-                                        "gbm-protein-imputed-prot-expression-abundance.tsv.gz")) %>%
+biospecimen_ids <- read_table("gbm-protein-imputed-prot-expression-abundance", root_dir) %>%
   colnames()
 biospecimen_ids <- biospecimen_ids[grepl("WCP", biospecimen_ids)]
 missing_ids <- setdiff(hist_ids, biospecimen_ids)
@@ -755,16 +748,14 @@ print(paste("DNA biospecimen in cnv-gatk.seg.gz missing in histolgies = ", lengt
 - SNV MAF file (snv-consensus-plus-hotspots.maf.tsv.gz + snv-mutect2-tumor-only-plus-hotspots.maf.tsv.gz)
 ```{r}
 # check that all biospecimen IDs are in the file
-snv_consensus_maf <- data.table::fread(file.path(data_dir,
-                                                 "snv-consensus-plus-hotspots.maf.tsv.gz"),
-                                       select = "Tumor_Sample_Barcode")
+snv_consensus_maf <- read_table("snv-consensus-plus-hotspots", root_dir,
+                                columns = "Tumor_Sample_Barcode")
 snv_consensus_bs_id <- snv_consensus_maf %>% 
   dplyr::pull(Tumor_Sample_Barcode) %>%
   unique()
 
-snv_tumor_only <- data.table::fread(file.path(data_dir,
-                                                 "snv-mutect2-tumor-only-plus-hotspots.maf.tsv.gz"),
-                                       data.table = FALSE)
+snv_tumor_only <- read_table("snv-mutect2-tumor-only-plus-hotspots", root_dir,
+                             columns = "Tumor_Sample_Barcode")
 tumor_only_bs_id <- snv_tumor_only %>% 
   pull(Tumor_Sample_Barcode) %>% 
   unique()
@@ -851,9 +842,8 @@ print(paste("DNA biospecimen in snv-maf missing in histolgies = ", length(missin
 - SV Manta file (sv-manta.tsv.gz)
 ```{r}
 # check that all biospecimen IDs are in the file
-biospecimen_ids <- data.table::fread(file.path(data_dir,
-                                               "sv-manta.tsv.gz"),
-                                     data.table = FALSE) %>%
+biospecimen_ids <- read_table("sv-manta", root_dir,
+                              columns = "Kids.First.Biospecimen.ID.Tumor") %>%
   dplyr::pull(Kids.First.Biospecimen.ID.Tumor) %>%
   unique()
 hist_ids <- hist_df %>%
@@ -943,7 +933,7 @@ print(paste("DNA biospecimen in biospecimen_id_to_bed_map.tsv missing in histolg
 - AnnoFuse file (fusion-annoFuse.tsv.gz)
 ```{r}
 # check that all biospecimen IDs are in the file
-biospecimen_ids <- readr::read_tsv(file.path(data_dir, "fusion-annoFuse.tsv.gz")) %>%
+biospecimen_ids <- read_table("fusion-annoFuse", root_dir, columns = "Sample") %>%
   dplyr::pull(Sample) %>%
   unique()
 hist_ids <- hist_df %>%
@@ -963,7 +953,7 @@ print(paste("RNA biospecimen in fusion-annoFuse.tsv.gz missing in histolgies = "
 - Arriba fusion file (fusion-arriba.tsv.gz)
 ```{r}
 # check that all biospecimen IDs are in the file
-biospecimen_ids <- readr::read_tsv(file.path(data_dir, "fusion-arriba.tsv.gz")) %>%
+biospecimen_ids <- read_table("fusion-arriba", root_dir, columns = "tumor_id") %>%
   dplyr::pull(tumor_id) %>%
   unique()
 hist_ids <- hist_df %>%
@@ -984,7 +974,7 @@ print(paste("RNA biospecimen in fusion-arriba.tsv.gz missing in histolgies = ", 
 - STAR-Fusion file (fusion-starfusion.tsv.gz)
 ```{r}
 # check that all biospecimen IDs are in the file
-biospecimen_ids <- readr::read_tsv(file.path(data_dir, "fusion-starfusion.tsv.gz")) %>%
+biospecimen_ids <- read_table("fusion-starfusion", root_dir, columns = "tumor_id") %>%
   dplyr::pull(tumor_id) %>%
   unique()
 hist_ids <- hist_df %>%
@@ -1004,7 +994,7 @@ print(paste("RNA biospecimen in fusion-starfusion.tsv.gz missing in histolgies =
 - Fusion DGD file (fusion-dgd.tsv.gz)
 ```{r}
 # check that all biospecimen IDs are in the file
-biospecimen_ids <- readr::read_tsv(file.path(data_dir, "fusion-dgd.tsv.gz")) %>%
+biospecimen_ids <- read_table("fusion-dgd", root_dir, columns = "Sample") %>%
   dplyr::pull(Sample) %>%
   unique()
 hist_ids <- hist_df %>%
