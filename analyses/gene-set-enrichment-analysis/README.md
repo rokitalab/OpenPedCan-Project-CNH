@@ -13,7 +13,7 @@ Primary goals include:
 Note that running this analyis on the full dataset requires > 16GB of memory. 
 Run the bash script of this analysis module:
 
-using OPENPBTA_BASE_SUBTYPING=1 to run this module using the pbta-histologies-base.tsv from data folder while running molecular-subtyping modules for release.
+using RUN_FOR_SUBTYPING=1 (or OPENPBTA_BASE_SUBTYPING=1) to run this module using the pbta-histologies-base.tsv from data folder while running molecular-subtyping modules for release.
 ```sh
 OPENPBTA_BASE_SUBTYPING=1 analyses/gene-set-enrichment-analysis/run-gsea.sh
 ```

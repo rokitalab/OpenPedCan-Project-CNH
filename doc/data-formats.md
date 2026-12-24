@@ -91,7 +91,7 @@ Whole cell proteomic and phosphorylation proteomic data from `project HOPE` and 
 
 ### Independent Sample Lists
 
-[Independent specimen lists](https://github.com/rokitalab/OpenPedCan-Project-CNH/tree/dev/analyses/independent-samples) are released as one table, `independent-specimens.tsv.gz`, with one row per pick. Its columns say which list a pick belongs to: `data_type` (`dna`, `rna`, `methyl`), `timepoint` (`primary`, `primary-plus`, `relapse`), `scope` (`all-cohorts`, `each-cohort`), `preference` (e.g. WGS or WXS preferred when a participant has both) and `pre_release` (the lists made from `histologies-base.tsv` for subtyping). Up to v15 each list was a separate `independent-specimens.*.tsv` file. Read a list with `opc_independent()` in [`scripts/utils/opc-independent.R`](../scripts/utils/opc-independent.R).
+[Independent specimen lists](https://github.com/rokitalab/OpenPedCan-Project-CNH/tree/dev/analyses/independent-samples) are released as one table, `independent-specimens.tsv.gz`, with one row per pick. Its columns say which list a pick belongs to: `data_type` (`wgs`, `wgswxspanel`, `rnaseq`, `rnaseqpanel`, `methyl`), `timepoint` (`primary`, `primary-plus`, `relapse`), `scope` (`all-cohorts`, `each-cohort`), `preference` (e.g. WGS or WXS preferred when a participant has both) and `pre_release` (the lists made from `histologies-base.tsv` for subtyping). Up to v15 each list was a separate `independent-specimens.*.tsv` file. Read a list with `opc_independent()` in [`scripts/utils/opc-independent.R`](../scripts/utils/opc-independent.R).
 
 ### Collapsed Expression Matrices
 
