@@ -135,7 +135,8 @@ fusion_caller.summary <- fusion_calls %>%
   unique() %>%
   ungroup() %>%
   group_by(FusionName, Sample) %>%
-  dplyr::summarize(CalledBy = toString(Caller), caller.count = n()) %>%
+  # a fixed order ("STARFUSION, ARRIBA"), whatever the row order of the input
+  dplyr::summarize(CalledBy = toString(sort(Caller, decreasing = TRUE)), caller.count = n()) %>%
   ungroup()
 
 #to add aggregated caller from fusion_caller.summary
